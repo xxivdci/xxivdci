@@ -1,0 +1,23 @@
+The outputs from MMM, Incrementality Testing, and the related diminishing return curves will help you make budget allocation decisions for the upcoming months and quarters. There are three types of decisions you should consider:
+
+Low incrementality + High costs —> Scale back + Experiment to find incrementality
+
+Low incrementality + Low costs —> Experiment to find incrementality
+
+High incrementality + High costs —> Experiment to lower cost
+
+High incrementality + Low costs —> Experiment with spending higher
+
+There should also be another truly experimental bucket of spend which is allocated towards finding new channels or strategies. For e.g., if the business has maximized existing channels and is considering expanding to Connected TV / Streaming, set side budget for running an incrementality test in that channel.
+
+As you and your finance team settle on different scenarios, your MMM, which has been fine-tuned with experiments, can generate the related forecast to inform goals for future periods. These scenario plans can also be fed into overall financial forecasts for the business that include downstream metrics.
+
+This is a highly repeatable and scalable process for both finance and marketing teams.
+
+Common Mistake
+
+One mistake is to try and forecast experimental channels when there’s no historical data on those channels by applying benchmarks from other companies or channels. This is a mistake. Instead, we recommend not forecasting anything from experimental channels and treating that as potential upside.
+
+Tip
+
+Instead of one scenario, consider having multiple scenarios. Marketing measurement is highly probabilistic and gives you a range of possible values. By accounting for the inherent uncertainty in these outputs, you can set better expectations. Your finance team is already attuned to setting best- and worst-case scenarios and will be supportive of this exercise.

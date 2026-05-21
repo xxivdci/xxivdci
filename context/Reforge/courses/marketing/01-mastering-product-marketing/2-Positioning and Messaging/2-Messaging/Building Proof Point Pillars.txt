@@ -1,0 +1,82 @@
+To maximize the impact of the OKT, we’ll build out a set of proof point pillars. As the final element of the creative brief, the proof point pillars are additional talking points that creative and sales teams can use to bring the OKT to life.
+
+Each pillar describes a key product benefit, explains the importance of this benefit, and describes how the product delivers it. These pillars introduce room for creativity and flexibility, provide a greater variety of messaging options, and guard against misalignment and inconsistency.
+
+Think of what you’re building as a house. The roof is the OKT. In terms of visual hierarchy, this is the first thing you see, but it’s only part of the structure. Holding up the roof are the proof point pillars. They support the roof and give shape to the house. Finally, there’s the strategic emphasis, which is our foundation. This is a grounding force that keeps the OKT and proof point pillars from falling flat.
+
+While supporting the OKT, each pillar will be strong enough to serve as stand-alone messaging for different assets, allowing creative teams to lean into the pillars that make the most sense for their respective channels.
+
+We’ll build out our pillars in five steps. First, we’ll brainstorm product benefits. Then, in the next two steps, we’ll filter these benefits through the OKT and the strategic emphasis. In the fourth step, we’ll reduce our benefits down to one or two per category. Finally, we’ll round out each benefit with a “why” and a “how.”
+
+We’ll begin by brainstorming the product benefits that will become our pillars. We’ve included a messaging guidelines worksheet(opens in a new tab) where you can write benefits for each of the three categories from the positioning map: functional, emotional, and accrued.
+
+Remember that the functional benefit is what the product enables you to do. The emotional benefit is how using the product makes you feel. And the accrued benefit is the long-term change resulting from prolonged use of the product. For B2B, these benefits could pertain to the company, individual, or both. There are a few places we can look to brainstorm these benefits, including the customer research from the positioning strategy, the stakeholder questionnaire, and our intuition about the product.
+
+In this step, we’ll focus on what the benefit is, or the outcome of using the product. This means the benefit should be a clear, succinct sentence that describes the solution to the pain point using the customer’s words. Note that at this point, we’re not focused on how the benefit is generated or why the benefit is important.
+
+We can think about this using Asana as an example. Their Project Management Templates are not a benefit; they’re a feature. The ability to easily set up your project is the benefit, and the templates you use would be the "how" of the pillar. This is particularly important with products that resemble those already in the market. In this case, it can be tempting to showcase that they have the same functionality as the alternatives, but this is a trap.
+
+Focusing on benefits, rather than features, allows customers to more easily connect with your product. For example, Uber entered the market with messaging around the convenience of rideshare. Lyft’s early messaging was similar, focusing on features that enabled this convenience. However, Lyft quickly realized that this messaging limited their ability to differentiate. Customer research showed that users already expected the features enabling convenience. To differentiate themselves, Lyft needed to focus on their platform's distinct benefits, which were paying and treating their drivers better.
+
+Once you’ve brainstormed a comprehensive list of benefits, it's time to eliminate the majority of them.
+
+In determining which benefits to keep, the first question we’ll ask is: Does this benefit ladder up to our OKT? If the answer is “yes,” it remains. If the answer is “no,” it either needs to be removed or adjusted to align with the OKT. Since pillars support the OKT, we need to make sure the benefits we select do as well.
+
+If you deliver four key messages of equal weight in a creative brief, the first message might resonate with your web strategy team, whereas the social media team might gravitate toward the third. If all the benefits ladder up to the OKT, this isn’t a problem, but if they’re all unrelated, then it can quickly lead to customer confusion.
+
+Let’s go back to our Asana example and list a functional, emotional, and accrued benefit. Recall that their OKT is around ease of use. As such, their functional benefit might be something like: “With Asana, you’ll spend less time managing projects because it’s easy to use.” The emotional benefit, meanwhile, might be: “With Asana, you’ll feel less frustrated when managing projects because it’s easy to use.” And they might frame their accrued benefit as: “With Asana, your projects will be completed on time and with greater transparency because it's easy to use.”
+
+But let's imagine for a second that a PMM didn't use this structure, and just wrote three benefits: “Asana is easy to use”; “Asana has a broad set of functionality”; and “Asana is changing the way we work.” While these might all be true and attractive benefits, they don’t ladder up to the OKT, and they’re inconsistent.
+
+Asana’s positioning research indicated that customers think project management tools are too clunky, complex, and difficult to use. As such, foregrounding the product’s abundant functionality might actually turn customers off, and emphasizing Asana’s revolutionary approach to ways of working could easily lead to customers feeling overwhelmed. So we can see that neither of these points relate to Asana’s ease-of-use OKT.
+
+Next, we’ll eliminate some additional benefits by filtering them through the strategic emphasis.
+
+To do this, we ask the question: Does this benefit align with my strategic emphasis? It should come as no surprise by now that to ensure consistency and alignment, the strategic emphasis is a necessary lens. If yes, the benefit stays. If not, sadly, it needs to be gone.
+
+Let’s look at how each pillar might differ based on strategic emphasis. For our pain-point-based archetype, each benefit should discuss the release of pain provided by the product.
+
+The functional benefit explains the alleviation of the key customer pain point. The emotional benefit describes the feeling of relief the customer experiences after using the product. And the accrued benefit states the long-term impact of not feeling the former pain.
+
+For our audience-based archetype, each benefit should speak to the niche audience, not the mass market.
+
+The functional benefit describes how the audience subset can operate in a new way. The emotional benefit channels the niche audience’s appreciation of having a product created for their needs. And the accrued benefit is the long-term impact of having a “niche” problem finally solved.
+
+For our differentiator-based archetype, benefits should directly target the top alternative in the market.
+
+The functional benefit describes a notable functional difference between the product and its closest alternative. The emotional benefit taps into a feeling people have about their current alternative, and how using your product will help them feel differently. And the accrued benefit highlights a long-term goal their current alternative is inhibiting or making it more difficult for them to achieve.
+
+Finally, for our change-based archetype, each benefit should highlight how the change creates a new realm of possibilities, and the resulting customer value.
+
+The functional benefit conveys a capability within the product that improves the customer's ability to use it successfully. The emotional benefit should highlight a new customer feeling that results from the combined usage of the product and change in market or consumer behavior. And the accrued benefit should discuss a long-term outcome caused by the macro change.
+
+Now it's time to narrow down our list.
+
+At this point, if you still have multiple benefits left, you should prioritize one or two per category. Check to see if there’s natural overlap between benefits and if they can be merged into one.
+
+Then ask yourself the following questions to help you prioritize: How big of an impact does this benefit have? During customer research, did customers speak to this benefit? Does this benefit clearly solve a pain point customers have expressed? And is this benefit truly unique to us as a company in the current landscape?
+
+Based on your answers, you’ll wind up with between three and five benefits to focus on, ideally one functional, one emotional, and one accrued.
+
+In the last step, we’ll move to the “why” and “how” of the benefits we’ve created.
+
+Now that we have our core benefits selected, we can begin referring to them as proof point pillars.
+
+You should have a one-sentence description for each pillar. This will be the foundation of your “what,” answering the question: “What is the emotional, functional, or accrued benefit the target audience receives from the product?”
+
+Using Jasper, let’s look at a good and bad example of benefits. Here’s a good functional benefit: “Jasper finishes and expands on your thoughts without giving up quality.” And here’s a bad functional benefit: “Jasper reads 20% of the internet and can suggest plagiarism-free, logical lines of content.” This isn’t an ideal way to articulate a benefit because it focuses too much on functionality rather than communicating the benefit that customers receive.
+
+Now that we’ve isolated the “what” for our three benefit categories, we’ll dive into the “why.” Here, we’re trying to answer the question: “Why is having this benefit important?”
+
+Let’s return to Jasper and imagine how they might present the “why” for the functional benefit we just identified for them. Since the “why” is articulating the reasons why this benefit is significant to users, Jasper might point to the fact that their product allows writers, who are often overwhelmed by the continually increasing demand for content, to save time by leveraging AI, which can suggest copy and repackage existing content.
+
+And, finally, we need to identify the “how” for each pillar. This is where you have the chance to list your product features, explaining how they enable the benefit to occur. Here we’re trying to answer the question: “How does the product help you achieve this benefit?”
+
+Let’s once again return to our example from Jasper and imagine what a good “how” for their functional benefit might look like. To highlight how their product provides the benefit of completing work faster without sacrificing quality, they might say something like: “Jasper reads 20% of the internet and can suggest plagiarism-free, logical lines of content. It can even make custom illustrations to match your content.”
+
+Unlike the “what” or the "why" of the benefit, it's expected that some of the "how" will cover elements that are industry-standard, rather than core differentiation points. Mary notes: “Most companies are only able to differentiate by a few percentage points. As a result, sometimes messaging has to also talk about the similarities as much as the differences. For example, a marketing tool will likely talk about ROI, even if a competitor’s tool does as well.”
+
+We’ve now walked through the proof point pillars for our functional benefit. Here, you can also see some examples for our emotional and accrued benefits. Now that they’re done, we can add them to the last section of the creative brief.
+
+With these in place, we’re giving our creative teams a lot of options, with each pillar laddering up to the OKT and grounded in our strategic emphasis. We can feel confident that our partners won’t create inconsistent messaging but will still feel like they have creative breathing room. In the template(opens in a new tab) we’ve provided, you’ll find additional examples of messaging guidelines worksheets for Glass, Monday.com(opens in a new tab), and HubSpot.
+

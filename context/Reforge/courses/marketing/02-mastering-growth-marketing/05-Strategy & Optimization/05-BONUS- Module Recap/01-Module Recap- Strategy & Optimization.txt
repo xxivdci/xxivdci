@@ -1,0 +1,61 @@
+Module Recap- Strategy & Optimization
+-------------------------------------
+.In the previous modules, we walked through how you can avoid three of the common stumbling blocks growth marketers face when building and evolving their growth marketing portfolio.
+
+In this module, we shifted our attention away from portfolio-level solutions to go deep on two particularly challenging areas: lifecycle strategy and paid acquisition optimization.
+
+Lifecycle strategies bring existing users into the product to build a habit, driving retention and engagement over time.
+
+But growth marketers often struggle to overcome two pitfalls when they’re building lifecycle strategies. First, they focus exclusively on marketing levers and tactics that fall squarely within their scope. And second, they don’t coordinate effectively with cross-functional partners, especially those in product.
+
+In this section, we walked through how to build out your own lifecycle marketing strategic plan.
+
+We defined the key moments in the activation process; these are the actions that our lifecycle strategies are intending to drive.
+
+We started by defining the habit moment, which is when the user has established a habit around the core value proposition.
+
+Then we backed into the aha moment, which is when the user has experienced the core value prop for the first time.
+
+From there, we could define the setup moment, when the user has done the actions to set up the core value prop.
+
+With these key moments defined, you can create lifecycle strategies that target all or some of these moments, depending on which ones you prioritize.
+
+Next, we built out our lifecycle strategies in the form of manufactured and environment habit loops.
+
+For both, we start by defining the core action we want users to take. The core action can be the same as the core action in your organic habit loop, a component of the action in your organic habit loop, or tied to one of your key moments that ultimately guides users toward your organic habit loop.
+
+We then defined rewards, or the value users get when they take the core action. We started by looking at the different types of implicit rewards: personal, financial, and social. Then we walked through the different types of explicit rewards that are necessary to reinforce those implicit rewards: extrinsic, intrinsic, and social.
+
+With these two components of our loops defined, we then had to select a manufactured or environment trigger. Manufactured triggers are cues that trigger the user’s need for the product. They’re effective when you can influence or time the organic trigger. When you can’t, you need to use environment triggers, or cues placed in environments where the user organically experiences their need for the product.
+
+To complete our manufactured habit loops, we started by defining the manufactured trigger. There are five types of triggers to consider: time, location, change, peer based, and programmatic.
+
+We then built out the delivery of this trigger—that is, the channel we’ll choose to deliver it on, the messaging we’ll use to communicate, and the destination the user will arrive at within the product when they respond to the trigger. We discussed the different channel options, including using paid channels; different persuasion principles to create compelling messaging; and the options growth marketers have to link users to a tailored destination in the product.
+
+To complete our environment habit loops, we considered some potential environments by asking, what are the different products, places, and people the user touches when experiencing the problem and organic trigger?
+
+We then prioritized those environments based on the percentage of the target audience reachable in that environment, as well as how frequently users are in that environment.
+
+After we’d done this, we defined the environment trigger itself, by evaluating the available options: build, buy, and partner.
+
+In the second section in this module, we focused on paid acquisition optimizations. Effectively managing the paid media levers in your portfolio requires knowing how much to invest in each one. Doing so effectively is not a one-and-done decision; rather, it’s an ongoing reallocation process that needs to factor in changes in the market, your marketing levers, and your audience.
+
+Growth marketers struggle with this optimization process in two ways. First, they lack an approach to defining their value metrics in a way that aligns with the growth model. And second, they make decisions with sub-optimal information. As a result, they often struggle to incorporate incrementality, marginal returns, and value metrics into an analysis that they can use to inform reallocation decisions.
+
+When marketers think about making investment decisions, one of the most common frameworks they turn to to assess the value from a channel or strategy is the LTV:CAC ratio, which compares the cost of acquiring a customer to that customer's lifetime value.
+
+Any value greater than 1 suggests that a customer is worth more to an organization than the cost it would take to acquire them. But it can be difficult to compare CAC and LTV across marketing levers, and to use it to inform strategic discussions.
+
+At a generic level, CAC is the total cost to acquire a given customer. There are four major categories of CAC that we can use, and they differ based on what costs we want to include. The first category is fully loaded CAC, which assesses how effective a marketing budget is at a high level. The second is channel CAC, which looks at the effectiveness of an individual channel. The third category is marginal CAC, which helps calculate the acquisition cost for the next acquired user on a given channel. And the fourth category is segmented CAC, which looks at the variable cost of acquiring users of a specific segment within a channel.
+
+The cost types include variable channel costs, or the costs related to the number of users acquired; fixed channel costs, or the initial setup or one-time costs independent of volume, such as measurement tools; and fixed organizational costs, which includes things like costs of overhead, marketing salaries, marketing infrastructure, and so on.
+
+Once we understand CAC, it's helpful to look more closely at LTV, which refers to the total value a customer is expected to create for an organization over their lifetime as a customer. There are three common categories that drive differences in LTV calculations: revenue LTV, profitability LTV, and fully loaded LTV.
+
+Now we can return to the LTV:CAC ratio, which compares the cost of acquiring a customer to that customer's lifetime value, in order to assess whether a customer is expected to add net positive or net negative value if pursued through a given marketing lever. The right LTV to CAC ratio and time horizon to guide your strategy should be a product of the priorities in your investment thesis, and not an industry benchmark. Your investment thesis includes four components: financial objectives, investment constraints, certainty, and risk appetite.
+
+With our value metrics like LTV and CAC defined, we then need to consider how they fit together with incrementality and marginal performance, as well as how we can leverage them to make paid acquisition optimization decisions. We’ll call this approach an opportunity analysis. To structure our opportunity analysis, we’ll look at the incremental and marginal performance of our channels, strategies, and campaigns. We’ll use the output from this analysis to decide if we should adjust how much we spend and where.
+
+Bringing this together ultimately requires four steps. First, set the threshold for optimization by determining what threshold you’ll use to evaluate paid optimization decisions. Second, gather the baseline performance data, incremental percentage, and marginal returns estimates. Third, analyze the opportunity by determining how the incremental performance of a marketing lever would change with an investment increase or decrease. And fourth, adjust spend and iterate by determining whether to increase, decrease, or keep investment the same.
+
+With this module complete, you’ll be equipped with the frameworks that will help you overcome these particularly challenging aspects of growth marketing.

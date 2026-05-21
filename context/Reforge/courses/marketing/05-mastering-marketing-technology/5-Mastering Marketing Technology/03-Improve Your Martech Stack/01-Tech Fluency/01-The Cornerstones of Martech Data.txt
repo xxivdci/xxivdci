@@ -1,0 +1,21 @@
+In the previous section, we discussed six core competencies that enable organizations to do martech well.
+
+The most foundational competency that companies need, regardless of where they are on their growth journey, is generalized system understanding. To build generalized system understanding, we’ll examine several important technical topics in this section. At the end, you’ll walk away with a strong understanding of data and technical fluency.
+
+Technical fluency is critical, as it enables martech managers to communicate marketing needs to technical counterparts like data, product, and engineering with accuracy.
+
+Without it, technical counterparts are left to translate marketing requests on their own, which can quickly lead to unmet expectations.
+
+Lacking technical fluency also puts marketing as a function in a precarious position in the following ways: first, marketing loses its voice in the rooms where technical decisions are made. Second, marketing becomes reliant on product and engineering to get its work done. And third, marketing is treated and resourced as a second tier priority, since it can't hold its own.
+
+Technical fluency also affects your credibility as a martech leader. Austin says, “Good luck being taken seriously, since you can't own as much without speaking the same language.”
+
+To help martech leaders make sense of key technical concepts so that they communicate confidently with cross-functional peers, we've created a four-part framework for technical fluency. The framework covers how data is structured, how first-party data is created, how third-party data enriches first-party data, and how data moves, also known as data federation.
+
+We’re spotlighting data because nearly all martech stacks work with a robust set of data, and data is important to all four components of our martech stack. So it’s essential to gain a firm understanding of data in order to fully grasp your stack. Doing so will unlock three things.
+
+First, you’ll be able to make wise martech decisions that can reduce costs, avoid future headaches, and build efficiency. Second, you’ll become fluent in a language you need to improve data pulls, so that you consistently analyze the right data. And third, you’ll be able to act as an effective conduit between marketing and data teams.
+
+If you already have a deep understanding of data, then you can skip this section and move ahead to the next one.
+
+But if you stay the course, you’ll gain the right level of foundational knowledge needed to become a tech fluent martech leader.

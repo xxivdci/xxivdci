@@ -1,0 +1,111 @@
+Now that we understand the components of brand marketing, we can connect brand marketing to the key drivers of growth. All tech companies want to experience growth. Yet, many people in tech doubt brand marketing’s ability to drive growth. Patrick says, “The misconception is that brand marketing is only used to increase awareness. However, brand marketing is widely applicable to other elements of growth depending on a company’s needs at various points in time.”
+
+Growth is a complex topic. In fact, Reforge offers a number of programs dedicated specifically to growth.
+
+But broadly speaking, there are three elements that make up a company’s growth model: acquisition, retention, and monetization. Let’s take a quick look at what these three elements look like through a brand marketing lens.
+
+For instance, if a company is trying to quickly scale its user base, then they would focus on acquisition, or bringing new users into the product or platform. This might look like Klarna, the “buy now, pay later” solution, increasing its retailer partnerships, so more shoppers have access to Klarna as a payment option.
+
+If a company wants to focus on retention, then it would prioritize keeping existing users by investing in activities that ensure strong flows between user stages like activation, engagement, and resurrection. As an example, Spotify collects information about a user's listening habits so they can deploy branded personalized experiences, like Discover Weekly.
+
+Finally, when a company focuses on monetization, it will invest in defining its monetization model in order to generate monetary value from users. This model is about more than just price; it also considers when and how a company charges, as well as what products or services it charges for. A strong example of this is Apple’s ability to charge a premium for their products and services. Customers are willing to pay more, and upgrade to the latest product releases more often, in part because of the consistent brand marketing that Apple deploys.
+
+These are all compelling examples of how brand marketing drives growth, but in this lesson we want to make the connection between brand marketing and the drivers of growth crystal clear. To do this, we’ll start by exploring the six points along a customer journey where brand marketing drives impact: awareness, consideration, acquisition, retention, monetization, and advocacy.
+
+The first point for impact is awareness. Awareness is how familiar people are with your brand. It is the very first step in the customer journey, and a crucial foundation to acquisition. Brand marketing impacts awareness by giving a company’s narrative broader reach, which can introduce people to a company or even a category. This also creates an opportunity to be top of mind for people who aren’t yet looking to transact in a given space. Awareness prepares people to consider a brand as a solution, which brings us to our second point for impact: consideration.
+
+Consideration is how likely a customer is to purchase from your brand. When people consider a brand, they’ve recognized a need and identified options for filling that need. Brand marketing impacts consideration by helping people easily recognize the value a company offers relative to what they need. Consideration is a prerequisite for acquisition. If someone isn’t considering your brand, then good luck acquiring that customer. According to Kira, “Without awareness and consideration, companies have to work significantly harder to acquire a customer. They face longer sales cycles and need to set context and warm leads while simultaneously trying to close.”
+
+Let’s now think about acquisition, the third point along our customer journey that brand marketing impacts. Acquisition is when someone becomes a new user or customer. The consumer or business has access to at least a portion of your product or service, and can take actions that directly drive revenue. Brand marketing can drive acquisition by making the product easier to recognize and driving inherent preference when a customer is reminded of the brand.
+
+The fourth point for impact is retention. Retention is a company's ability to keep users or customers engaged and using the product or service. Retained users don’t churn, or they continue to increase their usage on a per-unit basis. Brand marketing can drive retention by creating additional moments of delight on top of a positive product or service experience.
+
+The fifth point for impact is monetization. Monetization is about more than just what a company charges for its product or service. It also considers how a company charges, like pricing tiers, and when a company charges. Brand marketing can drive monetization by securing a company’s pricing power, in part because of the emotional benefits the brand association provides. In some cases — like with Apple or American Express Platinum — this gives a company the ability to charge a premium for its product.
+
+The final point for impact is advocacy. Advocacy happens when people proactively share information about a brand based on their personal affinity for the brand. Brand marketing drives advocacy by motivating people to affiliate themselves with and speak on behalf of a brand.
+
+This enables the impact of brand marketing to be compounding in nature, because advocacy can lead to more awareness, consideration, and acquisition.
+
+These six points for impact come together to form the Brand Marketing Impact Model.
+
+This framework brings clarity to the impact brand marketing can have along a customer’s full journey, and how brand marketing drives growth for a business.
+
+Now, we aren’t suggesting that a single brand marketing tactic will drive all — or even multiple — points within the model simultaneously. Kira has seen tech leaders fall for this trap. “Brand marketing initiatives can drive results that overlap multiple phases in the customer’s journey, but typically companies must deploy multiple concurring tactics if they want to have impact on multiple areas of the funnel.” Therefore, it helps to think of brand marketing as a collection of coherent initiatives that will keep customers moving along the full customer journey.
+
+To solidify our understanding of how brand marketing drives growth, let’s revisit the brand marketing work that Josh did during his time at Wealthfront.
+
+In our previous lesson, we saw that Josh initially faced brand marketing headwinds. Wealthfront’s CEO held misconceptions about brand marketing, and didn’t immediately recognize its utility. However, by grounding brand marketing ideas in business growth, Josh was eventually able to earn buy-in from his CEO, and secure a place for brand marketing in the company's overall business strategy. But how exactly did Josh prove brand marketing drives growth? The answer lies in his deployment of a collection of brand marketing initiatives that impacted customers along various points in their journey.
+
+There were 4 primary brand marketing initiatives that Josh deployed. The first was conducting audience research. The second was updating brand principles. The third was a brand refresh. And the fourth was running product-focused campaigns.
+
+Let’s consider each initiative, starting with audience research. At the time, Wealthfront’s growth rate was solid, but the category’s growth rate was even faster. This led Josh to believe that Wealthfront was focusing too narrowly on their original target audience.
+
+He thought a newer target audience had emerged and was being underserved. Therefore, understanding the audience was critical to effectively monetize customers and drive even stronger word of mouth. In order to unlock growth, Wealthfront needed to reach the newer target audience, which called specifically for brand marketing. That’s because performance marketing through high-intent channels would only be able to continue bringing in the original target audience.
+
+Without a brand marketing intervention, Wealthfront would lose out on valuable customers to incumbent financial institutions and newer niche fintech players, like Ellevest.
+
+Josh pitched a brand marketing initiative to conduct audience research to his CEO, and was given the greenlight. We’ll talk about the details of this work in the brand strategy section of this program when we dig into audience development. For now, the key takeaway is that the work confirmed that Wealthfront was positioning itself to a minority customer segment, while under-serving a much larger customer base. In general, Josh recommends starting brand marketing work with understanding your audience, then letting subsequent initiatives cascade from that.
+
+Although in this case the audience research initiative didn’t directly impact specific points in the growth model, it did reveal to Josh and his team how to best impact each point along the customer journey, and what other initiatives they needed to deploy. So indirectly, the initiative played a key role in driving growth along the full customer journey.
+
+Let’s take a look at the initiatives that grew out of this audience research, which included updating brand principles, executing on a brand refresh, and running product-focused campaigns. With an accurate understanding of the target audience established, the brand’s look and feel needed to match.
+
+So Josh focused on updating key brand principles, like the tone of voice and color palette. Before this, the tone of voice had been intimidating, but later became more inviting and inclusive. Similarly, Wealthfront moved away from a green primary color — which was a more conventional nod to money and the finance category — to a warmer, more inviting blueish purple primary color that aligned with the change in voice.
+
+Overall, the initiative to update brand principles positively impacted consideration and acquisition, because the brand experience went from being polarizing to reflecting the needs and wants that customers were actually searching for. Josh says, “You can always pay to get in front of people, but that won’t automatically put you in their consideration set. To do that, customers need to see their values reflected in your brand and believe their needs will be met.”
+
+With the brand principles updated, Josh and his team could turn to making all customer touch points with the brand consistent. So the third initiative focused on executing a brand refresh by redesigning the website, updating the lifecycle program, and updating the content strategy.
+
+With respect to the website, the aesthetic, user experience, and messaging were all overhauled. Special attention was given to the homepage and product pages, which were key points of entry to and education on the product.
+
+Redesigning the website reinforced consideration and acquisition by communicating in a friendlier, more relatable voice and emphasizing values that appealed to the audience Wealthfront set out to acquire. Josh says, “Customers still more up-market needed an in-depth understanding of what Wealthfront could offer them, but with the appropriate amount of hand holding baked in. We achieved this through approachable messaging upfront.” While language on the homepage was simplified, the investment product pages remained detailed to satisfy a more financially savvy audience and current customers.
+
+Josh says, “Branded search and affiliate marketing could drive customers directly to the investing page and get them started on their journey. So messaging could be more advanced to meet customers where they were in their journey.”
+
+The lifecycle program also underwent changes. Before, email campaigns treated everyone the same. But after, emails were tailored to specific audience segments.
+
+This boosted retention and monetization by allowing Wealthfront to segment customers, and deliver content and product information more aligned with their needs. This inspired revenue-driving user behaviors.
+
+Josh says, “Promoting our planning features alongside supportive content to a hesitant audience segment created a soft landing. Brand marketing helped educate and warm-up our users, which led to more monthly deposits.”
+
+Finally, the content strategy was updated. Historically, the CEO authored blog posts, but these pieces didn’t meet customers on their terms.
+
+Josh got the CEO to agree to author fewer posts, creating space to feature a more diverse set of voices, including guest writers, and topics that resonated better with the target audience.
+
+This new content impacted consideration and acquisition by touching on broader, SEO-friendly topics.
+
+By marrying this content to Wealthfront’s actual product features, the initiative drove retention and monetization in the form of more recurring monthly deposits. The final initiative, which ran in parallel with some of the efforts previously mentioned, focused on launching brand campaigns to support new products and features. Product and feature expansion aimed to help Wealthfront better meet customer needs, and brand marketing helped compound the impact of product development.
+
+For example, in 2017 Wealthfront released high-yield banking and savings products, providing a less risky option for customers who didn’t want to invest during times of volatility. Brand campaigns worked to shift the perception of Wealthfront as a “one note” investing product to a multi-solution personal finance platform.
+
+This impacted acquisition by boosting awareness and consideration.
+
+The campaigns increased awareness as more people learned about the additional product offerings, and increased consideration, since people had new reasons to choose Wealthfront.
+
+The campaigns also impacted retention by helping existing customers understand that they didn’t have to withdraw their funds if they were feeling risk averse.
+
+Around this time, Wealthfront also launched a mobile feature called “Shake to Share”. This tool allowed users to literally shake their phones, and cloak their personal financial information in an obscure foreign currency. This way, users could give their friends a tour of their Wealthfront accounts without revealing their personal financial details.
+
+Josh and his team built a brand campaign around the feature, which drove advocacy by encouraging more customers to show off Wealthfront’s features. This in turn increases awareness, consideration, and acquisition for Wealthfront.
+
+Over the course of the year in which these initiatives were launched, Wealthfront was able to add one billion in new assets under management, which was a record at the time. And they did it without spending much more on top-of-funnel advertising. While they also benefited from a bull market, the investment into brand initiatives played a huge role in that quick success.
+
+Notice that brand marketing doesn’t have to impact points along the customer journey in any specific order to drive growth.
+
+Usually a company’s unit economics will make it easier for them to start with brand marketing initiatives that impact the growth model — so acquisition, retention, and monetization.
+
+Then, as returns on investment improve, companies can balance initiatives that yield lower return and may be more expensive, but impact earlier parts in a customer journey, like awareness and consideration.
+
+Our Wealthfront example reiterates this point and shows how a collection of brand initiatives can have an impact that is seemingly out of sequence.
+
+For instance, the brand principles impacted consideration and acquisition.
+
+While the brand refresh impacted consideration and acquisition, as well as retention and monetization.
+
+Finally, the product-focused campaigns impacted awareness, consideration and acquisition, as well as advocacy, which had a reinvesting and compounding effect.
+
+The point is brand initiatives run in parallel, impacting different points along the customer journey at different times - often not in step-by-step order - to fuel business growth.
+
+It should now be clear how brand marketing drives growth. When companies don’t invest in brand marketing, they miss out on leveraging brand to fuel sustainable growth.
+
+Let’s dive in.

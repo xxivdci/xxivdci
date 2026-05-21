@@ -1,0 +1,75 @@
+Improving Lead Qualification
+----------------------------
+In the last few lessons, we answered our first four key questions: What is the outcome we’re trying to achieve with these leads? What are we looking for in a lead? How do we analyze lead potential? And what is the right scoring system and outreach?
+
+Now, we're going to talk about the last step: how do we improve our lead qualification strategy?
+
+This is a frequent point of focus for a lot of new growth marketers when performance goals increase and the business wonders what we can do to qualify and convert more leads. This can also happen when your partners in sales have feedback—either that they're not getting enough leads to work, or that the leads they do have are lower quality than they'd like.
+
+In these situations, many growth marketers immediately tinker with the scoring system and adjust the weighting or outreach threshold. However, constantly updating the scoring methodology can only get you so far. Instead, you should evaluate all of the improvement levers available to see the bigger picture.
+
+You want to adjust the scoring model, improve the outreach, and change the outcome. Let's start with adjusting the scoring model.
+
+Refining the scoring system is a continuous process that we should revisit over time. You build the model to score leads based on your existing data, then you engage the leads, observe the outcomes, and refine the model based on what's driving those outcomes. We should update or refine the scoring model at a regular cadence for a few reasons. First, your product use cases evolve. When you add a new use case, your strategy needs to shift, including the scoring system. Second, your sales team evolves. As you add more reps, as their skill sets improve, and as they gain more experience pitching the products, your scoring system needs to adapt to reflect these changes. And third, your marketing channels evolve. As you optimize your performance and investment across marketing channels, perception of your product shifts as a result, and your scoring system needs to adapt to adjust for these shifts.
+
+However, you need some consistency in your model to get learnings. You need time and data points to analyze what is working and what's not.
+
+- You shouldn’t immediately tinker with the scoring system every time the business faces a challenge or sales give you feedback. According to Brittany, “It's a balance. You can't set it and forget it, but you also shouldn't adjust the scoring system every time your sales partners share opinions.”
+
+Beyond re-running your regressions and revisiting the third step entirely, you can consider two other options for adjusting the scoring system. The first option is analyzing the outliers, where leads perform at a very high rate.
+
+We can explore this by data type, starting with the demographic data. Are there job titles that close at an extremely high rate, but the leads barely squeak through your scoring system? Company types? Industries?
+
+Then we can move on to marketing data. For example, do readers of specific pieces of content always convert? Is one email in your drip series driving outsized performance?
+
+And finally, we can look at product usage. Is usage of a certain feature spiking across cohorts?
+
+We can also analyze outliers by assessing the performance of sales team members or sales reps. When you look at a per rep basis, are there any outliers? If so, what is different about their approach?
+
+The second way to adjust the scoring model is by adjusting the threshold for sales outreach.For example, if you need a higher volume of leads to qualify, consider if you can lower the threshold for sales intervention, rather than tinkering with weighting.
+
+As we said before, adjusting the scoring model is often the default approach. But we need to explore other ways to improve our strategy.
+
+- The next approach to improving our lead qualification is improving outreach. The majority of opportunities for improving the outreach come from your leads with lower quality scores. In theory, any lead that qualifies above your threshold for a sales outreach should be prioritized equally. But in practice, sales is often quickly turned off by “low quality” sources, which leads them to deprioritize outreach. And their involvement often complicates your analysis, since it can be very challenging to tell what went wrong after you hand leads over to the sales organization. As Brittany says, “A lot of the behavioral pattern of a lead after a sales outreach depends on the rep's individual execution and how they perceived the value of the lead.”
+
+So you should investigate: when a lead has a low qualification score, how is it handled? We can improve the outreach by assessing patterns across leads from different sources. Often leads with lower qualification scores come from your new test channels, and the team hasn't adapted their approach for this new source yet.
+
+- For example, let’s say SurveyMonkey typically leverages LinkedIn as a social channel for generating leads. They meet all the criteria, they qualify, and they close at a good rate. But then they realize they can also find leads like this on Facebook—they have similar attributes, and also meet the thresholds in SurveyMonkey’s scoring model. Without sufficient context, sales might treat leads from Facebook the same way they treated LinkedIn. But the customers brought in through the LinkedIn ad might have a deeper understanding of the product and be more motivated, because they were in a professional context when they originally connected with the content. On Facebook, however, the touchpoint was in a social context. So instead of the same approach as a LinkedIn lead, maybe the sales team needs a more social or lighter touch in the beginning. Brittany says, “What looks like a lead source with poor outcomes initially may just be a lead source that needs different sales handling.”
+
+While this is a drastic example, there are other common ways that a lead’s source changes the right handling. Consider a company like Guru. If they saw leads coming from two different starting points—a webinar that was broadcasted by a knowledge management editorial site and a webinar broadcasted with paid display media—they’d have to handle them differently.
+
+Similarly, a lead from a “contact us” form via getguru.com(opens in a new tab) is different than a lead from their G2 page.
+
+- There are two key questions you can use to guide your assessment of the outreach: Does sales know how to adapt their handling approach by lead source? And, more importantly, are they aligned on why we need to nurture leads from these new sources? Brittany notes that, “When you share a revenue target, this conversation gets easier. Are they aligned that neither of you will hit your goals by pitching demo requests alone?”
+
+To mitigate misalignment, consider conducting a training for how sales can adjust their approach for leads from different sources, such as more discovery in the first touchpoint, rather than a hard sell. Sales can also conduct additional research to personalize their outreach to leads.
+
+- For example, through a LinkedIn investigation, they could assess that a large number of people from your company attended the Reforge Growth Series and include in the pitch: "Did you know companies like Reforge are using Dropbox?"
+
+And finally, we can adapt proof points or case studies to prove relevance for companies like theirs.
+
+We can also improve outreach by assessing the lost reason. If lower qualification score leads are falling out of the pipeline, did they all fall off for the same reasons?
+
+You can use this qualitative feedback for training, but also to inform your scoring methodology criteria. For example, are all of the lower quality lead sources noting a lost reason of “can't integrate with Salesforce?” Then you can use this to modify your scoring methodology, so that leads without Salesforce in place are immediately disqualified for a sales outreach.
+
+We can also assess patterns around the timing of the outreach. Another challenge with leads with lower qualification scores is that reps often deprioritize them in the queue and delay outreach.
+
+There are two questions you can consider to better understand timing: What's the timing of outreach for these leads vs. those with higher scores, and how does that change conversion rate? And do leads of different quality need an earlier or later outreach? If there is a meaningful difference, you should aim to adjust incentives to establish an SLA for leads of different scores.
+
+- The last way that we can improve lead qualification is by adjusting our target outcomes.  We talked about the different outcomes we could have for a lead earlier in this section. When we decide to push a lead to convert to a higher paid plan, we're interrupting their momentum in establishing or fulfilling a habit with the product. This adds friction. Brittany describes the opportunity cost of redirecting a lead from their existing motion. She says, “By telling someone to go right, you're inherently telling them not to go left.”
+
+As such, we need to have high conviction that the motion we’re re-directing the lead toward has a high probability of success. You have to ask: Did you choose the right outcome for the cohort of leads? And are you pushing or pulling in the right ways?
+
+Pulling typically makes more sense when you have people coming in with specific, very differentiated use cases in a multi-product environment. If it would be detrimental to disrupt their path to fulfilling that use case, then consider pulling.
+
+For example, when a user on SurveyMonkey wants to create a survey, we wouldn’t want to immediately distract them from the initial intent of making a survey. Instead, over time, SurveyMonkey would pull intent from standard survey creation into other, differentiated use cases solved by their business units, such as TechValidate or Engage.
+
+You also need to test on how hard you pull, since based on how qualified the user is, you may start pulling harder at different points. For SurveyMonkey, let’s say a VP of HR creates three engagement surveys, and we notice that they're very deep in the analytics of their survey. They’ve also attended two webinars on how to run complex and successful surveys, in addition to reading in-product content about longitudinal assessments of employee engagement. Here, SurveyMonkey would more aggressively pull the user into the Engage product.
+
+But alternatively, let’s say the VP of HR creates one survey, goes static, then creates another one about what people in the office want to eat for lunch. They wouldn’t pull as hard on that use case, because the user doesn’t look like they have a problem the other product could solve yet.
+
+Pushing makes more sense when you have a single product with basic, premium, and advanced versions that solve for similar, but distinct, use cases. Let’s take Guru as an example. If someone comes in on a trial starter who works for a Fortune 100 company and should be on the Enterprise plan, you might deliberately push them into an enterprise sales motion from the beginning. You know that the trial won’t satisfy their needs, and there’s less friction when the push comes early in their experience.
+
+And moreover, you could have both of these motions in place at the same time. For example, SurveyMonkey could be looking to pull users into relevant cross-sells, while they also look for push to conversion options.
+
+We’ve now walked through all the steps to develop and refine a lead qualification strategy. This wraps up our section on lead qualification.

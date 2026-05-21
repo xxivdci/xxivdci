@@ -1,0 +1,85 @@
+So far in this program, you’ve learned how to audit your martech stack.
+
+However, audits aren’t the only mechanism that helps martech stand the test of time. Martech is an ongoing endeavor; both process and people play an important role. Austin says that, “Tech companies must consider who will ensure that the outcomes achieved today don’t become obsolete in the future.”
+
+Remember the food delivery company where Austin once worked? Over just a few years, the company saw five different Directors of Growth, and with each turnover they experienced a loss of institutional knowledge. We discussed this story in the context of audits and how the company didn’t audit their martech stack, but their issues were also caused by a weak management of people.
+
+Austin had been originally hired as a consultant to help resolve a discrete and immediate need. But then several years later, he was rehired because the food delivery company hadn’t established the right internal resources to manage their martech stack over time.
+
+This company is far from alone. Many tech companies don’t recognize martech as an ongoing endeavor that requires ongoing ownership.
+
+So in this section, we’ll discuss ways to ensure that your company has the right skills and the right people to set up and maintain a durable stack.
+
+This will help you avoid common problems that occur when decisions that affect a martech stack are made without the right skills in place. These decisions bear several consequences, including bad redundancy or poor operability, circular data flows, or teams simply feeling lost and helpless.
+
+To avoid these pitfalls, we’ll introduce a framework called the Martech Competency Matrix. We’ll learn about what the right skills are and how we can hone those skills. This in turn will set us up to think about where the right skills show up in our companies today.
+
+The tricky part, though, is there's no one correct org structure, and the skills for which an organization needs coverage will evolve over time. To this point, Austin says that, “If you only staff your teams with skills to solve current needs, you'll have resources for a static moment in time. When you need to uplevel your stack, you won’t be ready to meet that new moment.”
+
+So to help you meet every moment in your martech journey, this section will also discuss how the org structure around martech should evolve over time, helping you secure the long-term viability of your company’s martech.
+
+First, however, we'll get started with the Martech Competency Matrix.
+
+The Martech Competency Matrix articulates the skills that an organization must cover to do martech well. There are six core competencies in this matrix. The first is generalized system understanding, which entails an understanding of how data flows within a martech system and why each element of a system is chosen.
+
+Generalized system understanding is a foundational competency. Without it, tech companies have no way of building powerful and scalable martech systems. So in the next section of this program, we’ll dive into technical fluency, which will help you develop your generalized system understanding.
+
+We’ll note that this competency isn't a discrete skill you learn, but something you habitually do. Austin says that, “Generalized system understanding enables you to do other core martech competencies. In return, when you flex those other competencies, you also reinforce your generalized system understanding.” The key point here is that the best way to develop generalized system understanding is by being intellectually curious about martech and doing martech work.
+
+The second core competency is capability assessment, which describes the ability to do two things: one, evaluate a tool or vendor and determine what it does and the value that it brings to a business; and two, consider a problem and determine what tool or vendor would be best for solving that problem.
+
+Capability assessment is an important competency because companies inevitably need additional tools or vendors over time. So organizations must be able to evaluate vendors and assess tools in an adept and repeatable way. Knowing how to make wise choices that don’t need to be ripped out later and that enable an organization to scale its martech system is a crucial skill.
+
+In a later section in this program, we’ll cover objective vendor selection and teach you how to make build versus buy decisions. These lessons will help you develop your capability assessment competency.
+
+You can also hone this competency by reading guides and documentation authored by vendors in order to gain a firsthand and deeper understanding of the tools.
+
+The third core competency is tool management, which describes the ability to safely set up, integrate, and administer a tool of any kind. This skill is critical from an operational standpoint. You need tools to do your martech activities; if you can’t use the tools, you won’t be able to execute key activities. If you can act on tool-related problems, like updating an API integration, you’ll ensure that the tools continue to work as expected and that your organization can function smoothly.
+
+To this end, Austin says that, “Learning by doing is the best way for martech managers to build their tool management competency.”
+
+So, to boost your tool management competency, play with the tools: set tools up end-to-end, grant others tool access, create an appropriate permissions schema, or explore opportunities for tool integrations.
+
+The fourth core competency, which builds on capability assessment and tool management, is tool procurement. This involves taking what you know about business needs and the landscape of martech to identify and establish relationships with vendors, with the eventual goal of acquiring tools to fulfill an organizational strategy.
+
+Tool procurement is important because in an organization, multiple stakeholders will express needs for tools; but someone needs to understand the bigger picture and set strategies for tooling that actually drive business results. You also need someone who’s adept at negotiating with vendors to secure a favorable return on investment.
+
+Learning about tool procurement can vary depending on the size of an organization you find yourself in. At larger companies, you’ll likely have a procurement team that’s dedicated to negotiating prices and facilitating alignment among cross-functional stakeholders.
+
+Martech managers can hone their tool procurement competency by building relationships with their procurement team in an effort to find ways to get involved and better understand the process.
+
+At smaller companies, responsibility is often decentralized, with martech managers procuring tools themselves. In these environments, you’ll need to learn from both internal and external counterparts.
+
+Internally, you can lean on senior peers and leaders in sales, legal, security, and finance in order to hone skills in negotiation, legal language, data privacy, and pricing, among other relevant topics.
+
+Externally, don’t hesitate to learn from vendors. Interacting with the people who sell the tools over time will teach you a lot about the procurement process.
+
+The fifth core competency is architecture vision, which involves planning for the next version of your martech stack so that your org accomplishes its business goals. This is a critical competency because, as we’ve mentioned before, the martech that serves your company’s needs today won’t meet your needs tomorrow. Martech should not be designed for a static moment in time. To this end, martech managers must be able to envision how their company’s martech should evolve and be able to secure buy-in for that vision and bring others along for the journey.
+
+There’s no plug-and-play approach to honing architecture vision. Even Austin struggles with this competency, but he recommends that martech managers do a few things. The first is talking to peers, which will give you insight on the tools that other companies gravitate toward, the problems that other companies face, and a perspective on what types of stacks can exist for all types of companies.
+
+The second is reading marketing materials from vendors to give you ideas on how the martech industry and technology may evolve.
+
+Austin stays up to date by reading content published by known players like Snowflake, Fivetran, and Hightouch. He also regularly reviews publications from Fortune 500 and public companies, like Braze and Amplitude. Reading from a range of sources helps Austin develop a keen sense for where the martech space is headed.
+
+One last way for martech managers to sharpen their competency for architecture vision is to be audacious and share ideas to prompt reactions from your colleagues. Even if it turns out that what you envisioned is infeasible or unpopular, you’ll learn a ton along the way. The goal here isn’t to be right; it’s to be open to new learnings.
+
+When Austin first came to Ramp, he was responsible for creating a vision for the company's martech stack. He says that, “My first attempt didn’t land. I couldn't get consensus or anyone to prioritize my vision.” However, Ramp eventually grew its engineering resources and became more forward-looking.
+
+So when the Head of Engineering approached Austin for his help on developing a dream state for martech at Ramp, Austin could lean on his prior experience of envisioning bold ideas for his stack.
+
+The final core competency is organizational management, which is the ability to hire and train a team to fulfill martech needs and to grow that team effectively over time. This is a key competency because there’s no one-size-fits-all martech org structure.
+
+For instance, at an early-stage tech company, martech might be shared across a pod of folks who own the tech; but at a scaled enterprise, martech may be housed within its own department.
+
+So the goal is to have an org structure that meets a company’s current needs, while regularly reevaluating how the org should evolve over time. We’ll help you sharpen this core competency in the next lesson by evaluating martech ownership through the lens of company archetypes.
+
+All in all, the Martech Competency Matrix summarizes the skills that an organization needs in order to do martech well. Now that you’re aware of these core competencies, consider where they currently live within your organization.
+
+When these competencies are not distributed well, the long-term viability of martech is endangered.
+
+For example, if the competencies are concentrated within one or a few people, an employee exit could cause a major competency gap. This is what we observed at the food delivery company that Austin had consulted.
+
+Having visibility on where competencies exist at your company helps you prioritize building competencies in yourself and others.
+
+In the next lesson, we’ll take this concept further and explore what it means to build a martech function over time, with the right skills manifesting through the right people.

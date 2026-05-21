@@ -1,0 +1,12 @@
+[
+  {
+    "concept": "Data Normalization",
+    "rationale": "Transforming data to remove differences in scales, units, and ranges to improve the performance of machine learning algorithms.",
+    "keywords": [
+      "scaling",
+      "standardization",
+      "min-max scaling",
+      "z-score normalization"
+    ]
+  }
+]

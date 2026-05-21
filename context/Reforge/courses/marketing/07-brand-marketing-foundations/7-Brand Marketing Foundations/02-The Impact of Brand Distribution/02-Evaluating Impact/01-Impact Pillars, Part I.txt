@@ -1,0 +1,89 @@
+Earlier in this program, we honed in on one component of the Brand Marketing Wheel: brand distribution.
+
+We learned that brand distribution is more than driving awareness using upper-funnel channels.
+
+Rather, companies can leverage a diverse range of touchpoints to distribute their brand in support of business goals, like acquisition, retention, and monetization.
+
+Using Notion as an example, we explored how to select touchpoints and get buy-in for brand marketing initiatives.
+
+Now it’s time to think about what comes after selecting touchpoints and launching initiatives. At this point, brand marketers need to evaluate the impact of their brand initiatives on driving business goals. However, many tech companies are not set up to effectively evaluate brand marketing. Kira says, “Since tech companies generally prioritize growth as efficiently and inexpensively as possible, many focus on performance and growth marketing over brand marketing, and their measurement capabilities reflect that.” Therefore, when tech companies attempt to launch brand marketing, many run into challenges interpreting impact.
+
+This section helps brand marketers overcome these challenges by teaching how to not only evaluate the impact of brand marketing, but also prove that those initiatives drive growth.
+
+We'll do this by first exploring a framework called the Brand Marketing Impact Pillars. The impact pillars represent the elements required to effectively evaluate brand marketing.
+
+We’ll define each impact pillar and learn how they affect your ability to evaluate brand marketing initiatives. Then, we’ll spend the rest of the section applying this framework to real-life examples. We’ll start with a case study from Yext and see what impact pillars look like when a company isn’t able to evaluate the impact of a brand marketing initiative. Next we’ll turn to Buffer and Netflix and explore how companies effectively evaluate the impact of their brand marketing initiatives. By the end of this section, you’ll understand how to evaluate your own brand marketing more effectively.
+
+Let’s start by deconstructing the Brand Marketing Impact Pillars.
+
+This framework is composed of 4 pillars: tracking, baselining, testing, and modeling. Each pillar represents the set of capabilities needed to to effectively evaluate brand marketing.
+
+There’s a crucial difference between the first two pillars and the last two pillars. The tracking and baselining pillars can be thought of as infrastructure. Without them, companies are missing their foundation for brand measurement. This is similar to the role infrastructure plays in your community. Without roads, train lines, or bike paths, it’d be pretty difficult for people or goods to move around. Tracking and baselining are similarly foundational when it comes to brand measurement.
+
+On the other hand, the testing and modeling pillars can be thought of as application. These two pillars enable companies to operationalize brand measurement. Here, we can think about the cars, trains, and bikes that move people and goods around. These are things that utilize the infrastructure toward a certain end. Testing and modeling similarly help companies measure performance, both actual and predicted.
+
+All four of these pillars are necessary to measure the impact of brand marketing. However, sophistication across pillars influences how effective brand measurement can be.
+
+When we say sophistication, we’re talking about how advanced the capabilities within each pillar are.
+
+As an analogy, pretend we’re talking about the pillars of a young student’s mathematics education. When sophistication is low, the student can handle arithmetic, like multiplication and division. As the student’s math skills become more sophisticated, they can do algebra. And with even more sophistication, the student can navigate calculus.
+
+Impact pillars are similar in that as the capabilities within each pillar become more advanced, sophistication increases.
+
+Now that we understand the basic principles underlying Impact Pillars, we can learn more about each pillar individually, starting with tracking.
+
+Tracking is the ability to monitor the activities of your target audience. Tracking is important because to measure brand initiatives, you need to understand who is exposed to your campaigns and touchpoints, and who is not. Without strong tracking, you will have to draw conclusions based on partial data. At best, your read on your audience will be directional. At worst, biases in your data could lead you to draw incorrect conclusions altogether.
+
+There are lots of tactics that brand marketers can use to directly track their audience. For example, a brand marketer might use UTM parameters—or strings of code added to a URL—to identify the source of web traffic. When it’s not possible to track the audience directly, a brand marketer might use a third party vendor or monitor keyword searches and share of voice to track their audience indirectly.
+
+Now that we know what tracking means, let’s think about how this pillar can vary in terms of sophistication. When sophistication is low, companies can track in absolute terms, such as business metrics, marketing metrics, and channel or media metrics.
+
+As a few examples, consider: Business metrics like sales and revenue, Marketing metrics like qualified leads and site visits, And channel or media metrics, like spend and clicks.
+
+Tracking becomes more sophisticated when companies can tell which campaigns, impressions, or interactions were a part of each customer’s journey. Tools like a customer data platform, or CDP, attribution, deep linking, and UTMs support more sophisticated tracking.
+
+Attributes of a tracking pillar with high sophistication may include: a strategically designed martech stack with a single source of truth, data visualization where all employees can see core acquisition, retention and monetization trends. the ability to track customers as they move between known (or logged in) states and unknown (or not logged in) states, the ability to indirectly track audience activity using tactics such as social listening or sentiment analysis.
+
+But tracking for brand marketing is a challenge, and it can be time-consuming to build sophistication in this pillar. As Kira says, "It takes many touchpoints to build brand awareness, online and off. Offline touchpoints, often part of a brand marketing mix, are harder to track than online touchpoints typically used for performance and growth marketing.” The reality with brand marketing is simply that there is no perfect way to track everything.
+
+Take vanity URLs, for example. These branded links are often used to track consumers who have been exposed to a non-clickable ad, such as a podcast ad. The advertiser hopes consumers will use the vanity URL to come to their website, so that the traffic can be linked to the non-clickable ad. Yet it’s common for a consumer to recall the brand name but not the vanity URL. So instead of using the vanity URL to get to the brand’s website, the consumer searches for the brand name on Google or social media. If the keyword search is successful, then the consumer will land on the brand’s website. However, this activity won’t be tracked by the vanity URL and the brand may not be able to link the site visit back to the non-clickable ad. In an ideal world, we’d love to track everything, but in reality that’s unrealistic.
+
+Now, you know a bit about tracking. Since tracking and baselining work together, let’s now turn to our next pillar: baselining.
+
+Baselining understands what performance a company can expect without brand marketing or without a change in brand marketing. In other words, how is performance when business is as usual?
+
+We can think about baselining at both the company level and the brand level.
+
+At the company level, we’re talking about establishing baselines for metrics like traffic, conversions, or other KPIs that your business associates with growth. Remember Kira’s work on Notion’s first international, integrated brand campaign. The company-level metrics that Kira focused on included net new site visits, the number of new personal accounts created, and the number of paid, multi-user team workspaces created. Notion wanted to increase acquisition, and the business had determined these KPIs were correlated with driving acquisition. Usually, the metrics that the business associates with growth will come from the top down. So it’s important for brand marketers to converse with key cross-functional partners to understand which KPIs matter. This informs what baselining is needed at the company level.
+
+At the brand level, we’re talking about metrics that help you understand the health of your brand. There are 6 key brand metrics that Reforge thinks brand marketers should have in their toolkit: awareness, perception, consideration, preference, loyalty, and advocacy.
+
+If we think about the Impact Model from the previous section, we’ve already discussed 3 of the key brand metrics - awareness, consideration, and advocacy - and how they drive growth. But there are three additional brand metrics that brand marketers should be well-versed on.
+
+One of these metrics is perception. Brand perception is what customers believe a company represents. It’s formed from how people experience your brand through all of its touchpoints, including product use, reputation, and word of mouth recommendation. Customers start to form perceptions about your brand as soon as they start becoming aware of your brand. Brand perception has strong ties to how people make decisions: a strong brand perception earns you the “benefit of the doubt.” When people feel good about what you're putting forth, that makes them feel better about deciding to convert.
+
+Preference measures how likely people are to choose your brand over your competition. This metric builds off of brand consideration. Of the people considering your brand, only a subset of them will prefer your brand.
+
+This brings us to loyalty. Brand loyalty describes a customer’s dedication to repeatedly purchasing from and engaging with a brand.
+
+To learn about the six key brand metrics in more detail—including how to measure them—refer to the Brand Input Metrics lesson(opens in a new tab) in the Marketing Strategy program.
+
+Baselining at both the company level and the brand level is important for being able to evaluate the impact of brand marketing over time. Company-level metrics give us a pulse on the short term implications of brand marketing. Here, we mean a time frame of multiple weeks or months. Brand-level metrics allow us to understand the impact of brand marketing over longer periods, such as multiple quarters or years. When companies don’t have a reference point from which to assess the impact of their brand marketing initiatives, it’s impossible to measure success.
+
+Patrick experienced this while at Yik Yak, a social media app. The premise of Yik Yak is that users can anonymously create and view discussion threads within a certain mile or kilometer radius. Back in 2016, Yik Yak’s acquisition strategy focused on building brand awareness and consideration on college campuses, where thousands of people clustered within small radii. Yik Yak decided to engage in brand distribution across 3 categories: paid media by running Facebook ads, teamwork by entering partnerships with student organizations to talk about and promote Yik Yak on campus, and interactive by hosting on-campus events.
+
+Yik Yak tracked business, marketing, channel, and media metrics, so they had company-level baselines; but they didn’t track brand metrics, so they didn’t have brand-level baselines. This is indicative of low pillar sophistication and made interpreting the impact of brand marketing messy. Patrick says, “Without baselines for brand metrics, we couldn't tell how much we were moving brand awareness and brand consideration. As a result, we couldn't really determine whether to double down or to cut our investments in half.”
+
+In hindsight, if Yik Yak had tracking and baselining for brand metrics before launching their brand marketing initiatives, then they would have been better positioned to evaluate both the impact of their initiatives, and the downstream implications on other business metrics.
+
+And this is what we see at companies where the sophistication of baselining is high. These companies recognize that company-level baselines are only a starting point, so they establish baselines at both the company level and brand level.
+
+By now, we can see how tracking and baselining work together. You can’t baseline what you aren’t tracking. For your own business, consider what patterns you’ve observed when it comes to tracking and baselining. Does your company operate like Yik Yak did, launching campaigns without tracking and establishing baselines for key metrics?
+
+Does your company rely heavily on company metrics as a proxy for understanding brand health?
+
+Does your company have mechanisms for tracking brand metrics in an ongoing way?
+
+If your tracking and baselining lack sophistication, then you will need to invest further in this area before you can support more advanced testing and modeling.
+
+We’ve now discussed our first two Impact Pillars: tracking and baselining. We’ll pick up with the last two pillars—testing and modeling—in the next lesson.

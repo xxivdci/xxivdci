@@ -1,0 +1,35 @@
+Intro to Lifecycle Strategy & Paid Acquisition Optimization
+-----------------------------------------------------------
+.In the previous modules, we’ve walked through how you can avoid three of the common stumbling blocks growth marketers face when building and evolving their growth marketing portfolio.
+
+In our first module, we discussed how you can evaluate and scale unfamiliar or emerging channels.
+
+In our second module, we shared an approach for prioritizing and investing in your marketing levers, based on their potential in your portfolio and your investment thesis.
+
+And in our third module, we introduced the constellation of metrics, which you can use to define the outcomes you care about, as well as the input metrics that drive those outcomes. We also explained the importance of measuring incrementality and marginal performance, and walked through the steps necessary to measure and operationalize both.
+
+In this module, we’ll shift our attention away from portfolio-level solutions to go deep on two particularly challenging areas: lifecycle strategies and paid acquisition optimizations.
+
+Let’s start with lifecycle strategies. Lifecycle strategies bring existing users into the product to build a habit, thus driving retention and engagement over time.
+
+Building an effective lifecycle strategy can be complicated. Lifecycle marketing is by nature intertwined with cross-functional partners like product, because the process of engaging and retaining existing users often floats between out-of-product marketing touchpoints and the product itself. To build a good strategy, you need to understand and influence touchpoints in the user’s experience that may live outside of your scope.
+
+- In the face of this complexity, growth marketers often take a narrow view of lifecycle marketing. As our program collaborator Brittany Bingham says, “It’s not uncommon for growth marketers to underestimate lifecycle and assume that sending more emails or texts is enough to drive retention.”
+
+Growth marketers who narrowly focus on the marketing levers they own, with the goal of bringing users to product, run a risk of missing the larger picture. They don’t connect the work they own to the in-product experience where users build a habit, and they undervalue the relationship lifecycle needs to have with product teams. This leads to a disconnect that makes achieving growth outcomes very difficult.
+
+Instead, growth marketers need to step back and think about the full picture when building lifecycle strategies. Instead of just focusing on the marketing touchpoints they own, they need to think about those touchpoints in the context of the growth model.
+
+Where in the habit building process does the product need the most lifecycle marketing help? What core action do we want the user to take once they’re in the product? And, based on those goals, what type of trigger can we create to convince them to get into the product to complete a desired action?
+
+The first section of this module will focus on lifecycle strategies. We’ll walk through the frameworks that will help you consider the full lifecycle picture and align with cross-functional partners that influence that lifecycle journey.
+
+Now, let’s look at paid acquisition optimizations. Effectively managing the paid media levers in your portfolio requires knowing how much to invest in each one. Doing so effectively is not a one-and-done decision; instead, it’s an ongoing reallocation process which needs to factor in changes in the market, your marketing levers, and your audience.
+
+Growth marketers face two common challenges when optimizing their paid media portfolios. First, they struggle to define their value metrics in a way that aligns with their growth model. CAC and LTV are commonly-used staples when quantifying the net value of acquired customers, but there is a ton of variety in how growth marketers choose to define them. Which costs get included in CAC? Do we care about revenue, profit, or some other measure of value in LTV? And what is a “good” ratio to aim for?
+
+Second, they rely on some form of CAC or LTV in a silo as the determining factor in optimization decisions. While this return on investment decision does focus on the dollar value of the investment and customers, it’s ultimately a performance analysis. But as we learned in the Metrics and Measurement module, an assessment of performance that ignores incrementality and marginal returns won’t show you what each marketing lever is actually contributing at a given point in time. And without that knowledge, you won’t be able to properly optimize your portfolio.
+
+So we’ll spend the second section discussing approaches to avoid these pitfalls. We’ll introduce an approach that involves clearly defining your value metrics, then using that definition, along with incrementality and marginal returns, to understand the real performance of your portfolio and adjust spend from there.
+
+At the end of this module, you’ll be equipped with the frameworks and approaches to drive outcomes from both lifecycle and paid optimizations. Let’s dive in.

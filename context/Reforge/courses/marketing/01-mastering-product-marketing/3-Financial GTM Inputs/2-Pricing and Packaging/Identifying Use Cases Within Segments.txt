@@ -1,0 +1,77 @@
+In the previous lesson, we introduced the monetization triad and looked at the three factors that affect our monetization model: consumer view, growth loops, and cost of revenue.
+
+In this lesson and the next, we’ll use the triad to help answer one of the most common pricing and packaging decisions that PMMs face: When launching a new product, how many tiers should it have?
+
+To answer this question, we have to identify a few key factors. First, we need to know the number of segments in the use case; this impacts the tier structure, and helps determine if there should be a free tier. Next, we’ll need to map those segments to product features. We do this by looking at what each segment values, and begin dividing features into tiers. Lastly, we’ll take a step back and evaluate our tiers to see if going to market is realistic or not. We’ll look at the first factor in this lesson and the latter two in the next.
+
+We’ll begin by asking if our use case has meaningfully different segments.
+
+We can use the three factors of the monetization triad to answer this question. If we find that we have segments with different consumer views, growth loops, and cost of revenue, these may need separate tiers.
+
+From the consumer view, we want to consider willingness to pay, or WTP, which tells us what price our audience will be willing to pay for our product. When a consumer's WTP is higher than the price we charge, they’re more likely to convert to a paying customer. But when their WTP is lower, they’re far less likely to convert—nobody wants to feel like they're paying for something that isn't worth it.
+
+As you can imagine, this is one of the most important considerations when it comes to determining a tier strategy. This is because different WTPs present opportunities to create tiers with different price points, maximizing revenue across all segments. It also helps to identify whether a free tier is needed.
+
+To see this in action, let’s return to Jasper, which has three different segments. One segment wants to use Jasper for hobbies, and these users were paying out of pocket. The next segment includes freelancers who might need it for work, but couldn’t expense it, which meant they were also paying out of pocket. The last segment is content creators at large, established companies that cover the cost of the subscription.
+
+All three have a different WTP. The first group wants to pay very little to nothing. For them, Jasper is introducing a free tier in 2023. The second group has a WTP hovering around $20 to $30 a month. Data suggests that this price range is roughly the same as other tools or applications they use. The last group has a much higher WTP, at $75 to $100 a month.
+
+This distinction is important, since if Jasper created a single tier and charged $30 a month, they would be alienating the first segment while undercharging the third.
+
+As we previously mentioned, research is a key component for helping identify WTF, and there are a number of tools that we can use, ranging from highly qualitative to highly quantitative. The right tool depends on customer access, product maturity, industry, and the types of questions being asked.
+
+For example, qualitative research is a good option when the target customer is difficult to access, or if our initial knowledge about them is limited. Conducting interviews, focus groups, or generating insights from customer-facing teams can reveal root causes behind varying WTP. Let’s say, for instance, that a PMM wants to understand WTP in a situation where the user and the buyer are different people. Even if the user finds the product tremendously valuable, the buyer may still exhibit low WTP.
+
+Quantitative surveys, on the other hand, are helpful for mature products with a large customer base. Gauging WTP amongst a larger number of users can be streamlined by using a customer tool, such as Van Westendorp's Price Sensitivity Meter. The bonus section in our Monetization + Pricing program on monetization surveys(opens in a new tab) goes into detail on this and other quantitative surveys that can be used to determine WTP.
+
+Regardless of the research approach, there are three common factors that PMMs can explore to better understand differences in WTP. The first is the relevant use cases, since users solving different problems with the product will naturally display a range of values here.
+
+Returning to our Operations Hub example, we can imagine that an ops leader at a scaling company might be experiencing unstable ops as a result of growing pains, which means that they’ll have a high WTP. The use case here is the ability to merge many different, disconnected systems into a single management dashboard. The stakes are high, since not fixing the problem amounts to business failure.
+
+But an individual at a legacy company which hasn’t experienced major change may simply view Operations Hub as an alternative to their current, functioning system, so they’ll likely have a lower WTP. Here, their use case would be increasing efficiency by having an integrated system for operations, CMS, and CRM, but since their current system already works, this leaves Operations Hub as only a nice-to-have.
+
+PMMs can also identify variations in WTP through demographic or firmographic attributes, such as company size, geographic region, or industry.
+
+We can think about this in the context of AdRoll, where customers who have a business producing 10 million dollars in ARR will likely have a higher WTP than a startup hoping to capture their first $100k in revenue.
+
+Lastly, the third factor we can use to identify WTP variability is intent and motivation. Here, we’d want to consider things like acquisition channels, devices used, and usage frequency. We’d also want to be aware of whether or not a particular segment is already using alternative products, since if this is the case, their WTP will generally be higher. In most cases, if the cost to switch is low, it’s easier to capture an existing share of wallet than to create a new one.
+
+For example, a customer who's considering Jasper as their first experience using AI may have a lower WTP than one who already uses other platforms, since the second customer already has higher confidence and usage frequency for AI tools.
+
+So, we’ve covered willingness to pay. Now, we’ll want to examine if there are multiple growth loops in each use case.
+
+We’ve previously defined what growth loops are, but there are a variety of types. For more detail on these various types and their nuances, check out the Reforge Growth Series(opens in a new tab) or Monetization + Pricing(opens in a new tab) programs. For our purposes, however, we’ll focus on the three common categories: viral, content, and paid.
+
+A viral loop occurs when a customer uses a product and then invites others to the product. Those people then become customers, and perpetuate the loop by inviting more people.
+
+A content loop occurs when content is created through usage of the product. It is then shared via social media or other channels, which leads to more customers and more usage of the product.
+
+Lastly, a paid loop occurs when the company invests in marketing or sales activities that bring users to the platform. These users then generate revenue which the company can re-invest in more paid activities.
+
+In addition to the varying types, growth loops also differ in their fuel constraints and levels of desirable friction. Since both of these factors can reveal different user segments, let’s look at each in a little more detail.
+
+Fuel is the input to the loop, or what keeps it turning. For a viral loop, the fuel constraint is the number of users flowing through the loop. The fuel constraint for a content loop is slightly different: it is the amount of content flowing through. And as you might have guessed, the constraint for a paid loop is the amount of capital flowing through.
+
+Varying fuel constraints within a single use case may indicate that, in order to keep the growth loops turning, we need segments with different pricing and packaging.
+
+For example, consider a single use case with two segments. The first grows through a paid loop fueled by direct sales, which means it needs to generate high revenue to support the cost of continued sales efforts. The second segment, on the other hand, grows via a content loop when users share content to social channels. Since this loop is fueled by the amount of content shared, this segment doesn’t need to generate as much revenue as the other in order to keep the loop turning. Even though these segments exist within a single use case, their different growth loops and fuel constraints are a good indication that each requires a different tier.
+
+Friction, on the other hand, is what enables or discourages customers to move through the loop, and it’s often determined by pricing and packaging. It can be similarly leveraged to highlight different ways to segment users.
+
+Let’s continue with our previous example in order to illustrate this. Healthy friction for the paid sales growth loop is a tier with a high cost to join and a large annual commitment. Although this friction will filter a lot of people out, it remains healthy because it ensures that those who do join will generate enough revenue to continue fueling the loop. Conversely, a high cost friction point in the content loop would be quite harmful, since fewer users will make content if they have to pay a high price to join. This constraint on fuel, or content, will slow the loop down. In this case, pricing and packaging can drive growth with a tier that makes it easy and affordable to generate content.
+
+Let’s use our last monetization lens, cost of revenue, to better understand if a company incurs different costs depending on how a product is used, since this too can help us identify various segments within a use case.
+
+If cost to revenue varies by segment, a company could consider creating tiers with a variety of price points to support different user behavior.
+
+For example, if your company operates outside of the cloud, like early editions of Microsoft Office or a Playstation Box, it doesn’t matter whether a customer uses the product every day or twice a month. The company bears the same cost regardless of usage. In this case, there might still be a reason to create multiple tiers based on the other elements of the monetization triad, but not based on cost of revenue.
+
+Alternatively, your company might sell space on the cloud and therefore have variable costs, depending on how much storage is used. For example, a video editor and a poet using the Creative Cloud on Adobe would have different space needs, and therefore, cost the company different amounts of money.
+
+When features carry a very high cost of revenue, they should be limited to customers who have enough WTP to support these expenses. This often means limiting these features to premium tiers. AdRoll is a great example, as they create custom dynamic ads. While these ads have a high click-through rate, designing them is very cost intensive.
+
+AdRoll also offers a tailored onboarding experience and dedicated customer support for higher-tier customers. So while the system of buying ads doesn’t change much between tiers, the level of service and creation does.
+
+As a result, we see that the potential for tier differentiation is not likely to be rooted in the core service of ad buying, but rather in supplemental features, such as custom ad design.
+
+In the next lesson, we’ll continue on and complete the second and third steps of determining our tier strategy for a new product.

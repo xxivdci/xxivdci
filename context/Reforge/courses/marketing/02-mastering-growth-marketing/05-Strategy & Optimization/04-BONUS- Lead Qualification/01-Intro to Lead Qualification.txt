@@ -1,0 +1,71 @@
+Intro to Lead Qualification
+---------------------------
+.In this module, we’re focused on a few key tricky areas that growth marketers struggle with when building and evolving growth marketing strategies. We discussed lifecycle strategies and paid channel optimizations.
+
+In this bonus section, we’ll be focusing on lead qualification.
+
+We first talked about sales loops in the Growth Marketing Foundations section. Sales loops are a critical component of most B2B growth models. What makes a sales loop spin faster is more money or capital. The faster we can reinvest the capital that's generated from those customers in order to grow the sales team, the faster we can grow the product overall.
+
+But the issue we often encounter here is that salespeople have limited time. So any time that's spent on something that's not efficiently converting a customer into dollars is time and money wasted. Going after customers with low potential increases the CAC of all of the customers who do convert.
+
+Therefore, having a strategy to identify which customers are worth investing more time and resources in converting is extremely valuable for increasing the efficiency of that loop. This is what we refer to as lead qualification.
+
+Lead qualification is the process of evaluating a potential customer’s readiness and likelihood to take an action, for the purpose of evaluating which leads should proceed to high-cost channels, and when.
+
+For a long time, growth marketers have used customer profiles and demographic data to identify which leads are most valuable and viable to turn over to sales.Many traditional businesses in industries like insurance, automotive, and agriculture equipment all leverage lead qualification strategies to evaluate and prioritize potential customers in order to ensure that they're getting the most out of their high cost channels like sales teams. While qualifying leads is not new, it's changing really dynamically. Growth marketers who are trying to qualify leads the way they used to aren't going to be effective.
+
+Recently, four trends have emerged in tech that shift lead qualification strategies into a tool that can be used more broadly and with more precision. Let’s walk through each of them.
+
+The first market shift is the emergence of self-serve situations. If we think about the traditional customer journey, we first needed to contact a sales team or make a purchase before we could use the product. A traditional user path would look something like this: We become aware of the product, we then need to contact sales and get a demo. We might then get a trial, make a decision to purchase, and, finally, start using the product.
+
+But as tech companies have shifted to product-led growth models, this path has shifted. Now, after customers become aware of a product, they can trial it or use it on their own just by signing up. They don’t even need to talk to a sales person or make a payment.
+
+And if they like the product and want to upgrade to a paid tier with different features, there's a self-serve path available so that they can select the type of product on their own without having to spend time with a salesperson.
+
+The emergence of self-serve means that we can collect data on how users actually use a product before their purchase decision. This gives us new, valuable data to assess in a lead qualification score. It also means that not every lead needs a sales outreach. High-intent customers who were going to convert anyways can go through self-service, and we can save our sales resources for the leads that need more influence to purchase.
+
+Now let's take a look at the second major market shift: product usage has become a really key decision criteria in adopting different sales products.
+
+B2B product sales used to be driven from the top down. Leadership at a company would evaluate a product based on whether or not it had the necessary features and a good price.
+
+The software would then be pushed down onto all of the different professionals and employees within an organization, and they would be expected to use that product.
+
+Here’s an example. A company has adopted Microsoft Project, and they've mandated it throughout their organization.
+
+They have an employee, Roger, who might go through some onboarding on that new product, although he's never used it before. He's actually just used to using an Excel tracker on his own for personal projects and in his former workplace.
+
+So, rather than taking the time to fully adopt Microsoft Project, what Roger ends up doing is resorting back to the product that he's already used to and aware of. And now the company is spending a ton of money on a product, Microsoft Project, that isn't necessarily even being used within the organization.
+
+Instead of top-down product growth, we’re now seeing product growth happen from the bottom up. Let’s take a look at an example of this. We can think about a different company, where an example user, Shivali, is a new hire.
+
+She's been using Trello for her own personal project management, and she brings it within the organization and starts using it for that company's projects—which includes spreading it internally among her team.
+
+Now, someone—whether her IT department, team lead, or whoever—just needs to pay for the product. They don't need to worry about whether or not their employees are using the product, what problem Trello is specifically solving for Shivali, and whether they're going to be getting the ROI out of the money spent. This is because they already know that the product is being used within the company, and they give Shivali the autonomy to solve the problems she faces in a responsible way.
+
+The potential for a bottoms-up sales motion also introduces new complexity into the lead qualification strategy, since product usage is now a bigger determinant in a purchase decision, and therefore needs to be factored into lead qualification processes.
+
+Let's talk about the third major market shift that's adding complexity to lead qualification strategies: the emergence of scaled pricing models.
+
+The traditional top-down sales approach often results in one-time purchases versus subscriptions. But an appetite for subscription purchases has emerged. As bottoms-up product sales become more prevalent, it’s becoming more common for pricing to be targeted at an individual. That way, individuals can adopt the product on their own for free if they want to. Then, the pricing scales as it's adopted more and more within the organization.
+
+Let’s return to our Microsoft Project example, where the product was sold to the company using a top-down sales approach. The cost might be a one-time fee of $500 per user. It was at least a one-year commitment, and it was sold to that manager or team lead.
+
+But if the product had been sold using a bottoms-up sales approach, the price scaling would likely look a bit different. The product would be tested by individual contributors like Roger. It would cost $10 for each employee who chose to use it, and they could cancel the subscription at any time.
+
+The emergence of scaled pricing means we need to take a different approach with our lead qualification strategy, since purchase decisions don't need to be a one time event. Leads can be nurtured and monetized over time by introducing users into different tiers of the product. And because subscription models have unlocked lower levels of pricing, more people in the organization could make the decision to purchase it and use it. So there are more potential customer profiles to assess and model your strategy around.
+
+Let's take a look at the fourth shift that is introducing complexity into the process: low reliability in onboarding data.
+
+It’s common for products to ask users to go through an onboarding flow in order to get access to something, whether that’s a piece of content or the product itself. These forms used to be a primary source for user data that could then inform your lead qualification strategy.
+
+But as these onboarding flows become more common, users are starting to exhibit signs of fatigue when it comes to filling these out. Some will use fake emails or phone numbers just to complete the box and get access to the content or product. And others may simply choose to forgo the onboarding process if what they want on the other side isn't worth the effort.
+
+As a result of the increasing friction in the process and variability in onboarding data, companies are slimming down their onboarding flows. You can see this in products like Dropbox, which now asks for much less information than they did a few years ago.
+
+This changes our lead qualification strategy, since the data that marketers used to rely on to prioritize sales resources is becoming less reliable and less available. This means that new, more reliable data is needed.
+
+So, these are the four major market shifts and their impact on lead qualification strategies.
+
+In the rest of this section, we'll walk through the process for developing your lead qualification strategy to adapt to these trends.
+
+This process stems from five key questions: What are we trying to achieve with leads? What are we looking for in a lead? How do we analyze lead potential? What is the right scoring system and outreach? And what things can we adjust to make the model better? In the next lesson, we're going to answer the first two questions.

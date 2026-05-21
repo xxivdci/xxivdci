@@ -1,0 +1,75 @@
+Intro to Growth Marketing Foundations
+-------------------------------------
+.In this module, we’re going to discuss growth marketing foundations.
+
+We’re going to focus on gaining the context we need to build an effective growth marketing strategy, and we’ll use this foundation to ground our thinking when we make decisions around things like assessing and evaluating channels, prioritizing and investing our budget, measuring performance, and building optimized lifecycle and acquisition strategies.
+
+Most marketers have gained a pretty good understanding of their product through the context of their day-to-day work. For example, a lifecycle marketer might pick up on which features their users gravitate toward when they monitor the performance of different email campaigns.
+
+Similarly, a performance marketer probably understands which types of customers respond better to Instagram ads vs. SEO. With this exposure to elements of the product and its users through their day-to-day work, marketers might feel that they have a good enough grasp of how the product grows to take the leap and hit the ground running as a growth marketer.
+
+But when it comes time to level up into a broader growth marketing role, most marketers face a common challenge: they have only an incomplete or surface-level understanding of growth marketing, limiting their ability to drive growth outcomes. Just like looking at an iceberg, they see the surface and view it as a complete picture.
+
+However, they often miss the additional depth that’s hidden beneath the surface, which would fundamentally alter their understanding.
+
+For example, when asked to describe the target user or customer, a marketer might describe the persona they use in their channel. That might work when optimizing for a given channel, but it lacks the depth to inform bigger growth marketing decisions, like whether or not you should be in that channel in the first place.
+
+Similarly, if you ask a marketer how their product grows, they might start with how they target users on paid search, then explain how some of the users convert and go to the website, explore the product, and become customers. That might work for a specific channel, but it’s not enough to help you build out an effective growth marketing strategy across channels, campaigns, and tactics.
+
+So how do you move beyond this surface-level understanding to gain a complete view of everything that encompasses growth marketing? To do it successfully, you need greater depth in your foundational understanding of the user and the product. You need to understand growth marketing foundations.
+
+Let’s take a look at Miro, the collaborative online whiteboard product for distributed teams. If Miro were interested in growing its product manager audience, its first-pass growth marketing strategy might highlight the product’s best collaboration and presentation features, like real-time edit tracking or research and design templates.
+
+However, a more nuanced understanding of the users and the problems they are solving for would show that while some product managers use the collaboration features, a substantial portion primarily use Miro to ideate on their own.
+
+By looking out for usage patterns like this, Miro can create more targeted strategies for these users, instead of highlighting their brainstorming templates and easy-to-use editing tools.
+
+To summarize, a surface-level understanding of how different products grow will lead to surface-level strategies that don’t effectively drive growth outcomes.
+
+When we make strategic choices that aren’t grounded in a deep understanding of the growth model, it can start to look like throwing spaghetti against the wall to test if it’s ready. Fully cooked spaghetti will stick, while uncooked noodles simply fall to the floor. Either way, we end up with a big mess.
+
+- In practice, this looks like marketing strategies where we aimlessly try everything to see what works. You might hear someone say something like, “Let's test 100 different target segments, 10 different creative assets, and three different messages to see what sticks.”
+
+Marketers generally rely on spaghetti strategies in situations where they don't have a lot of data available yet, feel rushed to get started, or don't know what a more holistic approach should look like.
+
+These tactics can be helpful when you have a singular focus or when you're lacking otherwise meaningful information, but they have significant downsides when you are expected to drive broader growth outcomes.
+
+For one thing, as the owner of a robust growth marketing strategy, your scope is too big to rely on the “see what sticks” approach to make all of your strategic decisions. Though you may have been able to iterate to see what sticks when you owned a narrow part of the growth marketing strategy, it simply won’t work across the growth model. In addition, money and time are finite resources, and spaghetti strategies can lead you to waste both of these resources on things like media, creative development, and testing. Spaghetti strategies also don't work well with new or more complex product categories, where it can take months or years to educate and inform a mass audience about your product.
+
+You should also keep in mind that it can take a long time to learn from these strategies. If you have a product with a long consideration cycle, or if you need to educate the market about what the product does, it can take too long to meaningfully observe different behaviors across the different channels, campaigns, and creatives Spaghetti strategies might drive immediate performance, but they fail to address long-term strategic considerations that take time to take effect. It’s also worth keeping in mind that the thing that performs best in any one spaghetti test may not allow for cohesive messaging that reflects your brand, and this can result in disjointed messaging across your portfolio. And finally, spaghetti strategies might encourage you to move too quickly and rule out opportunities that could have been promising. Early mistakes like this can be costly.
+
+So, we know our strategy needs a broader, stronger foundation to avoid the limitations and risks of the “spaghetti against the wall” approach. Another common approach to building a growth marketing strategy when you lack a deep understanding of the user and the product is to rely on optimizing a preexisting set of channels and growth-marketing levers. We call this the optimization mindset.
+
+- One of our program co-creators, Brittany Bingham, says, “Sometimes I hear things like, ‘I'm just going to keep optimizing this channel and that is going to be my big player.’ Whereas a growth marketing strategy looks for scale, diversification, and incrementality.”
+
+Without a broader, stronger base of growth marketing foundations, growth marketers fall into the trap of developing their strategy with an optimization mindset. While it’s true that optimization is an important aspect of operating channels, an optimization mindset is an incomplete strategy.
+
+So, to be successful as a growth marketer , you need to take initiative to develop the breadth and depth of your foundations. This will help you understand your role in the growth system and allow you to figure out where you need to influence, how to influence, and more.
+
+- Mark Fiske describes foundations as a differentiator: “Strong foundations often make the difference between a long-term strategy that builds value and a bundled combination of 'growth hacking' tactics that only works in the short term.”
+
+Failing to invest upfront in understanding the foundation of your growth model—like how your target users behave, and how your product grows across your marketing portfolio—will hurt your ability to drive growth outcomes.
+
+To avoid this, we need to develop a strong growth marketing foundation in two critical areas: the use case and the growth model. First, we’ll talk about the use case.
+
+Growth marketers often rely on an understanding of their target audience, instead of defining use cases.
+
+But we need to evolve and understand the problem the product solves, who has that problem today, and where we need to develop or nurture the need for the product in the future.
+
+For example, with a product like Yelp, our foundational understanding of the product could evolve from a hypothetical persona, such as “Mary, the foodie who appreciates decor,” or a targetable interest segment, like “restaurant enthusiasts,” to a deeper understanding that focuses on usage of the product. To arrive at this deeper understanding, we need to ask questions like: What does a reviewer look like? What is their frequency of behavior? And what alternatives are they considering?
+
+Our understanding also has to expand for the second area, the growth model.
+
+Instead of focusing on the steps a user takes through a series of marketing and product touchpoints, we need to see the bigger picture, identify the growth levers in the business, and focus our efforts on the channels that intersect with those areas of growth.
+
+For example, if the main driver of our business growth is having a robust selection of reviews we need to focus our growth marketing strategy on acquiring or engaging users who not only view content, but also provide robust reviews.
+
+This foundation can make you a better marketer and a more effective cross-functional leader. To build our growth marketing foundation, we'll use two components: a use case map and the growth model.
+
+We'll cover each of these components in the next few sections, and build them in the Reforge Growth Marketing Foundations template(opens in a new tab).
+
+First, we'll develop a deep understanding of the natural user behavior by fleshing out a use case map. “Use case” is a term that means a lot of different things in the industry. For the purposes of this course, we are using the term "use case" to describe a holistic view of a customer, and how this customer relates to a product. This holistic view includes the problem a product solves for the user or customer; alternative ways that the user can solve this problem; and details on this ideal user and its natural behaviors. The use case map will help us see how our growth strategy is built around nurturing that natural user behavior, while also helping us understand what needs to change in our growth strategy if something changes on the product side.
+
+Second, we'll define the growth model for the business. We'll talk about the areas of your growth model that provide the most leverage, or the strongest loops, so you know what to influence and where to focus your strategy.
+
+Once we’ve learned how to build this strong growth marketing foundation, we’ll discuss how to know when you should revisit your strategy. In addition to knowing what made your growth marketing strategy successful to date, it’s important to frequently revisit your growth marketing foundations and evolve what the definition of success looks like in the future.

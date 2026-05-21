@@ -1,0 +1,99 @@
+In the last section, we explored the first part of our AMA toolkit and looked at how to classify, resolve, and avoid inaccuracies within what we know is always going to be messy data.
+
+In this section, we’ll move on to the second part of our toolkit and consider one of the critical functions that martech provides in any org: measurement.
+
+So we know that we need our stack to be able to reliably deliver meaningful analytics. One of the key things this depends on is striking the right balance of measurement. While this might seem obvious, it’s still a challenge, since it’s easy to find that our martech setup is either measuring too much or too little.
+
+The former problem is particularly common when companies regularly make changes to their user journey. With each change, teams often instrument new events, and this can easily lead the total number of tracked events to balloon to the point where it’s unclear which ones work and which ones don’t.
+
+When marketers find themselves facing an overwhelming volume of events, they tend to default to the data that’s most readily available, which only makes the issue worse, since now we’re wasting effort and resources on data that might not be used at all. This also can add cost and slow down the performance of the stack itself.
+
+Under-measurement, on the other hand, tends to crop up when teams make their decisions about what to measure based solely on the OKRs set by their company. While this might seem like the most efficient approach, OKRs tend to focus on downstream metrics—things like the number of users clicking a sign-up button, the number of customers completing an order, or a relevant conversion rate—when it’s really upstream metrics—that is, the metrics that ladder up to our downstream ones—that can tell us why we’re seeing specific outcomes. If we only measure our OKRs, we’re left with an incomplete understanding of the customer journey.
+
+So we can see that if we measure either all events or only those that directly relate to OKRs, we’re never going to strike the right balance. Instead, we need a strategy that can facilitate comprehensive measurement while remaining focused on the events that truly matter when it comes to understanding how marketing is driving company objectives.
+
+To achieve this dynamic, we recommend that martech focus on three common types: success events, intent events, and failure events. Let’s take an in-depth look at each.
+
+A success event, as you might imagine, occurs when a user successfully completes some part of the customer journey. There are many potential examples here, but some common ones would include a successful payment or sign-up, an invoice being sent, or a booking being completed.
+
+Given how many potential success events a single user journey might contain, we still need to be rigorous when we’re deciding which to measure. As Reforge expert Crystal Widjaja notes: “In order to not go overboard and track everything, I pressure test each event with a question: ‘Imagine I did track this, and 99% of users did it, what would I do about it? What does it tell me?’ If I'm unable to find something actionable on the extreme, then the event is likely unhelpful.”
+
+It’s also important to keep in mind that success events will look a bit different depending on whether you’re working in a B2C or B2B context. In a classic B2C funnel, the customer will probably be reached by something like an advertisement or an email. They then need to come to a landing page, where they can take additional actions leading to a purchase. So in this case, the success events would include opening the email, clicking on the email or advertisement, loading the landing page, creating an account, and making a purchase.
+
+To offer a more specific example, success events for a new customer on Uber or Lyft might include clicking on an advertisement, downloading the mobile app, creating an account, and scheduling a ride.
+
+In a B2B funnel, meanwhile, the user journey is more than likely going to be guided at least in part by your org’s sales team. The most common initial success event here is lead conversion, which is when a potential customer becomes a lead; this will generally happen as a result of an action like signing up via email or answering a sales call. At the other end of the funnel, we have sign-up, when the opportunity is marked as closed or won in Salesforce as a result of the user signing a contract or giving payment information.
+
+There are also many potential intermediate success events we often see in B2B situations, such as attending demos or taking calls with accounts executives.
+
+B2B2C funnels, as you might expect, often have a mix of both. For example, Notion receives customers both through individuals clicking on ads and signing up, and through deeper, enterprise-led conversations.
+
+Similarly, Ramp makes you fill out an application, which helps them understand whether the flow you should be routed to is self-service or sales-led. In these cases, it may make sense to split your success events into a top-of-funnel flow and a bottom-of-funnel flow, which Austin refers to respectively as ToFu and BoFu.
+
+For each success event, we also need to consider the step required as a precursor to the success, which we’ll call the intent events. Tracking these is critical to understanding the "why" around the success events since they provide information on how educated and motivated the user is to complete a step for the desired action. In practice, every action is an intent event of some next event, but they’re often only thought of as goals, which prevents accurate tracking.
+
+For example, in a ride-sharing app, selecting a destination is a goal, but it requires the intent event of selecting a ride type. Then, booking the actual ride becomes the goal, which requires the intent event of finding a destination through search or history, and so on.
+
+To come up with the intent events we need to ask: What are the steps a user would have to take to complete the success event? Let’s see this in action with a couple of examples.
+
+If someone was using Uber or Lyft for the first time, these steps would include things like creating an account and adding credit card details. But keep in mind that we may discover that these indicate different levels of intent. We might find that users who add a payment method are more likely to schedule a ride—meaning that they’re high intent—while those who simply create an account might not actually be ready to schedule a ride yet.
+
+These intent events are crucial because they can help us develop an understanding of which actions strongly predict a conversion.
+
+So now we’ve covered the positive side of tracking, but there’s also a set of negative actions that are equally important to keep in mind: failure events, which are anything that occurs between intent and success that keeps the user from achieving their goal. Understanding the failure paths is just as critical as understanding the success paths since they give us actionable information on how to improve the success event.
+
+Looking at both success and failure events is core to Martech’s ability to “instrument the funnel” and capture overall system health, since as you discover missing instances of each—whether through investigations, fires, or backfills—you can add new telemetry and ultimately gain a better view of how things are working.
+
+To determine failure events, we need to ask: What are the possible things that prevent the user from completing the goal? Failure events can be grouped into two general types.
+
+On the one hand, we have implicit failures, which are drop-offs that occur before the successful completion of the goal. In this case, the user simply “disappears” from our journey. An implicit failure might look like a user clicking on a “create invoice” button, but then not starting on the creation of that invoice within five minutes, which would signal a failure in our activation journey.
+
+On the other hand, we have explicit failures, in which the intended experience goes wrong in some way. Examples here might include a Lyft user canceling their ride or a Grubhub order being canceled because the restaurant was closed.
+
+It’s common for teams to overlook failure events that are responses to user behavior rather than actual actions within the product—for example, “Add New Payment Method Failed” or “Pay Invoice Failed”—but if your web or mobile app is receiving errors and displaying them to users, these should still be easy to track and log for monitoring. Storing these error response messages as an event property is an easy way to quickly diagnose why a common user journey may suddenly be failing.
+
+Now we’ve got an understanding of our three types of events, let’s bring them together and see what things might look like in practice with Notion. As we mentioned before, Notion provides us with examples for both a B2C top-of-funnel journey and a B2B bottom-of-funnel one.
+
+In the ToFu case, users might start with the intent event of searching for a template. This would then lead to the success event of utilizing that template, which lets them begin to see the value of the product and makes them more likely to retain.
+
+A failure event here, meanwhile, might be scrolling for more than five minutes on the “templates” tab, but then exiting to start from scratch.
+
+For their BoFu journey, users might start with the intent event of clicking the share button and adding a coworker’s email, which would lead to the success event of adding team members to an individual account.
+
+A failure event in this case might be navigating away from the share feature before clicking to invite a team member.
+
+Before we move on from measurement, it’s important to note that when we’re working with martech, we have measurement responsibilities beyond event instrumentation. We’re also responsible for ensuring that there’s the right instrumentation in place to measure core business metrics like LTV, ARR, CAC, and ROAS.
+
+Marketing, growth, and finance leaders are generally responsible for choosing which of these metrics are important for the business, as well as which definition and formula should be used for them. Engineering and data teams, meanwhile, are responsible for applying the formula to calculate or produce the metric. Martech typically sits in between these two points and takes on responsibility for ensuring that all the inputs are correctly captured and that the right plumbing is in place to pull those inputs together into a single tool or location.
+
+We’re also typically responsible for collaborating with different teams to reach mutually agreed-upon definitions of our metrics, providing insights into what's available from the stack, and determining what's feasible for any net-new tracking procedures.
+
+In B2C contexts, these responsibilities entail things like setting up multiple conversion events in the customer funnel. Martech is also responsible for connecting data to systems for internal teams to run advanced experiments & calculations like incrementally and CAC.
+
+For B2B contexts, meanwhile, these responsibilities generally require things like instrumenting both the top of the funnel—what the customer sees—and the bottom of the funnel—what your sales team measures—together in a way to pass both sets of data back to ad networks and other marketing sources or destinations of data.’
+
+Let’s discuss what this looks like for two of the most common core business metrics: ARR and LTV.
+
+ARR stands for Annual Recurring Revenue, and it indicates the amount of money a business can capture in a recurring contractual arrangement with a customer. For B2C businesses, ARR is simply a rollup of all purchase events for each customer. This usually means combining consumer data in a CDP with transaction data. In a CDP-first stack, these two inputs would be merged in the CDP, with the calculation then being made in the CDP, warehouse, or a data visualization tool. In a warehouse-first stack, the calculation should be made in the warehouse.
+
+For B2B businesses, on the other hand, ARR represents the number of enterprise customers multiplied by their annual value. Here, all enterprise sales agreements marked as closed-won in a CRM need to be pulled, and their annual value needs to be calculated.
+
+For B2B2C businesses, a mix of both needs to be done. B2C or ToFu purchase data needs to be captured alongside B2B or BoFu enterprise data, and the two need to be brought together inside the warehouse.
+
+In technical terms, ARR is often expressed as an attribute of an opportunity object within the CRM. From an object perspective, this would look like “sfdc.opportunity.arr,” or something similar depending on your tools and system.
+
+B2B and B2B2C companies will generally federate this object, join it with top-of-funnel contacts, and then stamp the ARR value to the contact. This allows the individual users associated with driving an opportunity worth a certain amount of ARR to be associated with that value.
+
+Martech teams can then use RETLs to pass this joined data back to ad networks to drive better conversion optimization—we always want to be optimizing toward the actual event and dollar value that matters most.
+
+Keep in mind that it can be risky for B2B and B2B2C companies to calculate ARR in their CRM since the data there is regularly changing. Closed-won toggles are constantly being updated, so the CRM can only be a source of truth at that moment in time. In these cases, it’s preferable to calculate ARR in the warehouse, since this will allow you to get a snapshot of performance at any moment you choose.
+
+Moving on to the second key metric we want to consider, LTV is the lifetime value of the customer, which is calculated by taking the value of a customer and multiplying it by their average lifespan to the business. In mature businesses, this is much easier to calculate, since you can get highly accurate average retention numbers. For younger companies with less historical data available, estimating the lifespan of a customer presents more of a challenge. One proxy that can be useful here is churn—that is, the number of customers who stopped using the product or service during a given period.
+
+To calculate your churn rate, you’ll need to roll up the numbers around events such as account canceled, payment failed, credit card deleted, and so on, and then divide the number of customers for whom those events are true by the total number of customers during the same time period. If you’re a non-subscription business, keep in mind that you may need to do some customer research to estimate the typical purchase frequency of your customers. Your churn rate would then be the percentage of customers who fail to meet that criteria.
+
+By combining your churn rate with the available purchase data showing how much customers are spending in a given period, you can calculate a useful estimate of LTV. In this case, your LTV calculations would require data from both your transaction vendor and your CDP or warehouse.
+
+Like ARR, LTV can be calculated and layered onto a user profile or instrumented as a synthetic event. A common strategy for martech teams at mature orgs is to calculate an estimated LTV and layer this onto the user profile as an attribute—generally, “user.ltv”—which can then be streamed into different marketing tools or ad networks for activation or optimization.
+
+With that, we’ve now covered all of our conventional data sources, and you should be well-positioned to accurately measure your company’s key metrics. In the next lesson, we’ll turn our attention to unconventional data sources, and look at how to incorporate them into our measurement strategy.

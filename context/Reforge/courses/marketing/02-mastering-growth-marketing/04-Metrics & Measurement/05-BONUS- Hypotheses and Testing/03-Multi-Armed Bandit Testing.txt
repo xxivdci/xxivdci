@@ -1,0 +1,35 @@
+Multi-Armed Bandit Testing
+--------------------------
+.In the last lesson, we talked about three of the most common types of A/B tests, where tests are run to completion in order to inform decision-making. However, there are also tests that can be used to actively and dynamically make decisions in real time.
+
+These are called multi-armed bandit tests.
+
+Multi-armed bandit testing is especially common when you’re testing ads, headlines, or calls to action. In these circumstances, you can use an algorithm to assign users dynamically. This way, you can balance learning about all the variations being tested with directing users preferentially to variations that are performing the best.
+
+Think about it like using slot machines. Imagine you are playing 10 slot machines at once and want to leave the casino with the most money possible. Furthermore, you can only pull one slot machine at a time. How do you plan a strategy for which slot machine to pull? The multi-armed bandit approach says you should default to pulling the machine that has historically had the best returns, while dedicating a certain percentage of your pulls to learning which is the best performing machine. This is known as the Epsilon-Greedy approach, where “Greedy” refers to pulling the machine that has the best returns and “Epsilon” refers to pulling a machine to learn.
+
+In a test comparing multiple solutions, this means that users would be assigned, by default, to your best performing test variation, with some percentage of users randomly assigned to learn. The percentage of “pulls” allocated to learning versus being greedy can vary depending on how much you want to trade off learning for performance, but it’s normally between 10-20%. This leaves 80-90% assigned to whatever the highest performing “machine” is.
+
+- Suppose we have a “Click to Purchase” button on a product page, and we want to test two other variations of it. Variation A is the control: “Click to Purchase.” Variation B is “Buy Now,” while Variation C is “Take My Money.”
+
+Let’s also suppose that we want to dedicate 20% of traffic to learning, and 80% to the best performing variation.
+
+Let’s see how this would work functionally. To start, it is helpful to set all variations equal, with 1 win out of 1 try at 100% (to avoid a divide by 0 scenario).
+
+Let’s say the first user gets allocated to “greedy.” All variations are equal, so the user is randomly assigned to Variation C, and does not click the button. Now we have: Variation A is 100%, Variation B is 100%, and Variation C is 50%.
+
+The next user is also allocated via “greedy” and assigned to variation A, and also does not convert. So, Variation A is now 50%, while Variation B remains 100% and Variation C remains 50%.
+
+If the next user is allocated via “greedy,” they will go to Variation B. Otherwise, it will be randomly assigned across the variation.
+
+If we fast forward, we may see final results like this: Variation A is 50 out of 1000, or 5%; Variation B is 140 out of 2000, or 7%; and Variation C is 400 out of 5000, or 8%. Variation C, as the highest performing variation, has the most samples. Whereas Variations A and B relied on some learning allocation to get samples.
+
+Multi-armed bandit testing can be a useful alternative to even split testing for two reasons. First, it minimizes “lost” value from users being exposed to less effective test variations. In a test comparing multiple variations, every user assigned to a test variation that turns out to be less effective than the best variation technically loses value for your organization. In normal A/B testing, this value loss is acceptable, because you’re looking to learn through statistical significance before making a big choice. However, if you want to optimize your value created, multi-armed bandit testing reduces the number of users being assigned to less effective groups over time. The second benefit of multi-armed bandit testing is that it phases in implementation during the test. By the end of your test, the majority of users will be consistently using the best variation, and implementation just requires removing the users assigned to learning.
+
+However, there are tradeoffs to this approach. For one, it takes more time than traditional A/B tests to reach statistical significance. A/B tests sacrifice some value for quicker learning during the test, while multi-armed bandit tests maximize value during the test, but take longer to get significant results. Another key tradeoff is that it becomes much more difficult to segment users and understand why different groups act differently. We’ll talk about user segmentation in the next module, but a key value of testing is breaking down results to see how different user segments acted. This is hard to do when you get vastly different amounts of users in each test group.
+
+So when is it smart to use a multi-armed bandit approach? The most common use for marketers is short, time-sensitive tests. Things like headlines for article links, promotional ads, and other items that you plan to test for a short time are great for this. In a traditional A/B test, by the time you reached significance on which headline was better, the time would pass and you wouldn’t have a chance to implement your best variation.
+
+For example, Buzzfeed may use this testing to determine what the best headline for an article is while still maximizing the click rate of that article. Taking time to fully learn which headline is best may take too long, and the article won’t still be relevant by the time you learn. So these can be helpful as an optimization tool, even though they’re generally less effective for testing high-level marketing strategies.
+
+We’ve now walked through what a multi-armed bandit test is, when it's beneficial, and what the drawbacks look like. While A/B testing is a powerful tool for gathering input on key marketing data, it isn’t the only tool. In the next lesson, we'll turn our attention to the opposite end of the spectrum and look at qualitative testing.

@@ -1,0 +1,49 @@
+While it was once the case that tech companies eagerly tracked changes in web traffic or ad clicks to see if new tactics were working, those days are behind us now.
+
+Thanks to the proliferation of data tracking, today’s companies can track their leads and customers at nearly every touchpoint. The resulting marketing ecosystem has become far more personalized, targeted, and data-driven than ever before. As marketing has unlocked new levels of precision, it’s shifted from an art to a science.
+
+That said, having more data than ever before won't help us if we don’t have the right martech stack in place to make sense of it.
+
+In today’s environment, having a well-thought-out stack can add tremendous value for a company across a variety of areas. For one, martech can automate activities that were once manual or impossible, enabling marketers to move from campaign idea to execution in hours. A great stack can also help companies target potential customers when they’ve been to a competitor’s site or even their physical brick-and-mortar location—a concept that was previously unthinkable. And it can improve the efficiency of an org’s marketing spend by ensuring that this investment targets leads who share similar attributes.
+
+In short, companies that don’t excel at martech have been, and will continue to be, left in the dust. But achieving excellence in martech isn’t easy: it remains highly complex as a field of study, both because it’s so new and because it’s ever-changing. Let’s explore four major challenges we often see companies run into here.
+
+The first is that the vendor landscape has exploded. The number of vendors focused on martech has risen from around 1,000 solutions in 2014 to more than 9,000 in 2022.
+
+The boom has expanded not only the number of vendors but also their range of capabilities. Even a full-time martech expert can’t possibly keep up with the nuances of every vendor’s growing features. While this landscape of constantly expanding solutions is challenging enough, the situation is further complicated because marketing leaders typically can’t look to other companies to see examples of best-in-class martech stacks.
+
+This brings us to a second major challenge: there is no one-size-fits-all solution.
+
+Even close competitors might have drastically different martech stacks depending on a range of factors, including their market priorities, in-house capabilities, engineering team strengths, budget, market position, and even coding languages. Without a clear example of a great martech stack, it can be very difficult to even know where to begin.
+
+The third major challenge is that, due to its multidisciplinary nature, martech ownership within a company is often ambiguous.
+
+This lack of a clear owner can easily lead to it not being given the prioritization or attention it deserves. This situation can also cause companies to make counterintuitive decisions that fail to account for the various needs of a scaling and changing business. Worse still, it can result in martech stacks being ignored or undervalued, which in turn can lead to things like duplicative capabilities, redundant workflows, unclear processes, or security breaches.
+
+Our program partner, Austin Hay, underscores just how common this dynamic is.  He says, “When I go into companies to help them develop martech capabilities, it’s often a struggle to get someone to want to own the martech stack.”
+
+The final major challenge is that martech doesn’t have a standard language.
+
+Effectively managing martech requires an understanding of marketing concepts and strategy, as well as data science, at a minimum. But it quickly expands to include disciplines such as vendor procurement, coding, cybersecurity, and privacy.
+
+Marketing leaders may lack the technical acumen to feel comfortable owning the stack, while product or engineering leaders may lack the marketing expertise or proximity to tactical execution to be effective owners.
+
+Austin elaborates on this, noting, “When working with a new company, I often spend the first 60 days teaching the marketing team the technical basics.”
+
+If they don’t close this knowledge gap, teams will likely find themselves facing translation problems. For example, marketing might want to receive an output, but engineering doesn’t understand the parameters of what “output” means in this context. Alternatively, an engineer might have already built the capability to generate an output, but marketing doesn’t understand how to utilize the stack effectively.
+
+In the following modules, we’ll make clear the complexities within martech and establish a simple language that helps marketing leaders own, build, and improve upon their martech stack.
+
+First, we’ll look at how to set your stack up for success by covering tools and frameworks for assessing and managing it.
+
+Next, we’ll hone our technical fluency, which will empower us to improve our stacks.
+
+Then we’ll learn how to use martech for analysis and measurement.
+
+Finally, we’ll round out the program by looking specifically at how martech can contribute to your org’s growth goals.
+
+We’ve collected extensive insight from our program partner, Austin Hay. Austin is the Head of Marketing Technology at Ramp, and the former Head of Growth and GTM Operations at Runway, an A16Z fintech company. He also regularly advises businesses in martech, and he’s worked with a number of clients, including Krisp.ai(opens in a new tab), Notion, and Warby Parker, to name a few.
+
+This program has been made richer with contributions from experts Kiki Burton, Kevan Lee, and Tony Ralph, who have all grappled with countless martech challenges. Together, they bring over three decades of experience as marketing leaders at well-known tech companies such as Adobe, Credit Karma, Google, and Oyster.
+
+Now that we’ve set the stage with an overview of what we’ll cover in this program, we’ll spend the rest of this introductory module level-setting on what exactly a martech stack is, as well as what makes an excellent one. Let’s get started.

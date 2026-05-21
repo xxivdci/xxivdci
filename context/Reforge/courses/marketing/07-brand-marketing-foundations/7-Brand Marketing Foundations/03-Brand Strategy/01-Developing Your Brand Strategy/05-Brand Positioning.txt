@@ -1,0 +1,55 @@
+In the last two lessons, we completed our listening tour by getting input from our key external stakeholder, the audience.
+
+In this lesson, we’ll focus on positioning, which is the final component of the Brand Strategy Hub. Brand positioning is a statement of differentiation about who the company will serve, what benefits are being offered to customers, and how you do that in a way that nobody else does.
+
+Taking the time to define a brand positioning statement is important for a few reasons. First, it forces alignment across your organization about who you are as a company and why you matter. As the practical foundation of your company, a brand positioning statement should inform the more emotional brand work and storytelling that you'll create. However, when the positioning is out of sync with branding, it can create problems both externally and internally.
+
+Let’s look at an example of how Yext invested in an early brand marketing campaign. Yext’s positioning focused on being the next big thing in search and organizing company information so that there were no breaks in the customer journey.
+
+When they hired a creative agency to work on their first big brand marketing campaign, the agency was very excited about the idea of misinformation as a business problem. The final ad was an award-winning campaign that featured a character named Todd Munion spouting misinformation in a variety of funny settings. The tone and style of the ad were on brand, but the message actually wound up confusing Yext’s employees.
+
+Josh shares, “I’ll never forget showing the ad at an all-hands meeting. People were laughing and appreciating it, but then afterward they were unsure if this was the right first big brand marketing asset.” That’s because the message was disconnected from Yext’s core positioning. While it’s true that misinformation is a challenge for businesses, online misinformation wasn't Yext’s real customer pain point. Yext was actually focused on helping businesses stay in control of their information to deliver a consistent customer experience, not stamping out misinformation. Yext’s clear brand positioning statement meant employees across the org were aligned on who Yext is and why the company matters. It’s no surprise the campaign messaging confused employees—and customers. So use your brand positioning statement to evaluate how resources are invested. This helps you make thoughtful decisions and navigate tough trade-offs, ensuring alignment with the overall brand strategy.
+
+The second reason a brand positioning statement is important is that it influences the work of other marketing domains, like product marketing or growth marketing. For example, in a previous lesson, we mentioned that brand positioning is the “parent” to product positioning. Brand positioning is more macro, while product positioning is more micro. This means that a brand positioning statement should help your product marketing efforts align with the overarching brand and marketing strategy. This will lead to a consistent experience for customers, one that builds brand equity over time.
+
+Companies often approach brand positioning statements by creating briefs that are flowery and overly descriptive. Instead, they should be simple and direct. Positioning should be just the facts about why your company matters and who it matters to. The target audience for this collateral is internal, and it helps ensure your messaging—from brand marketing to product marketing—is as strong and consistent as possible. Brand messaging, on the other hand, is the customer-facing communication used to bring your positioning to life. It can have more emotional storytelling components or take the shape of a clever tagline.
+
+For every positioning statement, a spectrum of messaging options exists that can differ based on channel, segment, and the objectives that you’re trying to accomplish. But while messaging is more creative work that can take some liberties, it shouldn’t stray too far from the brand positioning. So, how do you craft a succinct brand positioning statement? Think of it as the “elevator pitch” for your company: it’s an explanation of what your business is and why it matters, which can be delivered in the time it takes to go up or down a few floors. We’ve created a Positioning Statement Template(opens in a new tab), which you can use to guide your own positioning statement development.
+
+You can use our positioning statement template as a starting point to craft your own elevator pitch. Our template is made up of 5 different elements. The first is category, which identifies where your brand broadly sits in relation to competitors. Next is differentiated solution, which defines your specific offering in your category. The third is target audience, which identifies the largest group that your brand appeals to. After this is unique benefits, which defines what your brand offers that no other brand can. And finally, there’s core problem, which explains what your audience expects to solve with your brand.
+
+Using these five inputs, we can craft a positioning statement that looks something like this: “We are a ‘category’ company that provides ‘the solution’ to ‘this audience.’ We provide ‘unique benefits,’ which matters because ‘it helps with this problem.’” Now let’s look at how a few different companies define these elements.
+
+At Netflix, their category is subscription streaming service. Their differentiated solution is a comprehensive entertainment library. Their target audience is 25- to 54-year-olds. Their unique benefit is a large library of convenient, downloadable licensed and original programming. And their core problem is that people want to consume movies and TV shows easily, from anywhere.
+
+This leads to a potential positioning statement for Netflix: “We are a subscription streaming service company that provides a comprehensive entertainment library for 25- to 54-year-olds. We provide a library of convenient, downloadable programming, which helps them consume content easily from anywhere.”
+
+Now, let’s look at how Yext defines these elements. Their category is AI search. Their differentiated solution is a comprehensive platform. Their target audience is businesses of all sizes. Their unique benefit is direct answers. And their core problem is that businesses want to ensure their most important information is consistently and easily discoverable online, so that people can find what they need without experiencing a broken customer journey, which leads to lost revenue and increased support costs for a business.
+
+Using these inputs, we can see the facts-driven positioning statement for Yext: “Yext is an AI search company that provides a comprehensive platform to businesses of all sizes. We provide direct answers, which matters because businesses want to ensure their most important information is consistently and easily discoverable online.”
+
+Of course, there is room for discretion in your positioning statement. It doesn’t have to follow this template to a tee. But identifying these five elements and organizing them this way is where you should start.
+
+Once you’ve gone through this exercise, it’s a good idea to validate your positioning statement with the executive team, the product team, and other marketing leaders. This way it will succeed in its goals of aligning your organization and guiding downstream marketing and product work.
+
+It’s important to revisit your brand positioning statement regularly to make sure that it stays aligned with your company strategy. Josh shares, “Revisiting brand positioning once a year is good hygiene. If the company is running smoothly, it’s unlikely to change more frequently than that.”
+
+Brand positioning might need to evolve for a few different reasons. The most common reason is when your company either broadens or narrows its product offerings.
+
+Take ClassPass as an example. As they expanded their product offering from fitness classes to include beauty services, their brand positioning needed to change from a fitness company to a wellness company, in order to act as the umbrella across the entire product portfolio.
+
+Other company changes might include a financial event, like fundraising or an IPO, or new leadership with a different perspective on the company purpose, mission, or vision.
+
+Another reason to evolve brand positioning could be when the landscape in your industry changes, your competition consolidates, or new alternatives emerge.
+
+Consider FedEx. When the company started, their flagship service was overnight delivery of parcels and packages. But as competitors like DHL and UPS entered the market, this brand positioning was no longer unique. In response, they opened FedEx Office, and refocused their brand positioning to be a one-stop shop for shipping and office needs.
+
+Finally, macro changes outside of your industry, or events that cause customer behavior to shift, can also impact brand positioning.
+
+For example, Yext was compelled to reposition their brand when the Covid-19 pandemic began. Yext’s primary product was initially focused on helping companies manage information for their physical stores, like hours of operation and store locations. But when lockdowns began and foot traffic dried up, they moved beyond a single point product. Instead of focusing on verticals with physical locations, Yext repositioned as an AI search platform. Now, they serve any business with a website looking to solve a multitude of challenges with search, from marketing support to internal applications.
+
+We’ve now walked through each component of the Reforge Brand Strategy Hub, and shown you how to develop an effective brand strategy.
+
+With a well developed brand strategy, you now have a strong core for the rest of your brand marketing work. This will allow you to create a consistent brand experience for your customers, and align your company around audience-driven brand principles.
+
+Next, we’ll work on activating your brand strategy. We’ll do this by digging into brand identity and brand governance.

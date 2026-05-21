@@ -1,0 +1,65 @@
+Evaluating Emerging Channels
+----------------------------
+.In the last lesson, we identified three broad types of emerging channels: new to the world, new to a platform, and new to an industry.
+
+In this lesson, we’re going to talk about how to evaluate these emerging channels.
+
+Too often, growth marketers get pushed into emerging channel tests because a channel is buzzy, or because someone says it worked for a different company.
+
+Earlier in this module, we introduced an approach for understanding unfamiliar channels based on their fit, behaviors, and control attributes. All of these attributes still apply to emerging channels, and you should use this assessment framework if you have enough information to do so.
+
+However, many emerging channels lack the context or history necessary to align with the attributes framework.
+
+Instead of conducting a robust assessment based on partial information, the best growth marketers develop a few sources of conviction that they use to validate the opportunity from an emerging channel before they begin testing it. Then, as they begin to test out the channel, they’re able to get a better understanding of the channel’s attributes and dynamics.
+
+There are four primary sources of conviction that growth marketers use to assess emerging channels: audience alignment, portfolio adjacency, strategic overlap, and upside potential. Let’s look at each source of conviction in more detail, starting with audience alignment.
+
+Similar to our fit attributes, audience alignment can be a strong signal that an emerging channel can drive growth outcomes in your growth marketing portfolio. An emerging channel has audience alignment when you have conviction that the people who have the problem your product solves are on that channel.
+
+We can look at our Uber example agin. Uber knew that some of their drivers had seen job posts from local marketers on Craigslist. As a result, they decided to test Craigslist as a central growth lever.
+
+Another example could be SurveyMonkey using Facebook Ads. Though many tech companies were already using Facebook to drive growth, very few B2B tech companies had Facebook in their portfolio of marketing channels. SurveyMonkey had conviction that their audience was on Facebook, even if the method to reach their specific audience was under-developed at the time.
+
+- Our program collaborator Brittany Bingham, VP of Marketing at Guru, describes the process: “By stepping back from the predisposition that Facebook could not be used for a B2B business, SurveyMonkey was able to scale the contribution to new accounts from Facebook from a ‘test channel’ to a reliably performant source from a profitability (based on CPA/LTV ratio) and absolute volume perspective.”
+
+The second source of conviction is portfolio adjacency. Emerging channels have portfolio adjacency when the channel has notable similarities with other channels in your portfolio.
+
+We can look at Imperfect Foods as an example. Imperfect Foods is a grocery delivery service. They know that their product is somewhat difficult to understand for new audiences. They’ve learned that it’s easiest for them to tell their story and explain their product by using video and photography.
+
+When they were evaluating new channels to diversify their portfolio, they considered TikTok, which was emerging and unproven at the time, because it offered a similar video experience to other successful channels in their portfolio.
+
+Portfolio adjacency can be a strong source of conviction, because channels often converge on a similar set of dynamics and attributes.
+
+For example, the mobile app ecosystem followed very similar trends to the original digital internet ecosystem in terms of consumption behavior, data, and customer adoption. When the gig economy began using Craigslist and job boards as an acquisition channel, they garnered a lot of learnings from paid search, SEO, and traditional classified ads. And YouTube fought for years to try and grow as a direct response channel, but more and more the value looks like traditional TV and billboards—a channel that is good for eyeballs, but not so much for clicks.
+
+The third source of conviction is strategic overlap. Emerging channels have strategic overlap when your use on the channel is well aligned with a critical component of the channel’s strategy. This can include how they create value for users, how they monetize users, or how they will grow. For any emerging channel built on an advertising model, strategic overlap is often in the form of paid advertising. However, there are other sources of strategic overlap for emerging channels beyond paid ads.
+
+For example, let’s look at the dating app Tinder. Early on, Tinder used Facebook login as a quick way to accelerate their user acquisition. This had strategic overlap for both Tinder and Facebook. For Tinder, allowing their users to sign in with a Facebook account quickly built a habit on the site. It also removed friction from the activation experience and accelerated the path to engagement. For Facebook, it helped their goal of improving distribution of Facebook login, making users more sticky with their Facebook accounts.
+
+For another example, we can consider Slack, which many companies are starting to think about as a significant growth channel. Slack is a communication and service platform where users go to have conversations. The habits that drive their growth loop are anchored in having conversations. Slack’s revenue comes from both company and individual subscriptions that enable communication. If you are a media or content company, Slack may be high on your list of places to innovate. Why? Because content drives conversation, and on Slack, more conversation equals more growth.
+
+As another example, let’s look at Clubhouse. It appears that Clubhouse is prioritizing creators as their mechanism for growth and monetization. If you’re currently thinking about Clubhouse for a channel fit, ask yourself questions like, how can we enable creators on the Clubhouse platform? Or, could we bring our creators to the Clubhouse platform?
+
+Through this lens, Clubhouse as a growth channel may be more interesting to companies like Miro, an online whiteboarding platform, and SubStack, a paid newsletter platform. Miro might help their users to create live, interactive inspiration boards during their Clubhouse sessions, while SubStack could create a plugin to help their users create exclusive Clubhouse shows for their subscribers.
+
+While strategic overlap with an emerging channel is a good thing, too much overlap can become a problem. In that situation, your emerging channel can evolve into a competitor.
+
+Let’s revisit our Tinder example. For a while, Tinder was the largest user of Facebook login. Since then, Facebook announced Facebook Dating, and is in direct competition with Tinder.
+
+- Another example of this is TripAdvisor and Google. TripAdvisor found a lot of early success with SEO on Google. Since then, Google has launched a competing travel and reviews product that utilizes learnings from TripAdvisor. Ravi Mehta, the former Chief Product Officer at Tinder, shares that, “If you find a lot of success with an emerging channel and get very big, the channel will notice and there will be reasons to compete with you.”
+
+- Finally, let’s talk about the fourth source of conviction: upside potential. Part of the risk that comes with emerging channels is that if they don't grow and gain traction, you wasted time and effort figuring out a platform that flops, or that shifts priorities and solves for something else. Especially with fast growing new platforms, it’s important that the growth potential for the channel is big, and likelihood of success is high. As Mark says, “I encourage many of the brands I work with to test TikTok because of its growth performance and user engagement on the product. It’s sticky and well positioned to succeed.”
+
+Though it’s always hard to tell, there are some easy things to look for or consider. First, is there a singular audience? A homogeneous community active on the channel is usually a sign that a channel is still quite early in testing, and may not be ready for you.
+
+For example, apps like Meerkat and Yo spread very quickly within a specific audience, but didn’t expand much beyond those audiences. Over time they failed to gain any long-term or broader-reaching traction, and left a lot of time wasted.
+
+Second, is there inconsistent retention or adoption?
+
+As mentioned in our “Growth Foundations” section, retention drives strong growth. Especially for new platforms or new features, inconsistent retention or adoption signals indicate that the channel is still very early on the s-curve, and that you should adjust the size of your bet accordingly.
+
+We’ve now identified three types of emerging channels: fast growing new platforms, new features, and industry innovations, and explored the benefits and drawbacks for each of them.
+
+And we’ve also introduced four sources of conviction for assessing their potential in your portfolio.
+
+In the next lesson, we’ll dive into the challenge of scaling new channels.

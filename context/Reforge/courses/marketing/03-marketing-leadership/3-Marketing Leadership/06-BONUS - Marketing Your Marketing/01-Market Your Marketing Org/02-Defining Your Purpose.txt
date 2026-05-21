@@ -1,0 +1,59 @@
+The most effective marketing leaders articulate the purpose of their team clearly and share it widely. In the last lesson we discussed the importance of sharing that purpose and work with the wider company to build credibility of our marketing org in their eyes.
+
+The first step in building that credibility is defining your org’s purpose with a statement that can be distributed across the company. Think of your purpose statement as the brand positioning statement, or “elevator pitch,” for your org. It’s an explanation of what your marketing org does and why it matters, which can be delivered in the time it takes to go up or down a few floors.
+
+For example, your purpose statement might demonstrate how marketing reinforces brand perception, contributes to company growth, and supports other functions at the company. Stephanie’s purpose statement for FanDuel’s does just that.
+
+Marketing’s purpose at FanDuel is to establish FanDuel as the #1 choice for customers and the market leader in sports betting.
+
+We do this through capturing market share by acquiring new users, retaining existing users, cross-selling users across products, and increasing wallet share. We are also positioning FanDuel as an iconic sports brand by building the FanDuel brand nationally and growing perception, consideration, and preference.
+
+We also play a critical role in enabling other teams like Product, Commercial, and Legal to succeed by providing customer insights, supporting product launches, creative support and campaign execution.
+
+Your purpose statement is a critical component of building your “brand” as a marketing org. It serves a few key purposes.
+
+Within your team, it creates high-level alignment around how domain- and function-specific work come together to drive key outcomes for the business. Your purpose statement is also helpful in onboarding new marketers. When you have articulated what your org does and why it matters, it’s easier for new team members to orient themselves to what’s most important for the team to deliver and connect it to business impact.
+
+Across the company, it creates visibility into how marketing impacts the rest of the business, and the work that marketing does day-to-day.It(opens in a new tab)’s extremely helpful in anchoring executives to what your team does before refining your marketing strategy in annual planning. Similarly, you might anchor the company to your purpose before the beginning of a town hall presentation.
+
+It establishes clear boundaries with regard to your team’s scope and responsibilities when navigating who-should-do-what conversations with close cross-functional partners, like product or sales.And it also sets the tone when onboarding a new CEO, C-Suite member, or other exec to the company when introducing your team and explaining where your work fits into the overall strategy.
+
+One common pitfall for marketing leaders is that they assume that the purpose statement is universally understood. In reality, this is rarely the case across all key decision makers and stakeholders across the org. Even if you’re inheriting an org where you think marketing’s purpose is generally well understood, it’s still important to define your purpose, share it, and ensure there is true alignment. Not doing so can lead to misunderstandings, gaps, and even overlaps.
+
+Gaps happen when all stakeholders are not aligned on the scope of your work. Let’s say that an exec assumes that your team will take on a new initiative, or that engineering expects you to address an issue raised in a business review. However, both tasks fall outside the scope of your team’s work, so they don’t get done.
+
+When this happens, and stakeholders hold you responsible, they can start to perceive you and your org as “dropping the ball” or “shirking responsibility,” even if that wasn’t at all the case. This damages your credibility, your relationships with key working partners and decision makers, and therefore, your org’s likelihood of success.
+
+The flipside of gaps is overlaps, which show up in the form of duplicative work. For example, you might discover too late that both your team and your product counterparts were both trying to conduct user research and had dedicated resources to the effort over the past few weeks.
+
+When overlap happens, the work may still get done, but it can still drive frustration in the form of wasted time and effort across both teams. Even if you’re not entirely to blame for the misunderstanding, this can drive the perception that your org is disorganized and lacks awareness of its own boundaries with close cross-functional partners. Just like gaps, this can get in the way of your org’s likelihood of success.
+
+Instead of waiting for a misalignment to occur, you should define and document your purpose statement as soon as you step into your role, check it annually by default during planning cycles, and be on the lookout for larger changes to your strategy or team, which should lead you to revisit your purpose to keep it up to date.
+
+Now that we know the reasons for having a clear purpose statement, we can examine how to write one. A good purpose statement has three key attributes. First, it should define the impact your team will have on the company and its goals by anchoring it in your org’s North Star metrics.
+
+We discuss this topic in the Manage Marketing Work module(opens in a new tab) of this program, and we cover them in more detail in our Marketing Strategy program. You can learn more about how to define North Star Metrics in those lessons, but the main takeaway here is that when your purpose statement shows how your team drives one or more of your company’s main goals, your audience clearly understands how marketing leads to growth.
+
+Secondly, we want to connect the work to impact. We do this by identifying the levers your org is focused on pulling to drive desired outcomes, which should roughly align with your org’s top layer of OKRs.
+
+And finally, it should highlight how your org feeds into other outcomes for the company, identify the outcomes owned by cross-functional partners and impacted by marketing, and describe the work that marketing does to support those partners and drive that impact.
+
+We’ve developed a sample purpose statement that incorporates each of these three attributes. You can fill in the blanks to repurpose it for your org.
+
+Let’s look at some examples from our program partners to illustrate what this looks like in practice. We've already seen one example from FanDuel. Stephanie's purpose statement establishes the North Star metrics her org drives, the associated bodies of work, and the org's cross-functional impact.
+
+Kiran also shared Zulily’s purpose statement. Marketing’s purpose at Zulily is to efficiently build a loyal audience of purchasers for whom our offering is most relevant, primarily moms.
+
+We do this through branding, including brand awareness, partnerships, and media coverage; through growth marketing, including channel diversification, new customer growth, and LTV/CAC; and through retention, by growing 91-day repeat purchases, growing revisit rates, and reducing churn.
+
+We also play a critical role in enabling other teams to prioritize work that most directly benefits our core customer through brand positioning and architecture, consumer insights, integrated marketing campaigns, and content production for their respective initiatives.
+
+Although it can be tempting to want to cram every single thing the marketers in your org are doing into this purpose statement, we highly recommend that you don’t do that. While the marketing purpose statement should encapsulate all the work happening in your org, it needs to be concise. Remember, this isn’t intended to replace your strategy, it’s intended to get stakeholders from across your company on board with what your team does.
+
+A clear and concise purpose statement does this by providing necessary context and communicating it in a format that takes less than a minute to digest. A purpose statement that is too detailed becomes too long and convoluted to be valuable. For a person working at your company who has a ton on their plate already, a purpose statement that looks like a short novel will be skimmed at best, and disregarded entirely at worst.
+
+Instead, stick to the format. We recommend taking a top-down approach to summarizing. Summarize the work within your org by focusing on the largest functions and sub-functions and their key activities, instead of focusing on individual workstreams. You don’t need to list every single cross-functional support activity your team works on. So long as you mention cross-functional involvement and the nature of that involvement in a few words, you’re conveying the larger point that your team contributes in a tangible way to the success of other teams within your company.
+
+We’ll talk more about how to distribute your message in an upcoming lesson, but there are several ways to use your purpose statement to reinvigorate your team by reminding them of their mission and the importance of their work. This can happen at the beginning of strategy review meetings, or can even be as granular as creating stickers, postcards, or mementos with the inspiring statement on their desk or sent to their homes.
+
+That wraps up our discussion around purpose statements. In the next lesson, we’ll get into the power of evangelizing your team’s work and building a strong narrative.

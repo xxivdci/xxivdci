@@ -1,0 +1,27 @@
+Previously, we focused on creating an impactful positioning strategy, and the messaging needed to bring it to life.
+
+We can now walk through the next key input for go-to-market success: budgeting.
+
+For PMMs, successful budgeting is twofold. First, they must secure enough funding to successfully execute on their go-to-market plan. Second, they must allocate that funding effectively across their various product launches and GTM initiatives for the year. However, given the nature of product marketing work, this process is neither straightforward nor simple. Let’s take a step back and look at why this is.
+
+In most organizations, budgeting decisions for the upcoming year are made annually by a centralized function such as finance. For most teams or departments, this process is relatively clear-cut.
+
+Traditional marketing functions like digital or acquisition marketing often have similar budgets year-over-year, and are able to use historical data to reliably predict the upcoming year’s return-on-investment, or ROI. This predictability means finance can be reasonably confident in approving funding requests.
+
+For product marketing, however, successful budgeting is more difficult. There are three main reasons for this.
+
+The first is that it is difficult for PMMs to deliver the type of data-backed and defensible budget requests that finance teams look for.
+
+Product marketing budgets are much less predictable than traditional marketing because they depend largely on the number and scope of upcoming product releases. For example, Meghan recalls one year where she executed four launches—two large and two small—with a $3 million budget. In the year prior, however, she had only one small launch with a budget to match.
+
+ROI for product marketing spend is also more difficult to track. We can see this in the allocation of budget to swag, research, and awareness that comes when launching new products. While these tactics drive value, their impact is difficult to measure, making it challenging to predict their ROI.
+
+Even more complicated is the fact that budget decisions happen before PMMs have enough information to build a high-fidelity request. As a result, product marketing budget requests are, at best, educated guesses. This makes it difficult to secure enough funding from the finance department, especially when compared with other functions’ reliable ROI predictions.
+
+This leads to the second challenge, which is that inadequate budget means PMMs often must rely on other functions to supplement funding shortfalls. Even though other functions usually benefit from successful product launches, it’s difficult to convince them to contribute to PMM work.
+
+Third, even once the annual budget is obtained, many PMMs struggle to allocate it effectively. This is primarily because product launches are risky, uncertain endeavors. It can feel easy to solve allocation by evenly distributing the budget amongst initiatives, or repeating what’s worked historically. However, this approach ignores the nuanced and variable needs of each respective initiative, and leaves the majority of go-to-market success up to chance.
+
+These factors can create a vicious cycle for PMMs. It becomes challenging to meet launch goals without nuanced budget allocation, and without a track record of success, it becomes even more difficult to get funding requests approved.
+
+In this section, we’ll discuss how to guard against these struggles and look at how to secure and allocate budgeting to maximize the chances of GTM success. To do this, we’ll first discuss how to build a defensible budget request in order to increase the chances of securing adequate funding. Next, we’ll discuss how to allocate that annual budget effectively across the year’s initiatives to ensure that each launch has adequate funding. We’ll then discuss how to time launch spend in a way that accounts for each launch’s nuanced needs. Finally, we’ll wrap up the section by discussing what to do in the event that your budget falls short and you need to work with other teams to secure funding.

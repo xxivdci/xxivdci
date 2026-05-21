@@ -1,0 +1,213 @@
+[
+  {
+    "concept": "Marketing Forecasting by Marketers",
+    "rationale": "Important for setting expectations, building trust with finance team.",
+    "keywords": [
+      "ceo",
+      "cfo",
+      "business results",
+      "forecasting",
+      "finance team",
+      "marketing",
+      "scenario plans"
+    ]
+  },
+  {
+    "concept": "Non-linear marketing forecasting",
+    "rationale": "Linear models in marketing forecasting often fail due to the non-proportional relationship between inputs and outputs. A more accurate approach is needed.",
+    "keywords": [
+      "marketing forecasting",
+      "linear model",
+      "non-proportional",
+      "inputs",
+      "outputs"
+    ]
+  },
+  {
+    "concept": "Marketing Mix Modeling (MMM)",
+    "rationale": "Statistical analysis of marketing activities' impact on sales performance, covering various channels and enabling historical exploration and predictive forecasting.",
+    "keywords": [
+      "statistical analysis",
+      "marketing channels",
+      "historical data",
+      "correlation",
+      "impressions",
+      "cost",
+      "mmm"
+    ]
+  },
+  {
+    "concept": "Incrementality Testing in Marketing",
+    "rationale": "A controlled experiment method used in marketing to test the effectiveness or efficiency of a channel or campaign.",
+    "keywords": [
+      "controlled experiment",
+      "marketing",
+      "channel",
+      "campaign",
+      "hypothesis",
+      "spend",
+      "new channel",
+      "creative"
+    ]
+  },
+  {
+    "concept": "Marketing Attribution Methods",
+    "rationale": "Exploring various methods to measure the impact of marketing efforts accurately.",
+    "keywords": [
+      "attribution",
+      "incrementality",
+      "modeling",
+      "multi-touch",
+      "self-reported",
+      "marketing mix"
+    ]
+  },
+  {
+    "concept": "Marketing Measurement Fundamentals",
+    "rationale": "This course chunk introduces key concepts and terminologies in marketing measurement, focusing on understanding the job of marketing measurement, defining crucial terms like attribution, incrementality, modeling, and common mistakes.",
+    "keywords": [
+      "marketing measurement",
+      "incrementality",
+      "attribution",
+      "modeling",
+      "cmo",
+      "cfo",
+      "ceo"
+    ]
+  },
+  {
+    "concept": "Gauging Stakeholder Confidence in Marketing Impact Measurement",
+    "rationale": "Identifying the level of understanding and confidence among stakeholders about marketing impact measurement is crucial before taking action.",
+    "keywords": [
+      "stakeholder confidence",
+      "marketing impact",
+      "survey",
+      "gauge baseline"
+    ]
+  },
+  {
+    "concept": "Conversion Tracking Methods in Digital Advertising",
+    "rationale": "Explains two methods for measuring conversions in paid and owned platforms, their limitations, and the introduction of Conversion APIs (CAPI) as an evolution to address those issues.",
+    "keywords": [
+      "paid platforms",
+      "owned platforms",
+      "earned platforms",
+      "facebook pixel",
+      "google tag",
+      "conversion api",
+      "capi",
+      "ad blockers"
+    ]
+  },
+  {
+    "concept": "Server-side Tracking (CAPI) for Conversion Attribution",
+    "rationale": "Ad platforms use both sources to attribute conversions but don't establish cause and effect; server-side tracking provides better data for finding similar prospects.",
+    "keywords": [
+      "ad platform",
+      "conversion attribution",
+      "server-side tracking",
+      "capi",
+      "behavioral analytics"
+    ]
+  },
+  {
+    "concept": "Limitations of Touch-based Attribution Models",
+    "rationale": "Explains the shortcomings of various touch-based attribution models, including bias against indirect response digital channels, inability to handle offline channels, and difficulty establishing cause-and-effect relationships between marketing and sales.",
+    "keywords": [
+      "touch-based attribution",
+      "first-touch",
+      "last-touch",
+      "multi-touch",
+      "time decay",
+      "u-shaped",
+      "w-shaped",
+      "custom attribution"
+    ]
+  },
+  {
+    "concept": "Misinterpretation of Mobile Tracking Analytics (MTA) data",
+    "rationale": "Assuming a direct correlation between user interactions and sales based on MTA data can lead to incorrect conclusions.",
+    "keywords": [
+      "mobile tracking analytics",
+      "user interactions",
+      "sales",
+      "logical fallacy",
+      "multipliers",
+      "measurement models"
+    ]
+  },
+  {
+    "concept": "Post-Purchase Surveys (HDYHAU) for Attribution",
+    "rationale": "Asking prospects how they heard about a product/service, often used on ecommerce websites or 'book a demo' forms in business SaaS. While free from some challenges of touch-based attribution, it faces issues like recency bias and lack of causal link.",
+    "keywords": [
+      "post-purchase survey",
+      "hdyhau",
+      "attribution",
+      "ecommerce website",
+      "business saas",
+      "recency bias",
+      "lack of causal link"
+    ]
+  },
+  {
+    "concept": "Marketing KPI for Impact Measurement",
+    "rationale": "A metric that is primarily affected by marketing activities and responds quickly to them, understood and valued by executive leaders.",
+    "keywords": [
+      "marketing kpi",
+      "impact measurement",
+      "controlled science experiments",
+      "target metric",
+      "meetings booked",
+      "self-serve meeting booking process",
+      "high-consideration enterprise saas product",
+      "qualified website traffic"
+    ]
+  },
+  {
+    "concept": "Align Marketing Metrics with Business Goals and Sales Cycle",
+    "rationale": "Choose marketing metrics that resonate with executive leadership, contribute to business goals, and fit the sales cycle length.",
+    "keywords": [
+      "marketing metrics",
+      "executive leadership",
+      "business goals",
+      "sales cycle",
+      "top-of-funnel",
+      "bottom-funnel"
+    ]
+  },
+  {
+    "concept": "Avoid choosing misleading or overwhelming marketing metrics",
+    "rationale": "Choosing sales as a metric without full control over impacting factors can be dangerous, while picking too many leads to confusion.",
+    "keywords": [
+      "marketing metrics",
+      "sales",
+      "impacting factors",
+      "confusion",
+      "overwhelmingness"
+    ]
+  },
+  {
+    "concept": "Comprehensive Metric Analysis",
+    "rationale": "Incorporating secondary metrics like average order value or customer lifetime value in ecommerce, and retention rates and payment fees in SaaS, provides a more accurate understanding of marketing effectiveness and impact on revenue generation.",
+    "keywords": [
+      "secondary metrics",
+      "quality indicators",
+      "average order value",
+      "customer lifetime value",
+      "retention rates",
+      "payment fees"
+    ]
+  },
+  {
+    "concept": "Target Metric Identification",
+    "rationale": "Identifying the right metric is crucial for success in marketing. It aligns with marketing activities, executive goals, and sales cycle length.",
+    "keywords": [
+      "buying journey",
+      "cross-functional teams",
+      "target metrics",
+      "secondary metrics",
+      "retention rates",
+      "customer life-time value"
+    ]
+  }
+]

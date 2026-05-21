@@ -1,0 +1,225 @@
+Define North Star Metrics
+-------------------------
+.In the last lesson, we said that growth marketers need a well-defined constellation of metrics. And we noted that constellations both build team alignment and drive growth outcomes.
+
+In this lesson, we'll look in more depth at how we define our North Star metrics. And we’ll also flesh this out in the constellation of “Metrics” tab in the Metrics and Measurement template(opens in a new tab).
+
+North Star metrics are made up of three components. The first is unit of value, which defines what we’re measuring. Next is quality, which defines what type of value “matters.” Quality measures are a sub-component of unit of value; they modify our unit of value to be more specific or adjust to nuance in the growth model. And finally there’s frequency, which defines the relevant time frame.
+
+Let's look at ClassPass as an example. In exchange for a monthly fee, customers get credits they can use on the platform to book classes at local fitness studios.
+
+Their growth marketing strategy might focus on a North Star metric like number of classes taken per member per week, where “number of classes taken per member” is the unit of value. When members take classes using ClassPass credits, they are experiencing the value of the product. "Classes taken" and "member" are defined in a way that specifies quality, or which behaviors we specifically want to measure.
+
+"Classes taken" is defined as classes where a member attended and experienced the value of ClassPass. So this would exclude the times when a member books a class but doesn’t show up, since they’re clearly not experiencing the value in those cases.
+
+And “member” is defined as a paying member, not someone who is on a free trial and not yet activated.
+
+And then "per week" is the frequency. When members have a strong habit with the product, they're using it to book exercise classes at least once per week. If they were evaluating “per month,” that might hide important signals that show members becoming less engaged, while evaluating daily wouldn't create enough of a signal to be meaningful.
+
+Another potential North Star metric for ClassPass could be number of new members per month, where “number of new members” is the unit of value.
+
+Here, quality is determined by the definition of a "member." It determines "what counts" by excluding free-trial users who are not yet activated with the product.
+
+And the frequency is "per month," aligned to the billing cycle for the product.
+
+Another example would be a company like Gusto, which is a "people platform" and payroll software. They grow by getting more companies to leverage their payroll service to pay their employees. They offer four tiers of payment plans: Concierge, Complete, Core, and Contractor.
+
+Their channel strategy might focus on a North Star metric like number of new complete accounts per month, where “number of new accounts” is the unit of value.
+
+"Complete" is the quality measure, specifying which type of accounts we want to measure.
+
+And the frequency is per month.
+
+Another metric for Gusto could be number of payroll employees per plan per month.
+
+“Number of employees” would be the unit of value here. As a product, Gusto grows as more companies use the software, and as they each use it for payroll for more employees.
+
+The quality measures here are "per plan" and "payroll employees”—here plan defines a paying company on the platform, while payroll employees defines that employees have been added to Gusto.
+
+And the frequency here, once again, is per month.
+
+Unit of value, quality, and frequency ensure that your North Star metrics are clear and actionable. When this clarity is missing, our North Stars can seem aspirational, murky, or slide into becoming "big hairy audacious goals," or BHAGs. BHAGs are useful tools for building motivation aligning around a long-term initiative, but they don’t provide great direction for actually developing and running a growth marketing strategy.
+
+For example, let's say you're at Block and your big hairy audacious goal is to launch the Cash App Taxes product, and become the number-one tax preparation service in the country. If this is your North Star, how do you actually build a strategy around it? Who are you going after? What does this look like across channels? Or within a single channel? And how do you define success, since it's relative to other competitors?
+
+As a growth marketer, you often have to take aspirational objectives and translate them into North Star metrics that provide operational and strategic clarity.
+
+In the Cash App Taxes example, you might translate this into acquiring X million tax-filing members per month. Then, you can identify what a tax-filing-member use case would look like, where you can access them, and get a clearer marker of success—in other words: did they file their taxes with you, or not? This clarity is important for how you define strategy, but also critically important for showing the team how their work contributes to the goal.
+
+The way you define unit of value, quality, and frequency depends on the growth model lever you’re trying to move. Let’s walk through how to define each of these.
+
+Unit of value measures "what" value we are creating.
+
+For acquisition, it should capture your volume of new users.
+
+For retention, it should capture your “active” users.
+
+And for monetization, it should capture money earned. One common mistake we see growth marketers make is to use a unit of value that represents an input metric, when your North Star metric should really be capturing outcomes that impact your growth model.
+
+For example, let's say you're a product like Credit Karma, and you have both a browser experience and an app. Let’s imagine that your growth marketing strategy is focused on acquisition, and you choose app downloads as your North Star metric, because you see correlation between high-value users and multiple devices. You can shift your strategy to focus on mobile touchpoints, adjust your CTAs to emphasize downloading the app, and make other adjustments to your strategy to drive mobile downloads.
+
+When you improve mobile app downloads, where do you see the impact in your growth model? A user downloading the app signals intent, but it isn’t a true outcome, because there’s no direct improvement.
+
+Let's look at another example around Miro. As you’ll recall, Miro is an online whiteboard which enables teams to collaborate virtually. If a potential user goes to the Miro website and visits the Miro pricing page, this is a signal of intent, but it’s not a meaningful outcome that drives acquisition. However, reading content can be a true outcome for other growth models.
+
+Let's consider a third example around G2, a review site for B2B SaaS software companies. One critical aspect of G2’s growth model is a user-generated, company-distributed content loop. A user signs up, writes a review, and G2 distributes that review for search engine indexing—which in turn leads to more signups.
+
+Spending time reading and writing reviews is a meaningful component of their habit loop, so this could be a true retention North Star metric for G2.
+
+We can go wrong when our North Star unit of value is actually an unproven input metric. Since North Stars are by definition outputs that drive the growth model, mistakenly pointing our compass toward an unproven input means we risk losing sight of the outcome we want to drive in our strategy.
+
+Input metrics often measure the completion of customer journey milestones, or key steps that signal intent, but aren't real outcomes in our growth model yet.
+
+For example, a company like Guru might have completing a “Contact Us” form or viewing a pricing page as input metrics, while the North Star metric would be something like new customers acquired, or weekly active users.
+
+Similarly, a company like Grove Collaborative could have site visits, viewing products, or adding items to cart as input metrics, while the North Star they drive could be new customers or revenue.
+
+Let's look at a simple example with pricing-page traffic. Many orgs that offer a subscription product may use the number of visits to the pricing page as a North Star metric. It's an important step which almost all users have to go through before converting to a paid user, and time spent on the pricing page may correlate with user or customer conversion, and ultimately with user or customer value. However, if pricing-page visits are identified as the North Star metric for your growth marketing strategy, this creates an incentive around the wrong behavior. For example, your pay-per-click person might decide to land users on the pricing page directly, and those users won't have been “primed” with the right information to make a pricing decision.
+
+As a result, we'll end up with users leaving that page feeling pretty frustrated, causing an increase in bounce rate and an overall decrease in conversions. So, this metric would be incentivizing initiatives that don’t drive more paid accounts.
+
+Instead, a team that’s focused on driving acquisition should have a North Star metric that measures new paid accounts as the outcome.
+
+Another example of this could be with the SurveyMonkey post-survey-completion page. One important acquisition loop for SurveyMonkey is a content loop with their survey product. A user signs up for SurveyMonkey, sends a survey to recipients, who are then exposed to SurveyMonkey branding after they complete the survey, and convert to a free SurveyMonkey account.
+
+In this acquisition loop, free accounts registered from the post-survey-completion page seem like the right unit of value.
+
+But when SurveyMonkey optimized the end page for account sign-ups, they saw that a lot of users failed to complete the next steps of the loop. Users thought they were just signing up to see the results of the survey, or got frustrated that they were being pushed to create an account.
+
+If account sign-ups is the metric, the team is incentivized to create sign-ups, even if the user has a very low likelihood of completing the next steps in the loop. Again, this metric creates an incentive that doesn’t actually drive the growth loop for their business.
+
+So SurveyMonkey decided instead to focus on new survey deployers instead of new account sign ups. With this shift, they leveraged the end page to generate intent and latent demand, kind of like a "digital billboard with cookies," instead of a highly-optimized point of conversion. The key here is that our unit of value should be something that measures a true outcome in our growth model.
+
+Let's take Credit Karma as another example. Their growth marketing strategy could focus on new members per month, where an account is only considered a member if Credit Karma can produce their credit report. This North Star would help them drive acquisition in the growth model. In this case, "number of new members" is the unit of value. If Credit Karma was focused on moving retention, they could focus on monthly active members. Here, "number of members" is the unit of value. And if they wanted to move monetization, they might choose monthly revenue, where “revenue” is the unit of value.
+
+Let’s take Slack as another example. Their growth marketing strategy could focus on new account sign ups per Month, which would help them drive acquisition. For this North Star metric, “number of new account sign-ups” is the unit of value. In addition, they might define messages sent per user per day as a North Star metric if they want to move retention, where “number of messages” is the unit of value. And a North Star metric like recurring revenue would drive monetization, where “revenue” is the unit of value.
+
+Next, let's talk about quality measures. These are sub-components of your unit of value, which modify or define it. It’s important to recognize that not all users, nor the actions they’re taking, are created equal, especially when there are nuances in the growth model. Some actions meaningfully create value in our growth model, and some just don’t.
+
+Let's go back to our G2 example. Visitors to the site from search engines are likely coming to read a review. But it's even more meaningful to measure visits from reviewers, since user-generated content drives their content loop.
+
+Or consider ClassPass, where the metric was number of classes taken per member per week. Remember in our definition it was important that “classes taken” be defined specifically enough that we're only measuring classes where a member actually shows up, as opposed to no-show bookings. When members book classes and don't attend, they see less value in the platform, and their experience degrades.
+
+We want to make sure the unit of value is qualified so your metric is meaningfully representing an outcome in our model. When quality measures are missing or defined too broadly, your North Star metric can actually incentivize the wrong unit of action.
+
+In our G2 example, if we didn't specify that we’re focusing on reviewers, we’d create a misaligned incentive for the team. The metric would incentivize visitors when really, your strategy needs reviewers to drive business growth.
+
+It’s the same thing with our ClassPass example. Without a strong qualifier, we might load our users up on CTAs, product notifications, marketing emails, and other touchpoints to get them to book classes they have a low likelihood of attending. This might ultimately drive users away from the platform and stall growth.
+
+Another example could be with Ancestry. At one point, the growth marketing team had a North Star metric that was focused on new free-trial sign-up volume, but which didn’t define the quality of account needed, or the behavior required for the account after the free trial period was over. As a result, the growth marketing team found an incentivized affiliate network that drove a lot of volume, and increased investment there.
+
+But it turned out that the affiliate was really just offering points in their games in exchange for users signing up for an Ancestry free trial. Few of these free-trial sign-ups converted to paid users, so the metric incentivized the team to invest in a channel that ultimately didn’t drive the right outcomes.
+
+So, clearly we need a quality measure in our North Star metrics. Quality measures differ for acquisition, retention, and monetization. We'll go through each one to point out the nuances.
+
+Let's start with acquisition. There are four key ways to define quality for acquisition: user type, intent, behavior, or level of monetization. With user type, we’re specifying users who take different actions in our growth model.
+
+An example of this is with a product like Yelp, which relies on a user-generated content loop for growth—and a big part of this loop is people who create content by leaving reviews.
+
+- If the unit of value is "new users," Yelp would qualify the unit of value to specify what type of new users they're looking for. So the qualified unit of value becomes "new reviewers."
+
+- Sometimes user type is about defining the specific subset of users that is relevant, such as “new reviewers,” and other times it’s just about setting a clear definition of who your user is, like deciding what constitutes an "account."
+
+Our next way to qualify acquisition is intent, which specifies the likelihood of different users to convert to paying customers. This is common for products with longer buying or usage cycles, or those that require a human contact point in the loop, such as products that grow via sales loops.
+
+An example of this could be HubSpot. A North Star metric at HubSpot would focus on leads that have a high likelihood of converting into a HubSpot customer. If the unit of value for HubSpot is "new leads," they would want to qualify the unit of value to specify that they want leads that are likely to convert. So the qualified unit of value becomes "new qualified leads," and would include a score based on their company size, the number of employees they have, industry, or other factors.
+
+Another example of this could be with FanDuel. A critical step in their acquisition loop is when customers create a FanDuel account. They could simply measure the number of new accounts and build a strategy that pushes potential customers to sign up.
+
+However, their growth model depends on customers paying to play in fantasy contests or place sports bets. To be truly representative of value in the growth model, their strategy should instead focus on acquiring new customers who have deposited funds into their account. Not only did these users choose to sign up, but they’ve also indicated that they intend to use those accounts to play.
+
+The third way to qualify acquisition is via behavior, which describes users who retain or engage with the product differently.
+
+For example, in a freemium product like Spotify, it's important that we're not just driving new users, but new activated users with an established habit around the product. If they've never established the habit, they're unlikely to continue using the product and eventually upgrade. So rather than just looking at new sign-ups, we want to look at new activated users within the product.
+
+Our final way to qualify acquisition is by level of monetization, which measures how users monetize differently, depending on the monetization model.
+
+If we were to look at a free-to-play game such as Fortnite, users average $54 of revenue per year, but that can be spread across a huge spectrum of users. Therefore, Fortnite might qualify their acquisition outcome metric based on the level of monetization, in order to drive new users who purchase at a high frequency.
+
+Let's look at our two original examples for acquisition. In our Credit Karma example, the qualified unit of value is in the definition of a member, signifying that we only want to count people for whom we can pull a credit report. If someone signs up, but Credit Karma can't pull a credit report for that user using their social security number, then that user-type doesn't represent significant value, and as such, would be excluded by our quality measure.
+
+In our Slack example, we're missing an obvious quality measure, but it might be baked into the way we define an account. Let’s consider some potential definitions.
+
+One might be for the user type. Perhaps a new sign up is only counted if that account is used to invite teammates to join a workspace. Another way we might define an account could be by intent. Slack might look for a way to determine the potential of a sign up to convert to a paid account. If they were qualifying acquisition by behavior, Slack might look beyond simply creating an account, and choose to only capture accounts that have activated by sending messages or creating channels. And finally, if Slack was qualifying based on level of monetization, the growth marketing team might choose to only count businesses that leverage a paid plan, and not those that are on a free tier of the product.
+
+Now, let’s discuss quality for retention North Star metrics, which focus on active users. Our quality measure should define what actions, or how much of an action, a user needs to take to count as retained.
+
+The first dimension is breadth. The breadth of retention represents the number of users who take those defined actions. Growth marketers need to determine what actions make a user “count” as retained. These actions should be rooted in the core behavior within your product’s habit loops.
+
+The second dimension is depth. While breadth determines the volume of users who we define as “active,” depth clarifies the extent of their activity in the product.
+
+Depth of behavior can be defined in three ways: rate of usage, spread of usage across features or products, and intensity of use.
+
+Let's walk through an example of each one of these and how they're different. We’ll start with rate of usage. We can think about the example of Pinterest again here. Pinterest’s engagement strategy is to build rate of product usage. In other words, they want users to be coming back to the product as many days as possible, and really establishing the habit. As a result, the depth of their engagement is measured in the number of days they were active within some time period. This could potentially be expressed as an L7 metric, meaning the average number of days a user was active within the last seven days. We can also look at longer time periods like L28, which would tell us the average number of days active within the last 28 days. Here, to improve engagement, we would be trying to increase the number of days that user was active within that time period.
+
+It’s also possible to look at engagement as a spectrum of feature usage. This is common in B2B products, where we have a large number of features that solve a variety of use cases, and retention is tied to usage of the product. In other words, how many of those features or use cases has the user established a habit around?
+
+So for HubSpot, those features might be something like email marketing, ad monitoring, and social reporting, and we would look at engagement in terms of the average number of features a customer uses within some time period. Improving the number of features that they use within some time period would lead to increases in long-term retention.
+
+We can also think about engagement in a third way, which is intensity. Intensity is about how much of a specific action they do within some time period.
+
+This is common in content products like Netflix. Here, instead of looking at rate of usage—or the number of days users consume content per week—we’d look at the average number of hours of content consumed per week.
+
+Let’s return to our Credit Karma and Slack examples. In our Credit Karma example, monthly active users are those that view their credit report information in the product. If Credit Karma wanted to use intensity to assess depth of engagement, they’d focus on the amount of time users spent reviewing that information. Do users spend a few seconds looking for their credit score on the home page, and then leave? Or do they take their time scrolling through the more detailed credit report information in order to get more value out of the product?
+
+In our Slack example, we defined active users as those who are sending messages in the product. For depth, we might look at the number of unique connections being used to send those messages. A user who sends messages primarily to one other user is likely not getting the same value out of Slack as one who is messaging many of their coworkers.
+
+Finally, let’s talk about quality for monetization North Star metrics. Monetization quality measures include determining whether revenue is recurring or non-recurring, and determining the lens through which you measure dollars earned.
+
+You can qualify revenue by deciding whether you want to look at recurring or non-recurring revenue. This will depend on your product and monetization model. So in the case of a B2B SaaS product, such as Zendesk, we'd likely be looking at monthly recurring revenue as our total monetization North Star metric.
+
+But in the case of a transactional model, such as Uber Eats, we'd likely be looking at daily, weekly, or monthly revenue, which is non-recurring.
+
+Looking back at our Slack example, their B2B SaaS model means they should use recurring revenue.
+
+There are three different monetization lenses: total revenue, breadth, and depth. Revenue is the most holistic way to track dollars earned, and many growth marketers use this as their North Star.
+
+However, you can also break revenue down into breadth and depth. We can improve revenue by either increasing the number of paying customers within a time period, which is breadth, or by increasing the amount of dollars we capture from each customer, which is depth. Different customer problems and different strategic opportunities align to these two dimensions in different ways.
+
+Let's look at an example from the food delivery app DoorDash. In the case of DoorDash, we might have growth marketing opportunities that target breadth. Breadth is a valuable approach when paying customers are more valuable than just the amount of revenue they're bringing in. For DoorDash, which is a multi-sided marketplace between diners, drivers, and restaurants, we need to maintain a certain number of paying customers and orders, otherwise there won't be enough deliveries for the drivers, and the drivers will churn from the marketplace. So in this example, it's possible that we target a growth marketing opportunity not around total revenue or the dollars per customer, but rather around maintaining a certain number of paying customers within a time period.
+
+We can also look at an example of depth for DoorDash, where we try to increase the number of dollars we get from each paying customer. It's possible we might identify growth marketing opportunities that align more to increasing order size, increasing delivery fees, or other methods of capturing more dollars per customer.
+
+Finally, we'll talk about frequency measures, which set a timeframe during which you'll observe a behavior. Your frequency measures need to align to the consideration cycle for your product for acquisition, your product-use frequency for retention, or the billing cycle for monetization. We want to evaluate frequency over a predetermined, consistent time period, in order to be able to track changes over time.
+
+The time period you pick for evaluation can have a big impact on the metric you are measuring. Measuring very short time periods, like daily or hourly, can give you fast feedback on metric performance. However, if they're too short, they can result in a lot of noise due to variation.
+
+Metrics with high frequencies create incentives to have multiple touchpoints with your users and customers. But if the frequency of your metric is too high, your growth marketing strategy might result in a user experience that has too many touchpoints, and ends up feeling like spam.
+
+Let’s take Grove Collaborative as an example. Grove is a D2C business that sells natural household and personal care products. One of Grove’s North Star metrics was defined as users who complete a second order by a given date. An idea they experimented with was trying to get users to complete a second order by an even sooner date. For the sake of this example, let’s assume they were trying to change the metric from users who complete a second order within a month to users who complete a second order within two weeks.
+
+This change led the team to organize marketing programs and tactics to drive engagement on a more aggressive timeline.
+
+What Grove’s growth marketing team found was that this timeline was not aligned with the natural frequency of users who purchase home cleaning supplies. It wound up turning off users who weren’t yet ready to make another purchase, but would have otherwise returned for that second order at a later date.
+
+Longer time periods, meanwhile, can smooth variations out, and they can be especially helpful if you need a longer window to observe a meaningful trend. This is common with B2B growth models, where there are fewer customers moving through the growth model.
+
+However, long frequencies also present tradeoffs. They can take longer to show impact, due to long lead times. And if you build a strategy around a frequency that’s too long, you may not have enough touchpoints, potentially leading users to forget about the product.
+
+So we want the frequency of our North Star metric to align with the natural frequency in our use case.
+
+Let's look at our Gusto example again, where the metric is number of new complete accounts per month. The frequency here is monthly. Any shorter term doesn't make sense for their business—Gusto isn't acquiring a high enough volume of new companies to see meaningful trends on a daily or weekly basis. But we don't want to go even longer and risk missing out on any important trends or feedback between cycles.
+
+- Brittany Bingham explains that, "As acquisition-focused marketers, it's not about the first moment of acquisition. It's about anchoring your performance metrics on the first event that can meaningfully predict downstream customer behavior."
+
+How you define frequency will differ based on the type of North Star metric you’re building. Let’s start with acquisition frequency using a few examples.
+
+In our Credit Karma acquisition example, the frequency is monthly.
+
+For Credit Karma, we want to look at a monthly metric, because a weekly one would spike around the beginning and middle of the month when people check in with their finances to pay bills or check statements. This also makes sense since credit scores don't usually change all that much day to day. Any longer, and we would miss out on important trends from the monthly metric.
+
+For Slack, we also want to look at monthly, to smooth spikes or changes in behaviors during billing cycles. There also may not be a meaningful trend with a weekly metric.
+
+Now let’s look at the retention frequency, the second of our three types of frequency.
+
+Natural usage frequency is based on how often your user or customer experiences the problem your product solves. We defined natural use frequency in module 0 of this program in our use case map.
+
+In our Credit Karma retention example, the frequency measure is monthly, as most people check in with their finances in line with a monthly billing cycle.
+
+And in our Slack retention example, the frequency is daily, as an active user would use the app for daily communication with coworkers.
+
+Finally, let’s look at our last category, which is monetization frequency. For a product like Credit Karma, monetization frequency should align with the natural usage frequency of the product. If most people check their finances monthly, then purchases are also likely to occur in line with that usage cycle. For Slack, dollars are earned through B2B subscriptions which renew monthly. Here, recurring revenue should be tracked monthly, in line with the product’s billing cycle.
+
+So now we’ve covered the three components of our North Star metrics: unit of value, quality and frequency. We'll define the North Star metrics for your growth model in the “Constellation of Metrics” tab in the Metrics and Measurement template. We’ve once again included two examples in the template. One for Credit Karma, and another for SurveyMonkey.
+
+In the next lesson, we’ll build out the rest of our constellation by defining our input metrics.

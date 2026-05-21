@@ -1,0 +1,47 @@
+Where Do You Have Topical Authority-
+------------------------------------
+.In the last lesson, we began our four-step process by identifying topics that are important to your business’s addressable market.
+
+Now, we’ll move on to step two: determining where your business has topical authority. Topical authority measures a company's demonstrated knowledge of a topic. Companies build topical authority through high-quality, trustworthy pieces of content that create the perception that the company can credibly speak to a topic.
+
+Topical authority influences how Google ranks your content, which in turn affects the volume of SEO traffic you will receive. Focusing on topics for which your business has topical authority gives your web pages their best chance of ranking favorably and receiving traffic that's more likely to convert.
+
+To determine where your business has topical authority, start by performing a branded keyword search. You can do this by searching for your business’s name in Google Search Console. Google Search Console is a free service offered by Google that helps you monitor, maintain, and troubleshoot your site's presence in Google Search results.
+
+Performing a branded keyword search gives you a better understanding of searchers’ intent that leads to your homepage URL, what SERP position your webpages currently hold for topics where your business has topical authority, and how often people in your addressable market search for and click your URLs.
+
+Once you know the topics for which your business has topical authority, sort those topics based on keyword count and monthly search volume (or MSV) to get a pulse on what is driving your organic search traffic.
+
+Reforge’s Topical Authority Analysis sheet can help you efficiently sort this data. To show you how this might look in practice, we’ve populated the sheet using data from a hypothetical wedding registry app called We Do Too.
+
+To fill out your analysis sheet, first copy and paste your business’s branded search data from Google Search Console into the sheet. Make sure you transfer the number of clicks, impressions, and the SERP position for all queries.
+
+Next, review the keywords that drive traffic to your business. The sheet will automatically run a function to calculate the one-word and two-word keyword patterns in your business’s branded search data. These patterns are based on the keywords that show up the most frequently when people search for your business, and how often they do this per month.
+
+The sheet will also automatically sort the keywords by keyword count and highlight the ones that are the most popular for searchers in your addressable market.
+
+Finally, examine the keywords to identify themes. While spotting themes requires some nuance and judgment, the themes should “jump out” to you as someone who knows your business and its core product offering. These themes are the topics where your business has topical authority. Within the sheet, you’ll want to focus on the first 100 or so keyword patterns. These cells will be highlighted and indicate keywords that are in the 50th percentile, or greater average MSV. To identify and organize themes for clients, Ethan likes to imagine he’s creating their website architecture. To do this, he uses what he calls a card-sorting exercise. First, he organizes the keywords into themes. Then, he arranges these themes as if he’s making a nested menu, prioritizing them in a way that would make the most sense to a visitor navigating the website.
+
+We now have clarity on the topics that matter to your addressable market, as well as which of these topics your business has demonstrated its ability to fulfill searchers' intent. We’re a step closer to honing in on which topics your business should develop growth content on.
+
+Before we move on to step three of our process, it’s important to be aware of two traps we see businesses fall into when selecting these topics. The first trap is selecting topics that generate low search volume. The second trap is selecting topics that are too competitive. Let’s see how both traps might impact We Do Too, a hypothetical digital wedding services company.
+
+We’ll start with topics that generate low search volume. Topics generate low search volume when a business’s addressable market isn’t searching for the topics often. As a result, these topics don’t drive meaningful traffic to your web pages. For We Do Too, low-volume topics might include “wedding party,” “wedding website templates,” and “save the date.” If these topics are niche and not commonly searched for, then they won't generate significant traffic to We Do Too’s web pages.
+
+Now let’s look at topics that are too competitive. With competitive topics, the addressable market is regularly searching for the topics, but competitors outrank your business due to the competitors having higher topical authority. For We Do Too, competitive topics could include “wedding,” “registry,” and “bridal.” These topics won’t generate significant traffic for We Do Too if competitors like The Knot, Wedding Wire, and Brides Magazine have more topical authority. Therefore, it will be very challenging for We Do Too to earn a top search engine result position.
+
+While these traps are already easy to fall into, they can become far more damaging when influenced by the popular metric domain authority. Selecting the wrong topics to optimize for wastes significant time and effort. By falling into these traps, businesses use up money, human capital, and other content-creation resources, and wind up with little to show for it.
+
+Domain authority is a custom metric developed by Moz, the most well-known SEO software company. It predicts the likelihood that an entire website will rank for a given topic. Businesses often misinterpret domain authority, which can do real damage to their SEO strategy. Let’s dive into this phenomenon.
+
+For most sites, the domain authority score is medium or low, meaning the business won’t rank highly for ultra-competitive topics.
+
+For instance, returning to We Do Too, we can share that their domain authority score for topics related to digital wedding services is 51m. This score indicates medium to low domain authority.
+
+Often when faced with medium to low domain authority scores, businesses react by shifting focus to less competitive topics with smaller search volumes. The thinking here is that these topics will be easier to rank for since they are more specific and niche.
+
+- In the case of We Do Too, this would lead them to avoid ultra-competitive topics and focus on less competitive topics like “wedding registry items,” “wedding gifts,” and “wedding gift returns.”
+
+- We Do Too may rank for these competitive topics if they create growth content to build topical authority for them; however, the content is unlikely to generate significant traffic, since the topics aren’t commonly searched for. Ethan explains why domain authority can be so influential. “Domain authority can be used to target topics, but predicting which topics will perform is very hard. In order to drive results, it's far better to prioritize based on topical authority using multiple data points.”
+
+Now that you’ve identified the right topics to focus on in your addressable market, and know which mistakes to avoid, you need to determine which of those topics to address first. We’ll focus on that step of our four-step process in the next lesson.

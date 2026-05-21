@@ -1,0 +1,37 @@
+.Start by deeply understanding the job of marketing measurement. Your CEO and CFO probably want to understand the answers to the following questions. Align with your CMO, CFO, CEO, and any other stakeholder on whether these are truly the questions that you need to answer with regards to marketing measurement.
+
+How much of marketing’s contribution is truly incremental?
+
+What's the return on marketing investment?
+
+Where do we invest the next marketing dollar to get net new sales?
+
+How confident are we about hitting our marketing goals?
+
+How do we adjust investments in real time?
+
+How do we balance investments in the short and the long term?
+
+Then, align your team on key definitions. While this might seem unnecessary to you in the beginning, it will help you prevent confusion as you go on this journey.
+
+Attribution
+
+The word attribution has a clear meaning — the action of regarding something as being caused by a person or thing. Note the emphasis on the word “caused” in this definition. Attribution without causality isn’t attribution at all. Remember this as you go through the rest of this guide and course when you evaluate various measurement methodologies.
+
+Incrementality
+
+The unfortunate truth is that the word incrementality isn’t a real english word but it has become popular in the field and it’s meaning is critical. It refers to the incremental contribution of marketing towards sales. So, if prospects buy regardless of a marketing campaign, that marketing isn’t incremental. Vice versa, if prospects wouldn’t have bought without the presence of a marketing campaign, then that marketing campaign is bringing incremental sales.
+
+Modeling
+
+Please remember that marketing measurement isn’t actually measurement. It’s modeling. The distinction is very important. Measuring marketing’s impact precisely is not possible because the subject of measurement is not a physical thing — it’s a mental association. Did a marketing campaign(s) cause the prospect to develop a preference for your product or service which then led them to buy when they entered the market. What any “measurement” methodology is doing is modeling the impact based on the available data.
+
+Common Mistake
+
+It’s common for many to rush to implementation in the pursuit of answering these mission critical questions without proper alignment across all stakeholders. This is a prime example of when it’s important to go slow at first to eventually go faster.
+
+It’s common for many to assume that these topics are basic or well understood by stakeholders when in reality this may be far from the truth. Please spend ample time in education and re-confirming before committing to action.
+
+Tip
+
+One best practice is to survey your stakeholders with one question. How confident are you in our ability to measure marketing’s impact on the business? This is a good way to gauge the baseline confidence within your organization on this topic, whether or not it’s warranted.

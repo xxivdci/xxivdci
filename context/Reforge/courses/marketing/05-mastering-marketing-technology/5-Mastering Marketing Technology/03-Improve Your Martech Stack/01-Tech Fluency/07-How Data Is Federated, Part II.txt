@@ -1,0 +1,99 @@
+Data federation is the final cornerstone in our four-part framework for technical fluency.
+
+In the last lesson, we looked at ways to move data; in this lesson, we’ll continue our discussion by exploring three nuances that impact how data is federated: frequency, latency, and shapes.
+
+Understanding these nuances will empower you to design your stack’s data federation so that you’re able to diagnose and triage where problems exist, and strategically decide when to improve efficiency or allow inefficiency.
+
+We’ll begin with frequency, which refers to how often data is sent from its origin to its destination. Data can either be sent in real-time, meaning that it’s moved as soon as it’s received; or, data can moved in batches at regular intervals, either hourly, daily, or weekly.
+
+Data that’s sent from first-party sources to storage, such as event data, is often sent in real-time, either via webhooks or CDP integrations.
+
+In contrast, data from third-party sources is often batched. Since the data needs to be cleaned, often by an ETL, federation is more labor-intensive and therefore easier to tackle in batches.
+
+Altogether, this means that event data goes into the CDP in real-time, while third-party data goes to the warehouse in batches via an ETL. Data from the CDP is then sent to the warehouse, as the warehouse is the single source of truth in this stack.
+
+Once both types of data are blended, they can be sent in a batch from the warehouse with an rETL.
+
+But if a capability needs real-time data, it’ll often need to pull that from the CDP directly through an integration.
+
+Finally, new data is created by enrichment capabilities and then sent back to the warehouse and CDP, either via an integration, meaning it’s likely to be sent real-time, or via an ETL, meaning it’s likely to be sent in batches.
+
+The option to send information in batches or in real-time is important to consider when constructing a martech stack. In rare cases, you can build a stack that sends everything in real-time, but the stack will be server-intensive, making it expensive to operate and potentially causing interfaces to load slower. Instead, it’s wise to discern which parts of your data flows are okay to be batched and which ones require real time data flows.
+
+For example, sending lifecycle marketing data back to the warehouse for storage is not an immediate need. If you need to access that information in real time, you can look in the lifecycle marketing tool. So it’s perfectly fine to send this back to the warehouse in batches.
+
+If, on the other hand, you need to send someone a verification code or a coupon while a customer is mid-conversion, you probably need that data to flow from the CDP to the lifecycle marketing tool, which will send the code or coupon in real time.
+
+The most important thing to understand about these differences in frequency is that some tools receive real-time data, while others receive batch data. Knowing this unlocks a couple of things. First, it explains why there might be data discrepancies in the stack, even with strong data hygiene; and second, it helps you identify which tools are best served for finding an up-to-date source of truth.
+
+Additionally, different types of federation do lend themselves to real-time or batched data, as you’ll see in our chart. The top row of this Federation Chart includes a summary of the different types of federation, which we covered in the previous lesson. The following rows show the different variations that impact federation. Having just gone over frequency, we’ll move on to the next variation.
+
+The next nuance to consider with data federation is latency, which is the time it takes for data to move from one system to another. When latency is high, data takes a long time to move from one system to another, whereas when latency is low, data moves quickly from one system to the other.
+
+It’s important to know when to send something with low or high latency. If we send everything with low latency, or super fast, the system will break down. On the other hand, if we send everything slowly and produce a lag, we’ll likely frustrate our users because they may miss out on opportunities while the system waits for the latest data.
+
+High latency data federation is suitable for data sets that don’t need to be updated constantly, such as data that doesn’t change often, or data that is used for analysis. So batch-based, ETL-driven data won’t appear in your database for some time.
+
+In contrast, low latency data federation is suitable for data sets that need to be updated constantly, such as data that is used for personalization or targeting. Event data that’s pulled from your CDP tends to have low latency, allowing for real-time or near real-time use cases. As businesses strive to create more advanced data products, faster data delivery becomes increasingly important.
+
+Examples of use cases that can benefit from faster data availability include: pricing algorithms in a two-sided marketplace with competitive marketplaces, like when Lyft pricing needs to react quickly to Uber pricing; publishing the latest articles on a news site; and re-targeting customers who appear to have abandoned their shopping cart before they’re completely lost. Each of these use cases can benefit from faster data availability, as acting on the data more quickly can bring real value.
+
+For example, the faster a marketplace can ensure that there’s enough demand for the supply available, the better the experience for both suppliers and buyers.
+
+Additionally for some businesses, like high-speed trading, the low latency used by a CDP might not even be low enough; some businesses require ultra low latency of under 0.1 seconds to function according to their needs.
+
+Going back to our chart, you’ll see that different forms of federation lend themselves to different forms of latency.
+
+The third nuance we’ll cover is shape, which refers to the kind of data that’s being sent. In the martech context, we often think about shape in terms of events or audiences, as these are the most commonly used. Let’s quickly define both.
+
+Remember, events are actions or occurrences that happen in computing, such as clicks, page views, and other interactions with a website or app.
+
+Audiences, in the context of marketing, are groups of users with certain characteristics. To create audiences, you define criteria to qualify a user, and then use tools with interfaces that allow you to filter groups of people based on events or user attributes.
+
+For example, in Clearbit, you can build an audience that includes all companies in the United States that have fewer than a thousand employees, and are worth more than one billion dollars.
+
+You’ll notice that Clearbit uses the term “audiences,” but other tools might use different names, like “segments” or “cohorts.” Amplitude, for example, uses all three words in different contexts. For the sake of consistency, we’ll stick with “audiences.”
+
+All these types of federation can either send events or audiences, with the exception of webhooks, which almost always send event data. It’s important to know what you’re federating so that you’re pulling the right data for your specific purposes.
+
+For example, you might pull audience data to help with a cohort analysis, but if you send that data to your warehouse, which is in user and event object orientation, you’ll have to manually transform the data in the warehouse so that it matches the warehouse’s object orientation.
+
+We’ve delved deep into federation, so let’s zoom out and reflect on some best practices that’ll help you make federation decisions. There are four good practices that’ll set you up to make these decisions.
+
+First, collaborate and align on a cohesive strategy and set of rules for your data federation. Here are a few rules worth considering:
+
+Use commonly known taxonomies and name your events with precision.
+
+Take the path of least resistance where possible. Don’t route data through 5 different tools en route to their destination, and try to develop a single, consistent method of federation; keep in mind that, in general, real time data flows through a CDP and batched data is pulled through an ETL.
+
+Be selective about which data you send; only track necessary events, and don’t send your data all at once, unless you have a clear reason for doing so.
+
+Consolidate all your data streams to flow through one centralized tool; this will help your data move quickly and will enable you to debug faster, though there are exceptions to this rule.
+
+Conduct design in a way that gets everyone on board for collaboration; sometimes, a slightly clunkier solution that is mutually agreed upon is better than an ideal solution that only one person likes.
+
+The second best practice is to decide when real-time federation is truly important; not all data has to be real-time. Consider designing your stack and matching your data flows to your intended use for the data. Some cases require real-time federation; lifecycle marketing, for instance, requires the ability to trigger emails the moment an event occurs. But more often than not, batched federation works just fine.
+
+Third, understand where ultra low latency is important in your customer journey. While latency isn’t often the first thing that martech managers consider, it has applications for high-speed computation.
+
+For example, consider a situation where you need to verify a user’s account details before they can access your product. In this situation, you’d need your data to flow from your CDP to a warehouse in an ultra low latency application in order to get the user verified while they’re in the process of signing up.
+
+A keen martech leader will be able to assess their stack and know which situations call for high or low latency.
+
+And finally, embrace the complexities of shapes in data federation to ensure that you’re sending the right pieces of information.
+
+Earlier on, we explored how different tools have different schemas and object orientations; similarly, each federation may have a different shape.
+
+Marketers often think about events for sending triggers or conversions to ad networks or lifecycle platforms, and audiences for sending groups of people to these tools.
+
+Each of these data shapes has a different purpose; events help determine what somebody did, while audiences help determine whether a person is part of a group. The shapes don’t have a default; each shape can be real-time or batched, high or low latency.
+
+We’ll conclude by saying that while managing the details of these important practices is critical, it’s just as important to make sure that you have a clear strategy that’s mutually and cross-functionally agreed upon early in the development process, and that your process is well-documented. Getting this right is more than half the battle, as it ensures consistency.
+
+In wrapping up our discussion of federation, we’ve walked you through the four cornerstones of tech fluency.
+
+Understanding data structure, data creation, data enrichment, and data federation drives two things: it sets you on a path towards a firm understanding of the four components of your martech stack, and it empowers you with just the right amount of tech fluency for martech purposes.
+
+Grasping this tech fluency enables you to build generalized system understanding, which is part of the six core competencies that enable organizations to do martech well.
+
+Now that we’ve spent some time building the right level of foundational knowledge to become a tech fluent martech leader, we can turn our attention to topics that enable you to improve your martech stack.

@@ -1,0 +1,35 @@
+So far, we’ve developed our positioning strategy, generated the conditions for effective messaging, and defined successful budgeting.
+
+This sets us up nicely to build out our go-to-market launch plan. However, before we do so, we have one final input to consider: pricing and packaging. Even with a high-quality product and dynamic messaging, launches can still go awry due to incorrect pricing and packaging. Let’s start by defining what we mean by these terms.
+
+Packaging is how a product is presented to the customer for purchase. For a digital product, this includes every aspect of a purchase page, except for the actual number value given to the product. Common packaging strategies include single payment, subscriptions, bundles, freemium, and free trials, to name just a few of the potential options.
+
+Pricing*,* meanwhile, involves attaching an actual cost to the product offering, or offerings, you take to market.
+
+Pricing and packaging choices are two of the key elements of monetization, or how your product generates revenue. These choices are foundational to your ability to succeed as a PMM, since even with a high-quality product and dynamic messaging, launches can still go awry—and miss critical goals—if the product isn’t bundled or priced appropriately.
+
+This can show up in a number of ways. For example, if a product is priced too low at launch, the revenue generated may not be enough to sustain the company. However, increasing an amount that was initially too low is equally problematic, since customers might perceive this as an arbitrary price hike. We can also think about this around products with a short runway, where pricing that’s too high can cause sticker shock for the customer and ultimately kill momentum. It won’t matter if your launch is executed spectacularly if the product fails to reach pricing equilibrium.
+
+Packaging decisions are impactful in their own right. Consider a new product launch where the majority of high value features are in a free tier. While this might be successful for acquisition, it reduces the ability to monetize premium tiers in the future. If the product doesn’t generate the intended revenue, the launch can’t be deemed a success. Yet despite the role these elements play in PMM success, they aren’t always involved in the necessary decisions.
+
+Depending on the company, there are a number of different teams that might own pricing and packaging, including executive, product, growth or revenue, or product marketing. In some cases, the product marketing team may be able to influence these decisions, even if it’s not the final decision-maker.
+
+Regardless of their level of involvement, it can still be challenging for PMMs to know how to get it right for a number of reasons. They might lack pricing and packaging experience, and as such, be uncertain about how to approach it. Or they might simply feel uncomfortable with taking on a high level of responsibility over pricing choices. When PMMs find themselves in these positions, it can be tempting to just deprioritize these decisions.
+
+But doing so can cause pricing and packaging to become misaligned with company and consumer needs. When this happens, much more than launch success is on the line, since, as we mentioned, these choices are critical to monetization strategy at an organizational level. So while it’s understandable for PMMs to feel lost when it comes to pricing and packaging decisions, getting these decisions right can be a key driver of PMM success. As our program partner, Mary, says, “Pricing and packaging seems high risk and low reward. But pricing can be the biggest lever for you to grow your business, so PMMs should not shy away from it.”
+
+PMMs sit at a critical intersection, as they operate at the juncture between the executive team and other organizations, like product, revenue and growth, and product marketing itself.  As such, they’re uniquely positioned to best understand and make these decisions—or at least to advise others on how to do so effectively.
+
+Before we get started, It’s important to note that, in this section, we’ll talk about pricing as it pertains to monetization strategy and decisions surrounding product packaging. We will not, however, cover how to determine the exact number to charge for a given product. That process is dictated by a number of different survey methodologies, which are often in the hands of finance or product teams. If you want to get a more in-depth look at this process, you can check out the bonus section of the Reforge Monetization + Pricing program dedicated to pricing surveys(opens in a new tab).
+
+In order to help PMMs be most impactful when facing decisions around pricing and packaging, we’ll spend this section walking through some tools and frameworks that can be applied in situations that entail direct ownership of decision-making, as well as those in which it’s valuable to bring strong, data-backed rationale to influence or pressure test decisions owned by others. We’ll start by explaining the foundations of monetization.
+
+Once we’ve done this, we’ll introduce the monetization triad, a tool that PMMs can use to break down the complexity of pricing and packaging decisions.
+
+We’ll then wrap this section up by applying this tool in the context of the two most common scenarios PPMs might face around pricing and packaging.
+
+The first is how to define packaging for a new product launch, and the second is how to decide on pricing and packaging when launching a new feature for an existing product.
+
+Now that we’ve got an overview of pricing and packaging, let’s get started.
+
+1 of 8

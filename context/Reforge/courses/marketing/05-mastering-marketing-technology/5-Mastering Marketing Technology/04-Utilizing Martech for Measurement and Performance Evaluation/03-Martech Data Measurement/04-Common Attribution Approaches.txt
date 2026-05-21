@@ -1,0 +1,53 @@
+Now that we’ve aligned on the value that attribution brings to marketing and explored how to ensure that your system is well-positioned to deliver clear attribution across the full scope of your users’ journey, in this lesson we’ll turn attention to what attribution looks like across first-, last-, and multi-touch models.
+
+Though we focused on last-touch in the previous lesson, we’ll add in first-touch here, since it’s a common form of single-touch attribution.
+
+While attribution vendors can tell you the channel that a customer came from, they often only do so when that customer has actually made a purchase. But we know that it’s possible, even likely, for this same customer to have visited our site many times before their purchase—and that they might have done so via various different sources.
+
+To overcome this challenge, martech needs to be able to merge multiple different events with a unique user ID. We’ve already covered some of the ways that this can be done during our material on tech fluency, but as a reminder, this could include using a user’s email address, credit card data, and advertising IDs.
+
+Once we’ve done this and looked at a user’s profile in our warehouse, we might see that they were tied to 20 events prior to purchasing, all of which have different attribution. So the question is: How do we factor those other 19 events that may have contributed to the purchase? To answer this, we can use either first-, last-, or multi-touch attribution.
+
+First-touch attribution just tracks the first channel a user entered from, while last-touch attribution only tracks the channel that the user purchased from. As you’ll remember, both of these methods can still bring value to a company, but more sophisticated orgs generally prefer to use multi-touch attribution, or MTA, which attempts to track all the customer touchpoints—including email opens, website visits, and ad clicks, among many others—across various channels. This approach enables marketers to spread credit for conversions based on these interactions and ultimately provides a much more precise view of what’s driving results.
+
+Imagine that the LTV of a given customer is a pie that can be divided. First- and last-touch attribution can only give the entire pie to a single source. MTA, on the other hand, can give one slice to the email campaign they clicked on, one slice to a Facebook ad they saw, and one slice to a display advertisement they encountered.
+
+Before we dive in, one challenge to note here is that MTA only includes digital, trackable forms of marketing.
+
+So now that we know why MTA is valuable, let’s look at how to go about setting it up. Our first step here is to make sure that we’re measuring attribution for every event. In this model, we have to make an engineering choice: What do we want to use as the primary attribution for the user?
+
+This brings us back to our more basic models, first- and last-touch, which serve as foundational pieces. What this means is we first need to choose whether the primary attribution tied to the user will be their first touch point or their last. If it’s their first, we’re going to record the first UTM that brought a customer to our site. If it’s their last, we’re going to constantly overwrite the UTMs to store the latest one.
+
+Austin generally doesn’t have a preference between the two; what matters is that you’re using a consistent approach across your campaign.
+
+If you go with a first-touch approach, then you’d need to create a second parameter called "latest_UTM_Campaign" that would be stored in cookies and would only keep track of the latest touchpoints.
+
+On the other hand, if you go with a last-touch approach, you’d simply do the opposite and create an additional parameter called "initial_UTM_Campaign", which would also be held in the cookies. Both of these would be stored in the user object since each event object in the warehouse would still retain its own attribution.
+
+Let’s see how this works in action. In this example, we’ll assume that our attribution vendor is set to record last-touch attribution. Imagine that you come in on day 1 and find that the UTM campaign recorded as the attribution form and the initial UTM campaign are the same. But when you come in again on day 10, the UTM campaign changes to reflect the latest. Keeping track of both the initial and current UTM campaign gives data a ton of flexibility to choose whether they want to use a first- or last-touch attribution model, because now instead of just one piece of attribution data, you have two measures of single-touch attribution, the first and last touch.
+
+When choosing between first- and last-touch attribution, first-touch tends to favor awareness, while last-touch tends to favor performance marketing. By taking a slice of both, you can get to a really strong answer on ROI. For many organizations, keeping track of one, the other, or both of these UTMs is enough.
+
+But a more advanced recording would record the UTM for every time a user comes to a site. You can then use first- and last-touch, along with all of the events in between, to calculate multi-touch attribution.
+
+However, the problem here is that a profile as a data store can’t store unlimited data. For example, at Postmates, Austin’s team had a setup where they used an experiment ID, which meant that every time a person was exposed to an experiment, that data was stored in an array as a string. Over time, this array grew to more than 50,000 values and produced a whole megabyte of data every single time they wanted to send something to the CDP. This simply wasn’t feasible to sort through or make sense of.
+
+Based on this experience, Austin’s recommendation is to simply store the first and last touchpoints in the user profile, while using the warehouse to store UTM information for every event a user takes. This allows each event to have different UTM data, which means the warehouse can then string together a full UTM journey.
+
+While we won’t dive further into all the specifics of using an MTA approach, the different parameters we discussed in the last lesson all give you the data you need to measure intermediary touchpoints between the first and last, so you should now have all the data that you need if your org decides that it’s ready to move to an MTA model. From here you can decide to give equal weight, or perhaps give extra weight to the first or last touches.
+
+All of the work that we’ve done so far has been focused on trackable, performance marketing activities. We’ll wrap this section up by looking at one thing that can’t be tracked with these models: non-digital marketing. For this, we need to use incrementally.
+
+Incrementality refers to a series of experiments that can help understand the marginal impact of a marketing activity. This is useful because some teams may not have the capabilities for advanced attribution models like MTA, while others may feel that marketing-mix modeling, which we briefly touched on in the last lesson, is not worth the effort. By conducting incrementality experiments, teams can more easily evaluate the success of a marketing channel independent of other marketing activities.
+
+Running an incrementality study is not something we’ve heard causes much difficulty. Many third-party tools can help you run such experiments, and certain ad platforms, such as Facebook, also provide dedicated functionality here. Of course, you can also always choose to run them yourself.
+
+Simply put, to measure incrementality, we take two groups of statistically random people and expose one to a marketing activity while not exposing the other. Then we measure how much more the group that was exposed purchases.
+
+Incrementality is often thought of as a way to measure advertisements, and while that’s true, we can also think of it more liberally when it comes to awareness plays.
+
+For example, imagine that we’re working at T-Mobile and we want to measure incrementality around the value of festival sponsorships. We might choose to survey people who attended a festival that T-Mobile did sponsor and one that it did not, and ask them questions like: Do you remember who sponsored the main stage? And you have made the switch to T-Mobile since attending the festival? This approach would allow us to see the incrementality that the sponsorship may or may not have had.
+
+We won’t deep dive any further into how to measure incrementality here, but Reforge has several other resources on marketing campaign measurement and testing statistics you can check out if you want to learn more.
+
+Now that we’ve explored some of the more difficult aspects to measure, we hopefully have a complete and robust data set. We’ll move on in the next section and discuss accessibility, to ensure that all of these data points can be utilized in key decisions making.

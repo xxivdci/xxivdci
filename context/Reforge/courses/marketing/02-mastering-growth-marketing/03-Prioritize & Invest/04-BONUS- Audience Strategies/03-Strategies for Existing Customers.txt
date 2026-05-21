@@ -1,0 +1,91 @@
+Strategies for Existing Customers
+---------------------------------
+.In the last lesson, we walked through the approach for developing audience strategies to fuel our growth loops with new customers. First, we identify the audience we’re focusing on. Then, we determine how to target them, customize how to reach them, and customize what we say to them. We also talked about how our audience strategies for new customers heavily leverage the capabilities of the channel to find new customers for us. And finally, by using the “Audience Strategies” tab in the Bonus Material template, we started fleshing out the hypotheses we'd test for an audience strategy targeting new users or customers.
+
+Growth marketers often over-index on acquisition as the driver behind their growth marketing strategies. But retention can be a silent killer, even when companies are great at acquisition. A common metaphor for a company with strong acquisition and poor retention is to say that the company pours water into a leaky bucket. No matter how much water is added to the bucket, it will not fill up to the top if there is a hole in the bottom. We’ve seen this happen before with companies like HomeJoy, Fab, and BranchOut. These companies had great top-line growth and massive funding, but soon lost momentum, shutting down or being sold off for parts. Without high retention, these companies were not able to maintain their early high-user growth. Instead, they poured water into a leaky bucket.
+
+It’s critical to have a clear plan in place to get users to build a habit with your product. So in this lesson, we're going to talk about the strategies for accelerating and restarting loops with both existing and churned customers.
+
+- For communicating with existing or churned customers, we need to take a different approach that heavily relies on what we know about customers or users, rather than what the channel knows about them. But this is easier said than done. As our program partner Mark Fiske points out, “Everyone will say they do remarketing. But very few know how to interpret the behavior of users on their sites so that they can better tailor what they say to them.”
+
+So let's dive in. First we need to identify who the audience is that we're focused on, starting with accelerating loops with our existing customers.
+
+We arguably have the most data about our existing customers. So this should give us plenty to work with to inform an audience strategy to best tailor our approach to these customers. Just as with new customers, the more focused the segment, the more tailored the marketing touchpoint can be.
+
+When we're focusing on existing customers, it can again be helpful to add on additional segmentation layers. One segmentation layer would be use case, which tells us what problem the product solves for them. Another would be activation stage, which tells us if they’ve experienced the core value proposition yet. We could also segment by usage frequency and level of engagement: How frequently are they in the product? Are they a power user, casual user, etc.? A fourth possibility would be their feature usage, which answers the question, how much of the product are they using? And finally, we could segment based on a range of personal details, such as location, age, gender, and so on. You can also include any interests or preferences, both related and unrelated to the product.
+
+Now let’s look at some additional segments that we could layer on when we're focused on restarting loops with our churned or dormant customers. One would be acquisition source: where did they join the product from? We could also look at users based on promotion or discount usage: did they join the product from a discount? It might be helpful to segment users based on their last action before the churn event, or based on their reason for churning. Finally, we could also segment users by asking, what was their original transaction value?
+
+And just as with our new users, a lot of growth marketers are so focused on how to segment their users that they forget that it can often be equally powerful to effectively identify who they should not target.
+
+For our existing or churned audiences, we would want to exclude users in another audience list, since overlapping emails erode satisfaction quickly. We would also want to exclude users with a high cost to serve, as well as those whose needs we can't satisfy.
+
+For example, Grubhub may identify anti-segments for customers who incur a high degree of service costs: these are users who submit high volumes of customer support tickets, frequently demand refunds, or submit overly complex orders.
+
+Let’s look at Figma as another example. As a collaborative UI design tool, Figma’s main use case solves the problems of most UI design teams: it enables users to create and collaborate on prototypes, export and share designs, and collect feedback. But if we look at a different use case—say, creating presentation design—we’d find that it lacks some key functionalities for that use case, like creating and associating presenter notes. In this case, Figma might create an anti-segment for audiences who need high quality designs for presentations, since they don’t have a product for them yet.
+
+You should now be able to add any additional segments to your template in the existing or churned customers area. We also continued with our hypothetical template examples, following along Tonal and Guru’s existing and churned audience strategies. Tonal segments its existing users by level of engagement and price sensitivity, and its churned customers by their reason for churning and level of engagement. In terms of anti-segments, churned users who were difficult and dissatisfied with the product experience would be excluded from churned audience strategies.
+
+On the other hand, Guru primarily segments its existing customers by activation stage, and tailors its approach differently for those who are fully activated, those who are on a free plan, and those who trial a robust paid plan.
+
+The next step is determining how to target these users. Ultimately we find our existing or churned users by leveraging a database or by uploading an audience list to a platform.
+
+Here's an example with Sweetgreen, where they leveraged an audience list to target their existing users in a specific geography: Boston.
+
+You can now list how you'll target the segment in your template. Once again, you can reference our Tonal and Guru examples while doing so. Tonal leverages product usage and acquisition source data to identify their existing customer segments. For churned segments, they assess product usage along with customer support tickets, customer reviews, and the post-churn survey. Guru primarily relies on product usage data to identify users who have signed up for the free plan vs. the paid plan, as well as activated users who have set up content cards and integrations.
+
+Next, let's talk about how you reach both existing and churn users. Instead of just thinking about where they are, we can ask the question, where is the best place to reach them?
+
+There are eight common channels you can use to reach existing or churned customers: email, mobile, in-product, platforms, browser, desktop, direct mail, and paid media.
+
+Paid media is often overlooked entirely when building growth marketing strategies for existing or churned customers. Sticking with owned channels, like email and SMS, feels like an easier, lower-cost option that works. But there’s a real opportunity available to growth marketers who think more broadly about the channels available to them.
+
+Remarketing to existing customers on paid channels is typically stickier, meaning that you’ll see a higher proportion of potential customers enter the product and actually complete the core action that you’re trying to drive. This is because there’s typically less friction to overcome with these existing users when compared with potential customers, who haven’t experienced the product’s value firsthand before. We cover this in more detail in the Lifecycle Strategies section of this program.
+
+In your template, you can now note how you'll customize how you reach each audience. Tonal relies primarily on notifications and email touchpoints with both existing and churned customers. However, they would also test paid channels for remarketing if earned channels were not responsive for certain segments, like laggard existing users or casual churned users.
+
+Meanwhile, for activated and free plan users, Guru would rely primarily on owned channels and use behavior-based triggers for marketing touchpoints. But for users who signaled intent to convert to the high-tier plan, Guru would invest in transactional channels focused on moving these users closer to the point of conversion.
+
+Next we'll talk about how we customize what we'll say to our existing and churned customers. What you say needs to be very relevant to the specific user or segment to cut through the noise. And what we say ultimately depends on what we want the user or customer to do.
+
+When we're focused on our existing users, there are a few common objectives. One is to increase the feature usage, or increase the percentage of features being used within the product. Another common objective is adding use cases, by which we mean moving users to adopt additional use cases. A third is to increase the frequency of use, by which we simply mean getting them to use the product more often. A fourth common objective is to increase the intensity of use, or getting them to use more of the product. We might also want to help users to remember the core value proposition. And finally, our sixth objective is preventing churn.
+
+These six objectives inform what you say to users. For example if we’re looking to increase the feature usage, we’d want to create messaging about new or unused features, and why they'd be interesting to that segment. On the other hand, if we’re trying to increase the number of use cases for a user, our message would be about that new use case and why it'd be interesting to that segment. Motivational, timely messages work best when we’re trying to get users to use the product more. Meanwhile, messages highlighting the aspects of the product that are intriguing work best if you’re trying to increase the intensity of use—that is, if you’re trying to get them to use more of the product. When we want our users to remember the core value proposition, we use creative messaging to highlight aspects of the core value prop that are customized to them. And if we’re trying to prevent churn, we either want to reinstate the value we bring relative to alternatives, or rely on discounts and promotions.
+
+For example, Mint, the personal finances management product, encourages users to increase their frequency and intensity of use by highlighting their story feature with push notifications.
+
+Let’s look at Coinbase as another example. Coinbase focused messaging on increasing frequency and reinforcing the core value proposition. The marketing team coordinated campaigns around seasonal periods when there were stronger growth tailwinds behind crypto. They sent existing users alerts on the changing value of specific coins, trends driving momentum in the market, and reminders of how easy it was to use the platform to participate. These were all effective at bringing these existing users back into the product.
+
+For our churned users or customers, what we say needs to align with why they left in the first place. When aligned with the right audience, we see four categories of messages that can switch user opinion about your product. The first, new news, includes new features, integrations, or other product updates that happened since the user went dormant. The second category, new use case, applies when the user or customer had a use case for the product that finished or that they successfully completed, and you can introduce a new one. The third category, incentives, includes things like discounts, loyalty programs, or special offers that can help bring them back in. And finally, seasonality is when you align with a moment like New Year's Eve, holidays, or another time when a user may have more motivation to return to the product.
+
+Let’s take Wyzant, the edtech tutoring marketplace, as an example. Wyzant leveraged seasonality to reach out to churned tutors during back-to-school, midterms, and finals seasons. They would provide the tutors with data on when they last worked with a student, along with templated email “cards” that they could personalize and send. By reengaging with tutors during a period of high demand, Wyzant was able to drive huge spikes in resurrection compared to their normal baseline resurrection rate.
+
+Let’s take FanDuel as another example. FanDuel had an incentive-based campaign to bring churned users back for the NFL season. In order to enter a contest, users needed funds in their account; getting churned users to deposit new funds was a point of friction that the marketing team wanted to avoid. Instead, they would offer these users $5 site credit or a free contest entry to remove the point of friction and bring them closer to participating in a contest. FanDuel also leveraged new product updates and use cases in their campaigns. When they launched sports betting in a new state, they reached out to churned daily fantasy sports users to announce the new offering. Because sports betting was less complex and time-intensive than daily fantasy sports, this new use case could offer new value to churned users that might bring them back into the product.
+
+We’ve now walked through the process of building out audience strategies for both existing and churned customers. Let’s walk through a few considerations you should be aware of with these strategies.
+
+- First, there is an especially high potential for redundant touchpoints when you leverage audience strategies for existing users. As our program partner Brittany Bingham says, “There are more cooks in the kitchen when it comes to outreach with your existing and former users.”
+
+These include product, email marketing, nurture and drip series, product marketing, and spot drops. With this many cooks in the kitchen, your user might be exposed to a lot of disparate and potentially redundant touchpoints. And this effect gets amplified if you have multiple business units all trying to reach the same user.
+
+Let’s take Credit Karma as an example. The Personal Loans, Credit Cards, Mortgage, and Credit Score teams were all trying to optimize the performance of their business units by dipping into the same pool of users. This meant that users were receiving multiple emails from each of these business units every week. Credit Karma’s growth marketers had to establish frequency touchpoint rules so that the customer base didn’t erode from overload.
+
+This can be avoided by monitoring counter metrics like unsubscribe, CSAT, and ongoing engagement metrics in your constellation of metrics.
+
+The second risk is associated with strategies for churned customers. Depending on the underlying reason for why they churned, it's often better to let those users go and focus on better retaining your existing customers. After all, if they churned because you don't meet their needs, shouldn’t you just let them go?
+
+For example, Bobbie, which makes organic baby formula, sees regular churn from users who no longer need to feed their children formula. Similarly, Clutter, the on-demand storage and moving company, likely wouldn’t continue to engage with users who recently completed a move.
+
+Let’s take Grubhub as another example. Grubhub sent a survey to diners who were dormant to understand why they stopped using Grubhub. For those who said they were trying to save money, Grubhub used a churned audience strategy to send them coupons and restaurants with low delivery fees. But for those who said they had moved to a geography that Grubhub didn’t serve and those who said they wanted to cook more, Grubhub instead chose to let these customers go.
+
+- The third risk comes with having access to a wealth of data on our users or customers. Any time this is the case, there is the potential for misuse. We need to avoid personalization that feels like an invasion of privacy. Martina Tam, COO at brightwheel, shares this guiding principle: “Good personalization delights users by giving them something highly relevant. Your goal is to drive a net positive impression, where targeting drives enough value to outweigh a sense of intrusiveness.”
+
+The line between delightful coincidence and creepy depends on the product, context, and user mindset when they see it. Are they delighted by the coincidence? Or does the targeting feel weird or intrusive? The bottom line is that good personalization gives the user a chance to actively opt in to the information they’re sharing, and then uses that to provide something that the user values.
+
+So, we've fleshed out the audience strategies for existing and churned users. You can now add in what you’ll say to your existing and churned segments in the Bonus Material Template, and reference the Tonal and Guru examples for guidance.
+
+Tonal would leverage new features or use cases for its power users, while focusing on increasing frequency of use for laggard users. They would also tailor messaging based on price sensitivity by focusing on increasing intensity for non-price-sensitive users, while emphasizing value relative to alternatives for price-sensitive users. And for users who churned because they were casual users, or those who signaled they would want to return someday, Tonal would focus on reminding them of the core value proposition.
+
+Guru would similarly tailor their messaging, but in their case, it would be based on activation stage. For activated users, they would encourage more habitual use. While for non-activated users, they might focus on value prop education before driving towards activation. And for new users who signaled intent to convert to the high-tier plan, they would lead with social proof, benefits, and product education, before driving toward activation and connecting the user with sales.
+
+This wraps up our section on audience strategies.

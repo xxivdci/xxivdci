@@ -1,0 +1,71 @@
+Interviews
+----------
+.In the last few lessons, we discussed the quantitative approach to testing: A/B tests. However, as we discussed analyzing test results, we explained that one of the keys to analyzing results effectively is getting to why users behave the way they do.
+
+A/B tests are generally best for understanding what users will do when given different variations, but they aren't always great at explaining why they’ll do so. This is why it's important for growth marketers to be able to run more qualitative tests through different types of user interviews.
+
+In the beginning of this section, we discussed how user interviews can come in many forms,  including: targeted interviews, user testing, focus groups, and customer feedback.
+
+And unlike A/B tests, user interviews don't need a large sample size to provide reliable data—one great insight from one conversation can often be enough to inform key decisions.
+
+Marketers can use them for many use cases, including developing or iterating strategic foundations, like the use case map. In the introductory module of this program, we introduced the use case map, a tool that growth marketers can leverage as a foundation for building their growth marketing strategy. In it, we defined the customer problem, the alternative, the “why,” the ideal customer or target user, the frequency, and the consideration time.
+
+However, individual components of these use cases change over time. These changes often don't require complex tests or surveys; rather, they just demand an understanding of changing user characteristics, which can be gained through qualitative testing. For example, new alternatives may arise that change how you need to position your product relative to others. This happens all the time in tech.
+
+We can think about this in the context of Credit Karma. They were the first to offer free credit scores in a convenient mechanism, while the alternatives were paying for a credit report or using clunky services like Equifax or Experian. Then banks started offering free credit scores as well, and the alternatives shifted.
+
+Another example could come from Slack. At first, Slack’s messaging may have been prioritized around replacing email. However, if they heard more and more often during user interviewers about how people were using alternatives like Fleep, Microsoft Teams, and Hangout Chats, Slack could refine their positioning relative to these new alternatives, rather than to email.
+
+It’s also not uncommon for products to evolve to solve different problems. At the beginning of this program, we talked about when Ancestry launched their DNA product in addition to the Family Tree product. Since the use case for these products is very different, the Ancestry team leveraged user interviews to get the qualitative insights they needed to understand why users wanted to understand their DNA relative to why they wanted to know their Family Tree. User interviews would also be a critical tool for a company like Airbnb as it tries to identify its value proposition messaging for a newer use case, like business users, as it shifts to more B2B users.
+
+Another reason to leverage user interviews is to develop hypotheses to test in A/B testing.
+
+In the last few lessons, we discussed how to run A/B tests, including how they need to start with a learning objective.
+
+And we talked about how quantitative tests inform the qualitative, and qualitative tests inform the quantitative. To avoid testing random ideas haphazardly, qualitative testing is a great tool to use before A/B testing in order to help identify hypotheses that are worth testing.
+
+For example, let’s say a company like Zynga was launching a new game, Zombie Blaster 3000, that is meant to expand their customer base to a new target audience. Zynga might launch user interviews to understand users’ lifestyles, interests, why they like the game, or other context to inform creative that Zynga can A/B test for performance.
+
+A third instance in which we’d want to leverage user interviews is when we’re collecting inputs to a survey. In the next lesson, we'll talk more about running surveys, but one of the big limitations of a survey is understanding what questions to ask. One of the worst problems with a survey is when you ask a multiple choice or max-diff question, but you leave out key answers because you didn't know they were relevant. Qualitative testing can help you collect ideas on what types of questions and answers should be included, and thus build better surveys.
+
+If we think about the Zynga example again, you may want to survey the new target audience to understand why they aren’t playing games in the first place, and what would make them interested in trying Zombie Blaster 3000. However, do you focus your questions on the length of the game? The environment of the game? The time it takes to get “good enough” to have fun playing? The price? User interviews can inform what questions you ask in a survey.
+
+And finally, we can turn to user interviews when we need help with understanding the “why” behind test results.
+
+- In the last lesson on analyzing A/B test results, we explained how great testing makes an effort to understand not only what users do, but why they do it as well. Qualitative tests are great tools to use as follow-ups to A/B tests or surveys, in order to capture more detail on the “why.”
+
+For example, we discussed earlier how Credit Karma used a geographic lift A/B test to determine that the free messaging wasn’t as effective for its tax product as it was for its core credit product. However, follow-up testing is key to understanding why. In this case, it’s because tax is a more considered product, which means that the price sensitivity of tax products is lower.
+
+The level of fidelity and actionability for qualitative interviews can vary widely based on how effectively and thoroughly they are conducted, and so as a growth marketer, it’s your job to pressure test qualitative interview processes and outcomes.
+
+As such, we’ll spend the rest of this lesson looking at some common mistakes with qualitative interviews and how growth marketers can help prevent them. These mistakes include vocal minority, unqualified users, user-recommended solutions, and shallow Responses.
+
+Let's start with the first: vocal minority. This is a problem where marketers draw conclusions based on a small percentage of your users who are not representative of the larger base.
+
+This issue is most commonly associated with power users, who tend to be more vocal in their feedback. Since they’re the loudest, it can easily feel like they represent the larger audience, even if in reality they don’t. And power users are often the easiest to get opinions from: they opt in to surveys, they provide detailed feedback, and they’re loud. However, you don't really want to design your growth marketing strategy around power users, since they already use the product, and they don't need to be targeted as heavily. Most of the time, growth marketers are looking for opportunity in adjacent users. So optimizing strategies around power users based on their feedback can end up being detrimental.
+
+You can avoid a vocal minority in a few ways. First, by pressure-testing results with quantitative data to validate how representative they are of your target users. You can also segment qualitative research by users in order to ensure that you're getting feedback from different user types. And finally, you can actively solicit feedback from non-power users.
+
+The next problem is related to vocal minority, but causes its own unique challenges: unqualified users.
+
+The unqualified user problem occurs when you collect qualitative data from users outside of your target. It's impossible to perfectly target research efforts, so inevitably you’ll always get input from users you don't mean to. This could be getting input from users who are not a target persona, users who simply have a different understanding of your product, or users with hyper-specific preferences and needs.
+
+This can be especially problematic with incentivized research, where some users may sign up just for the incentive, even though they may not have valuable or relevant input.
+
+In order to avoid this, make sure you screen qualitative research participants for applicability before conducting different types of interviews, and filter the responses to remove obvious outliers.
+
+The next problem is user-recommended solutions.
+
+This is an issue that occurs when users offer their own suggestions on changes to make, rather than providing data that informs changes to make. The problem here is that users are quick to suggest things, even though they’re generally terrible at giving good recommendations for action. Coming up with good solutions is really difficult, and it takes a thorough process of incorporating different sources of feedback. When users recommend solutions, they tend to lead with the thing that’s top of mind, rather than the best idea. And moreover, they generally have no consideration of our target audience, strategy, differentiators, and other impacts. In order to avoid this issue, you can consistently push users back to objective experiences they've had or problems they've faced, while trying to figure out why they recommend taking an action, rather than taking that action at face value.
+
+This brings us to our last common mistake: shallow responses. Qualitative interviews are valuable because they allow organizations to collect a deep understanding of why users think the way they do. However, it's hard to do this right away.
+
+- Early in a qualitative interview process, interviewers are limited to digging into “known unknowns”—that is, specific areas that they want to learn more about. This means that early on, interviewers can have specific questions they want to explore, and push respondents to give as much detail as possible with open-ended follow-ups like, “Say more about that…” or, “Why is that the case?”
+
+- As interviewers learn more, they can start to run interviews that are more effective at getting deeper, more detailed answers in two ways. On one hand, by asking better initial questions. And on the other, by asking more predetermined follow up questions. And as interviewers learn even more, they can get deeper insights by digging into differences between user responses, not only asking questions about why a user responds a certain way, but why they didn't respond in ways that others responded, by using questions like, "Why wasn't this answer included in something that is important to you."
+
+Zooming out, this structured, iterative approach to getting deeper and deeper insights is important, in order to avoid being limited by your “known unknowns.” Too many organizations have a static list of questions to ask, and never iterate and evolve those questions to get to deeper insights.
+
+Qualitative research is a broad topic, but it's important for growth marketers to be able to pressure test processes and insights, in particular looking out for these common mistakes.
+
+In the next lesson, we'll discuss our last type of research, which is often seen as a hybrid between the quantitative A/B testing and qualitative interview: surveys.

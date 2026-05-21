@@ -1,0 +1,57 @@
+The Challenge of Emerging Channels
+----------------------------------
+.In the last section, we developed a structured approach for assessing established channels across three different types of attributes: fit, behaviors, and controls.
+
+Channel fit assesses the user relationship with a channel and how the channel would align with your strategic foundations. Channel behaviors assess the mechanics of a channel. And channel controls consider the tools available to adjust your approach and assess performance over time.
+
+We identified s-curve stage as one of the components we can use to evaluate channel behaviors. We said that channels typically follow an s-curve of performance over time, and that there are four stages in the s-curve: testing, takeoff, maturity, and discontinuity. A channel like Instagram or Google Paid Search would be in the maturity stage, where there is a lot of competition and a big audience. A channel like TV would be in discontinuity, where there is competition for the audience and the audience is declining.
+
+Channels in the testing and takeoff stages of the s-curve present different challenges and opportunities. They’re often called emerging channels. These are marketing channels that are “immature” for your specific use and objective. They’re unproven or untested for your market or your company’s use in reaching your target audience. Emerging channels are usually buzzy and new. Some recent examples include TikTok, Poparazzi, Instagram Stories, Yo, WhatsApp, Facebook Groups, Meerkat, and Slack apps.
+
+There are other channels that are “emerging” to some marketers in a different sense, like Quora and Reddit, which were both around for a while before they offered advertising capabilities to reach audiences at scale.
+
+Every time one of these new channels pops onto the scene, there is curiosity, appeal, and ambiguity in answering the inevitable question, should we invest our time and resources into this emerging marketing channel? Though the answer is often unclear, it’s a valuable question to consider.
+
+Competition on established channels can be high, and the cost of reaching your target audience is often increasing.
+
+- Our program co-creator Mark Fiske observes, “Ask any board member of a consumer-oriented series B+ startup, and ‘channel diversification’ will always be a priority.”
+
+In part, this is because it can be increasingly difficult to customize your needs within established channels. They set their own rules, and those rules can change at any moment.
+
+Consider a paid advertising platform like Facebook ads. Facebook controls the CPC and cost algorithm, the ad formats, and the targeting capabilities. Additionally, changes to data privacy regulations and device policies have dramatically impacted the levers available to marketers on Facebook.
+
+We can think about email as another channel with rules outside of our control. The ISPs, and major players like Google and Microsoft, control the spam and promotion algorithms that determine whether an email you send winds up in the right inbox. They are changing this experience constantly, and the rules are changing faster than ever.
+
+These shifting dynamics introduce headwinds that make it increasingly difficult for growth marketers to drive growth outcomes by relying on a set of established channels. To combat these headwinds, many growth marketers need to assess and eventually integrate emerging channels into their growth marketing portfolios. Emerging channels present an enticing opportunity. While inherently risky, they present the opportunity for outsized rewards.
+
+However, emerging channels introduce a host of new challenges for growth marketers to navigate. First, they are difficult to assess.
+
+Many emerging channels are still navigating their own development, and as such, they lack the data and context that data-driven growth marketers rely on to make channel assessment decisions. This is compounded by the fact that many emerging channels are still gaining traction with their core audience, giving them a baseline that can change rapidly. Even when emerging channels do have robust data, they’re untested and unproven within your organization. This makes it difficult to assess their potential for your product.
+
+We can contrast this with established channels, which have more consistency and longer histories from which we can draw insight, evaluate data, and weigh case studies from companies similar to our own.
+
+A second common challenge around emerging channels is that they’re often considered for the wrong reasons.
+
+Some emerging channels are particularly buzzy, and growth marketers are driven by a bit of FOMO—or fear of missing out—when considering them.
+
+Growth marketers are often pushed by a board member or exec to explore a trendy new channel they happen to hear about, or an alternative approach they’ve seen another company put to use.
+
+- Reforge CMO Joanna Lord has seen this happen many times: “Growth marketers are often sent ‘examples of growth other companies are doing’ and get pressure to implement those strategies, especially since growth is associated with quick returns.”
+
+- This downward pressure can be difficult to navigate, especially when the potential impact and scale from each channel can vary wildly. As Mark says, “The push from your cross-functional partners, advisors, or board members to explore emerging channels is so often driven by what’s buzzy at a given moment. For example, many consider TikTok an emerging channel, even though it has over 1 billion MAU. Clubhouse on the other hand has reported 1/200th of that. Yet the push from your stakeholders to explore each channel is often the same.”
+
+And a third challenge we often see is that many growth marketers struggle to effectively leverage emerging channels, because they have a narrow definition of what an emerging channel looks like. Emerging channels are too often only thought of as new social platforms, buzzy podcasts, or other mediums that are new to the overall market.
+
+But many of the fastest growing tech companies, like Uber and HubSpot, have found success with channels that were unproven and untested for their industry, even if the channel itself had been in existence for some time.
+
+So, how do the fastest growing companies evaluate emerging channels and use them to drive growth outcomes? First, they expand their view of what emerging channels might look like for their company, target audience, and product. This opens the aperture of possibilities and enables a more diverse portfolio of channels.
+
+In this section, we’ll talk through a framework of three types of emerging channels to provide a robust view of each.
+
+And the second way they do this is by adapting their assessment approach based on the often limited information available for an emerging channel to make better evaluation decisions.
+
+In this section, we’ll introduce the four sources of conviction that growth marketers leverage to validate emerging channel decisions.
+
+Finally, they thoughtfully consider their needs, the role emerging channels could play in their broader portfolio, and their investment constraints.
+
+In this section, we’ll focus on the first two items. We’ll discuss the third item in our next module, Prioritize and Invest.

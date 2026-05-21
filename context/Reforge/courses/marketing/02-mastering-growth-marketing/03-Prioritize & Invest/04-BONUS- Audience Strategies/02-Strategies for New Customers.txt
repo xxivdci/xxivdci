@@ -1,0 +1,137 @@
+Strategies for New Customers
+----------------------------
+.In the last lesson, we talked about how audience strategies leverage what you know about a user to customize what you say or how you reach a unique user or segment. Whether you’re leveraging a complex customer data platform or manually adjusting your approach for each audience across platforms, there are a common set of steps for developing an audience strategy.
+
+In this lesson, we’ll focus on building audience strategies for new customers.
+
+In the next lesson, we’ll shift our attention to existing and churned customers.
+
+Let’s start with the first step: identifying the audience to focus on.
+
+Beyond focusing on new customers, we can layer on additional sub-segments. The more focused we are, the more tailored our marketing can be, so it’s often helpful to add on additional segmentation layers. These might include things like use case, which would be informed by the Use Case Map we defined in the Growth Marketing Foundations section. We could also segment by price sensitivity, which would be informed by users’ behavior on the channel or the channel targeting capabilities. A third alternative would be level of motivation, which would be informed by how users, or potential users, have interacted with your ads and your website. For example, have they dwelled on the pricing page for a long period of time, zoomed in on product images, or done something else to indicate that they are close to the point of conversion? Finally, we could also segment by things like interests and preferences, or we would segment by location.
+
+Ultimately we're looking for segments that provide opportunities to customize how we reach them or what we say to them to drive at a better outcome. Let’s take NerdWallet, the personal finance platform, as an example. As NerdWallet’s business grew, the growth marketers wanted to focus their strategy on the segments that were most likely to benefit from NerdWallet’s strongest verticals, starting with credit cards. While NerdWallet is well known as a financial education platform, another key use case is around comparing and selecting credit cards. For this, NerdWallet provides a tool that customers can use to research and apply for credit cards.
+
+These two use cases address different problems and serve different types of customers. To optimize their growth marketing efforts, NerdWallet decided to segment their audience by use case and focus this strategy on the credit card selection audience. This audience is hoping to make the best use of their dollars by selecting and applying for the right credit card.
+
+However, NerdWallet decided to segment further within this use case, targeting highly motivated customers who were actively researching points, rewards, and benefits to inform a near-term credit card decision. Casual customers that were interested, but not yet acting upon that interest, would likely require additional touchpoints and effort to be fully convinced to make a near-term credit card decision, whereas those actively searching could be more easily convinced through a targeted audience strategy.
+
+So, it’s important to define our target segments. But it's equally important to identify who we’re not targeting. We'll call these anti-segments. Anti-segments should include existing or churned users and customers, since they should receive their own touchpoints that recognize the established relationship. Anti-segments should also include segments that have attributes or characteristics that differ from who you’re trying to target.
+
+Let’s take Brightwheel, the childcare management software, as an example. Brightwheel wants to focus on the ultimate purchaser and decision maker for the business. This is typically the school administrator. School staff and parents are also Brightwheel users, but a strategy aimed at bringing in new customers needs to focus on the audience that actually makes the decision. So Brightwheel’s growth marketers will actively seek out opportunities to target these administrators, while excluding staff or parents from this targeting.
+
+- Let’s look at Zapier as another example. Zapier is a no code automation product, but it does require some technical understanding or willingness to learn for users to get the most value out of it. Zapier’s anti-segments were people who were unlikely to proactively look for new apps or ways of doing things, as well as people who were easily frustrated with new technologies. As former Zapier marketer John Russ puts it, “While we knew Zapier could help these customers, it wasn’t practical to focus specifically on them in the near-term, because these hurdles would inhibit early success.”
+
+You can flesh out audience strategies in the “Audience Strategies” tab of the Bonus Material template. Start by identifying the meaningful segments, sub-segments, and anti-segments for your target audience.
+
+We’ve also included two examples for your reference: Tonal, a smart home gym, and Guru, a knowledge management platform. Tonal’s new customer segments are set up by use case, price sensitivity, and motivation. And Guru’s new customer segments are set up by use case and level of motivation.
+
+Next, let's talk about ways to target these segments. Ultimately, with new users or customers, we're reliant on the level of targeting that paid channels provide. There are two ways to identify segments on these channels: using data for advanced targeting, and leveraging preexisting targeting parameters.
+
+Let's talk about the first one. Some channels offer advanced targeting options, like lookalike models and pixel tracking. Lookalike models are used to build a larger audience of users who display similar characteristics or a propensity to certain behaviors. You feed the model a “seed” audience, and the channel uses its user database to find a larger audience that looks similar.
+
+For example, in this ad, LinkedIn is leveraging lookalike modeling on Facebook to find people who are similar to their current customers.
+
+We can also see this here with Huel, which is leveraging lookalikes to find new people similar to their customers.
+
+Another popular advanced targeting option is pixel tracking. Pixel tracking allows you to gather information on your user’s behavior on your website, and then target them using customized ads based on that behavior. One example of this could be the furniture startup Burrow, which we can see here is leveraging pixel tracking to retarget individuals who have visited their site before.
+
+Other channels offer preexisting targeting parameters. These are less advanced tools that provide targeting based on user interests or adjacent content. For example, Burrow might choose to advertise on the HGTV network, because adjacent content indicates that viewers will be interested in decor.
+
+In general, you want to bias towards lookalikes over preexisting targeting parameters. For one thing, lookalikes often give you better performance, because these platforms have a ton of data about their audience that would never be accessible to marketers, and they can correlate and use that data to drive significantly greater scale than simple interest set targeting.
+
+Let’s take Asana, the B2B project management product, as an example. If Asana is trying to win more medium-sized enterprise accounts, they will see better performance from a lookalike model than from a “medium B2B enterprise employee” targeting parameter on an existing digital channel like Facebook.
+
+- Asana could also look at the people who have visited their site and clicked on the “Get Started” button, then feed this back to Google and say, “Build a lookalike model that targets people who are like this audience, because we want to find more of them.”
+
+A second reason why we want to bias toward lookalikes is because they give you more precision in identifying the segment. When we can be more precise, we have more options for customizing the segment. Lookalikes may actually narrow the audience we’re targeting, but in doing so, they improve performance and decrease waste.
+
+Advanced targeting options require you to have good data on who your most valuable customers are. Often the best source for this information is transaction data. You can look for common themes across customers with the highest lifetime value and feed those characteristics to platforms to find more potential customers that look like them.
+
+If you don't have a lot of transaction data or existing users to feed in, then you need to find another way to capture behaviors that indicate customer value or intent.
+
+One way to infer this is to study early interactions with potential customers. High intent could be inferred from things like zooming in on products, reading reviews or marketing content, dwell time on pricing pages, and sign-up information from an onboarding flow. Low intent, on the other hand, could be inferred from quick bounce either on a pricing page or from a landing page.
+
+Let’s return to our NerdWallet example. Early on in their growth journey, NerdWallet’s marketers didn’t have enough user-specific transaction data to capture meaningful signals about their customers. Instead, they leaned on internal signals and external inferences. For internal signals, they looked at onsite behavior prior to transacting: which pages were visited and how much time customers spent on certain parts of the site, or which sources the traffic came from. For external inferences, they looked at the performance of content, formed hypotheses on who the most active content consumers were, and sought to identify the threads that garnered the most interest with these consumers. They also used SEO capture to identify terms people were most likely to search; this helped them better understand which problems most people were trying to solve.
+
+So, we know that advanced targeting options like lookalikes and pixel tracking can be powerful when used correctly. However, there are a few common pitfalls growth marketers and their teams face when leveraging these approaches. First, the platform is ultimately going to find users who are similar to the ones you already have. However, if part of your goal is to build a broader customer base or a more distributed customer profile, then you’ll find that you will inherently make your bias worse by leveraging a lookalike model.
+
+- Let’s take Tango, the workflow documentation tool, as an example. Tango began as an employee onboarding and education tool,
+
+but has since created additional customer-facing use cases, like documenting customer product guides.
+
+Lookalike modeling will help Tango build its core user base of early-stage, relatively small businesses that likely take advantage of its Starter or Pro pricing plans.
+
+However, it won’t be as helpful in bringing in larger or later-stage companies that could benefit from Tango’s more expensive Enterprise plan. And it also won’t capture the new audiences that would benefit from Tango’s customer-facing tools.
+
+The second common pitfall is that if you're simply optimizing your targeting toward conversion events that are all of equal value, the platform is just going to find a bunch of people who will funnel into the easiest point of entry. Without enough differentiation, you can inadvertently create a massive bias toward the activities that are low friction but also low value.
+
+For example, if you're a company like SurveyMonkey that has a free account signup and a paid plan, and you don't adequately differentiate what these are worth to you in the model, then you may see that your ad targeting will bias aggressively toward getting people to do the low friction, free signup, rather than a paid-plan conversion.
+
+Another common challenge is preserving incrementality when you layer on more segments. If you don't set up really, really good provisions between your lookalikes, you can actually just target the same people in four different lookalike models.
+
+Let’s take ClassPass as an example. If ClassPass runs two lookalikes with different objectives—acquire more male members and acquire more members in a new market—they run the risk of bidding on the same people in both campaigns, and ultimately wasting spend.
+
+Now that we’ve walked through both advanced targeting and preexisting targeting, you can list how you'll identify each segment in your template. Once again, you can reference the examples we’ve provided for Tonal and Guru. For Tonal, we focused on lookalike modeling, channel targeting, and pixel tracking. And with Guru, we focused on channel targeting, lookalike modeling, and historical marketing interactions data.
+
+The third step in building out audience strategies is to determine where we target the audience—in other words, which channels and touchpoints we’ll use to reach them.
+
+We’ve introduced several frameworks that can help you determine the best channels for your use case, product, and growth model. You can understand individual channels using the Channel Assessment framework from the Evaluating Channels module.
+
+And you can think about how your individual channels work together in your strategy by leveraging the Prioritization framework from this module.
+
+Beyond just selecting a channel, you also need to think about other factors that will influence the amount and types of touchpoints you will have with the customers on that channel. These factors would include things like bidding strategy, which answers the question, how much are you willing to pay for the audience? Another factor would be frequency, which answers the question, how many messages are needed to really reach them over a given period of time? And a third factor is duration, which answers the question, how long will you focus on them for?
+
+The answer to these questions will vary based on the segment’s value to you as a customer. If you have conviction that a segment will be of relatively higher value to you once they convert, you can justify greater spend on higher bids, more frequent touchpoints, and a longer campaign to bring them in, when compared with what you could justify for a lower value segment.
+
+Let’s go back to our NerdWallet example. NerdWallet needed to find a way to reach the high-motivation users in their “credit card selection” use case. However, they recognized that while these users were actively trying to improve their financial situation, they might not be aware that a product like NerdWallet could help them do this. NerdWallet’s growth marketers leveraged different channels for different purposes. To find the users who were actively seeking resources online, they invested in paid search, content marketing, and SEO. But they also invested in TV ads to bolster general awareness of NerdWallet's brand and offering.
+
+So now you’re ready to complete the third step of our template, customizing how you reach your new customer segments. Once again, we’ve added details to the Tonal and Guru examples in the template.
+
+For Tonal’s use case audiences, they’ll focus on digital channels offering lookalike modeling and enthusiast communities where they can assume that the audience fits the use case via content adjacency.
+
+For the segment of their audience that isn’t price sensitive, Tonal might tolerate a longer marketing duration, higher cost channels, and higher frequency per user.
+
+While when it comes to those who are price sensitive, Tonal will limit their strategy to channels offering 1:1 targeting or tailored promotion, and they’ll limit the frequency, since these users are less likely to convert.
+
+For audiences with low motivation to transact, Tonal will focus on awareness building channels to generate demand and an extended window.
+
+While for audiences with high motivation to transact, they’ll focus on transactional channels to capture that demand, while also leveraging high frequency and high velocity touchpoints.
+
+Guru will focus on channels with professional targeting or lookalike models—or possibly, those with both—for their use case segments.
+
+And they’ll leverage human touchpoints for their high-motivation segments, while using transactional channels for those segments with medium levels of motivation.
+
+The last step in this process is customizing what you will say to the audience. With new users or customers, we need to tailor our messaging based on what will resonate with that segment. We want to educate them about the product, and eventually get them to make the decision to convert.
+
+In Reforge’s Growth Series program, we cover a framework called the ELMR framework, which describes how users make decisions. The acronym stands for emotion, logic, motivation, and reward. Ultimately, all decisions include these four elements. Depending on where users are in the decision process, they may need more of one element or another. We call this the decision hill, where the user’s consideration journey is akin to climbing that hill to the top. Along the way, emotion, logic, motivation, and reward factor into their decision to continue upward. When we customize a marketing touchpoint for a segment or specific individual, we want to adapt our approach to where they are on the decision hill, and use more of one element or another.
+
+For example, early on in decisions, we want to lean into user emotion. This gets someone started on the decision hill. To speak to emotions, we can customize our messaging to highlight how the product will help them gain, or mitigate the loss of, a core desire. Once something resonates emotionally, then it's important to appeal to logic.
+
+When we customize our touchpoint to appeal to logic, there are four types of logical appeals that we can use to help solidify the emotion. These are features, statistics, reliability, and price. But even if a user has emotionally and logically made a decision, they still need enough motivation to actually take an action.
+
+There are a wide range of motivational boosts that we can use to customize a touchpoint, including credibility, urgency, scarcity, and belonging. And finally, once a user has made a decision, we can customize any marketing touchpoints with them to communicate the reward. We need to ensure that users know that they've made the right decision, since this helps to ensure that they’ll take the next action to engage with the product more deeply.
+
+We can customize what we say to speak to any of the three types of rewards: extrinsic (things like time, money, or information), intrinsic (things like completion, mastery, or joy), and social (recognition, confirmation, or competition).
+
+So when we think about how to customize what we say to a given audience segment, we want to consider where they are on this decision hill and whether to speak to emotion, logic, motivation, or reward.
+
+Let’s close out our NerdWallet example. NerdWallet developed messaging that would speak to users at each point in the decision hill. To speak to each user’s emotions, NerdWallet focused on conveying the feeling of security and liberation that comes along with mastering your finances with their “Nothing Beats Knowing” campaign.
+
+To speak to logic, they shared key product features that differentiated the offering among alternatives: the firewall in payments, robust partner ecosystem, and personalized recommendations.
+
+For motivation, NerdWallet’s team focused on demonstrating credibility and transparency in the product’s comparison experience.
+
+And for reward, NerdWallet highlighted the extrinsic rewards and benefits associated with the selected credit card.
+
+We’ve now walked through the four steps to building an audience strategy for new customers. Let’s conclude this lesson by discussing a few key considerations you should keep in mind when creating and executing these strategies.
+
+Once you’ve developed the touchpoints in your audience strategy, it’s important to validate the lift in performance from these touchpoints compared to a generic touchpoint.
+
+Personalization and segmentation come at a cost, since it requires high effort to develop the creative and structure the segments. Even with automation tools, personalization can be a heavy lift operationally, so we need to test to assess if the effort to customize is worth the upside. We cover how you can measure incrementality in the Metrics and Measurement module of this program.
+
+In addition to validating lift, you also want to make sure that you don’t underestimate the cost to acquire these customers.
+
+As you increase segmentation in your strategy, it can be harder to see the full acquisition cost. For example, multiple different campaigns might touch the same user. You need to make sure that you're considering the full cost to acquire the user across campaigns, rather than just pieces of it.
+
+You’re now ready to flesh out your audience strategy for new customer segments in the Bonus Material template. In the next lesson, we'll talk about strategies for accelerating and restarting loops with existing or churned users.

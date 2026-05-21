@@ -1,0 +1,47 @@
+In the last lesson, we discussed how to diagnose and triage the problem of not reaching the right people.
+
+In this lesson, we’ll consider what to do when we don’t reach enough people.
+
+Recall that this manifests as a straightforward reach problem in funnel analysis. We’ll need to ask some questions to determine the best triage method. The first is around channel performance: Was this problem present across all channels or was it channel-specific? After that, we need to identify where quantity is lacking: Did we fail to reach as many people as expected at the top of the funnel? Or did we reach as many as expected, but they still didn’t enter the conversion funnel because they failed to click through to the conversion point?
+
+Taken together, the answers to these questions define four possible scenarios, each with its own triage approach.
+
+First, if we find that all channels underperformed on reach, and the problem was that they failed to pull leads at the very top of the funnel, it means we either underestimated the cost of acquiring the customer or didn’t effectively execute on messaging. This can be triaged by either exploring channels with lower customer acquisition cost or pulling rainy-day resources to increase budgets. You can also test different messaging to see if this increases movement up the funnel. If you do plan to divert funds to lower-cost channels, it’s important to first validate that they actually contain your target audience.
+
+For an example of this scenario, imagine a video conferencing platform called VidWow launching in the Fall of 2020 just as the Covid Pandemic is in full swing. They might assume that they’ll have no problem reaching customers because nearly all in-person events and meetings were converted to virtual. However, by November 2020, they’re still not reaching nearly the expected number of people.
+
+They might find that most customers had already chosen the platform they planned to use during the pandemic or that there were so many competitors in the space that their messaging is lost—both of these might well be true. With limited demand and a huge supply of competitors, the cost to acquire customers was through the roof.
+
+This would be an indication that the PMM should either increase budgets to ramp up spend or explore more targeted audiences that have lower acquisition costs and might better appreciate the product’s differentiators.
+
+Let’s now consider the second scenario. Here, only select channels underperformed and the issue was at the top of the funnel. If the problem is only true for certain channels, there are usually significantly more options, since we can rely more heavily on those channels that deliver the ideal top-of-the-funnel quantity.
+
+For example, let’s say in launching a new AI Art tool, you looked at the search volume for “AI Art tools” and found it to be quite high. Given this, you decide that a big part of your strategy would be investing in search ads to capture that interest. But in practice, despite the high search volume, you aren’t able to capture the audience because of the steep competition for the key search terms. This means you end up spending a lot of money on search, but not reaching that many customers.
+
+In this case, you could consider pivoting resources toward the channels that are hitting targets, but only if there is room in those channels to do more. It doesn’t help at all to invest in channels with no realistic capacity for growth.
+
+For example, if social media ads are performing well, pouring more capital into that channel is likely to deliver strong returns. However, if we have two ad placements in a specific magazine, doubling it to four may not get us significantly more customers. Similarly, with email, buying additional lists could be a good use of capital, but organizing a fourth and fifth email outreach to the same list is unlikely to produce favorable results.
+
+In the third scenario, where all channels underperformed on reach and the audience reached did not click through to enter the funnel, it’s likely that something about our messaging, positioning, or product is not resonating. To triage this problem, we can do two things in parallel. The first is to conduct quantitative testing. To understand if the problem is related to messaging or positioning, we can run A/B tests to try alternative messaging and positioning approaches with audiences to see if the click-through rates improve.
+
+These tests should ideally be run first through digital ads that allow for virtually unlimited “at-bats” rather than large awareness plays where there’s only one swing. If we have a large email listserv, we can also run an A/B test on 10% of that list, as long as 10% is more than 400 participants.
+
+The second is to conduct qualitative research. In addition to testing messaging or positioning alternatives, it’s also important to speak directly with the customer. This can validate if the problem is due to product/market fit, while also providing additional context on messaging and positioning. Let’s look at some practical examples of both approaches to this scenario.
+
+If you’re working in a sales-led environment, joining sales calls or listening to them retroactively makes it easy to conduct qualitative research. But if you don’t have the capacity for that, quantitative approaches might include looking at the closed-lost reasons reported by the sales team in your CRM. You can examine the data for patterns to see if price, need, or other reasons stand out. You can also use Gong or other tools to see the reactions people had to products in the demo.
+
+For self-serve products, meanwhile, it may be necessary to incentivize customers to speak with you for more robust qualitative research. But even an auto-triggered email survey from the company founder asking for feedback about why a product wasn’t a fit can provide great quantitative data and insights.
+
+The fourth potential scenario is where only select channels underperformed, and the problem was that the audience we reached didn’t click through to enter the funnel. Here, we need to start by understanding if there are any differences in messaging or positioning between the channels that do have high click-through rates compared with those that don’t.
+
+If there are differences, we should attempt to optimize everything about the underperforming channel first. To do this, we should test any aspects of the messaging that are similar to the messaging that we’re using on our well-performing channels.
+
+This is easier on some channels than others. Email and digital ads can be changed quickly, whereas it’s much harder to make mid-launch shifts with things like billboards, TV spots, and printed collateral.
+
+Let’s say, for example, that you didn’t know if direct or intriguing language in your subject line was the right way to drive the greatest number of email opens. You could try two different intriguing options and one direct approach and compare the clickthrough rates. The intriguing examples might say: “Get your sneak peek at what we’re launching this week” or “10K people tried Jasper Art, but only one made this stunner of an image…” And the more direct approach could be something like “Introducing Jasper Art.”
+
+If the test shows elevated click-through rates, we should continue with the underperforming channel using the new creative. But if the test does not show a change in click-through rates, we’re probably best suited diverting capital to the channels that are performing well.
+
+After triaging this problem, it’s important to revisit the cumulative time-series graph in one week, and again in 14 days, to see if you’re now on track to hit the year-one target.
+
+We’ve now covered how to identify and respond to both categories of potential reach problems. In the next lesson, we’ll move down the funnel and turn our attention to some common problems around conversion and engagement.

@@ -1,0 +1,121 @@
+We’ll continue our discussion of the key topics that enable us to improve our martech stack by turning to vendor selection.
+
+Selecting vendors can be overwhelming, as there are over ten thousand vendors to choose from.
+
+It’s not uncommon for martech teams to fall back on vendors they’ve used at previous organizations, or ones that they’ve heard a lot about, or ones that a competitor might be using. But these aren’t great tactics. Reforge expert Agata Celmerowski notes that, “Too often I see people proposing a specific tool, but not grounding that proposal in any bigger purpose or strategy.”
+
+This means that tech companies should select vendors that add to or enhance their stack’s capabilities based on the key problems the company wishes to solve. In this lesson, we’ll introduce a framework to help you do just that.
+
+You’ll be equipped with the right information so that you can go into meetings with potential vendors and objectively assess their offerings. This is important because vendors often have excellent sales teams and many talking points about why they’re the best option, so if you do your homework ahead of time, you’ll go into those meetings with precise questions that will help you make the right choices.
+
+Before we begin, let’s quickly summarize two caveats. The first is that while you have the option to build capabilities in-house, this work largely depends on the strength of your engineering team. We won’t dive into the pros and cons of building until the next lesson; in this lesson, we’ll assume that you’re going to select a vendor for every component, as many companies do.
+
+The second caveat is that given the personalized nature of stacks, we won’t be naming preferred vendors. What vendor works well for a company like Airbnb, which has dozens of engineers, is not going to work for a small startup with a commensurately small engineering team. With that said, let’s get started,
+
+When looking at a vendor, you’ll want to focus on five categories: problem-solution fit, implementation, future-proofing, existing relationships, and pricing.
+
+In the first step, problem-solution fit, you’ll examine how the vendor’s capabilities can solve your marketing challenges.
+
+You start by outlining three to four problems and by being prepared to ask the sales representative to demonstrate how their technology would solve those problems.
+
+You’ll need to be as specific as possible; for example, don’t ask an attribution vendor to describe how they would attribute your customers. Instead, let them know that you primarily receive customers from search, display, and social ads, and that you want the capability to pinpoint which source drove a customer to view the website, create an account, and download the application.
+
+Providing more details about your current setup will lead to a better diagnosis of the vendor’s abilities, so dive deep into the functionality you have now so that you can figure out exactly what you need from the vendor’s capability.
+
+To help you understand whether the vendor solves your problem, consider the following questions:
+
+Do they have partnerships or integrations with other vendors in your martech stack?
+
+Do they have testimonials that illustrate their ability to solve your desired use case?
+
+Does their platform have the security measures that you need?
+
+Next, you’ll move on to implementation.
+
+Here, it’s important to align with your engineering team on base technical requirements and determine where the vendor would sit in your stack. By understanding where the vendor would receive and send data, you’ll be able to make more nuanced decisions.
+
+For example, if you know that a particular capability will need to accept data from mParticle, then a vendor with an mParticle integration, or data in the same format as mParticle, will be preferable to a vendor that requires a third-party rETL to pull and reformat data from mParticle.
+
+You’ll also want to understand the ease of implementation and removal, as it’s in your best interest to maintain optionality, meaning the ability to easily remove or switch vendors. To assess this, you should consider the following: Is the tool meant to be flexible, which may require more upfront work, or is it more rigid, but plug and play? How many engineering hours would it take to implement and remove this tool?
+
+Once you’ve thought through a vendor’s ability to meet your current needs, you should look toward the future to get a sense for how the vendor can solve your problems in one, three, or even five years.
+
+Part of this assessment involves doing basic background research to gain an understanding of what their business looks like today. Keep the following questions in mind as you do your research:
+
+How big is the company?
+
+When was their last funding round, and how big was it?
+
+Will the company be around in three to five years?
+
+Are you connected to the founder or executive team? What is the shelf-life of the tool?
+
+Will they be responsive to your needs?
+
+And finally, do you have a strong relationship with the vendor?
+
+In your meetings with the vendor, prepare to dig deeper into case studies. Ask about customers who scaled their use of the product and what the journey looked like; hearing about these experiences can give you insight into your own strategy.
+
+You’ll also want to ask about their product roadmap; will they be adding more features that can prolong the relationship’s longevity? Or are they only focusing on the current product offerings for the foreseeable future? This approach is designed to prevent you from investing time and money in a vendor that needs to be replaced within a short period.
+
+Next, it’s important to assess whether you have any existing relationships with the company, which will unlock closer partnerships, easier communication when you need customer support, and potentially even preferred business terms.
+
+To do this, look on LinkedIn to see if any of your team members are connected to the vendor’s team, and ask your cross-functional partners to see if they have any connections there; your CEO might have gone to business school with the vendor’s CEO. A quick message from one executive to another could lead to better pricing, better treatment, or both. Going into meetings with this information enables you to form an immediate connection and helps humanize the process.
+
+And last, but certainly not least, there’s the question of pricing.
+
+To gauge the affordability of the platform, you should understand the following: What is their pricing model? Do they charge per seat, per month, or based on the quantity of data? You’ll also want to assess how the price will evolve with your growth; to do this, get an understanding of their model, their charging structure, and a forecast of how that price will scale.
+
+For example, if they charge based on quantity, and you have a data network product where you expect your data to grow non-linearly, you need to understand if that type of pricing will work for you in the future.
+
+Once you’ve done your research, it’s time to meet with the vendors. As we’ve mentioned before, cross-functional alignment is key to a successful and effective martech stack; this means that your technical counterpoints should also be included in the vetting process.
+
+These meetings give you the opportunity to do three things: build a relationship, deepen their understanding of your problems, and, if necessary, negotiate pricing.
+
+Let’s start with the first: building a relationship with your primary point of contact.
+
+Think of it as a job interview; you’ll want to gauge whether there’s a successful culture fit, you’ll want to share your needs in depth to ensure that they reciprocate in kind, and you’ll also need to determine how accessible and attentive they’ll be to your requests. In doing all of this, keep in mind that it’s always better to work with a designated account manager or representative than to reach out to an anonymous support email.
+
+Additionally, it’s best to treat vendors as an extension of your own team to enable ample motivation from implementation and beyond. Too often, vendors are viewed as a necessary inconvenience at best, and at worst, they’re not trusted. And when vendors aren’t trusted, you fall into the trap of withholding the full context of your situation, waffling on timelines, avoiding transparency, and failing to communicate openly about your expectations. These things take courage to share because it means giving away information and, as many believe, leverage.
+
+Instead, treat your vendors like partners; when you both invest in each other’s success, you build a foundation of trust that will allow them to provide you with the best service possible, resulting in the best outcome for your problems.
+
+The second thing to keep in mind with vendor meetings is that it’s important to be open and honest about where you stand today and what challenges you’re facing; this will lead to a deeper understanding of your problem.
+
+You’ll want to share the same information and ask the same set of questions across vendors. There’s no need to explain how you think the vendor can help you; they should provide a comprehensive assessment of how the technology can empower your work and help you understand the complexities of your problem, based on the context you share with them. These sales reps talk to companies like yours on a daily basis, enabling them to provide comparable case studies.
+
+Finally, it’s time to discuss the elephant in the room: price negotiation. In an ideal world, you’d choose the best vendor regardless of price; but in reality, budgets and internal stakeholders dictate most of our decisions. So you might well be in a position where you’d have to negotiate with a preferred vendor.
+
+When possible, it’s helpful to designate a different team member to handle price negotiations; that way, the primary business contact can avoid any resulting tension. At large companies, this is done by a purchasing department, but at smaller companies, it’s best to assign someone who won’t be working with the vendor on a day-to-day basis.
+
+It’s important to acknowledge and even embrace the fact that vendor relationships are about more than just price; doing so can lead to better outcomes for each party. There are creative ways to bring value to the relationship, and it’s worth having an open discussion about them with your vendors. Our program partner, Austin, has purchased technology at a variety of companies, and always tries to ensure that his exchanges go beyond monetary transactions.
+
+He suggests asking a few of the following questions:
+
+Can I have lunch or dinner with the people who will be serving as my account rep?
+
+Where is the company in its lifecycle?
+
+Are endorsements via blogs, podcasts, testimonials, and speaking engagements important to the organization?
+
+How can I, as a power user of the product, influence and contribute to those outcomes?
+
+And is there a customer advisory board or annual meeting advocates can attend?
+
+Austin elaborates by explaining that, “Lots of businesses can solve my problems, so in addition to choosing a vendor, I’m investing in the people and success of a company. I communicate this to the contact and, in turn, hope that they acknowledge how I might lend my time and mental energy to supporting them in areas important to their development.”
+
+Negotiation is a tricky business, because you’re not just evaluating tools, you’re also cultivating relationships with the people who make those tools, both for immediate and long term goals. That being said, it’s best to avoid getting into long-term agreements.
+
+Our expert, Kiki Burton, shares that she tries to “not sign any contract for longer than 24 months. This means that we are forced to reevaluate our tech stack and solutions on an ongoing basis. This holds us accountable to making sure that we have the ideal architecture and that we are getting the most out of our partners.”
+
+In relation to what Kiki says, it’s worth turning off auto-renewals unless you have extreme confidence in a tool. This simple habit forces you to have a conversation with your vendor each year, which takes time, but ultimately protects your interest in a world where technology changes rapidly.
+
+Throughout the vendor selection process, you’ll want to take extensive notes across the five categories that we walked through: problem-solution fit, implementation, future-proofing, existing relationships, and pricing.
+
+It’s helpful to create a spreadsheet that lists each of the vendors as rows, and the five categories as columns. These notes should be shared with cross-functional partners ahead of your deliberations. Discussing each option and ranking the group’s top three preferences will put you in a position to make a final decision.
+
+As with everything related to martech, this isn’t a cut-and-dry process; you’ll need to weigh the various trade-offs. One vendor might solve all of your problems and have a fantastic five-year outlook, but perhaps isn’t willing to budge on high pricing.
+
+Another more economical vendor might not have all the functionality you need today, but has a robust product roadmap and close connections to your company. You’ll need to decide whether it’s better to have best-in-class technology or a thoughtful, attentive partner who’s committed to your future.
+
+In the next lesson, we’ll wrap up our discussion on improving our martech stack by turning to build versus buy decisions.

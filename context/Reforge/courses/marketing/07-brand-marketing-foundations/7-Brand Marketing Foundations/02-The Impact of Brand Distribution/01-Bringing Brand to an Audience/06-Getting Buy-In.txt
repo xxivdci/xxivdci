@@ -1,0 +1,73 @@
+So far in this section, we’ve discussed what it means to distribute a brand. Using the POETIC framework, we assessed 6 categories of brand distribution. These categories include paid media, owned media, earned media, teamwork, interactive, and community, and summarized a landscape of touchpoints that brand marketers have at their disposal. Then, we explored the inputs for selecting touchpoints for brand distribution. Rather than jumping straight to channels, we learned about 3 inputs that brand marketers should evaluate first: Business goals, audience, and narrative. Then we explored how these inform selecting touchpoints with a case study on Notion.
+
+In this lesson, we’ll talk about how to effectively get buy-in for your brand marketing initiatives after you’ve selected your touchpoints. Depending on how familiar stakeholders are with various touchpoints, getting buy-in can sometimes be a difficult job.
+
+Brand marketers may encounter stakeholders who carry misconceptions about touchpoints. For example, they might assume that a particular touchpoint is too expensive, or won’t deliver the results needed. These misconceptions can then influence stakeholders’ opinions about what touchpoints the company should use. This creates a need for brand marketers to get buy-in on their brand initiatives.
+
+Looking again at our Notion example, we can see why getting buy-in is key. While Notion had previously run on some of the touchpoints selected, they were significantly scaling their investment across all of them. To get everyone on board with this decision, Kira and her team educated stakeholders on how these touchpoints would interact and compound on one another, creating the strongest impact on Notion’s awareness and acquisition goals.
+
+To gain buy-in for brand initiatives, Kira uses a 7-point checklist. This includes: business goal, audience and narrative, competitive context, current investment overview, touchpoint education, proposed recommendation, and expected impact.
+
+Kira likes to bring the items in this checklist together in a briefing document. Depending on your communication format, you may find a deck of slides useful. We’ve created a downloadable Touchpoint Discussion Template(opens in a new tab), which you can use to create your own briefing document. In general, when Kira does this, she creates a briefing document for each touchpoint that she wants to do internal education for. Specifically for Notion’s international brand campaign, Kira needed to establish a clear growth mindset with her stakeholders. Kira says, “Given the latency of these touchpoints, the team couldn’t know how they would perform. So, I wanted to build an appetite to approach the brand initiatives with a ‘test and learn’ attitude.”
+
+Let’s walk through how Kira applied her checklist to doing internal education for out-of-home.
+
+For this channel, Kira focused most on pitching to the Chief Revenue Officer. Running billboard-type advertising is often automatically perceived as expensive. One of the first questions Kira usually has to field from a CRO stakeholder is, “What’s the cost-per-thousand impressions (or CPM)?” To answer this question and more, Kira prepared by using the following checklist.
+
+The first item on the checklist is the business goal. In our earlier lesson on business goals, we discussed how to identify these goals for your own business. This step is important for level-setting. Brand marketers need to find common ground with stakeholders when trying to gain buy-in.
+
+Kira started by reminding her stakeholders that they were trying to increase awareness. Success would be based on the number of free and paid accounts created. To drive new accounts, the campaign needed to drive net-new site visits.
+
+The next step is audience and narrative, which we also covered in previous lessons. The idea here is to reaffirm who the target audience is and the narrative that the team landed on. This provides an opportunity to highlight what themes resonated with the audience and stood out from the competition.
+
+For Notion, the target audience was young, tech-savvy B2C customers, and startup and mid-market B2B customers located in key geographies. The narrative focused on managing both work and life in one tool.
+
+Next, identify your competitive context. Here, you want your stakeholders to understand where competitors have an advantage over you, and where there are gaps that you can capitalize on.
+
+Much of this context can come from the “Competition” part of the 4 Cs framework that we discussed a few lessons ago. At Notion, Kira informed stakeholders that competitors like ClickUp and Airtable were already investing in brand building.
+
+According to a brand health survey, these competitors were even outpacing Notion with respect to brand metrics like awareness and consideration, even though these brands didn’t offer a localized product that supported all the languages that Notion did.
+
+With the important business and competitive context set, focus on your current reality, starting with a current investment overview. To build your investment overview, summarize the current spend on these touchpoints. Consider segmenting this investment data in ways that are relevant to your business and audience, like by market, or by major marketing initiative.
+
+At this point, Notion had already run some out-of-home in the US and a few international markets. However, Kira and her team wanted to increase the company’s investment in this channel significantly to support the upcoming international brand campaign.
+
+So, she reviewed with stakeholders current spend levels, summarizing total spend broken out by market. To protect Notion’s privacy, we won’t share the granularity of those details.
+
+Now it’s time to educate on the touchpoint. To educate stakeholders about a particular touchpoint, consider the following factors: Their prior knowledge of the touchpoint, any inaccurate assumptions they might have about that touchpoint, and the benefits of using that touchpoint. If knowledge is low, then you need to describe how the touchpoint works as part of the broader customer journey. If you think your stakeholders will have some incorrect assumptions, then take this opportunity to correct them. In all cases, you want to emphasize the benefits of the touch point.
+
+So in Kira's case, she wanted to shift the perception that billboards are expensive, while educating stakeholders about all the benefits of out-of-home.
+
+First, she informed stakeholders that OOH is cost-effective, and billboards actually have a cheaper CPM than digital and TV. That’s because Notion would leverage a mix of formats, including both static and digital, ranging from traditional billboards to transit shelters, subway cars, and hand-painted murals. Then, she pointed out the advantages of OOH from an execution standpoint. Unlike digital touchpoints, OOH doesn’t suffer from ‘cookie crumbling.’ This is the phenomenon where browsers are increasingly blocking 3rd-party cookies that advertisers have historically used to track users. Being offline, OOH isn’t susceptible to cookie crumbling. Out-of-home also isn’t subject to privacy regulations, and it doesn’t have the risk of brand safety concerns. Finally, Kira highlighted the superior quality of out-of-home impressions over digital impressions. With OOH there is no skipping or blocking, no opt-ins or subscriptions needed, and no bots to skew your data.
+
+With stakeholders educated, it’s time to propose your recommendations. According to Kira, a good recommendation has 2 parts. First, it makes a clear ask, and explains why the touchpoint is optimal.
+
+Second, the recommendation breaks out the planned media, buying strategy, creative strategy, and budget needed by line item.
+
+At Notion, Kira explained why OOH was optimal by including insights from a study that showed OOH CPM is lower, but generates more impressions than Super Bowl ads, with better ad recall.
+
+Then, she asked to increase the budget for out-of-home in markets where Notion had an office presence, a functional presence, or had seen organic adoption. This increase would fund a large, dense footprint of ads in a variety of formats, which would increase the likelihood of ad recall. It would also allow them to target all the markets that fit their criteria. Kira outlined how the team would buy the actual inventory for these ads for certain spans of time every quarter, how they’d pay consulting agencies that help coordinate all of this work and the media mix, and how they’d work with design agencies to help produce the creative.
+
+In a table, she laid out how the budget would be spent by country. This format let Kira clearly show how she wanted to incrementally increase investment in out-of-home. It also included a column to explain the level of investment for each country.
+
+For example, for Ireland, Kira called out the employee presence and ability to build off of talent brand awareness. She also noted an indicator from the brand health survey that showed awareness in Ireland was low relative to competitors.
+
+The final part of the checklist is expected impact, which gives stakeholders a reason to believe in your recommendation.
+
+Here, you want to ground your projections with metrics being considered, the approach to measurement, and the tradeoffs or benefits the company can expect based on your approach.
+
+For Notion, Kira projected that the expected impact would be increased site traffic in each geographic location.
+
+To evaluate the actual impact of this OOH campaign, Kira proposed a few methods: First, using performance marketing in select locations. She believed that running awareness media would make people more likely to respond to the call-to-actions served in performance marketing ads. Kira and her team could compare locations and look at overall conversion rates to see if the OOH touchpoints improved conversions over time. Second, integrating a survey into the signup flow and user journey in Notion’s app and website, asking “How did you hear about Notion?” This would let Kira and her team know if OOH was responsible for making people aware of Notion. Third, conducting a 6-month brand tracking survey to see if the campaign increased aided and unaided awareness and familiarity.
+
+And fourth, tracking whether OOH was mentioned on sales calls or recruiting calls. While a bit anecdotal, the idea here was that if the campaign was hitting a certain level of volume, they would expect OOH to get mentioned to sales people or recruiters.
+
+With that, we’ve covered the first component of our Brand Marketing Wheel: brand distribution.
+
+We learned that brand distribution is more than awareness building using upper-funnel channels. Using the POETIC framework, we saw that companies can leverage a diverse range of touchpoints to distribute their brand.
+
+Using these touchpoints, brand marketing can support business goals, like acquisition, retention, and monetization.
+
+We finished off by exploring how to select touchpoints based on these business goals, and how to get buy-in for brand marketing initiatives.
+
+Next, we’ll learn how to evaluate the impact of brand marketing initiatives, and prove that brand marketing drives business growth.

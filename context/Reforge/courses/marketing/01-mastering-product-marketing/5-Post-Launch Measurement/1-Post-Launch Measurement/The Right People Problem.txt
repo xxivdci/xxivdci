@@ -1,0 +1,95 @@
+In the last lesson, we used funnel analysis to decide whether to focus our post-launch efforts on reach, conversion, or engagement.
+
+Now we’ll turn to specifically diagnosing and course-correcting problems related to reach, which is the only part of the customer journey that can be influenced through marketing channels alone.
+
+Our goal here is to be able to identify the root causes of any reach problems we may be facing and quickly work to triage them. This isn’t quite as straightforward as it may seem, since there are two distinct reach problems and each requires a different triage approach.
+
+The first challenge is not reaching the right people in the first place. We call this the “right people” problem, which manifests as a conversion problem in funnel analysis. This is the kind of problem we discussed in the last lesson with Mary’s example involving the confusion between a weight-loss product and KFC.
+
+The second problem, meanwhile, is not reaching enough people, or the “enough people” problem. This manifests as a straightforward reach problem in funnel analysis.
+
+Since each challenge differs in diagnosis and triage, we’ll address the first problem in this lesson and return to the second problem in the next.
+
+So let’s get started with the first problem: we didn’t get the right people. As we mentioned in the last lesson, if we aren’t getting the right people and the conversion rate is low, there may indeed be a conversion problem.
+
+But conversion optimization will not be effective if the wrong people are coming into the funnel. To diagnose and triage this problem, we first need to understand where the problem exists.
+
+More specifically, we need to understand if it’s specific to certain channels, awareness marketing, or prevalent across our entire campaign. This is important because each outcome has a specific action plan.
+
+To diagnose whether the problem is channel-specific, we first need to identify the channel in question. To do this, we should examine a bar chart of reach by channel, with an overlay line graph that demonstrates conversion rates for each one. Here, there are three possible indicators to look for.
+
+If a specific channel is dramatically over-performing—meaning that it’s delivering far more potential customers than expected—it’s a strong indicator that the channel isn’t delivering the right audience.
+
+If a specific channel seems to reach the predicted amount of people but has a particularly low conversion rate, that’s also a sign that the channel isn’t truly targeting the right audience. For example, if most channels are converting at 5%, but an email campaign only converts at 1%, the email list is likely targeting the wrong customer.
+
+Finally, if a single channel meets both criteria, as Channel 1 does in this visual, that channel is likely to be the culprit behind incorrect audience reach.
+
+After identifying the problematic channel, we need to conduct additional research to understand why the channel may be sending the wrong customers.
+
+Here we’re looking to see whether the channel is simply reaching the wrong top-of-funnel audience; reaching the right audience, but the wrong people are clicking through; or if it’s a mix of both problems. We can only determine the right triage approach once we know why we’re getting the wrong people.
+
+The research approach will vary by business model. If your company uses a sales-led acquisition funnel, the most efficient research method is to talk to the sales teams and listen in on calls. You’ll very quickly be able to diagnose the problem at a deeper level of fidelity.
+
+If your company is driven by a self-serve motion, the most helpful form of research is to talk to some customers coming from the channel. This qualitative research will help expose the root cause of the problem significantly faster than quantitative research. Some methods here would include making customer cold calls, incentivizing chat conversations, or organizing focus groups.
+
+Now let’s talk about triage. If our research has shown that the channel is simply reaching the wrong top-of-funnel audience, the triage method depends on whether the channel allows us to control the target of the reach.
+
+For example, if the channel is email, we can look into buying different email lists that are more targeted. Similarly, if the channel is performance marketing, we can try changing the targeting terms through our media buying system. But if the channel in question is something like a TV spot, newspaper or magazine placement, PR, or direct acquisition, we have limits on what we can do to fix performance.
+
+Let's imagine that while launching Jasper Art, Instagram spend brought in high volumes of conversions. However, the team noticed that Instagram leads were primarily converting to freemium plans, rather than paid annual ones.
+
+In addition, they noticed that higher-quality buyers—meaning those purchasing an annual plan and signing up with a business account—were all coming from search engine ads and organic search results.
+
+To triage this channel-specific Instagram issue, a product marketer would want to first explore refining Instagram spend criteria to reach the more premium audience. If that isn’t possible, they would want to explore the tradeoff of shifting ad dollars from Instagram to search ads to attract more of the higher-quality audience.
+
+If the channel is reaching the right top-of-funnel audience but simultaneously converting the wrong audience, the triage method is to first quickly A/B test creative to see if messaging is the culprit.
+
+This was the case at Jasper, when some early social ads focused on “writing your blogs for you.” They performed well, but they were simultaneously creating negative brand sentiment and bringing in the wrong sort of buyers. After conducting A/B tests with other messaging, the team discovered that the original ad incited debate in its comments. This drove up the surface-level performance of the ad in terms of likes, shares, and comments, but it also created concerns about the potential retention of the buyers it generated.
+
+In the A/B test, the new messaging generated lower engagement but delivered higher-quality customers. As a result, Jasper repositioned their ads and geared them more toward business buyers who wanted support to accelerate their writing process, rather than to have it completed for them. This meant fewer likes, shares, and comments, but the conversion quality was higher.
+
+If we find ourselves facing a channel that’s over-performing but still driving low conversion, the triage method is to manipulate both reach criteria and messaging where possible. Additionally, it can be helpful to add healthy friction to ensure that the right prospective customers are making it into the sales or conversion funnel.
+
+This is the reason why Ramp, a corporate spend management company, requires customers to fill out an application before they can see the purchase page or talk to a sales rep. If the application demonstrates a large or growing business, the applicant is funneled to a sales rep, while if the form indicates a smaller business or a customer who just wants to casually shop, it directs to a self-service flow. This process adds healthy friction and helps ensure that sales resources aren’t devoted to low-spend clients.
+
+If you’re able to implement one of these triage methods, it’s important to re-analyze the data after seven days, and again after 14 days, to see if the problem is fixed. If it is, you can then re-analyze the conversion step to understand if you also have a conversion problem and an opportunity to optimize.
+
+However, if your triage efforts did not fix the problem, or you weren’t able to triage based on the channel and problem, you should consider changing the spend mix. There are two options here.
+
+The first option is to divert to existing channels. You can use segmentation analysis to determine if any channels are delivering the correct target audience and decide if it’s feasible, and makes financial sense, to double down on that channel.
+
+In the Jasper Art example we just mentioned, they might decide to shift spend from Instagram to search ads, since the latter appears to be driving the right audience.
+
+The second option is to divert to new, more tailored channels. Here, you can consider common distribution channels such as search ads, social ads, email, and PR. But if you find that those channels cast too wide a net, you may want to focus on more tailored channels, such as specific influencers or sponsored content in a highly-targeted publication.
+
+For a niche audience product like HubSpot’s Operations Hub, for example, sponsoring a unique operations professional meetup or event might deliver more value than running social ads.
+
+Let’s now discuss diagnosing an awareness-driven spend problem. Typically, with acquisition-based activities, our data systems can tell us where the customer came from. With awareness-driven activities, however, it’s not possible to scientifically track where the customer comes from, since instead of clicking a unique link, they may just type the website into their browser.
+
+To diagnose if we didn’t get the right people because of awareness-driven spend, we’ll again examine a bar chart of reach by channel. Here, the biggest sign that the problem is due to awareness marketing is high “direct” channel traffic, which is made up of customers who just search for our website.
+
+If that number is large, it can be great for the business, but we’ll certainly know much less about who those customers are and whether they’re in our target profile. Examples of this would include people who see a TV ad, a viral blog post, PR hits, and billboard campaigns. If this is the case, and we have an overabundance of people coming directly to our site, it’s reasonable to hypothesize that at least some of the direct traffic is not actually part of the target customer base.
+
+A good proxy to determine if the awareness-driven visitors are not in the target audience is to look at their conversion rate compared to performance-driven channels. If the conversion rate for “direct” visitors is lower than more targeted channels, it’s a good indicator that the direct traffic includes a higher proportion of customers outside of the target audience.
+
+If you want to know for sure, you can conduct quantitative analysis on those coming to the site. In our experts’ experience, however, an unexpected overabundance of direct traffic with a low conversion rate indicates a high likelihood that this traffic is not all squarely within your target customer pool.
+
+Unfortunately, it’s challenging to change awareness messaging mid-stream; even if we halted awareness spend, it’s unlikely the traffic would simply stop. Further, if we can avoid diverting funds, we should, since awareness spend can have long-term brand benefits. Instead, we need to create healthy friction before the conversion step, which drives greater conviction that the right leads are entering the conversion funnel. This will illuminate if there’s a conversion problem, and offer opportunities to improve it.
+
+Introducing healthy friction could be as simple as a form field asking for demographic or firmographic information before purchasing, or adding a pop-up for consumers to consume first. For a higher level of friction, you could also require leads to fill out an application before they can enter the conversion flow, as we saw in the Ramp example. The goal of either method is to take extremely large-scale traffic and help customers self-sort before they make it to the point of conversion.
+
+After introducing this healthy friction, it’s important to test in seven days, and again in 14, to see if the right people are now coming into the funnel. If the solution worked, you can re-analyze the conversion step to understand if you also have a conversion problem and an opportunity to optimize there.
+
+If not, it might be time to start diverting spend away from the awareness categories to performance-marketing categories, where you have more control.
+
+We’ve now covered the ways to identify and address channel-specific and awareness issues, which brings us to our third type of “right people” problem, which is that you’re getting the wrong type of people into your funnel across the entire campaign. If you’re experiencing this, and there’s no clear way to isolate and eliminate marketing sources, then you may have a product/market fit problem.
+
+For example, maybe you hoped your product would appeal to marketers at the Director-level and above, but instead it’s only bringing in students and hobbyists across channels. In that case, you haven’t effectively built a product or messaging that solves a real problem for your target market.
+
+To understand whether the problem is due to product/market fit or due to product marketing efforts, it’s necessary to do qualitative research. This can be done by interviewing the target market to understand if they’ve heard about the product, and if so, why they haven’t been interested. If that reason is addressable by changing the messaging or packaging, then product marketing can fix it. If it’s not, it’s likely a product problem and you’ve built the wrong product for the audience you wish to serve.
+
+While the process involving rigorous customer research and extensive pressure-testing of positioning and messaging that we suggest in this program should help to uncover any serious product/market fit issues at an early stage, PMMs are nonetheless sometimes thrown into situations where they don’t have time to do the level of preparation, research, and analysis necessary to avoid a macro issue.
+
+Regardless of which variation of the “right people” problem you face, once you’ve retested the data and confirmed that the reach problem is solved, it’s important to revisit the conversion step in the funnel analysis. This will help you confirm if there’s still a conversion problem that needs addressing.
+
+We’re now ready to move on and think about the second type of reach problem: reaching enough people. We’ll do this in our next lesson.

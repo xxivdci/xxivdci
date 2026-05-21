@@ -1,0 +1,61 @@
+Surveys
+-------
+.So far in this section, we've looked at two ends of a spectrum of methods marketers can use to test and inform their understanding of users and their decision-making. We started with the most quantitative approach: A/B testing. We then talked through the most qualitative approach: user interviews.
+
+In this lesson, we're going to talk about a hybrid approach to testing: surveys.
+
+There are two reasons surveys can be considered a hybrid approach. First, they allow you to take qualitative questions and get a quantitative answer by aggregating and averaging user responses.
+
+And second, they can include both specific choice questions which can be aggregated and open-ended questions which can act as qualitative insight.
+
+We commonly see surveys leveraged for two different use cases. The first is measuring brand performance, either by measuring how many people are familiar with a brand or by measuring what their perception of a brand is. And the second is measuring attribution, by asking users how they heard about a product.
+
+However, because surveys can be used in so many different ways, they are commonly misused and overly relied upon. They are often built, distributed, or collected in ways that don't capture reliable results, leaving marketers with a false sense of confidence. In this lesson, we'll talk through four key elements growth marketers should consider before launching or approving a survey: length, accuracy, audience, and output.
+
+Let’s look at each of these in a little more depth, starting with length. One of the most common problems that comes up when creating surveys is making surveys too long. When designing a survey, it's tempting to keep asking more and more questions to get more breadth and depth to the information. However, people have short attention spans, and survey quality goes down drastically with its length When surveys are too long, participants spend less time and effort on each question, resulting in skipped questions, less detailed answers to open-ended questions, and “faking” answers to finish.
+
+The challenge is that there is no one acceptable norm on how long a survey can be, because how quickly users lose interest or attention depends on the channel you use to distribute the survey, the type of questions you ask, and many other factors. An in-product survey built into a normal user flow might start to become ineffective after just a couple questions, while a survey that users have elected to take through email may be able to be longer.
+
+Let's look at five types of surveys. The first is the in-product or pop-up survey. This is a survey built into existing customer processes and aimed at measuring a reaction to a specific event. Next we have action follow-ups, which are surveys introduced after a major event like a purchase. Third are broad email surveys, which are emailed out to broad, non-targeted groups. We also have targeted email surveys, which are emailed to specific customers with tailored messaging. And finally, there are incentivized surveys, where users are compensated for their time.
+
+Each of these surveys have a different level of intent from users. An in-product or pop-up survey almost always has to be less than one minute. An action follow up generally has to be less than 2 minutes. A broad email survey can usually be in the 5-6 minute range, since once users opt in to taking it, they are somewhat invested in completing it. A targeted email survey can generally be as high as 10-12 minutes, since users are more invested in things that are specific to them. And an incentivized survey can generally be up to 15 minutes, as users are willing to invest more time commensurate with their compensation. But even with incentivized surveys, creating anything over 15 minutes can start to lead to low-quality answers—and just because you incentivize a survey does not mean you’ll get higher quality responses.
+
+As a growth marketer, you can evaluate the surveys being used by your teams and consider several options to shorten the survey in order to improve the quality of the results you get. One thing you can do is ensure that survey questions are those that only the survey can answer. If there are already concurrent user interviews going on, don't ask the same open-ended questions on the survey. Another way to shorten surveys is to ensure that survey questions are tailored to key decisions. It’s common for surveys to include questions that are included simply out of habit. And finally, you can consider rotating some questions, particularly open-ended questions, so that individual users only answer a few questions, but all the questions are answered by the total surveyed population.
+
+This brings us to our second consideration: survey accuracy. Earlier in this section, we discussed how A/B tests need a calculated sample size in order to produce statistically significant results. While surveys aren't as quantitative as A/B tests, the same is true for any question asked on a survey that will be aggregated into some kind of quantitative output.
+
+These could include questions around brand awareness, where users are asked whether or not they are aware of a brand and their responses are aggregated into an awareness percentage. If you only survey a few people, your results may not be all that representative of your total population's awareness. So growth marketers need to ensure that an adequate number of people are surveyed before they can trust survey results.
+
+Many survey websites, like SurveyMonkey, SurveyGizmo, Qualtrics, and others, can help you calculate specific numbers, but a good rule of thumb is to sample based on the margin of error you think is acceptable. The table we see here assumes a 5% p-value, which means a 95% confidence level.
+
+For example, if you survey 2,500 users on brand awareness and 60% are aware of the brand, that means the actual result is most likely between 58% and 62%.
+
+Another common challenge around accuracy is with incrementality surveys that ask, “What brought you here today?” Often, participants will simply suggest a channel that they’ve visited recently, even if they did not see you on the channel. This effect is most egregious for high-reach channels like TV.
+
+Next, let's talk about the survey audience.
+
+When you launch a survey, it’s normal to want to maximize the responses you can get, and to turn to distributing the survey as widely as possible in order to do that. However, there are several problems that emerge from this. For one, getting data from the right participants is mch more valuable than getting it from any participant. Another issue around our survey audience is that users are more likely to give higher fidelity answers if they feel like they're the right target audience for a survey. And finally, surveys can leak, which can reveal strategic plans to competitors that can be copied or disrupted.
+
+Therefore, good surveys use a combination of the following tactics to ensure that they not only get enough responses, but that those responses are high quality: survey screener questions, survey incentives, and survey vendors.
+
+Any survey that is more than a few questions in length should have screener questions. These are questions that verify that the user is in the intended target audience of a survey. Screener questions can include a variety of self-reported information. This might include demographic information, such as age, gender, or location. It could also include familiarity or use information, which would answer questions like, “Which of the following brands have you used?” or “Which of the following brands are you aware of?” We might also choose to leverage response validity tests, which are when we include fake answer responses and filter out users who select them. This is especially important with incentivized surveys, since unqualified users will try to appear like they qualify for an incentivized survey to get the payment—leaving you with bad data in your survey responses.
+
+This brings us to survey incentives. A lot of marketers will default to using incentives when they’re trying to increase response rates, but that's not always the right move. Incentivizing surveys can reduce the quality of your answers, as it can encourage people to fill out the survey as fast as they can for the highest return on their time. However, when you do use incentives, there are several types you can offer: cash or gift cards; coupon codes for a product; charity donations; and sweepstakes or lottery entries. The key is to match the incentive to the friction you need to overcome. If you’re surveying business professionals who are expected to be busy, you may need a higher incentive than surveying a broader consumer base.
+
+Lastly, when it comes to a target audience, many growth marketers will turn to vendors to help identify and attract the right people. Many survey vendors, like Qualtrics, Dynata, and others, have panels of pre-screened users. Vendors can help you contact and distribute the survey, offer incentives, and screen users. However, this is often an expensive option, so it should only be used where there is a highly inaccessible audience you need to survey.
+
+This brings us to our fourth and final consideration: output. Good growth marketers focus on asking the right questions in a survey. Great growth marketers think about how a survey will influence decisions, and then reverse engineer questions from there. The process of using surveys to inform decisions has three main steps: user responses, survey synthesis, and an informed decision.
+
+In order to ensure that the right questions are asked, it’s helpful to “pre-build” the survey synthesis. This can look like building dashboards, summary slides, or charts with fake data on what you expect the data to look like. You do this before you start collecting any survey results, which ensures that the data you collect can be easily and accurately aggregated into those dashboards, summary slides, or charts once it is collected.
+
+The worst thing you can do is launch an expensive, large-scale survey only to find out that you asked a question vaguely or incorrectly which prevented it from being effectively synthesized. Thinking through the output can change how questions are asked.
+
+For example, with an “Average Importance” survey, you might get results that suggest that every dimension is important. It often returns data like this, where turning the data into actionable insights becomes pretty difficult.
+
+Thinking ahead, you may determine that you need to prioritize which Key Performance Criteria you base your messaging around, and so you need to sort KPCs into distinct prioritization tiers—Tier 1, Tier 2, and Tier 3.
+
+This could lead you instead to choose an approach like Max-Diff, which asks users to compare KPCs relative to each other, and produces a relative importance score that increases the discrimination between options.
+
+As a growth marketer, it’s your responsibility to ensure that surveys are launched in a way where the results can be used with confidence.This can be done by being thorough in thinking through a survey's length, accuracy, audience, and output.
+
+We’ve now walked through our three different methods of testing. This wraps up our section on hypotheses and testing.

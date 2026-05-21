@@ -1,0 +1,103 @@
+In this section, we're walking through a four-part framework for technical fluency that focuses on the cornerstones of martech data.
+
+So far, we learned how data is structured in a given tool, and how first-party data is created through event instrumentation.
+
+In this lesson, we’ll continue our journey by exploring how third-party data enriches first-party data.
+
+First-party data and third-party data are combined to enhance the information that we’ve gathered about users and their behavior; this process is called data enrichment.
+
+Since martech can’t get a full view of the customer with just first-party data, data enrichment plays a critical role in helping companies achieve a holistic view of their customers.
+
+However, it’s important to understand that martech enrichment isn’t just a one-time event; it’s a process that happens often, and in many places across the stack. We’ll pinpoint three different kinds of data enrichment that need to happen in a martech stack. Understanding the nuances between them is key to building rich, organized, and useful data sets.
+
+The three types of enrichment are traditional warehouse enrichment, data-driven enrichment, and automatic tooling enrichment. Each of these types occurs in a different part of the martech stack, and the sources for third-party data differ among them.
+
+Understanding enrichment at this level of specificity is important for when you’re trying to diagnose discrepancies in data or adding new forms of enrichment to your data set. You’ll be empowered to have precise conversations about enrichment with your product and engineering peers, who need to understand exactly where the enrichment is happening in order to make meaningful decisions.
+
+We’ll begin with traditional
+
+warehouse enrichment, which is a manual process where engineers take data from first- and third-party sources to enrich an existing database or event stream.
+
+You’ll recall that data from first-party sources is collected directly from users or their interactions, while data from third-party sources is collected, licensed, or bought from external sources, like social media platforms and competitive intelligence tools.
+
+Since third-party sources aren’t necessarily connected to a stack, the data needs to be manually extracted and merged with an existing stack, which happens directly in the warehouse.
+
+Let’s say that you’ve collected some user event data, along with some transaction data on the users, and you want to manually add the transaction data as attributes.
+
+However, this would entail an engineering-intensive process that falls outside the scope of your role as a martech person, so your engineers would need to go into the warehouse and edit the data.
+
+Additionally, in order to use your data, you’d have to send it back to the CDP, because only the CDP can communicate with the tools that are downstream in the stack.
+
+Fortunately, this process is simplified by tools like dbt and Hightouch, which make it much easier to enrich your data and work with it directly in the warehouse. These tools work directly in the warehouse to clean up, organize, and enrich data, making this process easier, less manual, and therefore less prone to human error.
+
+Traditional warehouse enrichment is an extremely manual and time-consuming process that is highly prone to error and also very resource-intensive; but with the right tools, this advanced capability is now easy to do for a lot of teams that might not have had the resources to do it before.
+
+The second type of enrichment we’re covering is data-driven enrichment, which involves adding additional information to an object in order to increase both the number of data points it contains and its value to a marketer.
+
+Third-party data can come from a ton of tools like business intelligence vendors, location preference tools, or data-set providers; some examples of data-set providers are Experian, Zoominfo, 6Sense, and Clearbit.
+
+With data-driven enrichment, you buy a tool for the sole purpose of enriching your data with other attributes; the data is enriched in a warehouse or in a CDP.
+
+The way this process works is that you send a user profile, or even just a user’s email address, to one of the third-party tools we just mentioned. These tools will automatically look up every piece of data they have on the user and then turn out a newly enriched data source.
+
+You need several tools to facilitate this process within a martech stack, including a data warehouse to act as a single source of truth for incoming, enriched, and transformed data sources; and CDPs like Amplitude or Segment to generate user IDs and link them across different platforms to get a unified view of a user.
+
+We’ll walk you through a quick example to demonstrate how data-driven enrichment works.
+
+For this example, we’ll use Clearbit, which is a database tool that aggregates information about different users from across the web. This information might include users’ email addresses, their LinkedIn profiles, their companies, and so on.
+
+Clearbit can take a key piece of user information, like their email address, and gather additional information about the user, perhaps from their social media accounts, in order to build a clearer picture of who that user is and what their preferences are. This way, the user won’t need to fill out a long form, thereby eliminating a source of friction during a sign-up process. Tools like Clearbit are often used in lead scoring and lead routing for B2B businesses.
+
+Let’s imagine that Austin wants to sign up for marketing emails from the cereal company, Magic Spoon; he uses his personal email address to receive 10% off his first purchase. Clearbit can reverse lookup his email and gather information about Austin, like his workplace, Ramp, his role at Ramp, and his work email address, as well as detailed information about the company itself.
+
+This information takes the form of various data objects like demographic data, behavioral data, location data, transaction data, and social data that we either did not or could not collect during event instrumentation.
+
+Data-driven enrichment, however, makes it possible to collect this information, which helps martech operators better understand and communicate with their customers.
+
+There are two important things to keep in mind with data-driven enrichment. The first is that user IDs play an instrumental role in this process, because they enable us to identify and track users across different platforms and devices. This in turn allows us to combine their behaviors into one unified profile so that we can infer additional user attributes for segmentation or personalization purposes.
+
+The second thing is that enrichment is only as strong as its data sources. With users increasingly choosing to prevent third-party data collection by blocking cookies, installing ad-blockers, and opting out of tracking, sourcing rich user data has become more difficult.
+
+The final type of enrichment we’ll discuss in this lesson is automatic tooling enrichment, which occurs when a user profile is sent to another tool. The tool collects new information about the user and then automatically enriches the data.
+
+Automatic tooling enrichment happens after the use of a downstream marketing capability like lifecycle marketing, attribution, deep linking, or surveying.
+
+Consider an example involving a lifecycle marketing tool. When the tool sends emails to a list of existing customers, a whole new set of data is created to provide information on whether a user opened the email, or clicked on a link within the email.
+
+This data now needs to be collected and attached to our existing data on the user.
+
+In another example, consider a customer who visits a website and makes a purchase. An attribution tool can tell us which marketing channel brought the user to the website, and this new piece of information about where the customer came from can be added to the existing data.
+
+Automatic tooling enrichment is a highly automated process that requires minimal action when done with the right tools and integrations. It is often enabled in a CDP or a third-party tool’s user interface.
+
+However, if you end up choosing a tool that lacks third-party integrations, then the process can become more manual. As you’ll recall from our introduction to this program, you’d need to use an intermediary tool called an ETL to pull the net new data on a regular basis, and then send the data in batches back to the warehouse.
+
+Now, there are cases where the new data produced by the tools does not comprise of user attributes or event-based data. When this happens, automatic tooling enrichment instantly becomes less automatic and very challenging, because engineers now need to put in additional work to take the new data and convert it into something that can be understood in terms of users and events.
+
+They end up creating something that is known as a synthetic event; this is data that ends up getting treated as an event from a data perspective, but is manually created by an engineer, rather than by a physical user action on any owned and operated platforms.
+
+An example of a synthetic event is when a sales manager closes a sale and marks it as closed. No one “did” anything in this situation, but the system can record this as a synthetic event, indicating that a customer closed at a specific time or date. We’ll discuss synthetic events more extensively later in this program.
+
+We’ll illustrate each of the three types of enrichment in an example; let’s return to our previous example concerning Bill and his decision to sign up for Reforge. The information that you see here, which we’ve shown you before, is collected by a CDP.
+
+If we wanted to enter more data about Bill, like the name of his business, his industry, and a tax ID, we’d need to do this manually, via traditional data enrichment.
+
+Next, let’s say we want to receive new information about Bill; to do so, we send our existing data to Clearbit, which searches its database automatically based on what we tell it.
+
+Clearbit then sends this new data, which is represented by the array in the block of code, back to the CDP. This is our data-driven enrichment.
+
+Finally, we have some attribution data that was added via automatic tooling enrichment. As you'll recall from our introduction to this program, attribution vendors tell us which channel a customer comes from. In doing so, it will automatically add that new information both to the event and to the user profile. We send the customer data about Bill to the attribution vendor, and in return it gives us information about Bill’s user journey prior to Reforge.
+
+The three types of enrichment range from simpler and less effortful to highly complex and very effortful.
+
+For example, with traditional warehouse enrichment, an engineer needs to create a model and maintain it over time. This is very resource-intensive, because the model has to constantly change as new events are measured.
+
+On the other hand, with data-driven enrichment, some tools like Clearbit require you to upload a list of users. This is a resource-intensive but one-time activity, unless something major changes.
+
+And finally, automatic tooling enrichment is much less effortful and complex; tools like Braze attach email campaign data to your users and issue the events back to your warehouse.
+
+Knowing the level of effort that’s required to implement various changes is critical for prioritizing martech initiatives and scoping accurate timelines.
+
+Now that we’ve covered the three types of enrichment, you have a grasp on the level of specificity that’ll enable you to talk about data enrichment with your engineering partners.
+
+And that’s it for our lesson on how third-party data merges with first-party data to create rich data sets; it’s now time to understand how this data moves between our tools in the stack. We'll turn our attention to process in the next lesson.

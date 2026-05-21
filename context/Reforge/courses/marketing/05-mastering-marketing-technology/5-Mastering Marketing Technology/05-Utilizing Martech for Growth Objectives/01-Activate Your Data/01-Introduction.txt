@@ -1,0 +1,35 @@
+So far in this program, we’ve learned how to set your martech stack up for success and built our technical acumen to enable us to pursue opportunities for improving our stack.
+
+Once we had those foundations in place, we looked at how we can utilize martech to measure and analyze data.
+
+Now we’ll wrap things up by exploring how we can utilize that data to put wins on the board.
+
+At its core, martech exists to help marketing achieve its two primary goals: attracting the right audience to its funnel and converting them successfully. While marketing will define the specific initiatives, martech will need to communicate what’s possible and what’s not and ensure that the necessary infrastructure is in place.
+
+It can be difficult to know what data is possible to utilize at different points in the martech stack. By activating, we mean utilizing the data to improve elements of the funnel. Two types of activations often prove particularly challenging.
+
+The first is using data to determine whether customers should be routed to a self-serve or sales-led motion, and the second is using bottom-of-funnel data to inform top-of-funnel actions. Let’s quickly look at what makes these two activations uniquely challenging.
+
+If we’re working with either a purely self-serve or sales-led motion, things will be relatively easy, since this means that we’ll only have one main customer journey. While there might be various customizations within that flow, the overarching experience will remain the same.
+
+But if we’re operating in a context with both self-serve and sales-led motions, we’ll generally find ourselves dealing with two very different customer journeys, each of which is associated with different sections of our martech stack.
+
+Understanding how to utilize data to score a lead and then route it can often be challenging, and this is further complicated by the fact that we typically only have a few seconds to make that decision.
+
+Moving on to our second challenge, we know that data tends to flow linearly down our martech stack. When we’re thinking about this flow, top-of-funnel, or ToFu, data is everything we collect before the point of conversion, while bottom-of-funnel, or BoFU, data is everything that follows the moment of conversion. Naturally, within our customer journey, we collect ToFu data before we collect BoFu data.
+
+There are many ways to use ToFu data to inform BoFu actions. This is a natural sequence of events, and it tends to be pretty easy since ToFu data will generally already be in the proper object orientation and time is relatively on our side here.
+
+But unsurprisingly, when we try to reverse this dynamic, we run into challenges for those exact reasons. BoFu data is often either offline or created by third-party tools, rather than the CDP, which means that it’s often not in the right object orientation for use at the top of our funnel. These challenges are compounded by the fact that we have to solve them quickly to get BoFu data back to the top of the funnel in time for it to be valuable.
+
+Fortunately, it’s possible to overcome both of these challenges if we use the right tools and strategies.
+
+First, we need to have a deep understanding of what data sets are available, and how they can be used in different areas of the stack.
+
+Then we need to create an effective data activation strategy that takes into account those various data sets, how they should be connected, and how each funnel should use them for maximum benefit.
+
+In this module, we’ll look at three examples that show how we can overcome these challenges in different contexts.
+
+In the first, we’ll explore what lead scoring looks like in businesses with a self-serve motion at the top of the funnel and a sales-led motion for enterprise customers at the bottom of the funnel. Next, we’ll look at how to send BoFu data back to the top-of-funnel ad networks. Finally, we’ll turn our attention to a traditional B2C self-serve funnel and look at how we can use leading indicators to project lagging indicators.
+
+Now that we’ve got an overview of the challenges here, we’re ready to get started. In the next lesson, we’ll look at how to efficiently handle lead scoring across self-serve and sales-led motions.

@@ -1,0 +1,25 @@
+There are two primary methods of experimentation available, each with its own set of advantages and drawbacks.
+
+Platform A/B Testing
+
+On-platform testing consists of two flavors: Conversion Lift from Google and Meta, and A/B testing on each marketing platform (e.g., LinkedIn, emails, etc.). In Conversion Lift, the ad platform creates a control and test group automatically and serves your ad to the test group only. You then upload your conversion data (e.g. through Conversion API) and rely on the ad platform to compare impact for you. Platform A/B tests provide an easy way to test variations but come at the cost of handing over full control to the platform.
+
+The primary advantage of using either of these capabilities is their ease of implementation. However, a disadvantage is the lack of transparency regarding the experiment setup. Additionally, due to the individualized methodologies of each platform, one must become familiar with N distinct approaches, thereby raising the risk of errors.
+
+Geo Testing
+
+Geo-based testing (aka Matched Market Tests aka Holdout Testing) helps marketers test their hypotheses in real-world environments by exposing a particular population to an experiment while keeping other populations as controls. Advanced teams can use a synthetic control approach, which uses machine learning to identify and synthesize multiple regions to form your control and test groups. This approach provides the highest accuracy and least uncertainty in the results you can observe.
+
+The biggest advantage of using geo-based testing is that it generally works for any media channel. Another benefit is that it’s ad-platform agnostic. The biggest disadvantage of geo-based testing is that it requires you to develop the necessary statistics skillset on your team and collect geo-level data to setup the test.
+
+For channels without geo-targeting capabilities (e.g. podcast ad reads), you have to rely on pre-post type of tests where you apply ML models to interpret the effect of your advertising on our target metrics.
+
+There are various open source libraries for your marketing analyst. Geo Lift by Meta, Market Matching and Causal Impact by Google are two popular ones. These libraries help you design the test and also analyze the results of the test.
+
+Common Mistake
+
+Many marketers incorrectly assume that running an a/b test provided in platforms is sufficient. While those tests help you identify which ad (or email) variant is generating more impressions or clicks, they say nothing about the incremental impact of those variants on your target metric. Without connecting your marketing tests all the way to the target metric, your a/b testing may be misleading you.
+
+Tip
+
+Most marketers don’t have reliable geo-based meta data associated with their output metric. This prevents the use of geo-testing because you can’t isolate the effect of any channel or campaign by geo. Even if you’re early in your journey, set up geo data for your output metric.

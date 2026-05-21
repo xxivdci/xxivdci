@@ -1,0 +1,99 @@
+In the last lesson, we started our exploration of measurement by looking at the three common event types we encounter within conventional data sources: success, intent, and failure events.
+
+In this lesson, we’ll look at how we can approach measurement when we’re working with data that’s been derived from unconventional sources.
+
+One of the best ways to have a robust stack is to align a variety of different sources to a single object orientation. 99% of the time, these object orientations are going to be users and events.
+
+Sometimes it’s easy to see how data can map to these object orientations. For example, if we’re working with a traditional CRM, we could clearly map contacts to users and opportunities to events.
+
+Unfortunately, there are still a number of other touchpoints where it will be much less clear how to map to users and events. Take chatbot data for example. Chatbots often have an object orientation with a single object called “conversations,” and then each exchange is a data point. Since it’s far from obvious how that exchange data maps to users and events, companies often fail to fully leverage it toward an understanding of their customer journey, even though speaking with customer support can be a critical intent or failure event in the process.
+
+To avoid issues like this, we have to start with a simple philosophical realization: everything can be turned into users or events, it just takes some creativity. Great martech experts understand that there’s no limit to what can be molded into this object orientation. We’ll spend the rest of this lesson exploring how we can turn data from unconventional sources into user and event data.
+
+So we can define unconventional data sources as ones where it's not immediately clear how they will fit into a traditional object orientation. But how can we know if we’re dealing with this sort of source?
+
+We’ll start by looking at our customer journey and asking what the specific steps are that we want to build events around. For example, if a customer asks a clarifying question to a chatbot, this could easily sway their decision to purchase or not. Knowing that happened is important since we wouldn't want to be losing qualified leads at that stage.
+
+When one of these funnel events is identified, we then need to look at the unconventional data source to see how to eventify it.
+
+By eventifying, we mean that we’re taking non-event data and converting it into discrete, synthetic events. These are “fake” events that are issued by a server late in time, and we can construct them to measure or achieve some conversion funnel.
+
+For example, if a tool has an object like an email, conversation, or location geofence, we would want to convert this object into particular events that occur against this object; in these three cases, the respective event for each object would be: email sent, message sent, and user entered or exited. Any object type can be eventified when we can parse out the events that occur against it.
+
+Likewise, when events occur, tools will typically stamp user properties to the user object, so it may also be important to consider how you want to update the user object when an event occurs.
+
+Once we’ve determined what unconventional data we want to eventify, the first step is to ask our vendor if they have a way to convert the object to event-based object orientation, or if they've seen other companies eventify that piece of data. Oftentimes, they’ll be able to help and reduce the work needed to eventify the data. If we find that we need to eventify the data ourselves, there are three common approaches that we can use.
+
+The first is to implement a listener via an SDK, which we can write our own tracking code against. A listener is a piece of code on a website that waits for an event to occur, and when it does, it fires an API call, logging the event to the destination tool—often a CDP. This transformation occurs at the client layer, so by the time it makes it to the warehouse, the data has been eventified.
+
+The second approach is to use a webhook with the ability to transform data or write business logic. Here, we’d command the webhook to fire a single event when something happens, even if it’s not a standard event.
+
+And finally, we could pull any unconventional data into our warehouse, where we’d then transform it into a synthetic event. Once it’s been transformed, we could attach it to the relevant user and event objects.
+
+Let’s walk through a few examples of what using each of these methods looks like in practice.
+
+In our first example, Austin wanted to incorporate customer service data into the customer journey flow to understand the impact of chatbots on conversions and churn rates. To compare apples to apples and make use of this as a data point with the rest of the data in the stack, it needs to be in both the user and events. Unfortunately, no major chatbot tool is currently recording conversations in user and event object orientation. The tool Austin uses simply records each message in an array on an object called “conversation.”
+
+We’re starting with this example because Austin could successfully use any of the three strategies to solve this problem. We’ll look at each one separately, but before we do, we should note that Austin started by identifying the key actions he wanted to track, which included opening the chat, closing the chat, rating the conversation, and expressing interest in speaking with an enterprise representative.
+
+Now that we’ve got that context in place, let’s start by exploring how Austin could use a listener via an SDK. Here he could use a web listener to look for when the chat opens or closes, and then use the listener to translate those moments into Segment events. While web listeners are a more advanced concept in web or JS engineering, the core concept is that SDKs can emit events that can be converted to a format that aligns with your internal architecture. Austin used this for opening and closing chat events because the first and last messages were easier for the listener to create events from.
+
+To determine how the customer enjoyed the interaction, the listener was programmed to look for the message that followed Intercom's inquiry about how they would rate the chat. That message would be expected to contain a number from 1-5 indicating how the customer felt, which could then be coded as either positive or negative. To determine whether the person wanted to speak with an enterprise sales rep, the listener had to look for common clue words like "enterprise," "sales," "RFP,” and so on, which could be used as proxies for potentially wanting to speak with the sales team.
+
+The event was considered synthetic because every time a chatbot-driven SDK event was emitted, the client would call code to write a CDP event. Using the purchased tool, some light engineering was done on top of it to convert events between it and the CDP.
+
+Once these synthetic events were created at the client layer, they could be sent to the CDP if the listener called the CDP library, which meant that this data could be pushed to the warehouse in the right format downstream.
+
+One key benefit of this approach is that it could be achieved in relatively close to real-time.
+
+Next, we’ll look at the second method: using a webhook. He programmed it to fire an event when a user performed a specific action—in this case, rating the chat or mentioning certain keywords.
+
+Since webhooks have the ability to send and receive data, we have the flexibility to create and manage them in many different spots.
+
+One common place is an iPaaS tool—that is, an integration platform as a service. These are cloud-based platforms that enable organizations to create integrations between applications, data, and processes. They can be used for both cloud-based and on-premises environments. With an iPaaS, organizations can build custom integrations that connect disparate systems and automate processes.
+
+Another benefit of webhooks is that they can typically be done with nothing more than a simple HTML editor, though keep in mind that not all webhook tools are production-grade.
+
+Finally, let’s take a look at what the process would’ve been if Austin had pulled the data into a warehouse. Here, he would pull the raw object data of the conversation in its original array into the warehouse. Then, he could separate the array into individual pieces of data and write formulas to calculate key events like the first message send time and last message send time. He could also apply learning models to look for key-term mentions or tone of voice.
+
+Now let’s turn our attention and explore an example around how we can eventify sales data. Anything that gets noted inside of the CRM is a much easier piece of data to put into user and event object orientation. For example, in Salesforce, we find the concept of leads, contacts, companies, and opportunities. Within each of these, there are various properties. These can all be converted into our understanding of users, user properties, events, and event properties.
+
+Let’s imagine that our program collaborator Tony Ralph was working with a niche machine-learning product within Alphabet, and he wanted to understand how many existing Google Cloud prospects or customers might be interested in this niche product. Oftentimes marketing wants information from sales calls tracked that wasn’t recorded following the call.
+
+Unfortunately, sales teams have to make critical tradeoffs in their note-taking. On the one hand, it’s beneficial to try and capture as much as possible in a CRM after speaking with a prospect or a lead. On the other hand, if it takes a salesperson 30 minutes to fill out the CRM entry, that’s time that could be spent talking to another customer.
+
+In this case, there was no tag for interest in machine learning in Alphabet’s CRM, nor would it have been appropriate to ask members of our sales team to start tracking that, since it could easily have opened a can of worms where all teams within Alphabet would want their keywords tagged.
+
+Putting a new field to see who mentions the specific product Tony wanted to track would have provided an easy solution from a data-enrichment perspective. Tony’s team would then be able to convert any flag of the specific product or related terms, such as ML or AI, to an event. Then, this event would tell them that it might make sense to have a separate conversation with that person.
+
+Unfortunately, adding a field for all of these different terms would add time to the sales process. So, instead, Tony could mine the transcripts themselves. To eventify this data, Tony probably would have wanted to manipulate it within the warehouse. He could mass-upload all of the sales conversations into a translator and have it create a digest, and then run analytics to mine the transcripts for keywords. He’d then be able to create synthetic events for every customer touchpoint that mentioned the given set of keywords—and even have the system send us a clip of the recording itself.
+
+He’d want to avoid using a listener or webhook here since he’s dealing with retroactive recordings. With that said, if he determined it was valuable, he could potentially implement a listener that would live-read the transcripts of future sales calls and fire an event anytime a keyword is transcribed.
+
+Now let’s look at one final example, this time around unlocking in-store activity data. A few years ago, when Tony was working at Walmart, they launched Walmart+ as a competitor to Amazon Prime. In doing so, they faced both a clear opportunity and a clear problem.
+
+The opportunity was that, unlike Amazon, Walmart has an incredible touchpoint with customers in physical stores. This presented them with a ton of data that theoretically could be mined and used to create more personalized experiences online. While Amazon had the first-mover advantage for customers who liked purchasing online, Walmart had the advantage of converting historically in-person shoppers to a seamless online experience. For instance, if they could see that every month a customer buys the same paper products, Walmart would be able to suggest simply delivering those paper products right to them, which is a perspective Amazon didn’t have.
+
+The problem, unfortunately, was that tracking in-person behavior is tremendously difficult.
+
+Let’s look at one way they could have overcome this problem: connecting credit card data using the warehouse method. For customers who used a credit card in-person, and also used a credit card online at walmart.com(opens in a new tab), Walmart could have added their in-store transaction data to the digital user and event data by using the last 4 digits of their credit card combined with their last name as a new form of user ID.
+
+To do this, they would have needed to pull all of their Experian data into the warehouse and do some coding to create a new ID called CCID. Then they would have needed to pull their in-person point-of-sale data and attach the cart as event properties to a synthetic event, which was a trip to the store. They would also have needed to attach these synthetic events to the respective CCID. Finally, they would have needed to take their online purchase data and, again, create a CCID.
+
+This would have solved for a decent chunk of the customers, but it has two big flaws. First It would only have been able to identify customers who used the same credit card both online and in-person. This ignores anyone who purchased in cash, which is a major subset of Walmart customers. Second, their unique competitive advantage was being able to convert customers who hadn’t purchased online before to now purchase online.
+
+Granted, this approach would still have opened up a lot of opportunities to convert one-time purchasers to Walmart+ subscribers, but it only would have gotten them halfway. This is a core reason why many companies choose to create attractive reward programs. This forces customers to tie their brick-and-mortar purchases to an online account. Then the martech team doesn’t need to create CCIDs, as they can simply match the reward account information.
+
+Note that in this case, Walmart would have needed to use the warehouse method, since they were dealing with offline data.
+
+Though it wouldn’t necessarily have led to the success that Walmart wanted, this example gives us a clear picture of the role that new unconventional forms of user IDs can play when we need to eventify offline data.
+
+Before we conclude, let's quickly discuss another form of non-digital events: geolocation. Burger King famously used this technology to send a push notification with a special coupon whenever a customer was near a McDonald's location. So how did they do this, and what was the role of synthetic events in it?
+
+Location vendors help us determine the location of consumers, assuming that they’ve given permission for physical location tracking. In this case, Burger King first downloaded publicly available information on the address of every McDonald's location. Then, using a listener within the location vendor, they compared the user's location with the list of McDonald's stores. Through this SDK, they were able to write a rule stating that if anyone walks within a certain radius, a synthetic event should be created in the CDP.
+
+Using a listener here was crucial since this data needed to be in real-time. The CDP then sent that synthetic event to their lifecycle messaging vendor, which had an automated command to send a coupon via push notification when the synthetic event occurred.
+
+This concept of eventifying real-life actions can also be applied to events such as attending a conference, dinner, or sales meeting.
+
+With that, we’ve wrapped up our consideration of how to deal with eventifying unconventional data sources. In the next lesson, we’ll turn our attention to another critical measurement activity: attribution.

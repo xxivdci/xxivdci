@@ -1,0 +1,77 @@
+In the previous lesson, we introduced the martech ecosystem, and then explored some common challenges that leaders face when creating a strategy for their stack.
+
+In this lesson, we’ll turn our attention to the first two key components of a stack—data inputs and data storage—and cover the tasks that each performs, as well as how they interact together. Understanding this taxonomy is the first step to mapping out a new martech stack or updating an existing one. We’ll also empower marketing leaders to have informed conversations with their technical counterpoints by explaining the necessary concepts underlying the performance of these components.
+
+With this shared language, we’ll simplify conversations around vendors and capabilities, creating a mechanism for communication and alignment.
+
+We’ll begin our journey with data inputs. At the start of any martech stack, you have your core sources of data, which include both product and other data sources that the team needs to achieve its goals. The entire martech stack relies on rich, robust, and well-constructed data sets.
+
+Specifically, we’ll start with two key types of data: owned and operated data from platforms like apps and websites, and data from third-party marketing sources such as email, social media, display ads, and search.
+
+With owned data, it’s probably obvious that if a user fills out a form, the data is stored somewhere, but it might be less obvious how other types of data are captured, such as clicking a button or watching a video.
+
+Data that comes from your application can occur in a variety of object types, a programming term for the way that data is structured, such as product or event data. An example of varied object data would be the pages and blocks—that is, the units of data—collected by Notion, a project management and note-taking workspace. Filling out a form, as we just mentioned, is an example of editing a block.
+
+By comparison, event data is a standard way of collecting user and activity data about customers and leads engaging with your product. It allows you to understand how groups of consumers interact with your products, and makes it possible to target, acquire, and engage existing users with marketing campaigns. An example of event data could be clicking a button, viewing a page, or even making a purchase.
+
+When an event occurs, a process called event instrumentation will capture and pair a record of it with known user information. We can define event instrumentation as the process and product of tracking users and their activities across both owned and third-party platforms. For users who are signed in, it will capture information like name, email address, and phone number. Unknown users, meanwhile, will also have information, such as IP address, phone size, screen size, device type, and location, captured for each event.
+
+This data is coded by the data schema, or logic, in the language of the device, and each device often has a different language. For instance, Objective-C or Swift is typical for iOS, while Javascript or Python is typical for web. Later, we’ll talk about how data from various inputs is merged and reformatted to achieve a complete data set from a range of inputs.
+
+Data from third parties is typically collected through software development kits, or SDKs. SDKs help engineers access APIs, so in order to understand how an SDK works, we must first define an API.
+
+An API, or application programming interface, is how computers talk to vendors. They are computer languages or references that tell a software, product, or application what to do. For example, when you hit “start call” in Zoom, an API is transmitting that event to Zoom’s software and triggering the call to start.
+
+SDKs serve as a simplified vehicle to a technology’s API. You can think of an API as the internal mechanism of a calculator, and an SDK as the panel and keys. SDKs nicely package an API’s backend and convert the complicated engineering into something that is much simpler. In essence, SDKs create a usable entry-point for engineers to build and access.
+
+It’s important to note that before SDKs or APIs, third-party data required extensive, and often prohibitive, engineering work. Thanks to the proliferation of APIs and SDKs, it has become significantly easier and faster for engineers to work with external data, enabling them to focus on creating new products, rather than spending expensive engineering resources rebuilding what already exists.
+
+Now that we’re capturing data, both internally and externally, we need somewhere to house it, which brings us to data storage, our second component. Data storage serves as the backbone for our martech stack, enabling us to house the data from various inputs. Although seemingly simple, data storage has its fair share of complexities, and does more than just maintain data. Storage facilities also identify users, incorporate event data, and create audiences or user cohorts.
+
+Over the last 10 years, two tools have emerged to house data and act as the central source of truth in the data stack: customer data platforms, or CDPs, and data warehouses.
+
+We’ll focus on CDPs first. A CDP pulls in, stores, enriches, and pushes out data.
+
+A marketing technology stack, at its core, needs to be able to collect data on user actions, which are referred to as “events.” But, before we can record actions, we need to identify our users. Herein lies the original purpose of the CDP, which is to create a customer identification system.
+
+Historically, data management platforms, or DMPs, allowed marketers to place and collect information using third-party cookies, a user tracking mechanism. CDPs improve on this approach by merging anonymous cookie data with owned event data, delivering a more complete view of a user as they move down the funnel from unknown leads to known customers. This allows for new types of targeted, deterministic ad marketing and product analysis.
+
+Let’s walk through some of the benefits of CDPs. These include the ability to collect event instrumentation information from owned and operated products, maintain a systematic user identification system, and create user audiences.
+
+For example, a CDP can identify users across known and unknown states as they log in, log out, and use new browsers, merging users together along the way if they’re the same person.
+
+CDPs also have the ability to communicate with third-party platforms, pulling in rich, initiative-specific data and controlling the flow of data between vendors.
+
+And finally, CDPs merge event data, such as browsing and purchasing history, with customer profiles, enabling marketers to create targeted campaigns based on their behavior. For all of these reasons, the CDP is the first entry point to our stack, and, as we previously mentioned, the central source of truth for many marketers.
+
+However, CDPs do have some limitations. First, they can be costly, as you typically pay by quantity of data or users. As your company scales, CDPs become more expensive with the added cost of managing data. Additionally, they only store data within a limited timeframe, usually 60-90 days, which necessities a secondary, long-term data storage vendor. Finally, they limit the amount of customization engineers can make, because they’re intended to be a plug and play solution.
+
+It’s important to note that CDPs are either web-first, meaning that they prioritize integrations with other web-based tools, or mobile- and web-first, meaning that they have integrations with both. If you have a company where mobile plays a large role in your acquisition, it will likely make sense to choose a CDP that has strong mobile integrations. Some commonly used CDPs include Segment, mParticle, Rudderstack, Lytics, SimonData, ActionIQ, Amperity, and Blueshift.
+
+Now, let’s talk about data warehouses, which are vendors where all of your company data is collected and stored. The primary purpose of warehouses is storage. They can store extremely large quantities of data, going back to the inception of your company, at a relatively low cost. This is an important distinction because, as we mentioned earlier, CDPs only collect data for a limited time.
+
+Data warehouses can be programmed to perform tasks similar to CDPs, like receiving third-party data and assigning user identification systems, but this requires significant engineering customization. So, its key strength—data storage—is also its limitation, since anything else you want it to do will require a higher lift from your engineering team. A few popular data warehouse vendors include Amazon Redshift, Google BigQuery, Snowflake, and Azure.
+
+At this point, you might be wondering if you have to choose between CDPs and warehouses, and the easy answer is no. In fact, most martech stacks we’ve seen have both, because CDPs are not designed for data storage , which means your warehouse is the ultimate destination for your data. CDPs are the conveyor belt, helping collect data according to your parameters.
+
+That said, if you do have both, only one can be the ultimate source of truth for the organization in the case of inconsistencies. For example, if you’re analyzing purchasing data and your warehouse and CDP show different figures, you need to know which one is accurate. You can then focus your energy on figuring out why the other is reflecting a different value. This need for a single source of truth leads us to two competing methodologies: CDP-first or warehouse-first.
+
+A CDP-first methodology treats the CDP as the ultimate source of truth for event instrumentation, and the place where you collect and funnel all of your data. With this approach, you’ll typically have your inputs pushing data to the CDP, where the data is put into a common language, and then sent back and forth between the data warehouse purely for storage.
+
+Let’s quickly run through the advantages of a CDP-first approach. These include streamlined data collection, a reduction in complexity and confusion, easier debugging when things go wrong, easier solutioning when you update your systems, and a simple data intake strategy.
+
+But there are also drawbacks. A CDP-first approach limits the amount of customization and control you have over your data, can be cost prohibitive, and doesn’t allow for much flexibility, requiring high effort to scale your system.
+
+Companies with few technical resources, no data warehouse, and limited marketing and growth proficiencies would be better off choosing a CDP-first approach.
+
+A warehouse-first approach, meanwhile, treats the warehouse as the ultimate source of truth. While you might use a CDP as a tool to pull in event instrumentation data when leveraging this approach, you might also pull event instrumentation and other data sources from other vendors straight to your warehouse. Therefore, data is already being collected in a warehouse, and the warehouse can forward it to a CDP to help systematically distribute the data to various capability providers.
+
+A warehouse-first approach gives you more control over your data, allowing engineers to customize it based on business needs and moderate its intricacies. It also helps keep costs down, instead of fluctuating based on the amount of data stored.
+
+However, these benefits can also be drawbacks. This approach creates greater flexibility, but also greater complexity, which can be confusing and intimidating, leading to uncertainty for non-technical leadership alignment. It also centralizes control to technical stakeholders, decreasing some teams’ abilities to influence data collection efforts.
+
+Companies with substantial technical acumen and resources, or companies that have data as their core product, would benefit from choosing a warehouse-first approach.
+
+To recap, all of our data comes to the center of our martech stack, our data storage. Despite its name, this step in the process is far more involved than just storing data. Data is pulled in, translated, sorted, and tied to user data.  Then, it is stored and pushed out to our next component category, data capabilities.
+
+In the next lesson, we’ll discuss the remaining components of a martech stack: data capabilities and data federation.

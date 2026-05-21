@@ -1,0 +1,59 @@
+Overview
+--------
+.Too often, growth marketers build ineffective strategies because they don’t understand channels they aren’t familiar with. We’ve seen this play out in a few different ways.
+
+First, some marketers wrongly assume all channels operate like the ones they know. They end up force-fitting frameworks and tools from one channel to the next. But when the strategy doesn't effectively transfer across channels, suboptimal performance is often the outcome.
+
+- As our program co-creator Mark Fiske puts it, “A lot of marketers try to treat all channels like ‘their’ channel. TV can't be managed like pay-per-click advertising (PPC), yet we try to apply the same playbooks.”
+
+Mark encountered this situation early in his career as a digital marketer. He had deep PPC and paid-social experience, and he wanted to apply that same playbook to scaling radio advertising.
+
+- Mark describes his experience: “I met with dozens of ad networks and inventory sources, trying to find the holy grail. I found myself getting frustrated with the level of targeting and optimized to a handful of programs with the lowest CPMs, or cost per thousand impressions.”
+
+Since he was used to a high level of targeting in his prior world of performance digital, this approach to optimization seemed like a good idea. But by failing to assess the unique characteristics of radio, and what drives strong performance for that channel, the playbook failed miserably.
+
+Eventually, Mark brought in a consultant who explained that on radio, price is far from the most relevant factor—others, such as creative type and placement, are much more impactful. In the end, Mark launched a testing strategy that made radio a top five channel for his organization.
+
+- Brittany Bingham adds, “All channels are unique—what types of audiences you can reach there, the dynamics and how to use them, how you measure performance, the execution skills required, and more. Overlooking these differences is a sure way to set up for failure.”
+
+- The second common issue we often see around unfamiliar channels is that some marketers try to become experts in all channels. They get deep in the weeds because they want to understand every intricacy in the same way they did when they had a more narrow focus. Brittany warns that, “It’s the classic ‘what got you here, won't get you there’ challenge.”
+
+Simply put, this is a low-leverage approach. You’re immersed in the details of learning new channels while you could be refining the strategy and leading the team. This misuse of time and focus distracts marketers from initiatives that could help them drive better outcomes in the growth model.
+
+- It’s also demotivating, because in the effort to become an expert, growth marketers often wind up micromanaging others on the team. Mark says, “When I transitioned to a team leadership role, I tried to apply the 'go deep, be an expert' playbook, but it didn’t work. I felt overwhelmed, and I wound up micromanaging my team in the process of ‘going deep.’”
+
+And the third common issue we see is that some marketers rely on top-down categories to make sense of the variety of channels out there, and end up missing important nuances as a result.
+
+For example, some marketers group channels into categories based on the type of skillset required to operate them. While this approach may be helpful for quick assessments or resource planning, it comes with severe limitations. That’s because principles that are common across channels in a category are simply too high-level to be broadly applied, and channels constantly evolve within their category.
+
+Let's look at search and social as an example. Although both require an analytical-marketing skillset, they can drive different outcomes for your business. At the category level, search and social channels seem like they'd only be relevant for capturing lower-funnel, high-intent consumers. However, when you look at each channel individually, you can see that many social channels can also be used to generate awareness. These channel types also scale differently. Search channels have an explosion of efficiency when you move from the second page of results to the first, whereas most social channels see more linear scaling.
+
+- Instead of assuming that one channel will function just like the next, we need a system for understanding the dynamics of an unfamiliar channel—one that helps us evaluate their true potential and identify potential problems. Brittany says, “One skillset that becomes really valuable is knowing the right questions to ask to discover and flag potential problems, even if you are not familiar with running a particular channel.”
+
+To develop this skillset, we’ll walk through an assessment approach to understand the dynamics of an unfamiliar channel. This approach evaluates unfamiliar channels through three lenses: channel fit, channel behaviors, and channel controls.
+
+When we assess channel fit, we start with an understanding of our user’s relationship with the channel. Then we assess whether or not the channel is a “fit” for our business, based on the foundations of our strategy.
+
+Next, we assess the channel behaviors so that we can better understand its dynamics and likely performance, in order to be able to make an informed investment decision.
+
+And last, we'll consider what controls the channel provides. Controls are things such as targetability, measurability, and other factors that give you the ability to adjust your approach on a channel and assess performance over time.
+
+Let’s look at how SEO could be viewed through these three lenses. If we were assessing channel fit for SEO, we’d consider things like whether or not our user is accessible via SEO, what they’re doing when they go to the channel, and the role SEO would play in the growth model.
+
+For behaviors, we’d consider the effort it takes to start up an SEO channel, how long it takes to see an impact, and the competition in the space.
+
+And for controls, we might consider the fact that the channel has low targetability.
+
+We’ll use this type of assessment to evaluate unfamiliar channels for our marketing portfolio. Throughout this module, we’re going to talk through how to assess channel attributes and provide examples. Though we’ll provide multiple examples of different business models, it’s important to note that the attributes can look different for a given channel depending on your growth model, use cases, and objectives.
+
+For an example, let’s consider a channel like paid search, which is often a high-intent channel, where marketers can find customers who are ready to convert and transact right away.
+
+Consider a clothing company like Lulus.  Someone searching for dresses tends is likely ready to buy one when they find something they like. They have higher intent to find and purchase a dress, making them more likely to convert from a paid-search ad for Lulus. So paid search is a high-intent channel for a company like Lulus. Their strategies on that channel would focus on increasing conversion likelihood.
+
+In contrast, consider a product like Uber Freight, which provides logistics and transportation services for companies that need to ship goods, or for those with capacity to carry goods. Companies will spend a long time modeling out their freight needs and budgets before making a decision to partner with a freight company. Even if a potential customer searched for “flexible freight services” and Uber Freight was able to deliver a paid ad, they would likely have low intent to transact immediately.
+
+So, paid search may be a low-intent channel for a product like Uber Freight, and their paid-search strategies would focus on driving behaviors to increase consideration, instead of driving an immediate transaction.
+
+So when evaluating channel attributes, always consider these examples and assess how the channel applies to your growth model. We encourage you to consider a few channels that are unfamiliar to you and work through their attributes in the “Channel Attributes” tab of the Evaluating Channels template(opens in a new tab).
+
+By the end of this section, you’ll have the tools to identify unfamiliar channels in your template and assess their attributes in the context of your marketing portfolio. In future modules, we’ll go deeper on this list of channels by prioritizing them within our portfolio, sequencing their strategy, and, ultimately, allocating investment.

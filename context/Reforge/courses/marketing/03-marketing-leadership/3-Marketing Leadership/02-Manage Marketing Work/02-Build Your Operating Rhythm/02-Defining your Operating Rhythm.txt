@@ -1,0 +1,77 @@
+In the last lesson, we talked about the three primary challenges that arise when it comes to setting up your operating rhythm.
+
+The first of those challenges is that marketing leaders struggle to determine who should be involved, what forums the communication should happen in, and how often communication should take place.
+
+We created the Marketing Operating Rhythm Guide to help marketing leaders determine which communication touchpoints to set up.
+
+The guide outlines three key components of your rhythm: the key purposes you should create touchpoints around, how often touchpoints should occur, relative to one another and who should be in attendance.
+
+Your operating rhythm should include touchpoints that are oriented around seven key purposes: metrics and milestone reviews, major initiative check-ins, strategy reviews, cross-functional check-ins, OKR planning, budgeting, and staffing strategy. We’ve organized these purposes in the Operating Rhythm Guide based on level of frequency and senior stakeholder involvement needed for them to be effective.
+
+We’ll get into the details of what we mean by each of these purposes, but first it’s important to understand that frequency level and senior involvement are inversely related. In other words, the more frequently a touchpoint needs to happen, the less involved senior stakeholders need to be in that touchpoint. And vice versa, the touchpoints that occur less often are ones where senior stakeholders are more heavily involved. Kiran thinks of this in terms of opportunity cost. “In a world of limited time and competing priorities, there’s always a tradeoff between opportunity cost of time and value generated. The meeting’s value should more than cover the cost of having people attend the meeting.”
+
+Let’s dig into the specifics of high, medium, and low frequency touchpoints, and their connection to senior involvement. Touchpoints categorized as high-frequency should happen daily or weekly, and senior stakeholder involvement is limited, meaning they either only attend on occasion or they have no involvement at all.
+
+Metrics and milestone reviews are categorized as high frequency touchpoints because they focus on the day-to-day work of both your marketing team and cross-functional stakeholders. The purpose for these reviews is to monitor progress against key metrics and milestones; and when necessary, to make adjustments in day-to-day work or priorities to improve performance. The operational metrics and milestones discussed in these touchpoints will eventually feed strategic decisions.
+
+Let’s see what this can look like in practice. FanDuel’s acquisition team developed a cadence of metrics and milestone reviews at both the campaign and channel level. Individuals running campaigns would monitor the campaigns on a daily basis and make adjustments to campaign targeting and creative if necessary. Members of the acquisition team would touch base multiple times a week to discuss campaign performance, discuss issues, and address any blockers to tactical campaign execution. In addition, the acquisition team would meet on a weekly basis to discuss higher-level channel performance, like the rollup of campaigns, against weekly KPIs. This way they could get an understanding of what is driving performance, where there are shortfalls, and adjust course when necessary.
+
+Another high frequency touchpoint is major initiative check-ins involving the initiative lead, relevant working team members, and, temporarily, the accountable marketing leader. Its main purpose is to monitor progress and resolve blockers for new strategic initiatives, like new products or campaign launches. Senior marketing leader involvement may be high initially to ensure initial progress is building momentum according to plan, but once the initiative is set up, this rhythm disappears and gets folded back into regular metric and milestone reviews.
+
+Medium-frequency touchpoints should happen one level less frequently than your high-frequency touchpoints. So if your high-frequency touchpoints are daily, do these weekly. If your high-frequency touchpoints are weekly, do these bi-weekly or monthly. Senior stakeholders should be involved in driving those touchpoints alongside the stakeholders closest to the day-to-day work.
+
+These include strategy reviews, which involve both the CMO and the marketing domain or function lead. The main purpose for these touchpoints is to review progress against OKRs and North Star metrics, celebrate wins, determine forward-looking strategic priorities, and resolve major issues escalated by the team. The idea here is to cover similar content to what gets covered in the metrics and milestones review, but at a higher level, and use that to inform larger strategic changes. The main question to answer here is: how does our performance inform our forward-looking investments and strategic priorities?
+
+To give you an idea of what this looks like realistically, let’s continue with the FanDuel example. While the acquisition team would have meetings multiple times a week, the full marketing team would have monthly meetings that included all marketing departments and the CMO.
+
+Here, the team would share high-level channel performance against monthly metrics and key learnings from campaigns and experiments. The team would also share upcoming priorities and key campaigns where they need support from other teams, like creative or marketing analytics, and identify initiatives where other teams need support from them.
+
+Cross-functional check-ins are another type of medium frequency touchpoint.  Key cross-functional department leads across product, engineering, and finance should attend these meetings. Departments that you work with closely should be informed of progress against metrics and milestones, and consulted on strategic changes that will impact their work. This can be done by including them in relevant metrics and milestone reviews, getting involved in relevant touchpoints for their department, or setting up an additional rhythm with them to cover these topics.
+
+As with any touchpoint, we want to balance efficiency and relevance when it comes to engaging with cross-functional stakeholders. If the information you want to share is similar across cross-functional stakeholders, pull them into the same marketing meeting.
+
+For example, if you’re working on a GTM launch plan for a new product and have new findings to share that will inform your pricing strategy, you’d probably want to pull product and sales into the same marketing-led meeting. Both of these partners will care about your findings, and you all need to align on how those findings impact the launch plan. So it makes sense for both of them to be in the room together to discuss this topic.
+
+If the information varies significantly across stakeholders, engage them separately.
+
+Continuing this example, let’s imagine you’re also hoping to discuss your new brand launch campaign with the user education team in the same week. If you tried to bundle this topic in with the pricing strategy topic and invite all stakeholders to the same meeting, it might feel pretty chaotic and inefficient for your attendees. Even if it’s the most efficient way to get things done for you. In this case, it’s best to find a separate time with the user education team, since what’s most relevant for them right now is the brand launch campaign, not your pricing update.
+
+We want to be mindful of their time, so being targeted when pulling cross-functional stakeholders into our rhythm is important. For example, only invite them to a portion of an existing meeting that will be helpful to them, not a full meeting where 90% of the topics won’t be relevant.
+
+At the same time, proactively look for opportunities to jump into their rhythms to get up to speed. Especially in cases where you need to engage an audience that is already communicating in an existing forum, it makes sense for you to go to them instead of having them come to you.
+
+If none of the existing options work, you can set up a new rhythm. We talk about signals that this may make sense later on in this section.
+
+And finally, we have low frequency touchpoints, which should happen quarterly, and should be driven by senior stakeholders, with input from their teams. The low frequency rhythms may not necessarily be owned by you as a marketing leader. Nonetheless, it’s important for you to be aware that these are happening, and to be prepared to contribute to these rhythms; the decisions made in these forums will have downstream implications that impact the day-to-day work that gets done on your team.
+
+OKR planning is a key low frequency touchpoint that the CMO, domain or function leads, key cross-functional department leads, and company execs should attend. The main purpose is to define OKRs for the upcoming period by adding to, removing, or changing existing OKRs. It can also include a review of progress against existing OKRs and be a forum to celebrate wins. Key cross-functional leads are usually consulted on OKRs that will impact their work and company execs are consulted on proposed changes.
+
+Budgeting touchpoints usually include the CMO and your finance counterpart. They’re focused on determining the marketing media budget, opex budget, and headcount budget for the upcoming period.
+
+Staffing strategy touchpoints usually involve our HR counterparts, with whom we discuss and determine org design changes, hiring plans, and any compensation changes for the upcoming period.
+
+In addition to these rhythms, your company will likely have a monthly or quarterly business review—or MBR and QBR as they’re commonly known—set up as a forum for updates and issue resolution across the company’s department leaders. This review serves as a connection point across the different departments, and is critical for marketing leaders to participate in. But as it relates to content, there shouldn’t be anything net new prepared here. The discussions and decisions made in the marketing operating rhythms identified above will feed into what marketing shares in these broader, more senior forums.
+
+One key component of your Operating Rhythm is “celebrating wins” at the medium and low frequency level touchpoints. Marketing leaders know what celebrating wins means conceptually, but it’s often the first thing to be brushed over. Celebrating wins isn’t just about creating “feel-good” moments on your team; it’s about giving people the motivation they need to work towards the next big win. Christine Ponzio, VP of People at Reforge, puts it this way: “When I go on a hike, I’m always looking for the next scenic outlook where I can enjoy the view, drink some water, eat some trail mix, and then move on. These ‘outlook moments’ are really critical to motivate your team on a long climb.”
+
+Celebrating wins can and should show up in multiple ways: Kiran included “big wins” and “team member shoutouts” as agenda items in monthly team meetings where he highlighted key workstreams and team members.
+
+Stephanie has seen this take the form of giving team members space to share their work and wins themselves in company town halls. But, big wins don’t necessarily have to be public. A good supplement to “celebrating wins” in your operating rhythm is 1:1 acknowledgment and praise in the form of an individual Slack or email. Kiran says, “Direct messages get the greatest positive reaction of any celebration. Their manager will tell me later, ‘That message made their day!’”
+
+The operating rhythm guide will help you determine which touchpoints you need to set up, the cadence for when they should occur, and who should be in attendance. But do they always need to be meetings? Changing the format of your operating rhythm is one way of evolving it over time to ensure that it continues to serve its intended purpose.
+
+There are plenty of async channels that can be great alternatives to meetings, including emails, Slack or Teams, Notion docs, and Loom recordings. And just like Kiran said, live meetings have an opportunity cost because we don’t have an infinite amount of time. You want to make sure that the topics you’re choosing to cover live are the ones that you need to cover live. Everything else can be done more efficiently somewhere else.
+
+Brittany Bingham, VP of Marketing at Guru, shares a good rule of thumb to keep in mind: "If you can achieve actionability, accountability, and urgency asynchronously, choose the asynchronous channel. Otherwise, start with a meeting and reduce the live commitment over time to the extent that you can.
+
+So, when it comes to the big question of live versus async, we recommend choosing the lowest friction channel where the following conditions can all be met: The first is actionability: Do attendees know what actions they need to take before, during, and after the touchpoint? Second is accountability: Do attendees actually take the required actions before, during, and after the touchpoint? And third comes urgency: Does the touchpoint drive action within an appropriate timeline?
+
+There are a few common symptoms that arise if you aren’t meeting these criteria with an async touchpoint: The work isn’t getting done post-touchpoint—either because next steps aren’t clear, or because it’s not clear who is supposed to do them. The work gets done to some degree, but it’s incomplete, inconsistent, or delayed. If you’re noticing these symptoms,  switch to a live meeting to establish a habit around the actions to take, who’s responsible, and when they need to be done. Making touchpoint format decisions can’t be done in a vacuum. Some teams or companies may be accustomed to operating in a live format by default. In cases like this, where you’re confident that a touchpoint should be async but you’re in an environment that doesn’t typically operate in that way, sequencing to async can be a good solution.
+
+For example, if you launch a new dashboard, you might still need to have a live meeting to review the insights, establish a habit of reviewing and accountability for what actions people need to take based on the results. Later, you can start to phase out the live meetings once your team is accustomed to reviewing and interpreting the dashboard themselves. To help ease that transition, you might introduce a Slack channel that produces automated dashboard summaries, where your team can discuss questions or changes as needed, without dedicating live time to it. It might be the case that you have one or two more live meetings alongside the slack channel just to review expectations and address any remaining questions about the dashboard.  But from there, the team can establish this async habit. In this example, the live touchpoint was helpful in establishing expectations around what work the team needs to do before, during, and after the touchpoint. That way, once the live touchpoint gets removed, the work can still continue uninterrupted.
+
+Kiran says, “You have to consider the environment your team is used to, because doing something that doesn’t fit within those norms can have a change management cost. But, that shouldn’t stop you from doing the right thing.”
+
+We now have a guide that will help us determine a touchpoint cadence, who should be involved, and what forums the communication should happen in.
+
+In the next lesson, we’ll tackle the second core challenge to establishing an effective operating rhythm: identifying issues.

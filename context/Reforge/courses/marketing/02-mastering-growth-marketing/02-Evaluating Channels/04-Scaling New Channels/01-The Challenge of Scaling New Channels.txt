@@ -1,0 +1,41 @@
+The Challenge of Scaling New Channels
+-------------------------------------
+.So far, we’ve talked about how growth marketers need to be able to evaluate, understand, and scale new channels into their portfolio to drive growth outcomes.
+
+We started by tackling the first challenge: assessing unfamiliar channels. We evaluated channels across three different types of attributes: fit, behaviors, and controls.
+
+Channel fit assesses the user relationship with a channel and how the channel would align with your strategic foundations.
+
+Channel behaviors assess the mechanics of a channel.
+
+And channel controls consider the tools available to adjust your approach and assess performance over time.
+
+Then, we talked about the nuances that emerging channels introduce, including both the unique opportunities and challenges they present.
+
+We looked at these for three different types of emerging channels—new to the world, new to a platform, and new to an industry—and also considered some critical sources of conviction for assessing their potential in your portfolio.
+
+Now, we’ll cover the third challenge: testing and scaling new channels. Understanding the dynamics of a channel often isn’t enough to succeed with a new channel.
+
+Many growth marketing teams struggle to regularly test and scale unfamiliar channels. As a result, they have a portfolio which is overly concentrated on a few key channels, often Google and Facebook.
+
+This is problematic for a couple of key reasons. First, competition increases. As we’ve mentioned, the presence of competition can very quickly impact channel performance, increase costs, and erode your ability to drive growth outcomes. And second, channels evolve. We talked about how channels set their rules, which can make it increasingly difficult to customize your needs within them.
+
+There are countless stories of companies that relied too heavily on a handful of channels and struggled to readjust their strategy when the channel policies changed. For example, in 2016, Mark Zuckerberg predicted that Facebook would primarily consist of video within the next five years. This announcement, along with some misleading video engagement metrics, prompted an industry-wide “pivot to video.” Companies like BuzzFeed, Mic, and Vice rushed to replace entire teams of writers with video producers, and Facebook even briefly paid these brands to create video content for the platform.
+
+Less than two years later, BuzzFeed had missed its key revenue targets despite investing heavily in Facebook video. Then, Facebook announced plans to de-emphasize video from publishers and brands, and to promote content from family and friends instead. This fundamentally changed the viability of the channel for publishers like BuzzFeed.  Ultimately, BuzzFeed faced mass layoffs and had to reorganize its entire business operations to recover.
+
+The third problem that stems from having an overly concentrated portfolio is strategic shifts. Strategy shifts over time, and you need the ability to shift your portfolio as it evolves.
+
+We need a reliable system for scaling new channels in order to be able to respond to things like consumer behavior shifts, which might take the form of your audience spending more time in other places, or evolution within your product, which might require you to find audiences in new places. To withstand each of these changes, you need to be able to evolve and adapt your channel portfolio when other channels become a better fit for your strategy. This enables growth marketers to de-risk their portfolio of channels, strategies, and tactics—and ultimately, to be able to drive consistent, reliable growth outcomes.
+
+So, what differentiates teams that regularly test and scale new channels from those that don’t? First, they establish the right foundation for testing new channels.
+
+Scaling a new channel is a lot like flying an airplane. It takes time, the right conditions, and the right approach to work up enough speed to get off the ground.
+
+Then once it’s left the ground, we can see how it flies in the air. Growth marketers who are able to consistently scale new channels set the right foundations for scale.
+
+The second thing that differentiates these teams is that they take an audience-first approach to any new channel test. Instead of copy-and-pasting a strategy from one channel to another, they start a new channel test with the right inputs.
+
+The inputs to their new channel strategy begin with how the audience experiences that channel, and adjusts from there.
+
+In the next lesson, we’ll dive into tactics for setting the right foundations for scale.

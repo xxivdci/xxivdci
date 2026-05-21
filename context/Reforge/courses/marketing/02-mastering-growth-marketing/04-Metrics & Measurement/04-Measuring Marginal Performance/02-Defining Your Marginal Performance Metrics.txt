@@ -1,0 +1,61 @@
+Defining Your Marginal Performance Metrics
+------------------------------------------
+.In the last lesson, we explained why averages are misleading, and introduced marginal performance as an alternative way of measuring performance. We then walked through two common use cases for marginal performance: one for acquisition strategies, which was based around Monday.com(opens in a new tab), and one for lifecycle strategies, around Duolingo. For the next two lessons, we’ll focus on marginal performance for acquisition strategies.
+
+In this lesson, we'll walk through how to define your marginal performance metrics depending on your use case and investment thesis.
+
+Earlier, we talked about three archetypes of an investment thesis: monolithic and mature, growth seekers, and learning and emerging. We said that those within the monolithic and mature archetype value profitability and predictability, sometimes viewing marketing as a cost center. Growth seekers, meanwhile, are prioritizing their investment strategy for revenue growth at all costs. And those in the learning and emerging phase need to prioritize revenue growth, but have an eye on profitability.
+
+When it comes to paid channel investments, there are three different metrics you can use to analyze marginal performance: total revenue; net return, or the profit after removing cost of media, cost of the product, and other expenses; and net return percentage, or the net return divided by total revenue.
+
+Depending on where your investment thesis falls across the spectrum, you’ll want to evaluate marginal returns using a different metric. While you should determine the right metric for your product based on your business’ specific strategy and goals, when in doubt: monolithic and mature archetypes often focus on net return percentage; growth seeker archetypes often focus on total revenue; and if you have the financial flexibility to choose, go with net return. It’s important to form a perspective on how you want to measure marginal performance, because each approach will lead to significant differences in outcome.
+
+Let’s walk through an example using the single channel non-brand search for the product Bloomscape, an online store for plants. Let's assume that the financial return rate is 30%. This means that after you remove the cost of the plants and other expenses, the net value you keep from the revenue is about 30%. Note that this is not the rate at which customers send back their products for returns or exchanges.
+
+We’ll also assume the average order value from a converted user or customer is $200.
+
+So let’s look at the marginal returns for one channel: non-brand search. We can leverage the forecasting tools from our search engine to model out the impact of changing bids, ranging from a 300% increase to a 50% decrease, and forecast how this impacts a wide variety of metrics.
+
+- This forecasting would include things such as the expected click volume from that bid;
+
+- expected media cost from that bid, or the volume of clicks times the cost per click;
+
+- impression volume, or the number of searchers that see the ad;
+
+and conversion volume, orthe number of customers that would purchase or convert from a campaign of that size.
+
+So once we get this information, we want to layer on our two assumptions—that, an average order rate of $200 and a return rate of 30%—to calculate our three marginal returns metrics: total revenue from the orders; the net return from the orders, or profit after we remove the cost of the media, cost of the plants, and other expenses; and the net return percentage, or net return divided by total revenue.
+
+First, let’s multiply the average order value by the number of conversions to get our total revenue for each bid.
+
+Second, we’ll get the net return, by multiplying the return rate and the revenue, and then subtracting media costs.
+
+Last, we’ll get the net return percentage, or the ratio of net return to total revenue from the strategy.
+
+When we look at marginal returns across multiple bid scenarios and marginal returns metrics, we have a lot of different options to consider. The marginal returns metric we choose will have an impact on the investment decision we make.
+
+For example, if we optimize for marginal returns on a percentage basis, we'll pick the bid change that generates the highest percentage net return. In this case, it’s a decrease of 50% in cost per, which produces a net return of 24%—though if this was Bloomscape’s objective, they might test decreasing bids even further.
+
+Some businesses may be in net return percentage maximization mode, whether it’s to manage cash flow or demonstrate improvements in expense management. This is often the case for the monolithic and mature archetypes.
+
+Another situation where you may optimize for the net return percentage is for predictability in situations where the potential revenue from a converted user or customer can vary wildly.
+
+For example, SurveyMonkey optimized using net return percentage because the potential revenue from a converted user could vary widely based on the product or subscription they chose, along with firmographic information, such as their market.
+
+If we optimize marginal returns for the largest total revenue, we'd pick the bid change with the highest conversion value at a net return greater than or equal to 0. In this example, that would be somewhere between an increase of 200% and 300%, which produce net returns of $37,600 and $39,800, respectively.
+
+Businesses that are in a hurry to be first to market, have big bets on future monetization, or need to get viral coefficients going, may focus on optimizing for the strategy that generates the largest revenue or conversion volume. This is common with the Growth Seeker archetypes.
+
+If we optimize marginal returns using net return dollars, we'll pick the bid change with the highest net return revenue. Here, this would be an increase of 10%, at $3770.
+
+When you have the financial flexibility to choose, you should focus on net return. Why? Because net return percentage often leaves money on the table, while total revenue can lead to unprofitable spending.
+
+Let’s look again at our example.
+
+Compared with net return percentage, the net return approach generates 72% more in net return dollars. And compared with revenue volume maximization, a net return approach generates $4100 more in net return.
+
+- As a growth marketer, this is also an area where you need to consider the tradeoffs, and influence your cross-functional partners if the financial constraints don't make sense for the business. As Mark Fiske says, "Great growth marketers know how to evaluate these tradeoffs and push back on financial constraints when a different approach would benefit the company."
+
+You can now select the right marginal performance metric for your product, based on the investment thesis you defined in the last module. Document this selection in the “Marginal Performance” tab of the Metrics and Measurement template(opens in a new tab), including any rationale based on your investment thesis and the tradeoffs that we walked through for each of these metrics.
+
+Next, we’ll move on to measuring these marginal performance metrics.

@@ -1,0 +1,55 @@
+Revisiting Foundations
+----------------------
+.In the last few sections, we laid out our two growth marketing foundations, the use case map and the growth model.
+
+These elements are crucial, because as you transition to a broader growth marketing role, your foundation needs to support a bigger scope of initiatives and channels, which means you need a stronger and broader foundation.
+
+As you build that foundation, your role evolves to require more cross-functional influence. You become a leader of a marketing function rather than an individual contributor. And without a strong grounding in these foundations, we can end up with growth-marketing strategies that feel like we're throwing spaghetti against the wall to see what sticks.
+
+We’ve focused so far on how to build a strong strategic foundation. In this lesson, we’ll discuss how to know when you should revisit that foundation. Though it’s important to know what drove success in the past, it’s important to regularly revisit your growth marketing foundations and define what success looks like going forward.
+
+Think about it this way: most growth marketers are not starting their marketing efforts from scratch. They don't get the opportunity to build a growth model or define use cases from the start. Additionally, once our foundations are established, they aren't evergreen. Because our context is constantly evolving, we need to revisit our foundations regularly.
+
+When we don't adjust our foundations to a new context, we often end up replicating a strategy in situations that don't fit. And this can create all kinds of problems, such as hitting a wall with our channels, strategies, and tactics, where we’re unable to scale and unsure how to adjust. It can also lead to acquiring low value users, as well as softening retention.
+
+There are three main drivers that should prompt us to revisit our foundations: the product, the market, and the audience.
+
+Let's look at how these drivers can create gaps in our foundation, starting with the fact that our product is constantly evolving. We might introduce new features, add or remove functionality, improve our user experience, or alter any number of other factors.
+
+Dropbox, for instance, started out with standard cloud storage. Since then, they've added a lot of other features, from small-scale changes, such as admin controls, to a massive evolution of the product like Dropbox Paper.
+
+With this product evolution, the use case for Dropbox changes. At the beginning, Dropbox focused on problems like document storage and sharing, and they’ve shifted to focus on solving problems around creation and collaboration.
+
+As part of this evolution, the growth model also changes, and new types of loops are created. Dropbox users who use Paper collaborate on documents. This can create new viral acquisition loops, where users invite others to collaborate on documents. It can also create new retention loops, where users comment on docs, getting other users back into the product.
+
+As a result, our growth marketing strategy evolves in areas such as the channels we’re leveraging, how we assess LTV, targeting, and messaging strategies. So, when we add new features or products, we want to revisit our strategic foundations.
+
+Now, let's look at the second thing that can create gaps in our foundations, the market. Since the competitive landscape is constantly shifting, and market needs are always evolving,  your competitors are bound to make an impact on your foundations.
+
+For example, let's look at Netflix. Back in 2012, Netflix was an alternative to cable, DVR, or Hulu. Today, the industry is a lot more competitive—there's HBO Max, Prime Video, Apple TV, Disney Plus, and many, many more.
+
+- With this market evolution, their use cases changed. Netflix originally solved for use cases like, "I'm bored" or "I want to stream all my old favorite shows and movies." As more competitors emerged to solve these problems, and as consumer expectations increased, Netflix had to revisit the ideal customer profile, and the “why” that their product is focused on, in order to increase their differentiation from the alternatives. They've responded to these changes in the market by shifting focus to solving other use cases like, “I want to watch original shows.”
+
+With the evolution of the market, the growth model also changes. To build an organic habit with viewers, and a social viral loop with interesting content, it’s no longer enough to just be a high-quality streaming service. Now Netflix needs to create more original high-quality content, which provides more retention and acquisition opportunities. They need to think about how they personalize more as that library grows, and potentially create more partnerships to block out the rest of the competition. They’ve also evolved their monetization model to adjust for things like multiple viewers on the same account, which requires adjustments in their channels, strategies, and tactics, as well as in the level of investment and messaging.
+
+Let's look at the third driver that can cause gaps in our foundation: the audience.
+
+A lot of successful products start out by solving problems for a very specific audience. We can think about this like a circle with a growing target.  As these products grow, they expand from this core user base of early adopters to a marginal audience. From there, they often expand to a more diverse mass audience, as well as to new geographies. This means we keep adding more layers to our circle.
+
+As a result, the audience we originally built our foundations for may no longer be the primary audience we're trying to reach with our growth-marketing strategy. This creates gaps in our foundations.
+
+For example, take a product like Eventbrite. When they first launched, their early adopters were tech bloggers and tech conferences. But over time, the audience expanded to include a wide range of event organizers, from small-business owners organizing a meetup to large organizations hosting a conference for their employees, or even a giant music festival.
+
+As audiences expand, our ideal customer profiles shift. These new audiences often use the product to solve different problems, creating new use cases. In our Eventbrite example, early adopters have a use case for a free ticketing solution. Larger hosts have a use case for assessing event performance.
+
+Similarly, the growth model changes. Originally, small organizers hosting free events were acquired and drove viral loops. When someone organized a free event using Eventbrite, others would RSVP to their Eventbrite page, and a certain percentage of them would become free event organizers, repeating the steps of the loop. But as Eventbrite evolved to larger organizations, the viral loops weren't enough to get them to convert. Larger hosts were best acquired through sales loops, which require different levers in our growth-marketing strategy, like a lead qualification approach or different types of channels and touchpoints.
+
+All of these changes—to our product, market, and audience—create gaps in our foundation that we need to revisit for our growth marketing strategy.
+
+Despite the importance of revisiting foundations, a lot of people take a "set it and forget it" approach to their growth marketing foundations, and fail to revisit.
+
+There are a few different reasons why this happens. The first is effort. It takes time to reevaluate, and there's always another fire to put out. As such, It's easier to iterate and optimize based on your existing understanding than to reassess your foundation again with a fresh perspective. Incentives are another common reason for this failure to reassess. For a lot of roles, the incentives aren’t aligned to thinking about the bigger picture. As you move into a broader growth marketing role, there's typically a bigger incentive to understand the holistic foundation of your business, but that's not always the case. And a third common reason is process, as few organizations have a process in place for revisiting foundations. The best ones, however, incorporate reflection into their standardized planning processes.
+
+This wraps up our introductory module on growth marketing.
+
+In the next module, we will dive into evaluating channels.

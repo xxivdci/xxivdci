@@ -1,0 +1,43 @@
+In the previous section, we discussed why successful marketing orgs need to evolve as their team, strategy, and the broader company scales.
+
+Hiring is a key unlock in that evolution. As marketing leaders, it’s our job to build a team with the expertise that can execute and scale an ever-changing strategy over time. But doing this successfully is more complicated than we realize, because of how heavily marketing roles can vary.
+
+Let’s paint this abstract picture more clearly. Say our marketing strategy historically focused on leveraging paid channels to drive acquisition. So we created a foundational team of marketers who understand paid channels deeply. This team knows which triggers and messages are most effective in driving signups, traffic to the point of purchase, and conversions. Some team members have technical knowledge around making ad bids and measuring incrementality, while others have expertise in launching campaigns on the relevant paid channels, from Google and Facebook to out-of-home billboards. As we can see, there’s already a ton of variety within our team’s paid channel and acquisition expertise.
+
+But now there’s a strategy evolution: the team needs to drive greater retention and engagement with existing users. That means there’s a gap in our team’s expertise that we need to fill. Should we hire a lifecycle marketing leader who can build a cross-channel strategy that drives retention and engagement across the customer lifecycle? Or do we need someone more familiar with the technicalities of setting up and executing email and SMS marketing campaigns? Again the variety continues to expand, making the hiring process even more complicated.
+
+Over time, our strategy changes yet again. We commit to driving greater awareness and consideration across our target audience. That means we need brand marketing expertise. We need someone to help us refresh our brand to resonate with our new target audience. This will require structured creativity; not just someone who can come up with good ideas, but someone who knows how to prioritize and validate them through surveys and focus groups.
+
+We also need to get better at monitoring brand health on an ongoing basis. We have marketing analysts on other parts of our team, but haven’t yet made an analyst hire specifically for brand marketing—and we aren’t sure what we need to look for in the hiring process to find the right candidate.
+
+The point here is that while the ultimate goal is to collectively deliver on our North Stars and strategy, the distinct bodies of work needed to accomplish that strategy require significantly different skillsets. Agata puts it this way: “As a marketing leader responsible for delivering on your strategy, you need to be the ultimate hiring manager in your company.”
+
+And yet, becoming the ultimate hiring manager isn’t easy, and many struggle to hire the right talent for the work they need to do. This stems from 3 common mistakes.
+
+The first mistake is not clearly scoping the role. With competing priorities, it can be tempting to say, “We need someone to work on brand,” and stop short of defining the scope of the actual brand work needed to deliver the strategy. But when we don’t start with a clear perspective on the problem we’re trying to solve, and what is needed to solve it, the risk of mishiring is high. We might hire someone who is extremely strong in specific areas, checking all the right boxes in theory, only to realize later on that we actually needed them to do something completely different in order to achieve the marketing and business outcomes we care about.
+
+Kiran experienced this firsthand when he made a brand marketing hire. He knew he needed someone to lead brand marketing, but assumed the work would largely revolve around producing excellent brand ads. In reality, the work that was actually needed was to define the target audience through consumer insight and market analysis. Because the scope of the role didn’t get into enough depth around the exact type of brand marketing work to be done, Kiran made a hire who was strong at brand ads, but didn’t have experience in defining target audiences or running consumer insights.
+
+Andrew confirms this, saying, “One of the most common mistakes I see is not fully defining the gap. If you don’t flesh out why you need to hire for this role, you risk mishiring for the problem at hand.”
+
+The second mistake is when marketing leaders don't specify or define the key hard competencies needed to be effective within that scope.
+
+Instead, they either write job descriptions using vague skillsets based on similar functional roles within the company, or they describe the job using broad domain responsibilities instead of zoning in on job level and specific activities within the domain.
+
+For example, if a marketing leader named Ruben is going to write “analysis” as one of the core competencies for a new marketing analyst job description, chances are he’s going to attract a wide variety of applicants. A channel analyst who’s great at running lift tests and measuring incrementality will not have the same analysis skillset as someone who’s an expert on measuring and monitoring brand health.
+
+Let’s look at it another way. Say Ruben knows he needs to hire for the growth marketing team, but doesn’t consider the level of experience he needs. He’ll end up writing a job description that’s too vague and too broad.
+
+A senior hire who’s going to own his growth marketing strategy will likely have different day-to-day responsibilities than a more junior hire who’s responsible for setting up and launching channel campaigns. Without that specificity and breakdown, it’s harder to source candidates who are truly excellent at the specific activities they’ll need to own day-to-day.
+
+Stephanie says, “I often see marketing leaders take a one-dimensional approach to defining key competencies. They default to functional skills and domain knowledge without thinking about how they intersect, which can get them into trouble.”
+
+The third common mistake is that marketing leaders don't weigh soft skills enough in their evaluation of candidates, even though they’re critical to a marketer’s success.
+
+Focusing on hard competencies like developing a new strategy or analyzing a set of data can feel more important and more objective than testing for resilience and adaptability, for instance. But in reality, resilience and adaptability can be really critical attributes for someone to succeed in a role. When marketing leaders don’t define these attributes up front, or assess them during the hiring process, they end up hiring folks who have good experience, but still struggle or fail in the role.
+
+Kiran says, “A candidate can be perfectly capable of the work you want them to do, yet still be a bad hire for your org. You need to think about the attributes needed to succeed specifically on your team or at your company.”
+
+In this section, we’ll walk through how you can avoid these three mistakes when hiring for new capabilities in your marketing org. We’ll start by walking through how to accurately scope the work before kicking off your search, to ensure that the role you hire for is the one you actually need to deliver the strategy. We’ll then introduce a marketing competency matrix that defines the breadth of marketing skills you might need on your team. We’ll explain how you can use the matrix components as building blocks to define the hard competencies needed for a new role. And last, we’ll define soft skills and show you how to identify and evaluate them in your hiring process to make not just a good hire, but the right hire.
+
+At the end of this section, you’ll have the frameworks and tools you need to bring in the right talent and effectively deliver your marketing strategy.

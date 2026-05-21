@@ -1,0 +1,75 @@
+Operationalizing Incrementality
+-------------------------------
+.So far in this section, we’ve walked through how to do the initial setup for your incrementality measurement program. We determined potential upside, selected a measurement method, and, for lift tests, set up key testing parameters: sample size and test length.
+
+These steps will help you gather your first batch of incremental performance data. But there’s more to be done to turn one incrementality measurement into a program that is regularly used and updated over time. In this lesson, we’re going to talk about how to operationalize your incrementality model.
+
+When we measure the incrementality of different marketing levers, we get insights from these tests and analyses that we’ll build into a model that shows incremental performance. This is usually a percentage that represents the share of results that were truly incremental.
+
+There are two challenges for operationalizing the insights from your incrementality assessments: you need to make them actionable for the front-line team, and you need to revisit them frequently. Let's talk about the first piece: making incrementality insights actionable.
+
+Often, incrementality results are rolled up to a higher level for broader allocation decisions. In other organizations, incrementality reporting is used to defend budget decisions with Financial Planning & Analysis during quarterly budgeting, then not used for operational decisions or shared with the growth marketing team.
+
+- Mark Fiske says, "If a growth marketing team member operates solely based on their day-to-day reporting and the marketing executives are the only one viewing incremental results, you’ve already failed. Prior to implementing an approach to measure incrementality, it is important to understand how day-to-day growth marketers will use the insights to make decisions."
+
+Growth marketers need to understand the relative incrementality of their marketing levers in order to make effective decisions and tradeoffs. They also need to understand the context for why channel levers have different levels of investment to minimize confusion about allocation decisions.
+
+The best way to make incrementality insights actionable for a team is by using them to adjust their targets directly. Let's consider a simple example where you are testing incremental lift across three channel levers: non-brand SEM, programmatic display, and YouTube. For simplicity’s sake, let's assume that the operational reporting from the channel shows that the channel drove 1,000 conversions each. For non-brand SEM and programmatic display, the operational reporting is based on last-click conversions. For YouTube, the operational reporting is based on first-click conversions.
+
+Then you run incrementality testing on each of the channels, which shows 850 incremental volume from non-brand SEM, 550 incremental volume from programmatic display, and 900 incremental volume from YouTube.
+
+The first step in making this exercise more operational is actually talking about the insights with your channel managers. However, sharing that their channel was 55% incremental isn't all that actionable—what are they really going to do with that information when they start to optimize?
+
+To make the insight more actionable, we need to use the incremental insights we get across channels to adjust CPA targets.
+
+From the incremental insights, we can identify a percentage that serves as a multiplier for each channel.
+
+For example, non-brand SEM drove 85% of the results that the operational reporting showed. We can use this percentage to adjust the CPA target accordingly, and adjust for the incremental impact of the channel. Similarly, we can do the same to adjust the CPA target down for programmatic display and YouTube.
+
+This is a simple example, but highlights how we can make incremental insights more actionable for our single channel owners and increase our ability to optimize for impact.
+
+Next, let's talk about determining the testing cadence for your program. One of the biggest challenges with incrementality is that the things that drive incremental performance are constantly changing. A lot of growth marketers fall victim to the “set it and forget it” mentality. But in reality, your understanding of what is driving incremental value needs to evolve regularly.
+
+We’ve talked about S-Curve, where all channels and tactics go through phases of testing, takeoff, maturity, and discontinuity in performance. As marketing levers evolve in different S-curve stages, their ability to drive incremental performance evolves.
+
+When we say that touchpoints or channels provide incremental lift, it is not a static definition. Instead, it’s an evolving understanding that needs to be revisited and refined as levers evolve, consumer behaviors shift, and your strategy changes. Any insights from measuring incremental performance must be revisited, because a meaningful change in digital strategy or channel composition means incremental multipliers lose relevance.
+
+For example, a Facebook ads lift test at $50,000/month and a frequency of 4 impressions per user per month likely has a very different impact and incremental level once that spend scales to $250,000/month and 12 impressions per user month. Even if you've run lift tests or ad hoc measurement in the past to estimate incremental performance, these tests need to be re-run at a regular cadence.
+
+So how often should we revisit? In an ideal world, you should be updating the measurements as often as you can. Let’s say it takes you 2 weeks to gather enough data to have a statistically significant sample, 2 weeks to analyze and share the results, and another 1-2 months to implement and adjust your strategy. This would put you on a quarterly refresh cycle, assuming you have the resources to test 4 times per year.
+
+But let’s say you have limited resources available for testing and can’t commit to a regular refresh cadence. If that’s the case, you should commit to a regular check-in cadence. The goal of these check-ins should be to determine whether or not you should refresh your incrementality estimates. You can use the following five considerations to help you make this decision.
+
+First, you should aim to refresh your estimates at least once per year. Especially for early-stage startups, a lot can change in your business and growth marketing strategies in one year, and those changes will impact the incremental performance of your levers. Refreshing on a yearly cadence also gives your team ample time to focus on other priorities and runway to plan and set up the tests properly.
+
+With this as your minimum bar, the next 4 factors can help you determine whether or not you should refresh an estimate sooner than a year.
+
+First, take stock of the notable changes made to your growth marketing strategy since the last time you measured incrementality. Specifically, it’s important to note changes in spend and media mix, which could both have an influence on the number and type of touchpoints you have with your customers.
+
+For example, an incrementality test at $5,000 spend in a given channel will likely yield very different results than at $500,000, because your users will encounter more touchpoints on that channel than before. Similarly, incrementality measured for a given user journey with 5 touchpoints will yield different results than the measurement of a journey with 3 additional touchpoints on new channels.
+
+As a general rule of thumb for larger investment channels, if your % spend on a marketing lever has shifted by more than 10%, or if the number of touchpoints in your journey has changed by over 25%, you should refresh your estimate of incremental value. In addition, any larger changes to your strategy—like a shift in target audience or growth model loops— or the market—like a new competitor, new alternatives, or new lever policies (like iOS 14.5)—may impact your ability to bring in customers at the same rate that you previously did.
+
+Next, prioritize the levers that make up the greatest portion of your growth marketing spend, and levers with questionable profitability.
+
+If you’re a large-scale company spending hundreds of millions on growth marketing levers, it’s likely worth your time to conduct incrementality refresh measurements across all of your levers on a regular basis. But assuming you’re operating at a smaller scale, you should prioritize the levers that make up a greater portion of your spend. Those levers are where having an accurate sense of incrementality can really make a difference in performance. As a general rule of thumb, any lever that makes up over 20% of your growth marketing spend should be tested at least once a quarter.
+
+On the other hand, it’s also important to keep an eye on levers that may or may not be profitable. Let’s say you’ve measured the % incremental on brand paid search, and that incremental value compared to the cost of brand paid search means you’re only getting a slightly positive return on it. It’s worth retesting this lever a few months later to pressure test that you are actually getting incremental value to justify continued investment in it.
+
+Then, ask whether the characteristics of certain levers might make you more or less certain in the incrementality estimates you were able to obtain.
+
+View-based channels are one example of this. Users might not be expected to click the ad to engage with it, even if it impacted their decision to purchase, so click-based incrementality measures may not fully reflect the value that channel had on your performance. On the flip side, you have to trust that a view indicates that the user was exposed to the touchpoint when that may or may not be the case.
+
+Similarly, the position of your touchpoint in the user journey can also impact certainty. It’s likely that the first and last touchpoints played some kind of meaningful role to the user, but it’s a bit harder to decipher the incrementality of the touchpoints that sit in the middle of that journey.
+
+For levers like this, you should aim to refresh more frequently than once a year. This can help you gather additional data to validate your initial estimate.
+
+And finally, assess the potential performance that may be lost by running an additional holdout test.
+
+Let’s say you’re considering running a lift test on Facebook and need 5,000 potential customers in your control group—these are the users that will not be shown an ad. This means that at most, you could be losing 5,000 conversions. If this makes up 0.1% of your average conversions in a given month, then it’s probably worth running the test. You can then use the results from the test to make smarter investments across touchpoints for the rest of your 5 million customers, more than making up for the potential loss of 5,000 conversions.
+
+But now, let’s imagine you’re at a much younger company that’s bringing in 500,000 customers per year. If this lift test could potentially cost you 10% of those customers, it’s worth looking at alternative measurement approaches or holding off on that additional test until you’ve sufficiently bolstered your customer base.
+
+You can use these considerations as a checklist to determine whether or not it’s time to refresh your incrementality estimates. We’ve included this list in the Metrics and Measurement template(opens in a new tab) for your reference when setting up your program.
+
+This wraps up our section on Incrementality. In the next section, we’ll look at how to measure marginal performance.

@@ -1,0 +1,101 @@
+We'll start the journey of ensuring a successful GTM launch by evaluating launch performance.
+
+To successfully do this, we’ll need to project the actual performance to determine if the launch will drive the year-one goal.
+
+For example, if the launch goal is $10MM in annual recurring revenue by end of year, we need to look at what we’ve achieved so far and project the trendline to see if we’re on track to meet, or exceed, this number.
+
+To do this analysis, you’ll need a cumulative time-series graph with “time” on the x-axis and the launch-goal core metric from the measurement plan on the y-axis. But as we mentioned in the last lesson, the newness of the launch, the volume of marketing activities in the launch plan, and other unpredictable external factors make it unlikely that the graph will appear linear. It will usually have some spikes.
+
+While these are often beneficial, they tend to obscure the true trend line, making it difficult to know whether performance is actually on target to hit the year-one goal. Because of that, we’ll need to remove the spikes from the data before we can evaluate launch performance.
+
+So in this lesson, we’ll focus on identifying the outlier spikes in a cumulative time-series graph, isolating and learning from outlier spikes using root cause analysis and segmentation, and forecasting steady-state performance to determine if we’re on track for success.
+
+Before we talk about how to remove spikes, it’s important to understand why it’s worth doing. Spikes lead to two primary risks. First, assuming that a temporary spike is predictive of steady-state growth results in false confidence that the launch is on track to meet long-term goals.
+
+While spikes can be a great way to demonstrate the short-term ROI of marketing spend, they shouldn’t be included in projections for long-term performance. This is primarily because in most cases, the performance bump from a spike is temporary. A spike caused by a viral tweet or an on-air mention of the product is hard to predict, harder to manufacture, and impossible to steadily maintain for a long period of time. So if the only reason we’re experiencing a spike in launch performance is because of a unique event, or a temporary series of events, it doesn’t make sense to count on that spike to boost performance long-term.
+
+It’s worth mentioning that while it’s possible for a spike to fuel an organic growth loop and produce ongoing growth, this is dependent on two factors: we would need to have a strong growth loop in place at launch and the spike would need to deliver customers who have the intent to purchase and use the product immediately.
+
+Without those circumstances in place, the impact of the spike will likely disappear.
+
+To illustrate this with an example, let’s say your launch campaign has a $10 million ARR Y1 goal, and you’re hoping to generate $2 million in the first month. Due to a huge spike, the launch actually achieves $4 million in the first month. With this performance, you might be tempted to deem the launch a success.
+
+Now assume that after month one, the launch only generates $250,000 per month. Even with the initial spike, this growth rate wouldn’t be enough to hit the year-one goal. But if you don’t account for this spike, you could easily fail to realize you’re off track until it’s too late.
+
+This leads to the second risk associated with spikes in the data. While they aren’t inherently bad, spikes make diagnosing problems more difficult, since they don’t always impact each area equally. For example, a spike in retention might come with a dip in conversion, or a spike in conversion might come with a drop-off in engagement or retention.
+
+Imagine that a new product is trending on social media. In this case, we're likely to see abnormally high reach, but conversion might underperform because not everyone who sees the post and visits the product’s website will be in the target audience.
+
+Days later, when the product is no longer trending, we might see a drop in reach, but an incredibly high conversion rate due to an outage or scandal at a competitor platform. With huge swings like that, it’s impossible to assess how it’s going, let alone to diagnose underlying problems.
+
+Now that we know why we need to separate outlier spikes, we’re going to follow a four-step process to achieve a steady-state graph. We’ll go through the process once, but it’s important to note that if a launch has multiple segments, and therefore multiple goals, you’ll want to repeat this process for each goal and its corresponding core metric.
+
+As we go through this, you can follow along in the Evaluating Launch Performance template(opens in a new tab), which also includes an example around HubSpot to provide further context.
+
+The first step is to identify outlier spikes. Quantitatively, we can define a spike as a 20% or greater change in day-over-day, week-over-week, or month-over-month performance. We know by now that a spike might be normal, or it might be an outlier.
+
+There are two common types of normal spikes. The first is the initial spike, which typically occurs in the initial period following the launch. This period usually lasts about four weeks, but the amount of time depends on how you timed your big splashes, as well as the amount of time it takes for potential customers to make a purchase decision. While this is normal and good, you'll still want to focus your analysis of this data after that spike has stabilized.
+
+The second type of normal spike is associated with renewals. In subscription businesses, for example, there’s usually a churn drop that occurs at the point of renewal. For a monthly subscription, this tends to occur at the beginning or end of the month. This is also a normal spike and should be treated the same way as the initial spike data.
+
+Let’s take a look at an example. Here we see there is an abnormal period in the first month, followed by a dip when the end-of-month comes and some users churn. These become a natural, recurring part of a normalized growth trend.
+
+If we identify a normal spike, we should focus our analysis after the spike has stabilized. But outlier spikes are a different story. As we discussed previously, while these may be random or planned, the takeaway is that we can’t count on them to continue occurring regularly. Instead, to understand steady-state performance, we need to identify them and exclude them from the data.
+
+To identify outlier spikes, convert your cumulative time-series graph to the percentage-change view most appropriate for your circumstances. In most cases, you’ll want to examine the percentage change on a day-over-day and week-over-week basis after the initial normal spike. Any delta exceeding 20%, whether positive or negative, should be deemed an outlier spike.
+
+If there aren’t any, we can move to the final step of forecasting our steady-state performance. However, if the graph continues to have outlier spikes, we now need to identify their root cause.
+
+There are three common root causes for outlier spikes. The first is marketing efforts. This happens when a channel, or even multiple channels, greatly over- or underperforms against targets. To determine if this is the case, examine channel performance on your measurement plan to determine if an over- or underperforming channel is driving the spike.
+
+The next common root cause is product issues. Here, outlier spikes may be caused by issues with things like the sign-up experience, page loading speed, or product defects. These issues are less likely to cause an outlier spike than marketing efforts, but they’re still important to examine in order to rule them out. For example, if we see a sudden dip in conversion, we can check with engineering to ensure that we didn’t have any planned or unplanned outages. If the negative spike is still occurring, it’s a good idea to go through the user journey on a few different devices and browsers to ensure everything is operational.
+
+The last common root cause is external factors. If we see a spike that can’t be explained by a marketing or a product issue, it’s likely external, such as a viral moment on social media. This can be determined by checking the timelines of the spikes and the external events against one another. Some of these will be much more apparent than others.
+
+For example, a spike in Zoom traffic as pandemic shutdowns were announced is quickly identifiable, but a truly organic mention from a celebrity in a viral video may be harder to find.
+
+Now that we’ve identified the cause of the outlier spike, we can isolate and remove it. This will enable us to develop a more informed perspective on launch performance.
+
+In this step, the goal is to use the segmentation analysis to normalize the data—or, in other words, to reach a steady-state cumulative time-series graph that excludes outlier spikes. For example, if we segment out users who came from social media and we see one spiky line and another steady line, we’ll have effectively normalized that data.
+
+It may take a few different segmentation configurations to effectively isolate the spike’s outlier data. To start, create a hypothesis for the right segmentation criteria based on the root cause of the spike and your specific context. To help guide your work, we’ve created a table for the segmentation criteria that apply to each type of outlier spike. You can also find this table in the template(opens in a new tab).
+
+Let’s look at a few examples here. If the root cause is a marketing problem, we might segment based on acquisition channel, landing page, demographics or firmographics, or timing.
+
+Imagine that during our analysis we find that the spike is due to a specific channel. Here, we could try segmenting customers who came from that specific channel or customers who joined on that day. We might need to try a few different configurations to figure out which gives us a clearer steady-state picture.
+
+If the root cause is a product-driven problem, we might segment based on timing to isolate the duration of the outlier spike. We might also segment by landing page if the bug only existed on a specific customer journey.
+
+If the root cause is an external factor, and it only affected a certain type of customer, we should segment by both timing and demographics or firmographics. Similarly, we would segment by channel if it only affected a certain acquisition channel.
+
+For instance, you might find that social media delivered 30 daily sign-ups for 80% of the days in your launch month, but a share from an influencer inflated that 10X in a handful of days. In this case, you’d segment both by time and by users who originated from the social media channel, in order to pull those few days of 300 sign-ups out. You’d keep social as a channel in your metrics, delivering an average of 30 sign-ups per day.
+
+Once you’ve built a hypothesis and are ready to run the segmentation analysis, you can leverage analytics counterparts, use a self-serve tool like Amplitude or Mixpanel, or check out the deep dive on segmentation analysis in the Reforge Data for Product Managers program(opens in a new tab).
+
+If the segmentation doesn't account for the spike, we need to determine if it's because we didn't establish the right criteria or if there are additional spikes that need further examination. Again, the output we’re seeking here is normalized data that produces a steady-state, cumulative time-series graph. We’ll only be ready to evaluate launch performance after we’ve reached this output.
+
+You can utilize the template(opens in a new tab) to assist you in making this determination. First, insert your raw data, then subtract the data that you’ve isolated through segmentation analysis. Use the remaining data to again chart your cumulative time-series graph to see if it now shows a steady-state curve.
+
+While it might be tempting to simply remove the outlier spikes and move on, they can sometimes reveal useful information. Specifically, we might be able to repeat a spike or otherwise learn about a new target audience to pursue. To figure out if the spike can be repeated, we need to assess the cause of the spike and then ask whether the same conditions can be recreated.
+
+Externally-driven spikes can't be replicated on command, but internal, marketing-driven spikes sometimes can. For example, perhaps there is an influencer who posted about your product organically. Even though this wasn’t part of your GTM plan, it’s worth seeing the impact that influencer’s post made and comparing it with the cost of attracting influencers of a similar caliber to make further posts about the product.
+
+Spikes can also tell us things about our target audience that we weren't aware of. For example, if they come from a group of users who weren't part of our target audience, this can be very useful in future marketing efforts.
+
+To determine whether a new group is worth pursuing, examine the churn rate and average revenue per user, or ARPU, that comes with any spike. If the spike is followed by a high churn rate, it’s an indication that this isn’t a high-quality customer for your business. But if it comes with a higher ARPU than the current target customer and an equivalent, or better, churn rate, we may want to explore investing in growing the audience.
+
+For example, let’s imagine that Jasper began seeing atypical growth coming from referrals. They might dig into it and find a Reddit post about someone using Jasper to write college essays. This surge in sign-ups is good for the short term, but it’s coming from the wrong target audience—and one that is a high churn-risk group, at that. In this instance, Jasper would not want to rely on those numbers. Furthermore, they’d also want to redirect the traffic from those sign-ups to avoid an impact on overall retention.
+
+Once we’ve reached a normalized view of the data, we can forecast that steady-state performance to determine optimization opportunities.
+
+This step uses the output of the last step—that is, a normalized, cumulative, time-series graph—to calculate the percentage of growth and project it out until the end of year, or the end of your goal timeline. Most of our experts use a Q1 and a Y1 target, but every company is different.
+
+You'll want to project at the current rate to better understand where you'll land end-of-year and make sure you’re trending toward your macro goals. In most cases, our experts have used a simple average growth rate, projected out over time.
+
+If your graph looks non-linear, it may be worth exploring more accurate forecasting methods, such as a moving average or a regression. These analyses are more complicated and likely merit involving a member of your data or analytics team to help.
+
+There are two main outcomes you’re likely to see once you’ve forecasted steady-state performance. The first is that you’re projected to hit, or exceed, your goals. If this is the case, the product has been successfully delivered to the market, and you can begin thinking about transitioning the core marketing activities to other departments. In this case, it’s helpful to give those teams a simple analysis: “if you can keep your growth rate at X, with monthly spend less than Y, this product will continue to be healthy.” To determine the Y value for monthly spend, you can simply return to your GTM plan and use your most recent month’s spend.
+
+The second outcome is that you’re not projected to hit your goals. If this is the case, it’s now time to understand both where the problem may be coming from and how to best optimize and change course.
+
+We’ll move on and explore how to do so in our next lesson.

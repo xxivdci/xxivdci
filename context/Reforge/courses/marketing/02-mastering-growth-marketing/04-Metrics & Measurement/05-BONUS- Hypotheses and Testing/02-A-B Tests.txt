@@ -1,0 +1,137 @@
+A-B Tests
+---------
+.In the last lesson, we talked about how tests are used in growth marketing to better inform key channel decisions, and we discussed three major types of tests: A/B tests, user interviews, and surveys. In this lesson, we’re going to discuss running A/B tests.
+
+A/B tests are the most quantitative tests that marketers can run, and they have various use cases.
+
+We introduced a few different variations of A/B testing, including random assignment split tests, geographic lift tests, holdout tests, and multi-armed bandit tests. While multi-armed bandit tests assign users automatically to the best-performing variations of a strategy, you need to run the other three types of A/B tests correctly in order to get reliable results. To do that, there are three key steps you need to follow.
+
+- First, you need to build a robust hypothesis. Then, you need to conduct a statistically significant test. And finally, you need to analyze and interpret the test results correctly. While growth marketers often don’t need to be hands-on in each of these steps, they do need to be able to pressure test the insights that come out of tests, which requires validating that each of these was done correctly and thoroughly. So let’s walk through each one and highlight some of the common mistakes that teams make along the way. As Brittany Bingham says: "As a growth marketer, your role becomes less of an executor, and more of a conductor of these tests. You need to conduct far more complex tests, the stakes of these tests are potentially higher, and they require more cross-functional coordination."
+
+Let’s start with the first step: building a robust hypothesis. A test hypothesis is a statement of belief that your A/B test will either prove or disprove. It states the key parameters of the test, as well as what the objective of the test is. A hypothesis seems like a straightforward thing to build for a test, but marketers often take shortcuts, leading to tests with confusing results. When marketers take shortcuts in building a hypothesis, they run into several issues. For one, they don't get organizational alignment around the test, leading to different people interpreting test results in different ways. This can also lead to a failure to get organizational buy-in for the test, which can cause people to discount test results regardless of the outcome. And finally, taking shortcuts can lead marketers to over-simplify their tests by not acknowledging all of the different impacts a given test could have on different metrics.
+
+A test hypothesis should define five key aspects of a test: the target audience, user split criteria, the change that’s being evaluated, the learning objective, and the relevant North Star metrics.
+
+Let's start with the target audience. Here, you need to identify the relevant user segments that should be included in your test. Your test should be targeted as specifically as possible.
+
+For example, if you are testing the effect of a marketing website's copy change on acquisition, your focus should be on new users, so you should filter out existing users as much as possible to ensure that they don't bias your results.
+
+Another example we could think of here is around the home builder Pulte, which uses census data to target high-household-income zip codes with high-end home imagery.
+
+Or we could think about when the clothing retailer Gap segments their advertising by current weather using geographic and weather data.
+
+Next we have user split criteria. This is a description of how users will be assigned to one group or another.
+
+For most tests, the ideal user split is randomly assigning users evenly between different test variations. This means that if there are two variations being tested, users are split 50/50 between variations.
+
+However, in instances where users can't be tracked—such as with less measurable channels like TV, radio, or OOH—it's not possible to randomly assign and track users. In these cases, as we described in section 2 of this module, it’s best to run a geographic lift test where users are assigned based on their geography.
+
+For holdout tests, you generally implement something that you have reason to believe will be successful. In these cases, you would normally hold back a small percentage of users, generally from 1-10%, to validate your thinking without requiring that 50% of your users get a suboptimal version of your strategy.
+
+Finally, for multi-armed bandit testing, you dynamically assign users to variations based on their performance. We'll talk about this in more detail in the next lesson.
+
+Next, we have change evaluated, which describes how the test group, or groups, will differ from the control group.
+
+This ensures that all the differences between the test group and control group are identified, to ensure that people don’t attribute results to different aspects of the product. For example, with the MongoDB homepage, this would identify that one variation has the normal logo and design, while the second has a simplified, minimalist homepage view.
+
+Next, we have our learning objective, which describes what conclusions are going to be drawn from the test, as well as which decisions they will help inform.
+
+This is where a lot of marketers will approach tests with a “let's see what happens” approach. In contrast, good tests are built with clear, specific objectives in mind. Growth marketers need to ask: What decision will this test help inform, and what data does it need to produce to inform it effectively? When this is not clearly defined upfront, your test is much more likely to produce unclear or debatable results.
+
+Finally, we have our North Star metrics. In the same way that we identify North Star metrics to measure outcomes in the growth model, we also want to measure outcomes in our tests with North Star metrics.
+
+And just like with our constellation of metrics, there are input metrics that ladder up to our North Star metrics in the testing process. Since different variations of a test will usually impact multiple metrics, it’s important to identify what your North Star metrics are in order to determine which variation is most successful.
+
+Input metrics can measure behaviors like mousing over an area of a website or product, opening an email, clickthrough rates, or time spent on a page. Input metrics can also measure actions that show that a user has some initial interest or is getting some initial value. These could include email open rate or the number of marketing material sign ups. These input metrics ladder up to North Star metrics. In this case, North Star metrics measure actions that create actual value for the user or the organization. This could include completing a purchase or converting to a paid user.
+
+But sometimes growth marketers focus too much on input metrics. While they can be helpful for signaling intent and behavior, focusing exclusively on them as an outcome can lead to unintended consequences. Let’s look at a hypothetical example: email links clicked. Many organizations that rely on email marketing are going to carefully track this metric, and rightfully so, since it’s a key indicator of user intent. However, if email links clicked is viewed as the North Star metric, it could be artificially inflated with prominent calls to action or click-bait copy in the email which drives clicks that are not representative of intent to buy.
+
+These might drive people to click a link for the wrong reason, only to have them turn away and probably be frustrated with their user experience. Still, if email links clicked is seen as a North Star metric, these solutions would look successful.
+
+So email links clicked is an input metric. It signals intent, and could move your North Star, but aiming narrowly on this input metric won’t necessarily create any value for your organization. Instead, a metric like new purchases made should be the North Star metric. This would ensure that tests would be designed to get more high-intent traffic to click on marketing email links, rather than just anyone.
+
+But keep in mind that input metrics are not irrelevant to tests. They can be important to helping understand nuances around the differences in user experience created by the two variations in a test.
+
+In our example here, we may be able to learn more about our users—particularly around differences in behavior and intent between our test variations—by looking at how input metrics change. However, success needs to be measured by a North Star metric, which measures whether one variation actually delivers more value than the other.
+
+- Once you have all parameters of your hypothesis defined, it’s critical to document them up front before running a test, in order to make sure that everyone is aligned with your hypothesis. As our program collaborator Mark Fiske says: “Making sure all of your test parameters are documented in advance helps you avoid ‘revisionist history,’ where the scope of the test changes based on the results. You don’t want that.”
+
+One key attribute of a great growth marketer is the ability to not just focus on defining one good test, but on identifying how multiple tests fit together in a portfolio. You can look at some tests as “big rock” tests: these are big tests with a lot of prep work to scope that have big implications on your lever portfolio. These could include testing a new lever or running a large-scale geographic lift test to assess incrementality for a major channel. Then there are smaller “pebble” tests that can be used to validate assumptions or drive incremental performance improvements. These could be something like a creative test on a banner ad.
+
+If you focus too heavily on rock tests your team can become burned out and demotivated when they fail. This can also cause the frequency of learnings to slow down. On the other hand, if you focus too heavily on pebble tests you’ll inevitably hit limits in the amount of value you can create by reaching local maxima, while the learnings that you do create through testing will have limited value and applicability. Good growth marketers know how to balance these rock and pebble tests to create a portfolio of value-generating insights.
+
+So now we’ve covered building a robust hypothesis, which is how we start the testing process. Next, let’s talk about the second step: conducting a statistically significant test.
+
+There are two potential outcomes of an A/B test. The first is that we see a significant difference, where one variation is statistically significantly better than the other. The second potential outcome is a null test, where no statistical difference can be identified between two variations. Therefore, in order to call a test complete, you need to understand when differences between variations are statistically significant.
+
+If statistical significance rings a bell, it’s because we covered it in-depth earlier in this module, during our lesson on setting up test parameters. We won’t fully review what we’ve already discussed, but we’ll briefly remind you about the basics. Let's use our MongoDB example to recap some of the key concepts.
+
+If MongoDB were running an A/B test between two of their marketing website designs to see which would drive more email sign-ups, they would need to measure if the results are statistically significant. To do that, they’d determine their test’s p-value and false error rate, and then determine how many visitors it would take for the sample to be considered large enough.
+
+Remember, the p-value is a probability that your test is a false positive or false negative, and false error rate is the probability of a false null.
+
+We see here that after 100 samples, MongoDB’s experimental variation is outperforming the control variation. However, when we add a calculation for false error rate and p-value, we can see that the p-value is .4, meaning that there's a 40% chance that calling the test complete would result in a false positive.
+
+- If we zoom out to sampling 15,000 samples, we see that p-value has decreased to almost 0, indicating that there is almost no chance of a false positive test. This makes sense because with so many more samples, the chances of your observed outcomes being misleading decrease drastically
+
+We can also calculate the false error rate after 15,000 samples and note that it is very high. This is because it measures the probability of calling a false null test. If you were to call the test null here, where one variation is clearly outperforming the other, it would very likely be a false null.
+
+MongoDB would enter these results into Evan Miller’s online calculator(opens in a new tab) to determine they would need 14,313 samples per variation to reach statistical significance. Finally, they’d determine the amount of time it would take to get results from their test launch to test completion.
+
+If MongoDB has 3,000 homepage visitors per day who can be identified by the test, then their time to get results is 9.5 days. This is because 14,313 samples per variation * 2 variations / 3,000 visitors per day = 9.5 days. Determining the length of your test is critical because it can help you see whether a test is worth running based on how long it will take to get results.
+
+As we've discussed, most growth marketers will not need to do hands-on calculations on these concepts, but it's important to be able to evaluate the statistical significance and expected length of tests. Specific calculations can, and should, be done by data scientists where possible, but that doesn't exclude growth marketers from all responsibility in ensuring test result validity.
+
+If you need to make a decision in a matter of days, and an effective A/B test will take weeks based on your sample size required and volume of traffic, you need to identify that early and look for alternatives—either a different A/B test with a smaller sample size or more qualitative methods, like surveys or interviews.
+
+Now that we’ve conducted our test, it’s time for the last step in our process: turning test results into actionable insights. A common misconception is to think that once you have a statistically significant test result, your work is done. In reality, getting the test result is just the first step. A/B testing requires detailed analysis to fully understand what the results are telling you.
+
+There are four steps to doing this effectively. The first is to call the test complete. Next, we’ll evaluate other metrics. After this, we’ll segment our test results. And finally, the fourth step is to ask why we arrived at the results that we did.
+
+Let’s look at each of these in a little more detail, starting with calling a test complete. The vast majority of the time, calling a test complete is as simple as sampling until you’ve reached your calculated sample size, and then evaluating your p-value and false error rate. If the p-value is less than 0.05, you can call the test as a significant difference. And if the false error rate is less than 0.2, you can call a null outcome.
+
+The mistake most growth marketers make is trying to game the p-value or false error rate. What this means is watching the test results continuously and calling a test complete as soon as the p-value is less than 0.05 or the false error rate is less than 0.2. The problem with this is that the probability of committing a type 1 or type 2 error, as described by the p-value and false error rate, assumes that you have tested your full sample size.
+
+Therefore if your p-value is 0.05 after sampling your whole sample size, the probability of committing a type 1 error is 5%. However, if your p-value is 0.05 before sampling your whole sample size, the probability of committing a type 1 error is actually higher—sometimes much higher—than 5%.
+
+As we mentioned in section 2 of this module, the worst thing that can happen to any testing program is to have people not believe the results. In order to prevent this, multi-channel owners need to ensure that tests are run with statistical integrity. The best way to do this is to not try to call tests early and make sure tests are run to full maturity.
+
+However, this assessment is only based on your primary outcome metric. Therefore the next step in the process is to evaluate other metrics.
+
+One of the most important things to look out for are potential counter metrics, which we covered in the lesson on vanity metrics and unintended consequences. Counter metrics are situations where positive improvement in one metric creates an opposite decrease in another metric. We want to monitor these in order to make sure we’re creating net positive improvements. For example, if you increase your conversion rate from an ad placement, what happens to the activation rate with the cohort of users from that acquisition point? Or if you increase traffic to a piece of content, what happens to the completion rate with that content?
+
+The next step is to segment your test results in order to understand how different types of users were affected by your A/B test.
+
+If you have a null impact test, but find out that one segment has a large positive impact while another segment has a large negative impact, you shouldn't dismiss the test as not having any impact—it may in fact be having a really valuable impact. We would want to try to find out if there is a version we can implement that captures the positive impact while mitigating the negative impact.
+
+Similarly, if you have a null impact test, but realize that 20% of users are using an unsupported browser for your test and are getting errors instead of seeing the test, excluding them may show that the net impact is in fact positive. All it takes is one small CSS error for an entire version of a platform to not render correctly, and unless that version is identified, all results can be impacted.
+
+There are a number of ways to segment, but let’s look at a few that are typically the most impactful. One is the traffic source: where did they come from? Another is location: what geography are they accessing the site or product from? We could also look at visit frequency: is this a first time visit or a repeat visit? Then there are the actions taken: what actions do they take just before or after they experience the solution? We might want to segment by engagement: are these users casual, core, or power users? Or by demographics: what is the age, gender, income level of the user? We can also segment by the platform used: what device are they accessing the product from, and what type of browser are they using? And finally, we can look at browser data: what can be determined from stored email addresses or other browser information?
+
+There are various ways to collect and segment this information, but one of the simplest and most comprehensive ways is through Google Analytics. Google Analytics can be integrated with most 3rd party testing software— such as Optimizely or VWO, among others—and you can build internal testing platforms to integrate it as well. Segments can be built, analyzed, and compared through their dashboards, and it gives you a built-in interface to look at different segments to search for insights.
+
+The next step in analyzing test results is to ask why.
+
+- In his book, Starts with Why, Simon Sinek explores three things that describe human behavior:
+
+“what,” or results and outcomes; “how,” or people’s processes and methods; and “why,” or people’s motivations and purpose.
+
+Average teams just look at the “what” of tests: they look at the outcomes and use the data to inform decisions. Good teams dig into the data and see the “how.” They evaluate specific metrics that describe behavior and understand where user behavior did and didn't match expectations. But great teams push to understand the “why.” They look to understand not only which variation is better, but why one variation is better than another. They develop a narrative and see how it matches with the data on “how” and “what.” These are the teams that are most effective at iterating on tests and introducing progressively more informed tests to learn how to more consistently deliver value to customers.
+
+There are two general approaches to getting to the “why.” The first is to dig into your input metrics in order to understand what other actions users did differently between the two test groups, which allows you to form a narrative around how those actions can be combined.
+
+If we think about our original example, what was the difference between those that opened their email or not, or between those that clicked links or not?
+
+The second approach is to supplement your A/B testing with qualitative testing. This allows you to get more detailed descriptions of why users behaved in certain ways through user interviews or targeted surveys. We'll go deeper into these methods in the next lesson.
+
+It's common for growth marketers to put a bunch of effort into building a robust test to validate assumptions and learn how users behave, only to take the test at face value and leave a lot of valuable information on the table.
+
+Great teams see the immediate test result as only the first step in fully understanding the test's impact on users. These teams are able to better turn those understandings into more valuable insights to help them further shape future growth marketing strategy.
+
+One critical point, and something that we go into more depth on in our Experimentation program, is that the actual value created by new variations does not always match the difference you see in testing. For example, if our MongoDB homepage test determined that one variation drove 10% more signups than the other variation, those results might not hold in the real world once the variation is fully implemented.
+
+This can happen for a number of reasons, the most common of which is the novelty effect. This is when the performance of a new variation is higher because it’s new and exciting to users, but after the test is implemented, that novelty value fades to a point where it’s no better than the control would be.
+
+There are two big challenges around the novelty effect. The first is that this isn't something that is usually detected during the test itself. And the second is that if a novelty effect exists, it occurs over different periods of time, so it’s hard to predict the actual long-term value. Therefore you often need to do follow-up holdout tests where small control groups are withheld from experiencing solutions to provide a reference for how an outcome metric would have performed without the variation. As a growth marketer, it’s important that you don’t take test results at face value and do the follow-up work to identify the actual incremental value of different changes or groups of changes.
+
+And with this, we’ve wrapped up our lesson on the first three types of A/B tests. Next, we’ll turn our attention to the fourth type, multi-armed bandit tests.

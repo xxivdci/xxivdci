@@ -1,0 +1,67 @@
+In the last lesson, we defined the key communication forums you need to set up in your organization using the Operating Rhythm Guide.
+
+As we saw, an operating rhythm can show up in a variety of ways.
+
+For example, a small, early-stage marketing org of less than 10 people might opt for a largely async cadence for high frequency touchpoints, and reserve live meetings for bigger strategy and OKR review meetings that happen less frequently. Or, a large, established marketing org with 50 people might have several live and async progress check-ins taking place with different working teams within the org, like domain-specific metrics and milestone reviews that occur monthly.
+
+The actual number and nature of those touchpoints may vary from org to org, but to know when and how to adjust that system so it continues to work for your organization over time is where things may not be so easy to pinpoint.
+
+In this lesson, we’ll walk through the signals that it may be time to either add new touchpoints to or remove touchpoints from your operating rhythm.
+
+When we say adding touchpoints to your operating rhythm, you might be hearing, “add another meeting.” But that isn’t necessarily the case. It’s a good reminder that not all touchpoints need to be live meetings. A touchpoint can be async, like an email, a Slack channel, or a Notion doc that gets updated weekly. And, not all live meetings need to be ongoing, forever. It’s possible that a live touchpoint may be the best solution for the pain point in the near-term. But after developing a habit around the communication that needs to get done, this communication may make more sense async.
+
+Gaps and friction are the two big indicators that you might need an additional touchpoint.
+
+Gaps look like information that doesn’t get passed along to the right people, or mistakes that don’t get caught in the work itself. If you’re noticing that updates or changes are catching you by surprise, or that there are errors in the data or deliverables, these are signs that there is a communication breakage somewhere in the chain. It's like a game of telephone gone wrong where the message gets jumbled or lost altogether.
+
+Kiran saw this happen at Zulily. The marketing and product teams were both working on getting SMS set up as a channel. The problem was that each team was working with a different understanding of the goal. Marketing was hoping to get something up and running quickly, and had started to gather user signups through an SMS signup modal on the website.
+
+Product, however, was looking for a more complex SMS solution that could handle both marketing and transactional communications to support conversion metrics.
+
+The differences finally came to light one week when the product team removed the SMS signup modal. Needless to say, the marketing team was surprised, if not peeved. This signaled to Kiran and the product leader that there was a gap in communication that they should have caught sooner.
+
+So they introduced a cadence that brought product managers and marketers together to align on near-term priorities and share updates.
+
+Friction shows up in the form of delays or blockers in workstream progress.
+
+Stephanie saw this happen firsthand at FanDuel. A major strategic priority for the business was cross-selling Fantasy customers into Sports Betting, but the Sports Betting team wasn’t executing as many campaigns as expected. The top-of-mind question for Stephanie became, “Why was the Sports Betting team having difficulty ramping up their campaign volume when they had the resources to amp it up?”
+
+She dug into it, and what she found was that each vertical was laser-focused on its own set of OKRs, but wasn’t aware of the other verticals’ OKRs and how they could be supporting those as well.
+
+To address this, Stephanie set up a new weekly meeting with the leads for each vertical so they could share priorities for the week and identify opportunities to support other parts of the team.
+
+Let’s be honest: adding new touchpoints isn’t always the answer. Sometimes, the answer is fewer touchpoints. There are two common signs that it might be time to remove or reduce touchpoints: The first is that engagement is low. Even when you prioritize discussion or issue resolution topics first, you’re finding that these agenda items are often met with silence or limited discussion.
+
+The second is that you’re repeatedly giving back time. Sometimes there’s just not a lot to talk about, so you find that you’re often giving back 50% or more of the meeting time or canceling the meeting entirely without any negative consequences on the work quality or progress. We recommend taking a critical lens to your regularly occurring meetings every quarter—or any time you’re noticing any of these signals—to see whether you can use any one of 5 levers to adjust your rhythm.
+
+The first is eliminate: Can the meeting be eliminated outright?
+
+The second is bundle: Are there meetings with similar stakeholders that can be combined into one? This can often prevent games of "telephone" that develop over time.
+
+Third, reduce: can you set up a condition that triggers your touchpoint? If not, can the meeting be shortened to reduce the overall impact to your schedule?
+
+Fourth, replace: Can the meeting be replaced by an asynchronous update?
+
+And last, but not least, phase out: are there meetings where you or other stakeholders are currently required but are not uniquely valuable? In these cases, identify someone to replace you in these meetings, and invest some time in training them on the context and tools they need so that you can be removed.
+
+Let’s walk through a few examples of how you can use this list to adjust your rhythm. First, we’ll look at an example of bundling touchpoints from Kevan Lee, Senior VP of Marketing at Oyster. Kevan found himself smack dab in the middle of a game of telephone. He had one product marketing sync that involved himself and the product marketing leader. And he also had a product strategy sync with the product manager.
+
+So he bundled the two syncs for the win.
+
+Here’s another example. At FanDuel, Stephanie saw an opportunity to reduce the number of touchpoints.
+
+Retention team meetings started as weekly touchpoints that focused on sharing performance updates, announcing upcoming campaigns, and discussing longer-term project findings, like new lifecycle campaign testing.
+
+However, Stephanie realized that the team already had a weekly report that was sent out covering performance and campaign updates, making the meetings redundant. She also found that it was a heavy lift for the team to prepare for a weekly touchpoint on some of the more complex, longer-term projects. Take a new lifecycle campaign for example—you typically need more than a week’s time to run subject-line testing and gather campaign performance data. And yet, a weekly update on these findings wasn’t necessary to move that work along.
+
+So, the team reduced the live touchpoint to become biweekly.
+
+Next, let’s go back to Kevan. Kevan also experienced an opportunity to phase out marketing’s involvement in a weekly pricing sync.
+
+Initially there were three marketers on the call, so it wasn’t clear who the directly responsible individual for marketing was, which diluted responsibilities across the 3 marketers.
+
+So Kevan decided to remove himself and one of the other marketers from the sync. Their involvement was redundant when they could get relevant updates from the one marketer who continued to attend.
+
+This also helped clarify responsibilities. With one product marketing lead left on the call, this person knew they would be responsible for handling any next steps coming out of it.
+
+That wraps up our discussion on building effective operating rhythms. In the next module, we’ll jump into frameworks that will help you tackle the biggest challenges when it comes to managing marketing finances.

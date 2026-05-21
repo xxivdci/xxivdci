@@ -1,0 +1,85 @@
+A go-to-market strategy is a central component of the PMM role and presents an opportunity to align the organization.
+
+A great GTM strategy has three components: a GTM roadmap, individual launch plans, and measurement plans. The first component is the roadmap, which rolls up to annual business goals and strategically times launch cadence to drive those goals.
+
+The top-line business goals for the year are the first input to our GTM roadmap. Understanding these ensures that every launch is grounded in the metrics that matter most to the business.
+
+The second input to the GTM Roadmap is the product team’s shipping roadmap for the year. PMMs need to collaborate with product colleagues to understand the planned releases and identify four key data points for each.
+
+The first is the product milestones. Product teams use these different stages for testing, but these dates can also inform decisions on launch timing.
+
+The second data point is our audience segments. In many cases, go-to-market launches require different strategies for different segments or geographies.
+
+The third is the high-level product goal. To ensure that each launch is tied to business goals, we need to identify how the product will impact those goals.
+
+The final data point is the priority of each product release as it relates to business impact. Here, we can use the P1, P2, and P3 priority tiers to ensure that high-priority launches don’t compete for internal resources or market attention.
+
+The third component of the GTM Roadmap is an overview of any major events or notable dates. Capitalizing on the exposure from these events can drive greater awareness around your launch and, in turn, create more business value.
+
+Once we have our inputs, we can build the roadmap itself. Tactically, this means examining these key inputs and putting together a detailed launch calendar that enables alignment with leadership and other functions.
+
+After our roadmap is in place, we can move on and begin building individual launch plans.
+
+We’ll first reconnect with the product team to identify launch goals. These goals will be used to measure launch performance and determine when the product can be handed off to other marketing teams.
+
+To define them, we need to identify specific goals for each audience segment included in the launch, as well as the measurement timeframe.
+
+If that timeframe doesn’t extend beyond the launch period, we’ll also determine the year-one goal to ensure that the product is set up for long-term success.
+
+Having a clear understanding of whether we’re driving a goal around reach, conversion, or engagement will allow for more effective post-launch measurement and intervention, if anything goes awry.
+
+We can now move on and identify the launch activities. These are typically marketing activities geared at awareness and acquisition.
+
+Our strategic-emphasis archetypes can once again guide both activity selection and final budget allocation.
+
+Next, we need to validate that these activities can hit the launch goals by calculating the expected conversions for each.
+
+This may not be possible for every activity, since they can’t all be quantitatively tied to a product goal. You can exclude these activities from this exercise, but be sure they’re included in the final launch plan.
+
+To validate our launch activities, we’ll begin identifying two points in the customer journey: the first and last launch-related customer actions.
+
+The first customer action is the top-of-funnel activity that first reaches your customer.
+
+The last customer action, meanwhile, depends on whether the goal is focused on reach, conversion, or engagement.
+
+Most launch goals are conversion-focused, making the last customer action the conversion point, or the furthest point that product marketing can influence.
+
+The second step is to identify conversion rate baselines for each activity. There are a few ways to do this.
+
+We can look at historical company baselines and use the experience of channel owners to set comparative targets; leverage our own experiences, especially if we’ve worked with comparable products; conduct external research; or take a test-and-learn approach.
+
+After identifying conversion rate baselines, we’ll identify the target number of conversions for each activity to reach the launch goal. The sum of these targets must add up to the launch goal.
+
+We’ll complete our validation by using the baselines and targets to back into the required audience number needed to reach that target. This can be done by dividing the conversion target by the conversion rate baseline.
+
+After validating that the marketing activities will achieve the goals, it’s important to secure the participation of the respective channel owners for every activity on the launch plan. Since PMMs don’t own marketing channels, the participation and buy-in of channel owners is key to launch success. This includes owners for the awareness activities that were excluded from the goal validation.
+
+The final component of the go-to-market strategy is the measurement plan.
+
+The first step here is to map the customer journey for each launch activity across reach, conversion, and engagement.
+
+While launch goals are great for driving focus, failing to consider the entire customer journey can have a negative impact on broader company goals. To map the steps of the customer journey, we’ll identify the starting point, the endpoint, and all the steps in between.
+
+The starting point is the first customer action, or the point at which a potential customer becomes aware of the subject of the launch. This usually falls into the “reach” bucket.
+
+Next, we’ll identify the end point. This may differ from the last launch-related customer action because we’re mapping the entire customer journey. Instead, it is usually the core engagement activity.
+
+Finally, we’ll identify all the conversion steps in between reach and engagement.
+
+After we’ve mapped the customer journey, we’ll assign metrics to each step. These metrics should be measurable on either a weekly or daily basis.
+
+We’ve already identified the metric for the launch goal in the launch plan. This is the core metric for the respective segment.
+
+For the remaining metrics, it’s often easiest to identify the endpoint engagement metric and work backward. We can again rely on the product team for the best engagement metric.
+
+For conversion, we need to identify a metric for the final conversion point, like number of signups or number of purchases, as well as metrics for the steps that lead up to that point.
+
+For reach, the plan should track relevant metrics with as much granularity as possible. If the launch fails to reach qualified leads, or has room for optimization, detailed data is needed to identify where to focus.
+
+We can now move to the final component of the measurement plan: targets and measurement timeframes.
+
+You can use the same methods we discussed earlier to identify both the conversion rate baselines and reasonable conversion targets.
+
+In most cases, the product team will own engagement, so as with the engagement metric, it’s best to rely on them for an appropriate target.
+
+Finally, specify a timeframe for measurement for each activity. This will vary according to the specific go-to-market activity, but it’s crucial to have it in place, as it guides effective post-launch measurement. This should include both shorter-term timeframes to measure immediate launch performance and the year-one target.

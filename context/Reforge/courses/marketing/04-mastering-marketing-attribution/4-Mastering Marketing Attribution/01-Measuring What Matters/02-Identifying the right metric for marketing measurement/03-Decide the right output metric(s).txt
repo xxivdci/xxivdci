@@ -1,0 +1,49 @@
+A target metric that measures your marketing department’s impact on the business must meet two requirements: it should primarily be affected by your marketing activities—not other factors—and it must not lag your marketing activities by a long time-frame.
+
+Beyond these criteria, your target metric must also be a KPI your executive leaders understand and value. Otherwise, it will be tough to create persuasive reporting and secure budget increases down the road.
+
+It’s directly informed by your marketing activities
+
+Remember learning about controlled science experiments back in school? You only change one factor when testing so you know what’s responsible for the results.
+
+By the same logic, your target metric isn’t helpful if factors outside of marketing are influencing it. You want a KPI that’s primarily affected by your marketing activities.
+
+Say you choose “meetings booked” as a target metric, but the process by which leads set up meetings is outside marketing’s control. Your team creates campaigns that guide potential customers to a demo form page. However, a sales rep must manually email them after that point to ask about their availability. The speed of the rep’s reply and their message’s tone all impact whether the potential customer will set up a meeting.
+
+Now imagine the same scenario but with a self-serve meeting booking process. In this case, the number of meetings booked is a valid target metric because it entirely depends on your marketing team’s efforts—specifically, whether you’re directing them to the demo form page and whether the campaign and page encourage demo sign-ups.
+
+It responds quickly to your marketing activities
+
+When you run a marketing campaign, you’re in trouble if you have to wait six months for your target metric to respond. You’re spending money every day on that campaign, so you want a measurement that shows relatively quickly what you need to adjust.
+
+Ideally, the target metric offers insights about your marketing in 30 days or less. Let’s consider a high-consideration Enterprise SaaS product. “Qualified website traffic” or “Number of leads” could both serve as your target metric since they’re likely to be impacted within the first few weeks of any marketing activity. In contrast, those visitors and leads might take months to convert to pipeline or closed sales—making them unreasonable target metrics.
+
+That isn’t to say you don’t need to measure the down-funnel conversion rates from your marketing activities. For example, it’s critical to monitor the conversion of leads to revenue, while remembering there are several factors that may be outside of your marketing team’s control.
+
+It aligns with your executive leadership’s goals
+
+All too often, marketing leaders pick target metrics that only resonate with their department. A CMO is excited because their click-through rate is increasing month over month, but their CEO doesn’t understand how that change helps the business.
+
+Don’t waste your energy on misaligned marketing. If you pick a target metric that executive leadership doesn’t care about, you’re going to have a hard time carrying influence and increasing your budget.
+
+However, getting buy-in doesn’t mean choosing the first target metric your CEO wants. They may suggest tracking sales because that’s what they want to increase, but as discussed blunt metrics like this don’t accurately reflect your marketing results.
+
+Instead, monitor the conversion rate alongside your target metric to show your CEO and board how it positively impacts the business. Say you want to focus on generating qualified traffic, but your executive leaders don’t see how that metric contributes to sales. Get aligned by tracking the percentage of qualified traffic that leads to a sale.
+
+As a marketing leader, one of your key responsibilities is to educate your executive peers on how marketing really works and how you can measure its impact on the business.
+
+It fits your sales cycle length
+
+Your business’ sales cycle directly influences your marketing team’s responsibilities and, in turn, target metrics. If your sales cycle is short—less than a month—your team will play a critical role in converting prospects. Focus on a bottom-funnel target metric like “free trial sign-ups” to focus your marketing initiatives.
+
+On the flip side, your team will be responsible for generating awareness and leads if your company’s sales cycle exceeds a month. Prioritize top-of-funnel metrics—like increasing traffic—to show how you’re laying the foundation for eventual conversions.
+
+Common Mistake
+
+It’s common for marketers to succumb to pressure and just pick a metric like sales. Doing this if/when you don’t have full control over the factors that might impact that metric is dangerous.
+
+Another common mistake is to pick way too many metrics. This leads to confusion and a feeling of overwhelmingness in the team where folks don’t know which metric to really focus on.
+
+Tip
+
+A best practice is to lay out the pros and cons of the various metrics in clear objective terms. Align with your marketing and executive leadership before settling on a metric.

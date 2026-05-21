@@ -1,0 +1,73 @@
+So far in this section, we’ve talked about two of the four building blocks of an effective brand identity: brand personality and brand assets.
+
+In this lesson, we’ll focus on the third building block: brand guidelines.
+
+Brand guidelines are the rules and regulations for how a brand should be expressed. Guidelines codify your brand personality and brand assets, while ensuring the consistency and correctness of brand collateral.
+
+However, the utility of brand guidelines is dependent on how closely they’re followed. A brand marketer can spend a lot of time developing comprehensive brand guidelines, but if they end up sitting in a drawer collecting dust instead of being utilized by the broader organization, then the effort is in vain. Here enters brand governance.
+
+Brand governance includes the actions, processes, and tools you lean on to ensure brand guidelines are being abided by, and that everyone at your organization can effectively steward the brand.
+
+In this lesson, we’ll examine brand guidelines and come to understand what parts of guidelines should be emphasized for different stakeholders. Then we’ll explore how we can use brand governance to ensure adoption of brand guidelines.
+
+Some companies refer to brand guidelines as a brand book, style guide, or design system. Regardless, brand guidelines should be a living document that evolves with your business. They reflect a source of truth for how the brand should be expressed. But despite this important purpose, it can be a challenge for brand marketers to get folks across their organization to adopt their brand guidelines.
+
+This can show up in several ways. For example, suppose performance marketing uses images in dynamic ads that don’t abide by the imagery principles, or aren’t sourced from the photography library. Or the sales team pitches to prospects with a deck using off-brand colors, fonts, or logos. Or customer support uses messaging that’s inconsistent with the brand’s tone of voice.
+
+All of these things together can have significant consequences for the business. Your brand can become incohesive, which confuses users and erodes trust. Then, your colleagues fail to be effective stewards of the brand, and you miss easy opportunities to create customer loyalty. And if departments define their own brand guidelines, these become difficult to untangle as the company scales and people turn over. This can create even more inconsistencies for users to spot.
+
+There are a number of reasons why brand guidelines might get bypassed, but a core reason is consumability. Even if people know where to find the guidelines and recognize their duty as stewards of the brand, if the guidelines feel overwhelming or too “in the weeds,” colleagues will fall back on their own approaches, which may result in off-brand outcomes.
+
+Imagine you're planning a wedding. While many folks in your life care about your upcoming nuptials, all of your guests don’t need the same level of information to celebrate your special day.
+
+For example, your immediate family and wedding party probably need to be briefed extensively. You’ll probably give them a wedding day timeline down to the minute, and clear instructions for hair and makeup. However, for the rest of your guests, the details you share don’t need to be so granular. Their primary source of information is probably your wedding website, which includes a high-level schedule and key venue information. And for those not attending the ceremony, the information needed is even less detailed. For those folks, you might just post briefly about your vows on social media and share a few photos. What this analogy illustrates is the importance of tailoring information to a given audience. If you were to post your detailed wedding day plan to social media, many of your connections would lose interest after a few seconds and keep scrolling through their feeds.
+
+A similar thing happens with brand guidelines. Everyone at your company needs to know about how the brand should be expressed, but not everyone needs this information at the same level of depth. To overcome this, brand marketers should take a stakeholder-first approach to brand guidelines. You can do this by considering who will consume the guidelines, and what use cases those guidelines should serve. By making your brand guidelines more consumable, you’ll drive greater adoption of them. Kira says, “It’s the brand marketer’s responsibility to ensure everyone feels empowered and accountable for maintaining a consistent brand.”
+
+So, you’ve partnered with design and leadership to develop brand personality and brand assets, and maybe developed early brand guidelines based on those efforts. Now it’s time to broaden the set of cross-functional partners that you work with to bring the brand to life.
+
+These cross-functional partners can be described by three archetypes: receivers, dependents, and co-creators. To help us visualize this stakeholder-first approach to brand guidelines, we can think about our archetypes on a continuum, with receivers furthest to the left, dependents in the middle, and co-creators furthest to the right. This continuum represents the level of fidelity and detail with which your guidelines should be structured.
+
+First, there’s the receivers. These partners receive brand identity information and typically use brand assets as provided with little to no resistance or feedback.
+
+Partners in this group include functions like Engineering or Data. For example, engineers receive instructions for design and copy from their product and design counterparts through technical specifications. Then they build features and products with these brand identity elements accounted for. This archetype also includes back-office functions, like finance, accounting, legal, IT, and HR. These teams need key assets for everyday documents, such as the company logo for contracts and agreements. You should present receivers with very basic guidelines and key assets only, in order to avoid information overload. This way, you know your brand guidelines will have a high adoption rate.
+
+The second archetype is the dependents. These partners rely on brand identity information to inform their own work. They also experience firsthand how brand identity impacts customers and can give feedback on how brand identity is landing with customers. The partners in this group include Sales, Recruiting, and Customer Support. These teams need branded collateral and on-brand talking points to close a sale or candidate, and support customers. This archetype also includes Growth Marketing and Product. For these teams, brand assets and collateral directly impact how a campaign or feature performs. Additionally, these teams engage in ongoing testing and learning activities, so they regularly have insights into how brand identity elements impact their work. Since all of these teams use branded collateral to inform specific activities, Brand Marketers should be aware of their dependents’ needs and proactively surface specific the brand guidelines that are most relevant to them.
+
+The third archetype is the co-creators. These partners feel a lot of ownership for messaging and the look and feel of specific outputs, such as blog posts, sales enablement collateral, or email assets. Brand should have final approval, but the implementation of brand identity is more of a collaborative effort with these partners than with receivers or dependents.
+
+As such, this archetype includes primarily marketers who create content, such as social media managers, product marketers, content marketers, and lifecycle marketers. Co-creators need guidelines that are structured with the most fidelity and detail.
+
+Now that we know which parts of brand guidelines should be extracted for each of our partners to optimize consumability, we can start discussing how brand marketers can think about internal activation for their guidelines.
+
+According to Kira, brand governance isn’t one-sided. “A good brand marketer isn’t just pushing guidelines out and hoping partners follow them. Your role is to understand other functions well, anticipate their needs, be open to feedback, and find ways to meet them where they are.”
+
+This is where brand governance comes into play. Brand governance includes the actions you take to ensure brand guidelines are being abided by. So when brand marketers take actions to ensure their partner archetypes are abiding by brand guidelines, they are doing a form of brand governance.
+
+Let’s revisit each archetype along the continuum and consider how brand marketers can approach activation of brand guidelines for each. This will ensure cross-functional partners have what they need to be effective stewards of the brand, without compromising consumability.
+
+For receivers, the best way to go about activation of brand guidelines is through always-on approaches. This means surfacing where key assets, like logos, exist in onboarding materials, making sure there is a page within your company’s wiki that links to the most up-to-date version of brand guidelines, and finally, using company-wide meetings like an all-hands, to remind colleagues about your brand guidelines.
+
+For dependents, activation of brand guidelines will require a maintenance-based approach. With these partners, it’s important to have check-in meetings to understand what feedback signals these partners are gleaning from their work.
+
+For instance, with growth teams, you’ll want to sit down and understand what tests they’ve been running, and if there are specific types of imagery or messages that perform best. From such a discussion, you may learn that you need to expand your photography library or copy matrix to give growth marketers more fodder to work with to ward against their campaigns experiencing creative fatigue. Meetings with Sales, Customer Support, and Recruiting can similarly reveal what aspects of the brand identity are and aren’t resonating with customers and candidates. And meeting regularly with the product team ensures brand guidelines are applied in a thoughtful and cohesive way to the product. In turn, they can inform you of new features on their roadmap so that you can anticipate their needs. During these meetings is also a good opportunity to inquire with these teams about what resources would be helpful to them in their day-to-day. Kira says, “Partners may not be used to thinking in terms of assets and collateral, so don’t hesitate to be explicit. You might ask, ‘Do you need talking points for product descriptions or imagery resources for various digital ad formats?’” You can then use their feedback to proactively guide these partners to the right assets, without overwhelming them with too much information.
+
+Touchpoints with dependents should happen quarterly or bi-annually, with lines of communication open if dependents need to proactively share feedback ad hoc. Kira says, “Rapid iteration is important for fast-growing companies, but when you can, allow time for brand assets to be in the wild, so you can adequately assess what’s working.”
+
+For co-creators, activation of brand guidelines is the most hands-on, and also warrants meetings. With these partners, there are two primary drivers for meetings.
+
+The first is collaborating on content creation and getting feedback on what is and isn’t working. These meetings will resemble the touch points you have with the dependents. The second driver for meetings is when an inflection point in your brand’s life calls for co-creators to be briefed. By inflection points, we mean events like a new product launch or refreshes to the brand identity.
+
+In these meetings, your goal is to make sure everyone understands how the brand identity is evolving in alignment with changes in the brand or company strategy.
+
+For example, if a FinTech company like Brex were to expand their product portfolio from offering only credit card services to include banking services, then brand identity may need to flex by phasing out credit card icons in favor of elements that speak to a multidimensional SaaS product.
+
+We’ve now talked about the continuum of partners and how brand marketers can extract parts of their brand guidelines to make guidelines consumable for each archetype.
+
+The last thing we want to touch on is use cases for brand identity that are more personal in nature, but still warrant guidance. For example, employees—regardless of archetype—may want to express the brand by wearing company swag or posting on social media, or by taking actions as basic as using an on-brand email signature or Zoom background. Many companies consider use cases such as these beyond the scope of brand guidelines. That’s because brand guidelines, while useful internally, can also serve external purposes with agencies of vendors. External partners don’t need access to your email signature guidelines.
+
+However, brand marketers are responsible for brand identity holistically, so they need to account for these more personal use cases too. Any expression of brand identity is an opportunity to create brand consistency—or inconsistency. We believe it’s best to account for these use cases using an always-on approach. This means making them available in onboarding materials and via your company wiki, and reminding colleagues about these other brand identity use cases in company-wide meetings or communication channels.
+
+With that, we’ve covered how a brand strategy is brought to life through the building blocks of brand identity. We walked through two exercises for developing a brand personality, we learned how to create brand assets by running design sprints, and we took a stakeholder-first approach to brand guidelines and governance, to ensure consistent adoption and adherence to the brand identity.
+
+This structured approach to bringing your brand strategy to life will ensure your brand is a key driver of sustainable growth for your business.

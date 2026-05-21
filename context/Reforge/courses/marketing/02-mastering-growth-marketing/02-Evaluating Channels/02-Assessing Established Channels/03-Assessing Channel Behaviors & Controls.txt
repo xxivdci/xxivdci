@@ -1,0 +1,105 @@
+Assessing Channel Behaviors & Controls
+--------------------------------------
+.In the last lesson, we established a system for assessing channel fit.
+
+Now, we’ll look at the next tier of the pyramid: channel behaviors. To evaluate channel behaviors, we'll look at six components: scale, s-curve stage, effort, cost scaling, reliability, and impact timeline.
+
+So first, what is the scale of the channel?
+
+To answer this, there are a number of questions we want to consider. How many target users or ideal customers can we actually reach on the channel? Does this channel have a replenishing pool of our target audience? Or is it finite? If we’re exploring a channel for re-engagement in our lifecycle strategy, what is the match rate of our users or customers on that channel?
+
+For example, a product like Tia would likely find a lot of scale acquiring users on Instagram, since there is a high volume of mid-20s females on the platform. You can validate scale by using publicly available data about different channels, or by leveraging an audience-sizing tool, if the channel provides that information.
+
+Let’s look at a B2B example. We can imagine that Miro might want to determine the scale of an email marketing channel. To do this, Miro would need to consider things like: How many of our current customers are actually still opted-in to getting marketing emails? What’s the average open rate? Is our volume of email subscribers finite? Or do we have strategies in place to grow email subscribers in the future?
+
+When estimating scale, use tools like the platform’s audience builder, case studies, or white papers. You’ll want to get an estimated number of potential users or customers realistically accessible on the channel, as well as a percentage of your current customers who are accessible on a channel that’s relevant for re-engagement.
+
+The most common challenge when assessing scale is misapplying assumptions across channels or strategies. For example, search engine marketing managers often overestimate how much scale they’ll get from channels like paid social or display, because the conversion behavior across these channels is so different.
+
+An example across strategies, on the other hand, could be with email marketing and messages that have different CTAs. The user behavior in response to an email about changes in your credit score, for instance, is really different from one that congratulates you for paying a bill on time.
+
+So for scale, we can assess the potential as low, medium, or high.
+
+Next, let’s talk about s-curve stage. Channels typically follow an s-curve of performance over time, and where the channel is on the curve influences the behaviors of that channel. There are four stages in the s-curve: testing, takeoff, maturity, and discontinuity.
+
+Channels that are early in the s-curve have limited competition for our target audience and high potential. However, it’s often unclear what it takes to make them work, and we need to move quickly to take advantage of the opportunity.
+
+In contrast, we often have more confidence in the channels that are farther along the s-curve, but we now face other challenges, such as increased competition for our target audience and declining performance. It can also take a lot of effort to find ways to increase performance once a channel is near the later stages of the s-curve.
+
+For example, when Tik-Tok was in its take-off stage, there was some competition for their target audience, but not a lot, and that audience was growing. A channel like Instagram or Google Paid Search would be in maturity, where there’s a lot of competition and a big audience. And a channel like TV would be in discontinuity, where there’s competition for the audience and the audience is declining.
+
+One of the most common challenges when looking at s-curve stage is recognizing when a channel is transitioning between stages. It’s easiest to see when established channels are transitioning between stages: cost will increase substantially, and reach may stay constant or decline.
+
+So for c-curve, we can mark the channel as either testing, takeoff, maturity, or discontinuity. We’ll dive into additional nuances for channels in the testing and takeoff stage in the next section.
+
+Next, let’s look at the effort required to be successful at the channel. Channel effort has two components. There’s the effort to start running on the channel, and the effort to maintain scale on the channel.
+
+For the first one, channels vary in terms of how much it takes to get them going. Some have a barrier to entry, such as a minimum upfront investment, long development timelines, or the requirement of a relationship with another organization to access the channel.
+
+For example, search engine optimization requires a lot of time and resources in order to draft content, build links, and rank in search results. As such, SEO is a high-effort-to-start channel.
+
+Another example could be linear TV. In order to get a decent read on TV performance, the first campaign can start at $100k, and you need a relationship with an agency to run that campaign.
+
+In contrast, setting up a paid search campaign is low effort to start. You could set up a simple paid search campaign in a matter of minutes, and spend around $300 to get a decent read on performance. Effort to start can be particularly high for common lifecycle channels like email or SMS messaging, because of the time and resources required to onboard a new platform and integrate your data systems.
+
+However, there’s a second component to effort that’s also worth considering for an unfamiliar channel: the effort to maintain. As we said earlier, channels also vary in terms of how much effort it takes to keep them going. Channels that have high effort-to-maintain require significant investment, active management, frequent creative development, and manual optimizations.
+
+For example, network TV requires ongoing relationship management with an agency or TV network, frequent development of expensive new creative assets, and laborious measurement and testing programs in order to understand results.
+
+In contrast, there are other channels with lower effort-to-maintain. These tend to have simpler creative formats, opportunities for automation, or rules-based management. For example, a channel with lower effort-to-maintain could be programmatic display. Many marketers use simple assets that are much cheaper to produce relative to something like a TV spot. These campaigns are straightforward to set up, and their measurement is easier to set up as well. Another example of lower effort-to-maintain would be common lifecycle channels. Once an email or SMS platform is onboard and set up, the variable cost of each additional campaign is very low.
+
+To assess effort, there are a number of questions that we want to ask ourselves around both starting and maintaining a channel. When we’re looking at effort-to-start, some relevant questions would include: What is the minimum investment required to test the channel? Do we have resources and skills in-house to test the channel? And if not, do we know how to obtain those resources and skills? If the channel was to fail, what is the lost cost of those resources?
+
+And then, when we’re looking at effort-to-maintain: What investments does it take to continue to run on this channel? This would include things like new creative, technology updates, unique measurement and testing, and so on.
+
+When we’re looking at effort, we can mark the channel as high, medium, or low—these categories would apply to both effort-to-start and effort-to-maintain. Keep in mind that we should also note if there’s an upfront investment cost or additional cost for maintenance.
+
+Next, we can ask, how do the costs related to this channel scale over time? To answer this question, we'll consider how costs change as you increase your investment.
+
+The first way that costs scale is when the channel gets more expensive as you increase your investment. An example of this could be with mail or catalog. After you've developed a catalog, there is a variable cost for printing and mailing. As you mail more catalogs, your costs increase linearly with volume.
+
+Another way is that the channel gets less expensive as you increase your investment. An example of this is with TV. For a period of time after the initial investment, your CPMs will decrease as you spend more on the channel. We might also see decreasing costs with something like email. After the cost to onboard and set up the platform, additional costs for each campaign are very low.
+
+And finally, cost can scale in a non-linear way when there are a variety of dynamics that determine price. An example of this could be search engine marketing. There’s a significant change in efficiency when you move from the second page of results to the first page of results, but this cost efficiency doesn’t necessarily scale beyond that page jump.
+
+We’ll talk more about how to evaluate marginal costs and marginal returns when we discuss metrics and measurement in our third module.
+
+So once we’ve examined cost scaling, we can note whether it’s linear and increasing over time, which we refer to as direct; linear and decreasing over time, which refer to as indirect; or nonlinear.
+
+Our next question is, what's the repeatability and predictability of this channel? In other words, how reliable is it?
+
+If a channel is highly reliable, then it’s relatively clear how to repeat success. For example, consider a channel like display. If you see success with a particular campaign or message, you can usually repeat that success by running it again.
+
+In contrast, there are other channels where it’s less clear how to repeat success or predict success. These channels have low reliability. An example of this could be PR channels. If you give an interview to TechCrunch, the results are not always predictable. If the interview is successful, that doesn’t mean you can assume that another interview will result in similar success. Things like the novelty factor of the article—maybe this was your first press piece—can change the performance of the channel, so it’s hard to predict.
+
+It’s easier to assess the repeatability and predictability for your existing channels, because you can compare historical performance relative to your forecasts over time.
+
+In the absence of data, here are some general themes. With more access to levers, you’ll see an increase in reliability. It’s the same with a shorter impact timeline, which tends to lead to an increase in reliability. And if the channel is early in the s-curve, you’ll see less reliability.
+
+For reliability, we can once again mark the channel as high, medium, or low.
+
+And finally, we can ask, what is the impact timeline of this channel?
+
+With channels that have a short-term impact, the effect on consumer behavior is immediately observable. Channels that provide short-term impact are often your high-intent channels. You can generate impact quickly, because the people accessible on the channel have such high intent. Examples of short-term impact channels include brand search, email, notifications, and programmatic display, where you’re aiming to generate a near-term action.
+
+And then there are channels that provide long-term impact, which are ones where the effect on consumer behavior takes a while to manifest. These are often your low-intent channels. Sight, sound, and motion can create an emotional connection, or establish a story, with the brand or product, but it takes time for these connections to result in new customer behavior. Some examples of channels that have long-term impact timelines include events, speaking engagements, gifting via direct mail, SEO, branded content, and linear TV.
+
+You can evaluate impact timeline by assessing cohort behavior from different channels, as well as by leveraging incrementality testing, which we’ll cover in future modules. So under impact timeline, we can note if the channel has a short-term, medium-term, or long-term timeline for impact.
+
+So these are our channel behaviors. You can add behaviors to the channels in your Channel Assessments template(opens in a new tab), where we’ve also included examples for Credit Karma and Guru.
+
+Now that we understand the channel behaviors, let's consider the third piece of the attributes framework: channel controls. Here, the question we want to answer is, what controls are available for this channel to adjust and assess performance? There are three components to channel controls: targetability, measurability, and incremental visibility.
+
+Targetability is our ability to segment users by demographics, interests, or behaviors on the channel. Measurability is the availability of data on how your marketing influenced consumer behavior. And visibility into incremental reach describes how much visibility the channel gives you to assess whether you're reaching an incremental audience or doubling up on the same individuals.
+
+The controls available for a specific channel are typically connected to each other. Social channels, programmatic display, and search all have high targetability, high measurability, and high incremental visibility. They offer the ability to adjust audience segments, give you access to data while you're running on the channel, and integrate well with incrementality measurement tools. If you’re using these channels for lifecycle strategies, they often offer the ability to re-target groups of customers based on your audience data.
+
+In contrast, channels like event sponsorship, linear TV, and podcasts all have low targetability, low measurability, and low incremental visibility. These channels offer limited targeting, such as zip codes or content adjacency; measurement data isn't available until after the campaign has run; and you often need structured tests to assess incremental impact.
+
+Under all channel controls, we can again note whether they’re low, medium, or high, depending on the availability of the lever.
+
+So now we’ve covered the components of our channel assessment framework: fit, behaviors, and controls.
+
+You can find these in the Channel Assessments template(opens in a new tab), where you can flesh out the attributes for five channels. We suggest you start with one or two familiar channels and then consider the attributes for another three or four unfamiliar channels. We’ve once again included examples for Credit Karma and Guru. Note that the Guru example highlights many channels specific to B2B businesses and engagement objectives.
+
+In the next section, we’ll take a deep dive on emerging channels by discussing the challenges and opportunities that these types of channels provide, and then providing a framework for evaluating them.

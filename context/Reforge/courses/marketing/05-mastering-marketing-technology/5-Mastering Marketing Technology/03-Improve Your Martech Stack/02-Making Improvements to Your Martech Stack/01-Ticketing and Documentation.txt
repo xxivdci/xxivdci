@@ -1,0 +1,131 @@
+So far in this section, we’ve learned how data is structured, created, enriched, and federated.
+
+By honing our technical fluency, we’re able to communicate the needs of marketing to technical counterparts with precision.
+
+Now, we’ll turn to topics that enable us to improve our martech stack. We’ll cover three key topics in this section: ticketing and documentation, vendor selection, and build versus buy.
+
+We’ll begin with ticketing and documentation to demonstrate how people capture and disseminate technical requests. Here, we’ll show you how a strong ticketing and documentation system can help you manage everything from small requests to transformative changes to your martech stack.
+
+Next, we’ll cover vendor selection to discuss how identifying vendors and purchasing their solutions can add to or enhance the capabilities of your martech stack. Here, we’ll show you how to make objective, future-proof decisions to select the tools that best meet your needs.
+
+And finally, we’ll explore the choice between building and buying capabilities. A successful approach to martech relies on having great tools to solve your problems, but navigating the tradeoffs between building and buying can be challenging. Our leading industry experts will help you sharpen the perspective that you’ll need to make these decisions and scale your martech stack.
+
+At the end of this section, you’ll feel empowered to drive the best improvements for your martech stack.
+
+Let’s get started with our first topic: ticketing and documentation.
+
+Ticketing is used to assign tasks to specific individuals or teams and to track progress on those tasks; a document contains one or more tickets that have been brought together to form a project that will propose a larger, technical change.
+
+In general, a single discrete task that doesn’t require alignment should be captured in a ticket.
+
+Otherwise, documents serve as a single source of truth for a given project, and a place for all cross-functionals to understand the context, goal, and scope of a proposed project.
+
+Tickets and documents may seem straightforward, but they’re often improperly implemented, which leads to headaches, misalignment, and tasks being forgotten.
+
+There are a couple of common pitfalls. The first is relying on instant communication instead of formal tickets to manage tasks. This is an ineffective approach, especially when the scale and needs of the org grow.
+
+You end up with long Slack threads where nothing happens, nobody knows what’s going on, and requests sit unaddressed and unresolved. Small stage companies are most prone to this problem; it’s easy for leaders to make the mistake of assuming that, since there are only 50 employees, keeping track of requests will be easy. Unfortunately, this quickly gets out of control, and the initial time saved by not setting up a proper system leads to massive headaches later on.
+
+The second pitfall is overusing documents. Documents are great for capturing tasks that are too detailed or complex to share directly via instant communication; they’re less great when they lack standardized formats and a clearly articulated purpose.
+
+When documents contain too much detail and too little context, and when they don’t take into account the audiences who need to understand the content within, they fail to drive alignment across the org. Companies of all sizes are equally prone to this problem, and it’s made so much worse when there’s no ticketing system in place. In this situation, team members can easily fall into the trap of thinking, “This is too big for a Slack message,” and then writing a novel-length document that lacks purpose and clarity.
+
+To avoid these pitfalls, tech companies should develop a system that matches tools to appropriate use cases.
+
+There are three high frequency use cases in martech: The first one revolves around discrete tasks, like asking someone to track a new event, pull an export of data, or fix a bug; this use case is best served by a robust ticketing system. The second one revolves around larger scale transformations, like quick wins to process overhauls and tool replacements; this use case is best served by documentation to drive cross-functional alignment. The third one involves quick check-ins and discussions regarding the first two use cases; this use case is best served via instant communication.
+
+We won’t spend time discussing instant communication tools, as most folks are familiar with them, and the main point to emphasize is that these tools aren’t suited to requests. So instead, we’ll focus our time on the other two elements: ticketing and documentation.
+
+We’ll start with ticketing, which is the process of recording and tracking discrete requests.
+
+Tickets are typically created using software that should make it easy to sort and filter tasks by criteria like deadline, DRI, and closed or open status. A good software should also integrate with other tools the team uses. Examples of common ticketing systems include Asana, Trello, and GitHub.
+
+Tickets fail to be productive when tech companies don’t have an effective ticketing system in place. In those environments, several things can happen: First, tickets aren’t standardized, so those putting in requests write tickets inconsistently, which leads to missing information and inefficient follow up. Second, tickets are missing important technical language or artifacts. This can happen when those writing requests lack technical acumen or haven’t pinpointed the exact problem they wish to solve or the data they need pulled. And third, tickets aren’t submitted within the chosen tool. We discussed this earlier as an example of a common pitfall where folks default to instant messaging, which leads to tasks getting lost.
+
+Given that tickets solve problems with communication and workflows, it’s important to establish a good ticketing system. Austin notes that, “Getting great at writing tickets saves you a lot of time and headaches on the back end. It takes time to learn the right level of specificity to create effective written communications.”
+
+There are three steps that you can take to make your ticketing system as effective as possible. In step one, you set up a form that’s easy to use with your ticketing system.
+
+Note that your form should only include 5 key data points:
+
+The type of ticket: Is it a bug report, feature request, data pull request, or something else?
+
+The context: This is a brief summary of the reason behind the request, and should include a visualization and relevant links or mockups.
+
+The request: What is the actual request? Ideally, this should be written in technical language. Note that if your request concerns a bug, the question that you ask here should be “What did I expect to happen?” followed by “What actually happened?"
+
+Who: Who is assigned to the request?
+
+And finally, unknowns: Is there anything else that needs to be discussed before tackling the request?
+
+When a ticket is submitted, Martech has to act as a dispatcher. First, they need to make sure that all of the information in the ticket is clear and complete; if not, they need to fix it or kick it back. Second, they need to make sure that the request gets assigned to the right person. Austin believes that this is the most important lesson in ticketing. He says, “Every request should be ticketed, no matter how small or simple the request is. When you set this boundary, it enforces the right behaviors for capturing requests.”
+
+In fact, Austin is notorious for asking anyone at Ramp who sends him a request over Slack to submit a ticket instead, regardless of their seniority.
+
+In step two of establishing an effective ticketing system, you remind counterparts to include technical language or to attach technical artifacts to tickets.
+
+The core difference between helpful and unhelpful tickets is in their specificity and use of technical language, links, and videos to demonstrate exactly what’s being asked.
+
+We’ll model the level of specificity we’re talking about by creating a ticket for a request to add some copy on an owned platform. To begin, the ticket should be written using technical language, and if possible, it should point to the relevant line of code. Next, a good ticket would show screenshots of the current visual, provide a direct link to the issue in question, and include the updated copy. An even better ticket would provide both the updated code and a screenshot of what the end product should look like.
+
+To avoid tickets that don’t include technical language and artifacts, design a process that explicitly solicits technical language and artifacts. This could take the form of a note or a required field on the standardized form.
+
+In step three of establishing an effective ticketing system, you establish a norm such that if there’s no ticket, then there’s no solution. Earlier, we gave you the example of Austin enforcing his boundary at Ramp; he asks everyone to send him a request in the form of a ticket, and he refuses to accept requests made over Slack.
+
+Let’s walk you through a hypothetical example to bring all of this together. In this example, we’ll imagine that you want to send a request to your martech leader to track button clicks on a landing page. In this scenario, your org has a robust ticketing system set up; so rather than pinging your manager, you’ll submit a ticket that contains your request.
+
+Remember the 5 key data points to include in your form: the type of request, context for the request, the actual request, who should be assigned to the request, and unknowns.
+
+You’ll start your ticket by noting exactly what type of request you need, writing something like: “Hi Austin, we’re looking to track button clicks on this landing page in the next few weeks for a campaign. Screenshot attached indicating the button we want to track.”
+
+Next, you’ll include some context for how the request aligns with the business, a clear and specific deadline, and a technically descriptive explanation of the event. Adding that context in your message, you’d say something like: “This is an integrated campaign happening via email, driving people to this landing page on the website, hoping they click on this button and on this button.”
+
+With the right level of technical fluency, you can kick the specificity of your request to the next level by referring to specific tools and commands; this is the actual request. You’ll write, “As a result, we would like to track these button clicks with the following tool, campaign, and medium. Specifically, we want to make a track call to Segment, and name this event BlackFriday_Signup”.
+
+And finally, you’ll want to round out your ask by naming the DRI who’ll tackle the request and by listing out any unknowns that this request entails. For example, you’ll note that you’re working with “Ben in engineering” to address this task, and in this instance, you don’t have any unknowns, so you can put “N/A” in the relevant field.
+
+Next, we’ll move on to documentation, which empowers you to gain cross-functional alignment on larger-scale changes, improvements, or decisions.
+
+Remember that a document contains one or more tickets that have been brought together to form a project that will propose a larger, technical change. Documents can be created in any format, using any tool; some examples of tools for documentation are Google Docs and Notion.
+
+Like ticketing, documentation can be done ineffectively, too. This tends to happen when the needs of the individual audiences who will consume a document aren’t considered carefully; a document that tries to be all-encompassing will lead to confusion. For instance, if a document is too technical, it will alienate non-technical stakeholders like marketing, executive, and legal; and if it isn’t technical enough, it’ll fail to set the technical stakeholders up for success.
+
+To avoid this problem, documents should comprise different sections for different audiences. A single cohesive document that’s expected to be reviewed by marketing, legal, IT, and product creates unreasonable expectations that often lead to confusion.
+
+The information that legal stakeholders need won’t necessarily overlap with the information for engineering or marketing stakeholders.
+
+Good documents are separated into a few key sections for organizational purposes: the business or broader context, what you’re trying to achieve, why this matters, and a proposed hypothesis or path forward, which usually includes the technical scope for adding a new capability. Organizing a document in this way allows each stakeholder to easily extract the information that’s pertinent to their work.
+
+The business or broader context will be most pertinent to marketing and executive leadership. What you’re trying to achieve will primarily align marketing and engineering teams. The question of why this work matters is relevant mostly to engineering and executive leadership; people close to the context already know why it matters, so it’s important to state this explicitly for folks who are not. And finally, the proposed hypothesis or path forward section is addressed to technical teams who will lay the groundwork for tickets, since the path forward typically includes the technical scope for the project.
+
+Keeping these different audiences in mind makes it possible to tailor documents accordingly so that they can achieve their goal of cross-functional alignment.
+
+Let’s walk through an example of a document that Austin created at Ramp to visualize this.
+
+You’ll notice that this document is titled “Martech Spec.”(opens in a new tab) A spec is the name that martech leaders use to refer to documents that seek to achieve cross-functional alignment on a particular initiative. In this scenario, Austin wanted to implement DataGrail, which facilitates data privacy compliance, at Ramp(opens in a new tab).
+
+To capture that goal, he composed a seven-page document that was divided into four sections for his various audiences, including a table of contents so that each stakeholder could quickly find the information that was most pertinent to their work.
+
+In the first section, business context, Austin makes a case for why the DataGrail implementation aligns with business goals and how making the investment now is the right business decision. Austin keeps this introductory section short and factual, focusing on making a strong case for his argument. He doesn’t yet cover what DataGrail actually does or provide any information about its implementation; he saves this for later.
+
+In the second section, what we’re trying to achieve, Austin captures their goals in three key points that are articulated in layman's terms.
+
+In the third section, why it matters, Austin explains in greater detail how and why the work is vital and in alignment with Ramp’s goals. By this point in the document, all cross-functional stakeholders should understand and sign off on what exactly they are trying to achieve and why these goals matter.
+
+And finally, the fourth section contains technical specs. Here, the tone of the writing changes drastically to cater to the technical audience working on the project.
+
+You’ll notice here that each objective contains at least one ticket. The idea of the technical scope is to break the larger transformation down to discrete tasks to be accomplished. Here, Austin provided links to each ticket that needed to be handled.
+
+We’ll end this lesson with a brief note on the relationship between ticketing and documentation. As our Ramp example illustrates, documents often house underlying tickets, and tickets may refer back to an overarching document.
+
+When tickets tackle discrete issues, they can also be entirely independent of a document.
+
+Once a document is approved, underlying tickets can be produced for the technical teams to implement. The process of converting a document to individual tickets should be a collaboration between Martech and technical teams.
+
+Because documentation takes more time, teams may have a tendency to try to make larger changes using a simple ticketing structure, but this doesn’t work.
+
+Let’s say that in our proposed path forward, we have the following next steps: tackling bugs, quick wins, process overhauls, and tool replacements.
+
+Here, only tackling bugs should fit into a ticket; quick wins, process overhauls, and tool replacements all require cross-functional input, so they need to be documents instead of tickets.
+
+Having a robust ticketing and documentation system in place will significantly streamline your work and enable you to manage everything from small requests to big changes. Next, we’ll move on to the second topic in making improvements to your stack: vendor selection.

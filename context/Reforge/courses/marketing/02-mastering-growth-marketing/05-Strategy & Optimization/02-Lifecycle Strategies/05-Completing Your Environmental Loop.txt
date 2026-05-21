@@ -1,0 +1,65 @@
+Completing Your Environmental Loop
+----------------------------------
+.In the last lesson, we focused on completing our manufactured habit loops by defining the trigger and delivery—the channel, messaging, and destination.
+
+In this lesson, we’ll switch gears to focus on environment habit loops. We’ll complete these loops by defining your organic trigger environments and environment triggers.
+
+Let’s start with your organic trigger environments.
+
+The first step is discovering environments. Here, the key question to answer is, what are the different products, places and people the user touches when experiencing the problem and organic trigger?
+
+When you defined your organic habit loop in the Growth Marketing Foundations section of our introductory module, you identified the organic trigger based on the use case and users' problems. Now, you want to understand how users experience that problem: what steps or actions they take, and what other products, places and people they might come into contact with as they experience the trigger.
+
+The best way to get this information is through qualitative research of existing healthy users. These questions can guide your discussion: What problem does the product solve for you? When did you last experience the problem? Where were you when you experienced the problem? Walk me through the steps from when you thought about the problem, to when you solved the problem. Were you alone or with people when you experienced the problem? What other products were you using? Did you visit a website? And, what did you find challenging about solving the problem?
+
+This line of questioning will yield a list of places and products that the users touch when they experience the organic trigger. These are the environments you want to think about placing triggers in.
+
+We defined the core action and reward for Zoom in Lesson 2 of this section. In this lesson, we’ll complete the loop, starting with trigger environments. There are four common places where people might experience Zoom’s organic trigger of “I need a simple and reliable way to host a meeting remotely.” These would include when they’re scheduling a meeting on their calendar; chatting in Slack or HipChat about needing to jump on a call; emailing back and forth with someone about scheduling; or they might actually be in a conference room, and realize that they need to connect with another colleague who isn’t present.
+
+Let’s return to our Uber example from Lesson 2. Here, the organic trigger is sparked when the user thinks, “I need to go somewhere.” Let’s look again at four common environments where this trigger occurs. They might use Google Maps to search for a destination and how to get there.
+
+They might be outside a restaurant or movie theater, trying to figure out their transportation plan. They might be at a transportation stop, waiting for a bus or a subway, and decide they’d rather Uber. Or, they might be texting a friend to schedule plans to meet up.
+
+Take a moment to document the common organic trigger environments for your product in the Strategy and Optimization template(opens in a new tab).
+
+Now, you likely have a long-list of environments you could place triggers in. But environment triggers are expensive to place: you need to build, buy, or partner to set them up. That's why you want to prioritize the environments where more users spend more time. There are two parts to this. The first is reach, or the percentage of your target audience who’s in these environments. Some environments might be unique to a subset of users, while others might be common across many user types.
+
+And the second is frequency, or how often these users are in these environments. If a user tends to spend a lot of time in an environment, your triggers will be more effective there than in an environment which users rarely visit.  Together, reach and frequency help determine how effective an environment can be. Let's understand with a simplified example.
+
+Take a product like HubSpot, which is evaluating two environments: a CRM tool and a project tracking tool. Let's assume around 30% of HubSpot's target audience uses the CRM tool 10 times a day, while 60% of HubSpot's target audience uses the project tracking tool once a week. On the surface, it looks like the project tracking tool has much higher reach, since more users are on it. But when you look at the frequency as well, the CRM tool gives HubSpot the opportunity to reach that 30% audience daily, while the project tracking tool offers access to that 60% audience with a much lower frequency.
+
+An environment that touches a lot of users, but with low frequency, is less effective than an environment that might touch a small group of users who visit at a high frequency. So you need to evaluate environments on both these parameters to prioritize them.
+
+Let's look at the reach and frequency for the four environments identified for Zoom, starting with Calendar. A lot of Zoom users schedule meetings through Google Calendar or another calendar app, and the frequency is probably weekly or higher. This is likely an important environment for Zoom. Next is chatting on Slack. Slack has a DAU [D-A-U] of over 10 million, suggesting huge potential to reach Zoom users via this environment. And users are on Slack on almost a daily basis. This is a high-priority environment for Zoom. Next is email. A lot of Zoom’s target audience would use the top three to five email service providers, like Google or Outlook. And emails are used to schedule meetings pretty frequently—on a weekly, if not daily, basis. So, this is another important environment.
+
+And last is conference room. Most Zoom users choose Zoom because they’re in a remote environment, without access to, or need for, a conference room. And each conference-room meeting probably involves far fewer people than a virtual environment, like Slack or Google Calendar. This suggests that Zoom can only reach a small percentage of their target through conference rooms. While frequency might be high for these users, the low reach is enough for Zoom to deprioritize this environment in favor of the others.
+
+Now, let’s walk through Uber’s four key environments, starting with Google Maps. Google Maps has an MAU [M-A-U] in the billions, and people use Google Maps almost every time they experience the problem of “I want to go somewhere.” High reach and frequency suggests that this is a great environment for Uber to use. Next is outside of destinations, like restaurants or movie theaters. The reach will vary based on the city and the number of users Uber has already acquired. And for a given user, the frequency of visiting one location depends on a lot of factors, like density of entertainment options, alternatives available, and distance from their workplace or home. Given how widely reach and frequency can vary here, Uber would have to narrow in on neighborhoods with the right mix of high reach and high frequency if they want to place an environment trigger here. Transportation stops are similar in variability: reach depends on the traffic through that locality, while frequency would vary based on the type of audience—for example, a daily commuter vs. someone who drives to work. Here, Uber would also need to narrow in on the right neighborhoods and cities to make this work.
+
+The last environment is text. The most popular messaging apps have high reach—iMessage, Facebook Messenger, and Whatsapp all have DAUs above 1 billion. And the frequency of use is probably daily or weekly. Given this reach and frequency, this is an environment Uber would likely prioritize.
+
+Now, it’s your turn to prioritize the organic trigger environments you identified. Indicate the reach and frequency of each environment you identified, and indicate which ones you’ll prioritize in the Strategy and Optimization template(opens in a new tab).
+
+The second component in your environment loop is your environment trigger. Once you've identified and prioritized environments, you need to think about how to place triggers in these environments. There are three common ways to place triggers into environments: build, buy, and partner.
+
+Let’s look first at build. Most often, you have to build tools or integrations into the environments where users experience the trigger. This is most commonly done when the target environment is another product or platform that offers access through integrations.
+
+We can think about Grammarly, the digital writing assistant tool, as an example. Users experience the organic trigger, “I need to check that my email is error-free.” To gain access to the environment of email, Grammarly has built a Google Chrome browser extension. So when a user is typing an email, they can check their emails through the Grammarly extension.
+
+The second way to place triggers is by buying access to an environment through ads. This is most commonly used when you can't access the environment through integrations or partnerships. Then you have no choice but to buy access to the environment.
+
+One example would be D2C brands, like Wayfair. The organic trigger for Wayfair is “I need to buy some decor for my home.” One common environment where a user experiences this trigger is on Instagram. They use Instagram to find decor ideas, and then buy them through the Shopping feature. Wayfair buys access to this environment by advertising on Instagram. Users see the Wayfair ad when they're browsing decor ideas on Instagram.
+
+The third option is to form a strategic partnership. This is most viable when the environment has a similar use, and there's a mutually beneficial arrangement that can be made.
+
+One example is Yelp. Small businesses can request a "Find us on Yelp" sticker through Yelp. This is a mutually beneficial arrangement—the small business can get more reviews, and Yelp places a trigger in their users' environment.
+
+Let’s complete the loop for our Zoom and Uber examples.
+
+For Zoom, we now know our four environments—calendar, chat, email, and conference rooms. An environment that users frequently touch when they have a problem is Google Calendar. When users are setting up a meeting, they'd think about the best way to do it—a phone call vs. video conference. Zoom places a trigger by building an add-on with Google Calendar. So whenever users are scheduling a meeting, the Zoom logo is right there, one click away. Zoom has also built an add-on for Slack, so users can type a simple command and start a Zoom meeting while chatting in Slack. To leverage the email environment, Zoom can also build integrations with Google and other email platforms. And the fourth environment is conference rooms. Zoom can physically place triggers in conference rooms. This would remind users that they can easily meet their remote colleagues through Zoom. To do this, Zoom would likely partner with hardware service providers like DTEN [D-TEN] and Neat, and build custom software that's compatible with these service providers.
+
+Now let’s look at Uber. Again, we can recall the four environments we identified for Uber: Google Maps, outside restaurants or theaters, transit stops, and text message apps. When users want to get somewhere, they’ll look up directions on Google Maps. Uber has formed a strategic partnership to place an environment trigger in Google Maps. This is a mutually beneficial agreement: Google Maps users get to see more transportation options on their Google Maps app, and Uber can build an environment habit loop. In addition to the Google Maps integration, Uber can advertise in local downtowns and other neighborhoods with a lot of bars, restaurants, and theaters. They can also buy ads on the sides of buses and metro stations. And the last environment was text message apps. Some messaging apps offer integrations or apps on top of their platform. For instance, Meta’s Messenger has opened its platform to third party tools through APIs. So Uber could build an integration or plug-in for Messenger and other messaging apps.
+
+You can now complete your environment loop by adding in your prioritized environments and environment triggers to the Strategy and Optimization template(opens in a new tab). As always, you’ll want to identify the key stakeholders that you’ll review and discuss these strategies with.
+
+This wraps up our section on building lifecycle strategies. In the next section, we’ll shift our attention to paid channel optimizations.

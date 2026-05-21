@@ -1,0 +1,71 @@
+As we discussed in our previous lesson, PMMs need to be able to build a higher fidelity budget request in order to secure adequate funding.
+
+In this lesson, we’ll discuss how to build a defensible budget request using data.
+
+Product marketing budget requests are usually based on educated guesswork, which often looks like a bottom-up estimate. This is where the PMM looks at the number of product releases planned for the upcoming year, identifies a rough estimate for each, and tallies them together to identify a rough annual budget.
+
+The main problem with this approach is that it is not defensible. Requests that lack data-backed rationale for estimating the cost of each release, or its ROI, are harder for finance teams to approve. This usually results in a much lower budget than required to meet PMM goals.
+
+To solve this, we’ll walk through four steps to build a data-backed request using expected year-one revenue. First, we’ll estimate the year-one revenue of each upcoming product release. Second, we’ll use this number to estimate ROI and calculate an annual budget. Then, we’ll check this estimate against historical launch numbers to ensure feasibility. Lastly, we’ll finalize the request by adding in expected fixed costs.
+
+Given the sensitivity of this topic, we won’t be able to share sample budgets. Instead, we’ll build a budget for a hypothetical company called VidWow. We can think of this company as a mature B2B2C platform in the video communications space. You can follow along with this example using the Product Marketing: Budget Planning template(opens in a new tab).
+
+We’ll begin by estimating the year-one revenue of each upcoming product release. This can be determined either top-down or bottom-up. Each method is distinct, and which one you take depends on information you have available.
+
+The top-down approach uses the target addressable market, or TAM, for the product release in question. This is the total revenue opportunity for your product if you could capture the entire market.
+
+To calculate expected year-one revenue, multiply the TAM by the percentage of market share you’re expecting to capture long term. Then, multiply that number by the percentage of customers you expect to capture in year one. You can usually obtain the TAM and expected market share data from the product team, as they would have used it to estimate the market opportunity.
+
+Let’s see what this looks like in practice. Imagine you have a TAM of $100 million, and that you expect to capture 5% of the market long term. This would give you $5 million in long-term expected market share. If you expect to capture 2% of that in the first year, year-one revenue would be $100,000.
+
+Conversely, the bottom-up approach can be used if you already know the pricing of the product release. In this method, you can calculate year-one revenue by multiplying the number of estimated captured customers for year one by the price of the product.
+
+To think about this tactically, imagine you had a SaaS product with an annual fee of $50, and expected to convert 5,000 customers in year one. This means your anticipated year-one revenue would be $250,000.
+
+Once you’ve done this for each planned product release, add them up to determine the overall expected year-one revenue.
+
+From here, you can calculate the year’s estimated product marketing budget by dividing this number by expected ROI on launch spend.
+
+You may already have a sense of the expected ROI range for your company or products. As a simple benchmark, most companies aim for a year-one ROI of three-to-five times launch spend. This means an all-inclusive launch spend would be 20%-33% of the expected year-one revenue of the product. You can leverage the expected range at your company, or use this benchmark.
+
+To calculate the annual budget, simply divide expected year-one revenue by the applicable ROI benchmark. If this is a range, it would give you a low-end floor budget and a high-end aspirational budget.
+
+Of course, product marketing teams don’t always own the entire launch budget. If you’re operating on a limited scope and only own launch events, research, and creative development, cut your budget by two-thirds. In practice, this means your limited scope budget would be about 7%-11% of year-one expected revenue.
+
+We can now check this estimate against historical launch numbers to ensure feasibility. This step offers context about potential reactions from finance, which allows you to modify your budget if necessary.
+
+A simple example of this would be if you came up with an estimate of $200,000 launch budget for an important upcoming product release. Your math may be accurate, but if your company has never granted a budget over $150,000 for a single launch, it’s a good indication that you may want to adjust your ROI benchmarks.
+
+The last step of building a budget request is to finalize your estimate by adding in fixed costs. Of course, all budgets consist of variable and fixed costs. The variable costs were calculated in the first three steps. Now we need to account for fixed spend, such as software, competitive intel, sales enablement content, and other items. The good news is that fixed costs are more predictable year-over-year, and can usually be determined from past budgets.
+
+Let’s see how this process looks in practice with the VidWow example. You can also see the full example in the template(opens in a new tab).
+
+The PMM begins by estimating year-one revenue. There are seven releases planned for the upcoming year. Three of them are minor updates that aren’t expected to generate revenue: a bug fix, a rebrand of the core product, and new video filters. The remaining four, however, are expected to impact revenue. For example, the product team is planning to release a ticketing feature which will allow companies to be able to host public events and sell tickets. VidWow will receive a cut.
+
+The TAM for this new feature is $300 million. The company ultimately expects to capture 25% long-term market share, or $75 million. In year one, they expect to capture about 11% of this market share, which results in a year-one expected revenue of $8 million.
+
+After repeating this process for the remaining three revenue-generating features, the PMM tallies them up for an overall expected year-one revenue of $14.1 million.
+
+With this in hand, they can move to calculating the annual budget by using the ROI benchmark, which is a range of three-to-five times the year-one expected revenue.
+
+From there, they’ll divide $14.1 million by three to get the high-end budget of $4.7 million. To get the low-end budget, they’ll divide that same $14.1 million by five, giving them an estimate of $2.8 million.
+
+They can then compare this range against historical numbers and company context.
+
+It turns out that VidWow’s lowest historical annual product marketing budget was $1.5 million, and the highest was $2.5 million. They also note, however, that the company’s recent growth means that their product roadmap is more ambitious than ever. They intuit that this could allow for a higher budget than previous years.
+
+Because of this higher budget, the PMM decides to adjust the ROI benchmark slightly to between four and six times year-one revenue, yielding a budget range of $2.4 to $3.5 million.
+
+At this point, they can finalize the request by adding in fixed costs.
+
+For VidWow, the fixed costs are typically around $125,000, bringing the final request range to $2.47 to $3.65 million.
+
+Now that we know how to create a budget request, let’s wrap up this lesson with two best practices for presenting it. The first practice is to understand the difference between the top and bottom of your budget range. The high end is aspirational, while the low end serves as a floor.
+
+While we suggest only presenting your aspirational budget, it’s important to identify ahead of time what you would need to cut to make the floor work.
+
+It’s unlikely you can predict this with full accuracy, but you can use past launches to help guide what line items to cut. In most cases, the “first to go” items are not ad-spend; rather, they tend to be things like creative budget, launch events, or the number of regions in which you launch. These can include expenditures such as brand awareness videos, or event launches that feature high-profile partners.
+
+The second best practice is to include your methodology. Remember that finance is weighing not only the PMM budget request, but those of other functions as well. Since those other budget requests are likely to be more predictable year over year, it’s important that finance understands the approach you’ve taken and why.
+
+Now that we’ve walked through how to formulate and present a budget request, let’s discuss how to allocate funds once they’ve been granted.

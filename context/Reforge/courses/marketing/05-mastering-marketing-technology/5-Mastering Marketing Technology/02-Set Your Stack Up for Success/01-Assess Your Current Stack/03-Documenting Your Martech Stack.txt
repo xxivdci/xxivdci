@@ -1,0 +1,117 @@
+In the previous lesson, we showed you how to investigate your martech stack by moving through the first two steps of the Reforge Martech Audit Process: setting objectives and conducting a listening tour.
+
+Next, we’ll show you how to document your martech stack by covering the next three steps of the Audit Process: tool discovery, diagrams, and recommendation.
+
+During tool discovery, you’ll review the tools yourself firsthand.
+
+To document your learnings about each tool, you can use the Tool Discovery tab within the Reforge Martech Audit Template(opens in a new tab). This worksheet will help you consolidate findings from your listening tour alongside learnings gleaned from your own independent assessment.
+
+In order to assess your tools, you’ll first need access to them. Once you have access, you’ll want to conduct a top-to-bottom review of each tool.
+
+There are seven key things that you’ll want to discover about each tool: the business purpose, the capabilities that are being used (or not), business ownership, technical ownership, data flows and integrations, access and permission settings, and pricing structure and cost.
+
+Some of this information will come from your listening tour, and tool discovery will help you fill in any remaining gaps.
+
+A common mistake during discovery occurs when people fail to investigate their stack thoroughly.
+
+Austin recommends doing a deep documentation of what’s happening in each tool. Investigating every piece of the stack helps you confirm whether what you see in the diagram and what you’re perceiving and hearing around you is valid. In other words: a thorough tool discovery process helps you align the diagram with the on-the-ground reality of the work around you.
+
+Another common mistake during tool discovery is when people fail to take a structured approach. As a result, they miss out on getting direct and relevant results. We’ll walk you through a structured approach by showing you how Austin conducted his tool discovery process at Ramp.
+
+Note that the table we’re walking you through does not reflect all of the tools in Ramp’s martech stack, and for privacy reasons, we’ve modified some of the information represented here.
+
+You can also format your data however you like. Here, we’re presenting the data in the form of a table. Each column contains corresponding information about the tool.
+
+The Business Purpose and Capabilities Utilized columns tell us how the tool is used to achieve business goals.
+
+The remaining columns in the table capture information that represents the current state of the stack, rather than indicating what the stack should be.
+
+To illustrate what we mean here, let’s consider the Business Owners column from Austin’s table. You’ll see in the column that some cells don’t have an owner listed; in other cells, you’ll find multiple owners. Ideally, each tool should be owned by at least one,and preferably only one, owner. You should only see cases of multiple ownership when the tool is shared across a team.
+
+But remember that our table doesn’t capture the recommended or ideal state; we’re simply documenting the current reality of the stack. We do the same thing in the Technical Owners column. You’ll hold off until the final step of the audit process to make recommendations that will optimize your stack.
+
+The Data Flows column captures the collection and movement of information in and out of the tool or system.
+
+The Permissions Column, meanwhile, indicates what’s happening to the tool and who has access to it.
+
+For example, are there lots of admins, too many users, or expired users who have access to the tool? Is SSO set up? Is there a process for requesting and getting access to this data?
+
+And finally, there’s the Billing, Price, Cost column, where you’ll indicate the cost of each vendor relative to the value it provides to your business needs. The entries in this column are going to be specific to your particular business context as different teams and different orgs have their own relationships or deals with the vendors they’re working with.
+
+Austin made a few key discoveries after surveying the tools in Ramp’s martech stack.
+
+First, he realized that one tool had been instrumented incorrectly, resulting in Ramp leaning on incorrect data. Fixing this error led to dramatic decreases in Ramp’s MTUs, or monthly tracked users, but immediately improved data fidelity, giving Ramp more confidence in their data-driven decisions.
+
+Second, Austin discovered that the product team was not using one of the tools as heavily as they could be. This led Austin to consider Ramp’s investment in the tool and to have a frank dialogue with the vendor to figure out a way to grow the tool’s use in a way that was slower but more intentional. His goal was to balance investment with value to the business.
+
+Third, Austin realized that they lacked a streamlined process for administering third-party tools, which meant that lots of people had admin privileges to almost all the tools. This represented bad security practice. By doing an audit and limiting permissions to reduce admin privileges, the team at Ramp helped protect the tools and made it harder for things to be modified incorrectly or unintentionally.
+
+Finally, Austin discovered that most of their tools were set to auto renewal and were not negotiated, which led to high costs. He got his procurement team involved and rolled back all auto renewals. This led to better upfront financing terms with vendors, lower costs, better rate cards, and ultimately more control over their future outcomes. These changes ended up saving them over half a million dollars.
+
+Altogether, between the listening tour and the tools inventory, you’ll get a clear view of the value of the tools in your martech stack and how data flows between them. You’ll also have a record of any gaps or issues that exist in your martech system.
+
+Now that you’re equipped with this information, you’ll be able to draw a diagram to represent your current martech stack. Step 4 of the audit process is drawing a martech diagram.
+
+We showed you how to do this in our first lesson. But now that you have a fuller understanding of the audit process, let’s draw a diagram for Ramp. Ramp is both a B2C and B2B company, so their martech stack is quite complicated. Therefore in this lesson, we are only going to partially represent Ramp’s stack to emphasize the tools we’ve already mentioned.
+
+We have our three columns for inputs, storage, and capabilities. In the inputs column, we have one container to represent web app and mobile web app data. In the storage column, we have Ramp’s CRM, HubSpot, and CDP, Segment. In the capabilities column, we have containers that represent data visualization, data analytics, advertising, attribution, customer experience, and sales automation enablement. And finally, to represent federation, we have arrows that show data movement between individual containers—from data inputs to storage, from storage to the capabilities, and so on.
+
+As you learned in the first lesson, our approach to diagrams strikes a balance between detail for data visualization and core information to align your internal stakeholders.
+
+We’re now at the fifth, and final, step of the Reforge Martech Audit Process: Recommendation. A recommendation synthesizes key learnings from the auditing process, and sets a clear vision for how to proceed with those learnings in order to optimize a martech stack.
+
+We’ll demonstrate how Austin approached this final step of the audit process at Ramp.
+
+First of all, Austin breaks recommendations down into three parts: background, issue logging, and next steps.
+
+The background, which is also known as an overview or executive summary, synthesizes all of the information you’ve gathered and describes the state of the stack, perhaps with commentary on what led to its current state. This provides an opportunity to restate the problems associated with the stack and assess the work you did, or need to do, to address those problems.
+
+When Austin audited Ramp’s martech stack, he communicated background information to his team. He shared commentary on how the stack got to the state that it was in, which stemmed from a reliance on third-party tools that were interconnected in a way that was hard to debug, manage, and transform.
+
+He also used the background portion of his recommendation to educate stakeholders on what a good stack looks like, referencing the principles we covered in our program introduction, including good redundancy versus bad redundancy, loose coupling versus tight coupling, interoperability versus incompatibility, and focused versus unfocused.
+
+The next part of a recommendation is issue logging. This is a list of all the problems you’ve logged that need to be solved, along with the consequences of those problems.
+
+The types of issues include bugs, quick wins, process problems, and long-term vision creation.
+
+Bugs are issues in the code or the tool.
+
+Quick wins are quick and easy material steps that will improve the system and make it safer. Quick wins that are desired and mutually agreed upon establish trust with stakeholders, which can then be leveraged to tackle more challenging issues.
+
+Next we have process problems. These aren’t issues with the tools or technology; rather, they’re problems related to how people are working with the tools and tech that enable them to manage your martech stack.
+
+These process problems cover a wide range, from putting a problem on a board for a single PM to manage, to setting up a martech team, running a sprint process, documenting how things work, and building a roadmap. Austin also refers to this as “running a tight ship.”
+
+Long-term vision creation captures issues related to key goals that need to be achieved in order to align with company direction. It’s a roadmap that enables you to envision how your tech stack serves your core purposes and KPIs both now and in the long run. It’s the reason the audit is happening in the first place.
+
+We’ll show you how Austin logged and tackled his issues by walking you through some of the items on his list.
+
+The first thing that Austin did was squashing the bugs that were discovered during the tool discovery process. This involved tasks like setting up SSO for all the tools, removing any users who didn’t need access to the tool, and reducing the number of admins in order to streamline access.
+
+Next, he achieved a quick win by completing a long-wanted instrumentation task that had too many cooks in the kitchen. By dedicating a lot of energy in a short amount of time to solving this issue, Austin proved to both the executive team and other internal stakeholders the value of doing the audit and of working with a martech team.
+
+Moving on to address process problems, Austin and his team also established some martech standards that streamlined working processes.
+
+Previously, some of the work and conversations around getting help or permissions for tools, or filing for bug tickets, were happening in Slack. This made it difficult to create a process that was scaleable and rigorous, because there was no standard that different team members could follow and maintain.
+
+The new standards that they established solved this problem and made the process scalable, which was important as the stack grew and became more complex. It’s important to note that even if a martech stack is distributed, creating some standards for your work processes allows you to maintain control over how the work is done.
+
+Finally, Austin and his team crafted a long-term vision. Now that they had gotten the lay of the land, squashed their bugs, achieved quick wins, and streamlined their work processes, their work was running more stably.
+
+The long-term vision enabled them to figure out what they wanted to do, what their KPIs were for the rest of the year, where Ramp as a business was headed in the next 12 months, what that meant for their stack, and what they needed to do to get there.
+
+By logging and tackling these issues in this systematic and intentional way, Austin had a list of all the problems they had addressed, or needed to address, to optimize their stack. This documentation gave Austin and his team a clear understanding of the work they had done as well as a sense for the recommendations they needed to make to meet their goals.
+
+The final part of a recommendation is determining next steps, which is where you offer a proposal to address the issues that have been logged. This proposal should explain what steps you need to take to optimize your stack and align it with your long term goals.
+
+Next steps can range from things like tackling bugs and quick wins to figuring out meatier issues, such as overhauling processes and replacing tools with new solutions. Each next step can be broken down into its own scope doc or martech ticket.
+
+To capture the next steps for his team at Ramp, Austin composed a table that listed all of the changes they were going to implement to optimize their stack. The changes were categorized according to themes, and then assigned to specific teammates who would own those changes.
+
+Austin’s table not only gave them a clear and systematic outlook on everything that needed to be done, it also gave them a sense for the expected outcomes of these changes. Although Austin used a table, your next steps can take any form that suits your purposes.
+
+The goal here is to have a piece of documentation that will enable you to proceed with a concrete sense for the work that you and your team will do to optimize your stack.
+
+And with that, we’ve reached the end of the Reforge Martech Audit Process. We’ve shown you how our 5-step audit process empowers you to assess and optimize your martech stack.
+
+Now you’re equipped to take the less common path and make the right decisions for your org’s martech needs. In the next section, we'll discuss ways of ensuring that your stack is owned by the right people who are equipped with the right skills.

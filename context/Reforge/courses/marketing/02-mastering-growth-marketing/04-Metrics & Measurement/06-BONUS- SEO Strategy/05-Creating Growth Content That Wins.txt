@@ -1,0 +1,63 @@
+Creating Growth Content That Wins
+---------------------------------
+.In the last lesson, we prioritized the adjacent topics that your business can compete for.
+
+Now, we'll show you how to outline the growth content that you should build based on the topics you prioritized.
+
+Here, you have two options. You can either edit existing growth content or create new growth content. Editing existing growth content is low-hanging fruit, and should be your first priority. This content already has topical authority and requires less effort and less time to pay dividends than creating new content. Remember, the better the SERP position, the more web traffic your URLs will drive and the more users you'll acquire. It's easier to achieve that outcome via editing versus creating.
+
+To see how editing existing content would work in practice, let’s look at Brex, a financial technology company. Based on the results of a branded keyword search in Google Search Console, we know Brex has high topical authority for the topic “types of business structures.” One piece of growth content that has contributed to Brex’s topical authority is an article discussing the similarities and differences between LLCs and Corporations. Interestingly, when we look at the search queries leading to the Brex article, we notice that searchers have informational intent, meaning they want to educate themselves. This is evident by keywords such as “what does LLC mean,” and “what are types of LLCs.” These keywords also indicate that searchers are solely interested in LLCs and not corporations. Therefore, Brex has an opportunity to improve its existing article by better aligning the content with searchers’ intent, which is to gather information about LLCs.
+
+Instead of editing their existing content by doubling down on the topic “types of business structures,” Brex should focus on the adjacent topic “LLC.” This topic has high search volume and relates to what the audience cares most about, which is becoming more informed about LLCs.
+
+If Brex edits its existing article, by removing comparisons of LLCs and Corporations, and including answers to common questions about LLCs, Brex can better fulfill searchers’ intent and drive more SEO traffic.
+
+Unlike existing content, new content takes more time to pay dividends. It needs to be published, indexed, and initially ranked before it can be optimized to assume a top SERP position. This larger scope of work means that it should be your second priority.
+
+Even though it is time-intensive, building new growth content is important. If your business is going to build topical authority through adjacent topics, existing content is limiting. We won’t show you how to create new growth content in this lesson, since that's a highly situational activity. However, we will show you how to outline new growth content, which you can use as a launchpad for actually building the content.
+
+You can use the Topic Brief tab in your template to outline new growth content. Outlining is a three-step process. First, map popular keywords per topic into sub-topics. Going through this step will make sure your new growth content is properly fulfilling searchers’ intent. Second, Visually investigate your competitors' web pages for inspiration. Here, you’ll identify what material promotes consistent user engagement. And third, collect all the webpage components per topic. This step will make sure you have all the required content elements to create successful growth content.
+
+To show you how to use the Topic Brief, we’ll build on the MasterClass example from the previous lesson.
+
+But first, let’s review some important information about MasterClass. Remember, MasterClass has topical authority for “Gordon Ramsay Beef Wellington,” and this topic can help them build topical authority for two more competitive topics with higher search volumes, “Gordon Ramsay Dishes” and “Beef Wellington.” That’s because the topic “Gordon Ramsay Beef Wellington” — alongside adjacent topics — ladders up to the larger topics “Gordon Ramsay Dishes” and “Beef Wellington.” Since the topic “Beef Wellington” has a higher search volume, let’s assume MasterClass will focus on this topic first and needs to build new growth content.
+
+Remember, in order to build topical authority for “Beef Wellington,” MasterClass needs content to support the relevant adjacent topics for “Gordon Ramsay Beef Wellington.” These adjacent topics include “Beef Wellington in under 30 minutes” and “Beef Wellington Bites.” For the purposes of this example, we’ll focus on how MasterClass would outline content to support the adjacent topic “Beef Wellington Bites.” Now that we’re up to speed, let’s dive into our process for outlining growth content, and see how MasterClass would handle each step.
+
+To start outlining growth content, first research popular keywords that drive traffic for the adjacent topic. To conduct this research, you can use a URL traffic service tool like Ahrefs.com(opens in a new tab).
+
+Based on your research, you will be able to thematically map keywords into sub-topics. Sub-topics are collections of keywords that all relate to a parent topic. Organizing keywords into sub-topics helps you to include subject matter in your new growth content that drives SEO traffic in the addressable market. Ultimately, you need to understand which keywords have the highest search volume, and which sub-topics those keywords map to. This way you can build new growth content on those sub-topics, allowing you to properly fulfill searchers’ intent.
+
+- In the case of MasterClass, they would want to determine the keywords driving traffic for “Beef Wellington Bites.” Some examples of keywords with large search volumes that MasterClass could discover are “beef wellington bites recipes,” “beef wellington Trader Joe's,” and “what cuts of meat can you use for beef wellington?” Using these specific keywords as an example, we can thematically map them into the sub-topic “How to make Trader Joe’s Beef Wellington Bites.”
+
+MasterClass should dive deeper by documenting the queries that ladder up to this sub-topic, like “What sauce goes well with Trader Joe’s Beef Wellington Bites?” and “How to make Trader Joe’s Beef Wellington Bites healthier?” Addressing these queries is one way to comprehensively fulfill search intent. For the sake of this example, we’ll stop here, but in reality, MasterClass should continue to perform this exercise for as many sub-topics as they can find.
+
+Let’s continue outlining growth content by visually investigating competitor web pages for inspiration.
+
+Reviewing popular competitor webpages on the pre-identified topic and sub-topics reveals what already resonates with the addressable market. This provides a signal of what visitors engage with to fulfill their search intent. During this step, you should look at images, charts, videos, keywords, how the webpages are structured, like headings and tables of contents, and any other elements that people searching for these topics might find engaging.
+
+In MasterClass’s case, they might review the Trader Joe’s webpage on ‘Beef Wellington Bites’ and find that it provides a description of the dish, its ingredients, and calories per serving, as well as images of the finished dish.
+
+MasterClass might also consider Food Network’s webpage on “Beef Wellington,” which provides the level of skill needed to make the dish, how long it will take to make, ingredients, cooking instructions, as well as images of the finished dish.
+
+Between Trader Joe's and Food Network’s web pages, MasterClass should now have a better understanding of what webpage components searchers who land on those web pages expect to see, resonate with, and engage with. MasterClass would probably decide to showcase what the finished dish should look like, detail the ingredients in the recipe and the amount of calories in each, and walk through each step in the recipe so searchers can easily make the dish.
+
+- During this step, be careful not to directly copy your competition. If you do, it will be difficult for Google to determine what your business offers to searchers and has topical authority for. Instead, you should view their growth content as inspiration. This is especially important when the results for a particular search all equally satisfy the ranking parameters of Google’s algorithm. When this happens, Google will measure what your web pages offer so that your competitors’ web pages don’t declare a “winner.”
+
+To wrap up outlining growth content, collect all of the webpage components needed to discuss the topic in a centralized place.
+
+These webpage components should include a headline, brief overview, target keywords, necessary media, and an outline. You should use the keywords, sub-topics, and inspiration you’ve collected in the previous two steps to fill this in. Cataloging all of the necessary webpage components in a succinct plan will ensure the growth content you eventually create doesn’t have gaps. The fewer gaps your content has, the more favorably Google will rank it.
+
+While a topic brief outline requires thoughtful consideration for each webpage’s titling, structure, target keywords, links, and more, the key piece to think about in the context of this process is the inclusion of popular keywords and sub-topics that are thematically related to the topic.
+
+In MasterClass’s case, their topic brief for “Beef Wellington Bites” might look like this: The H1 Headline would be: “How to make healthy Beef Wellington Bites.” For the overview, MasterClass might write: The purpose of this piece is to detail how to prepare healthy beef wellington bites. Readers will learn what a beef wellington bite is, what the recipe entails (like instructions and ingredients), how many calories the dish is, and see a preview of what the finished dish should look like.
+
+They should target keywords like: “beef wellington bites recipes,” “beef wellington bites Trader Joe's,” “meat in beef wellington,” “healthy beef wellington,” “beef wellington sauces,” and “mini beef wellington.” Media on the webpage should include images previewing the finished dish, a table of the ingredients and their calorie count, as well as a video demonstrating each step in the recipe. Once the outline contains all the necessary webpage components and is arranged into an executable plan, MasterClass would hand it off to a content writer to build and publish.
+
+You can use the topic brief outline for your own business to equip your content production team with all they need to begin building effective growth content.
+
+Now, you’ve completed our four-step process. You’ve come away with a list of changes that can be made to optimize your existing growth content, and know which topics to create net-new growth content around.
+
+You also have an outline of what should be included on these web pages to build and strengthen your topical authority. In the end, this will drive more traffic to your web pages, improve their SERP positions, and generate impactful SEO returns.
+
+In this section, we’ve gone from focusing growth content on high-volume keywords to building an SEO strategy around the topics that your business can and should credibly speak to. We’ve accomplished this by identifying all the topics in your business’s addressable market and determining where you have topical authority. We then identified tangential topics to drive organic traffic to your web pages and planned how to efficiently accomplish that goal. By following this four-step process, your business is set up for SEO success.

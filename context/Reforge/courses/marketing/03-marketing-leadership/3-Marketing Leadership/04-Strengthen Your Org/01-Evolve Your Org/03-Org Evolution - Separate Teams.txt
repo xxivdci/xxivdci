@@ -1,0 +1,37 @@
+We closed our last lesson with some questions that can help to identify a change in one or more of the MS6, our six key marketing strategy components.
+
+But once we’ve done so, we still need to evolve our org to deliver on that change. The question is, how?
+
+There are three tools you can use to evolve your org. The first is making non-structural org changes. This includes staffing individuals or teams on new initiatives, allocating some capacity from existing resources to focus on new initiatives, or shifting your entire team’s work priorities to achieve the new initiatives. The second is modifying your org structure, or changing where certain positions or teams sit within your marketing org. And the third is implementing new resources. This can mean hiring new employees or leveraging external resources in order to bring in new skills or enable additional capacity to do the new work. The extent to which you evolve your org will vary based on how fundamental the shift is to your marketing strategy.
+
+In this section, we’ll show you how you can use the MS6 to determine what changes are needed in your org, whether structural or non-structural. Later on in this program, we’ll go into more detail on implementing new resources—including how to build a hiring plan and manage external resources—in the Develop Your Team module.
+
+So now let’s take a look at our MS6; we’ll once again work from the inside out. For changes to the core of your strategy, or your outcomes, we recommend creating dedicated resources or teams to focus on that specific new outcome.
+
+For changes to the middle ring of your strategy, or your product and audiences, we recommend setting up resources using a hybrid model, where some activities are done using specialized teams, and others use shared resources who work across your different products or audiences.
+
+And for changes to the outer ring of your strategy, we say start small and scale up. Set aside dedicated capacity on your team to investigate the opportunity and validate your hypothesis. As you gather signal that this change will have a positive impact on your outcomes or your team, you can then scale up. Now we’ll walk through each of these in a bit more depth, starting with changes to the core of your strategy.
+
+In the last lesson, we defined marketing outcomes as North Star metrics and the segmentation of those metrics. Changes to targets or input metrics that the team optimizes day-to-day don’t necessarily require an org evolution to address. We can think of our North Star metrics as our compass—they guide what everyone is working toward, and inform what work the team should do next.
+
+If your strategy is simply reoriented towards a different North Star metric, the shift may primarily happen in the work that your team does. Not too complicated.
+
+But if there is a more monumental shift in the North Star outcomes that you and your team needs to drive, or if an additional North Star is added to the constellation, structural change can often be beneficial.
+
+We’ll give you a few examples. When Stephanie joined FanDuel’s marketing org, it was separated into North Star teams: the acquisition team, which focused on new customers, and the retention team, which focused on active users. As the company grew, monetization became a bigger spot on their radar, when, historically, it hadn’t been prioritized as a key outcome. To optimize for this newly prioritized outcome, FanDuel created an account-based marketing team, or ABM team, that focused on high-value customers who drove significant revenue. Modifying the org structure to tackle this new North Star proved successful; the team was able to drive greater incremental revenue in from these customers.
+
+Kiran remembers a similar shift in outcomes happening at Expedia. The marketing org became increasingly interested in the efficiency of their marketing spend, and as such, they chose to elevate iROAS, or incremental return on ad spend, to become a North Star metric. However, the existing org structure wasn’t set up to effectively prioritize this new North Star, so they decided to set up a new team oriented around this outcome. They called it the marketing portfolio allocation team, and it was responsible for optimizing incrementality through analyzing and adjusting marketing spend. This evolution enabled Kiran’s org to unlock accelerated progress toward increasing iROAS. By bringing resources together around a shared outcome, Expedia’s marketing org was able to work more effectively, and ultimately, to run multiple incrementality tests that led to over $5 million in savings.
+
+Trying to achieve these types of fundamental shifts without the respective evolution to your org will likely produce suboptimal results, for a number of reasons. For example, teams with individuals who are working toward different goals may have difficulty making tradeoff decisions that impact the outcomes in different ways. Another reason could be that team leads who are accountable for only some marketing outcomes will prioritize those over others. And finally, it will be harder for the individuals who do have aligned outcomes to find other ways to organize and work together.
+
+The key takeaway here is that when you identify a change to the core of your marketing strategy, you should immediately determine whether a structural change is needed.
+
+To do that, you can ask yourself the following questions: Is this a change to the North Star metrics my org is oriented toward? Or is it just a change to my targets or input metrics? Does this change require me to delineate work across two or more North Star metrics? Or can I shift my entire team’s attention to focus on the new North Star metric?
+
+If we look back at our FanDuel and Expedia examples, we’ll find solid answers to these questions. For FanDuel, elevating monetization added an additional, and equally critical, North Star to the marketing org’s work. And it also required delineation across another team, because acquisition and retention were still critical outcomes for the marketing org to deliver.
+
+If we look at Expedia, the shift to iROAS was a true shift in outcome. And the change once again required a delineation of work, because other teams in the marketing org still had goals around things such as user behavior and revenue. This meant that the new North Star also needed to account for spend efficiency.
+
+Your core shouldn’t change as frequently as the other components of your strategy. What you’re working toward as a team won’t change daily or weekly. You’re more likely to see these shifts happen in annual planning. But when the core does change, it’s often foundational enough to merit a more significant org change than the other components of your strategy. The exception to this rule is earlier stage companies. As you determine product market fit, or expand from one focus area, like acquisition, to also prioritizing another, like retention, you might see more frequent iterations of the outcome you’re working toward happen until you settle more firmly on your company mission and goals.
+
+Now that we’ve covered the core of your strategy, we’ll look at the middle ring in the next lesson.

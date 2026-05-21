@@ -1,0 +1,39 @@
+A successful marketing strategy is only as good as its execution. A strategy without a team to deliver it is just a playbook, and a team without a strategy will struggle to reach the goal. But even when strategy exists soundly on paper, we often see it unravel in execution. Why does this happen?
+
+The answer lies in your teams. Your marketing org should map directly to your marketing strategy. When it doesn’t, a number of things can go awry. For example, your team may not achieve its OKRs if they aren’t set up to work together productively. Or it may be that your team is understaffed and doesn’t have the capacity to get all of the work done. Or maybe your team simply lacks the necessary skills to do some of the work you set out to do. Kiran points out that, “When your team isn’t organized around its strategy, not only will productivity suffer, but the product and customer experience will often be incohesive and ineffective.”
+
+It sounds intuitive, but in reality it can be challenging to evolve your org around your strategy, for three main reasons. First, we all know that the marketing world is fast paced, so marketing orgs often need to evolve much faster than other orgs within the company.
+
+That’s because channels, tactics, campaigns, features, and brands all follow an S-curve of effectiveness, which means you’ll reach a point of diminishing returns. What works today won’t necessarily work in a year, or even six months from now.
+
+On top of that, when you need to reach new target audiences, more things get added to your plate. Because they’re less aligned with your core value props, they’ll require more time and work to reach conversion. And yet you still need to reach them before your competitors do.
+
+This situation is further complicated by the fact that org changes take time to implement. It takes time to consider all the options for internal changes and weigh the impact these changes will have on the way your team works together and with other teams. And in the event you need to hire new folks, you’ll need lead time to source, interview, and sell them on the position. So not only do you have a fast-moving treadmill beneath your feet, you also have a parachute of contributing factors strapped to your back, slowing you down.
+
+What’s more, an effective org needs to be specific to your marketing needs at a given time. This isn't something you can get right once and move on. It’s critical to know when and how to evolve your org continuously over time. As Kiran puts it, “Marketing leaders need to develop strategies that account for the future of the business. This requires agility, because the future is, by definition, uncertain.”
+
+And yet, despite this uncertainty, marketing leaders must plan for the future, not simply react to pain points that arise. Which brings us to our second challenge: the tendency to be reactive in the midst of an ever-fluctuating environment.
+
+As a marketing leader, one of the big moments you need to prepare for is how you should change your marketing org based on what you need to accomplish in the upcoming year.
+
+Unfortunately, more often than not, marketing leaders end up adjusting their org structure reactively, in response to pressure from the board or employee pushback. Waiting for problems to emerge hinders teams from effectively delivering on an evolving marketing strategy.
+
+Of course, the reactive mindset is understandable. As Stephanie says, “When you’re executing on a strategy day-to-day, it’s hard to spend time planning for the future.” But if marketing leaders don’t carve out the time to do that, they run the risk of building clunky, hodge-podge, or, as Kiran refers to them, “Frankenstein-y” org structures that struggle to work together effectively. There’s no one right answer for what a marketing org should look like, but to leave its fate up to a reactive mindset dooms it from the get-go.
+
+But even if we can avoid these first two challenges, there’s still a third factor that makes structuring your org around your strategy difficult, which is that marketing’s deliverables often require cross-functional collaboration. Put simply, marketing requires coordination with partners including product, design, engineering, and sales to deliver on its strategy. So when your cross-functional partners shift their strategy and their org, your familiar collaboration methods may no longer be as effective.
+
+This means that you need to plan for the future of your teams while also considering how your team is interlinked with others. If a partner org changes their structure, you may need to make organizational adjustments within your team to accommodate their changes. Navigating changes to cross-functional partner orgs can be tricky. As Stephanie shares, “The marketers who sit below you bear the brunt of the change. As leaders, our job is to understand how these changes impact our team’s day-to-day work, and pivot accordingly.”
+
+All this to say that it’s common for marketing leaders to struggle to evolve their marketing org as their team, strategy, and company scale. Ultimately, these org design challenges can get in the way of the strategic objectives you need to accomplish, preventing you from delivering your marketing strategy.
+
+To counteract these challenges, you need an approach for mapping your strategy to your org structure, as well as a way to identify signals that indicate a change is needed.
+
+In this section, we’ll discuss how you can more seamlessly evolve your marketing org as your company scales. We’ll start by introducing the 6 marketing strategy components that inform when you need to evolve your marketing org.
+
+We’ll then show you how to use these strategy components to determine what changes you should make to your marketing org when each of them changes.
+
+This section focuses on tools and frameworks that are applicable to every marketing team at a scaling company. Even if you’re not in a position to make org-design decisions right now, org structure is likely to impact the success of your work.
+
+Marketing leaders at all levels should be aware of how strategy and org evolution can affect them, so that they can constructively diagnose issues and make adjustments that improve the way their team works together.
+
+By the end of this section, you’ll have the frameworks you need to design and evolve your org to effectively deliver your marketing strategy.

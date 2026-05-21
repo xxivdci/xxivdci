@@ -1,0 +1,75 @@
+Now that we understand how to identify, diagnose, and triage problems with go-to-market launches, we’ll put together everything we’ve learned and see how it looks in practice.
+
+In this lesson, we’ll walk through a case study on Meghan’s launch of Jasper Art, a true P1 that’s meant to be a significant source of revenue for Jasper, a leading AI company. In the next lesson, we’ll explore Mary’s launch of a scheduling feature inside of a core product at SocialChorus. This is a P2 launch that won’t generate revenue but should help form habits and therefore improve retention. Please note that, in both case studies, all numbers are fictional and not representative of real-life goals or metrics for either company.
+
+Jasper is a leading AI-driven platform that provides content creators with a writing assistant. It provides both templates and long-form writing assistance, and it sits as the market leader in AI today. However, in 2022, Jasper received access to a language-learning model which allowed them to enter a new category: AI-driven art.
+
+Given the rapid acceleration in interest and competition within the AI market, Jasper's team wanted to move quickly to bring each new product to market as soon as it became available. The company received access to the language-learning model in the middle of August 2022. The v1 of the product was built the following week, and the product was ready to be promoted by the end of the month. Because of this abbreviated timeline, Meghan and the marketing team had to skip most of the rigor that we cover in this program. Since she only had a week to plan the launch, she set expectations that this would be a learn-on-the-fly experience. Even with limited time, Meghan made sure to put together a GTM launch plan with key goals outlined.
+
+Let's discuss how she decided on packaging for this new product. Meghan knew the product would add a lot of value to existing platforms since, at the time, users could use Jasper for AI-assisted writing but not for work in any other medium. There was a strong hypothesis that existing customers would find value in Jasper Art, but the marketing team didn't know what the level of interest would be. Additionally, they knew they couldn't give it away for free. For one thing, it comes with a per-instance cost to the company. Second, giving it away would be undervaluing the utility of the product itself.
+
+Given these factors, they decided to launch it initially as an add-on for existing customers and then gradually open it up to more users. After completing a sprint on positioning, messaging, and pricing and packaging, and with their budget in place, it was now time to set some key GTM goals for Jasper Art.
+
+As part of the launch plan, they decided to phase the release. From Day 0 until Day 10, Jasper Art would only be available to annual customers. This would reward their most loyal clientele with an additional perk, as well as help convert monthly customers to annual customers, since doing so would give them access to the new tool. This phase happened concurrently with the launch announcement of the product; it also included offering a waitlist to those who didn't convert to annual.
+
+From Day 10 to Day 45, it would be available for all Jasper customers as an add-on, and the wait list went away.
+
+And finally, on Day 45, Jasper Art would be made available for purchase by non-customers, independently of Jasper Write.
+
+With this plan in place, Meghan and her team set two core goals, both centering on conversion. The first was to get 20,000 customers for Jasper Art in Y1. This goal was broken down to demonstrate where these 20,000 conversions would come from. In this case study, we’ll use fictional values for Jasper's core product and imagine that the AI Writing Assistant currently has 50,000 customers who pay monthly and 25,000 who pay annually. The goal here was to convert 10% of each to Jasper Art customers. From there, Meghan hoped to get at least 12,500 net-new customers to purchase Jasper Art in the first year.
+
+The second goal was to get monthly customers to either upgrade to annual accounts or join the waitlist during the launch. Numerically, this looked like getting 8,000 of the monthly customers to join the waitlist while getting an additional 1,000 to convert to annual accounts so they could purchase Jasper Art immediately.
+
+The first data points trickled in seven days after launch and were recorded in the measurement plan as actuals tied to each goal. We’ll look at how they performed against both goals, starting with the first. Seven days after launch, just over 4,000 customers had added Jasper Art. This far exceeded their expectation of 1,000 customers by day 7. Specifically, 2,853 existing annual customers had converted to Jasper Art, and 1,206 monthly customers had converted to annual plans to join Jasper Art.
+
+Moving on to the second goal, 1,025 customers had converted to annual as part of that 4,000, which met expectations. However, 11,000 had joined the waitlist, which far exceeded expectations even with 3 days remaining to achieve this goal.
+
+Data was added weekly and examined again after the initial spike, which lasted about 30 days. At the close of this thirty-day period, they examined the data again. On the first goal, 6,416 customers had added Jasper Art. This was still well above the target, which was 4,000 by day 30. All of these were existing annual or monthly customers.
+
+The second goal, meanwhile, was achieved with a final conversion count of 1,150 who switched from monthly to annual by day 10, and 13,000 additional waitlist signups from customers who didn’t upgrade. Jasper Art was then opened to all customers, so it was no longer a feature exclusively available for annual converts.
+
+Two months after launch, they returned to the data again. This time, they focused exclusively on the first goal, because the measurement time frame of the second goal was complete.
+
+Here, we can see that we had 8,276 customers. This number is still above the goal due to the early surge, but the weekly additional purchase numbers were beginning to look concerning. Furthermore, of the 1,878 new customers converted since the previous analysis, only 440 were net-new.
+
+Now it was time to seriously evaluate launch performance. The launch was incredibly popular with customers, both annual and monthly, right off the bat. Jasper well exceeded initial goals for customer sign-ups and monthly-to-annual conversions related to Jasper Art. When we look at the week-over-week hypothetical data, we see that there’s only one spike to separate. For this example, we’ll say it coincided with an online review of Jasper Art by a major influencer.
+
+With that spike omitted, the growth rate was still positive but declining by 6.9% WoW in the steady-state graph. Next, Meghan used this steady-state graph to forecast toward the Y1 goal. Starting at the current figure of 8,500 customers, she took the most recent monthly addition of 1,438 and projected the growth rate to decline by 6.9% each month. This showed that they were only on track to hit 18,939, or about 95% of the goal.
+
+Given this data, it’s clear that despite a strong launch out of the gate, the growth rate was still not high enough to hit the Y1 target. Because of this, Meghan needed to figure out where to focus her team’s energy by identifying areas of concern or opportunity.
+
+To do this, she needed to go back to the measurement plan and add in the raw data to form a heat map, which can be done using the Funnel Analysis template from this module. The heat map allowed Meghan to see that the largest miss compared to the measurement plan was in the net-new sign-ups. They did a great job converting existing Jasper customers to Jasper Art but then didn't have the outside demand to add fuel to the fire.
+
+Meghan now turned her attention to the funnel analysis for new customers. She started by examining reach. In terms of traffic to the Jasper Art product page, Meghan saw that while the goal was 10,000, they only achieved 9,000. Given this slight miss, it was helpful to explore whether the problem was channel-specific or present across channels.
+
+Traffic from the email campaign fell below expectations, as it only delivered 930 visits against a target of 1,800. Social channels roughly met expectations with 5,839 visits against a target of 6,000. While the goal for traffic from search was 333 page visits, the actual data demonstrated only 152. And finally, for advertising, the traffic goal was 1,000 visits, but they received 1,110. This analysis shows that almost all channels underperformed, with only ads performing above expectations. This suggested that the problem was not channel-specific, and also indicated that the ads channel might merit further investment if it had a high conversion rate.
+
+Moving on to conversion, the goal was to have 10% of website visitors purchase the product. However, in reality, only 4% did. They also measured engagement, or how many customers used Jasper Art at least four times in 10 days. The goal here was to obtain 50% engagement; in reality, engagement was 60%. Clearly, conversion numbers were far below expectations. Once again, Meghan needed to examine each channel to see if the problem was uniform or more prevalent among select channels.
+
+When we break down conversion rate by channel, we can see that paid ads and social fell below goals, while the high purchase-intent channels of search and email exceeded expectations. This could indicate that lower-quality traffic contributed a higher percentage of customers who entered the conversion flow in Jasper’s net-new sign-ups promotion strategy.
+
+Taking a step back, the biggest unexpected drop off—and therefore the hypothetical culprit for the lag in net-new sign-ups—was a conversion rate that was far lower than expected. As we learned in this module, a low conversion rate might mean there is a conversion problem, but it also might indicate a reach problem where Jasper Art didn't get the right customers to the platform.
+
+Since the reach data indicated a higher percentage of lower-quality traffic from social and ads, it's very likely that Jasper Art didn't get the right customers into the funnel. This meant they needed to solve the reach issue first, and then determine if there was still a conversion problem. Unfortunately, email campaigns and organic search aren’t easy channels to just throw more capital towards. Therefore, Meghan decided to explore triage opportunities with social and ad channels in an attempt to get higher-intent customers to the site.
+
+To diagnose and triage reach, the marketing team assessed whether the wrong buyers, such as students and curious hobbyists, were landing on the page. Through reading discussions on social media and talking to customers themselves, they gathered that hobbyists were far more price-sensitive than professionals.
+
+Innovation was happening so quickly in the space that by the time Jasper was available to the mass market, a handful of other apps had also entered the market at lower price points. These apps were marketed for fun rather than business uses, such as creating images of celebrity lookalikes or crafting variations of social media profile photos. As a result, hobbyists were more likely to be the people searching for AI Art or clicking on an ad.
+
+Meghan and her team began looking at the percentage of new customers who were professionals. They found that only a portion of them signed up using business email addresses, indicating that the majority of page visitors were hobbyists rather than their target market of business users.
+
+Based on this insight, Meghan hypothesized that if the team could quickly pivot toward more targeted channels and niche awareness plays in which the audience was only professional content creators, they’d be able to improve the mix of potential customers in the funnel.
+
+After adjusting their strategy, Meghan revisited the data. First, she confirmed they were able to improve the percentage of higher-intent prospects entering the funnel. Then she returned to conversion. Here, she saw that the percentage growth rate of new-customer purchases each month did grow, but it was still shy of the 20% needed to hit the target that Jasper's core product had experienced.
+
+To diagnose and triage conversion, Meghan's team tried minor optimizations. These included
+
+changing the product description, adding additional art images, and making the purchase button more prominent. However, none of these produced the change in conversion she would have expected.
+
+As we discussed earlier in this module, if low-hanging fruit optimizations like these don’t drive enough conversion improvement, it’s time to explore whether there’s a deeper issue at play.
+
+After interviewing customers, Meghan deduced that the right product/market fit wasn’t quite there for the mass-market hobbyist and that the business need for Art as a standalone product hadn’t fully developed.
+
+However, Jasper Art had proven to be interesting as a value-add to businesses already using the core product to write blog posts and marketing copy. The churn was lower for customers who used both, and there were still plenty of customers in Jasper’s customer base who hadn’t added Art to their account.
+
+Based on the numbers they saw, the marketing team refocused their financial and time investment on customer marketing aimed at growing the core Jasper Write customer base. With executive support, they dropped the goals for net-new customers and instead worked on campaigns to grow the Jasper Write customer base at the top of the funnel—and, at the right time, to cross-sell customers onto Art. As Jasper's core business continued growing, the percentage of conversion from existing Jasper customers to Jasper Art customers held strong and consistent.

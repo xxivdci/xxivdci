@@ -1,0 +1,21 @@
+Whether you use native Conversion Lift (where available) or Geo Testing, interpreting results of experiments requires you to think in terms of probabilities.
+
+Conversion Lift Example
+
+The image below shows you the output from a Conversion Lift test on Meta. Since this is a probabilistic model, it has some level of uncertainty. So, you’ll always get a range of possible outcomes and based on your target cost/lift, you can see the level of confidence you can have in the results.
+
+In this example, there’s only a 12 in 100 chance that your cost per incremental conversion is $150 or lower.
+
+Geo Testing Example The image below shows you the output from a multi-channel Geo Lift experiment. It shows you the observed value of the target metric in the test region and three different “synthetic controls” which were based on an ML model of multiple control geographies. You’ll see that the test region is mostly above the control regions during the period of this test.
+
+Common Mistake
+
+There are lots of nuances in how to run and analyze these types of geo experiments. Teams need to make sure they leave enough time and room for iterating on the test set up and analysis.
+
+These tests always come with some uncertainty and teams sometimes don’t know how to explain the results to their leadership. Learn to talk in probability.
+
+Tip
+
+It’s common for 7 out of 10 tests to fail. This number is based on the failure rate from top companies like Amazon, Booking.com(opens in a new tab), Microsoft, and Airbnb. Set expectations appropriately with your internal stakeholders and set an experimentation budget that’s evaluated different from your business as usual budget.
+
+Results from Incrementality Tests can be fed back into MMM as a way to fine tune MMMs for more precise calculations and forecasting.

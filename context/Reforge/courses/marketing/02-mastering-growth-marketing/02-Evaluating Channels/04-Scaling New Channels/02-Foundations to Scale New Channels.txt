@@ -1,0 +1,109 @@
+Foundations to Scale New Channels
+---------------------------------
+.In the last lesson, we introduced the two things necessary to successfully scale new channels: the right foundations and an audience-first approach.
+
+We’ll now look at both of these in greater depth, beginning with finding the right foundations to scale new channels.
+
+Scaling a new channel is a lot like flying an airplane: first it needs to pick up speed, then it can take flight and start to scale up. The right foundations help us get more planes in the air, or more channels to effectively scale. There are three important foundations. We need to run tests at the right time, rightsize performance expectations, and choose the right channel.
+
+Let’s start with the first one: running tests at the right time. Too often growth marketers will run new channel tests at the wrong times. Sometimes, we only start testing new channels when there’s a performance gap that needs closing. Consider the following situation. A new marketer needs to close a gap before the end of the quarter, but the team is hitting a wall with all of its existing strategies. They decide to turn on a few new channels, hoping that will generate enough efficient volume to close the gap for the quarter.
+
+But none of the channels perform on time, so they don't continue investment in the next quarter. These new channels were set up to fail before the tests even began.
+
+In another example, a growth marketer is trying to boost daily active users, or DAUs, to hit a target. Even though their strategy is typically light on email and SMS, they instruct their team to open the floodgates to try to bring in the users they need.
+
+While they do see a spike in DAUs, it's not enough to hit their target, and in the process of suddenly engaging with users on these channels, they've rapidly increased their unsubscribe rate across these owned channels.
+
+This is all too common. People often don't prioritize new channels until it's obvious that their existing portfolio won't cut it.
+
+At this point, it's too late in the period for a new channel to reliably close the gap between a channel forecast and the business expectation, and what could be an otherwise viable channel is deemed a failure.
+
+Like our plane metaphor, it takes time for a new channel to get going. First we need to get started on the channel. We do this by finding our audience, finding the right value proposition, and developing effective creative. Then, we'll increase our investment gradually to observe any unintended effects on KPIs, incrementality, marginal returns, or value metrics. These steps all take time, or “runway,” for the channel to pick up speed.
+
+Almost all channels have a learning period, or a learning curve.
+
+For new digital channels, a huge part of this is that the channel needs to start to build an understanding of correlative vs. causal attributes for success. Their algorithms need to learn. Early on, channels aren't very good at identifying suitable lookalike audiences for you. They're still gathering data on their users, and learning about the behaviors of yours.
+
+You need to feed them causal attributes to see success, and this takes time.
+
+However, this challenge isn't isolated to new digital channels alone. When you test and scale an established channel, or an offline channel, you'll see a similar trend, because it takes time for you to figure out your strategy on the channel.
+
+If we map out the customer acquisition cost vs. the time spent on a new channel, we typically can see a trend that looks like this. There's a period of upward slope that is steep, then it drops and levels off at a lesser grade. When we call channels too early, we stop the test at point A instead of point B. Point A is too early to truly judge a channel’s performance. And point B provides a more representative read for how the channel will likely perform for you in the future.
+
+- When you don't give yourself enough runway to scale a new channel, an otherwise viable channel may be destined for failure. Our program collaborator Brittany Bingham shares that, “It's not uncommon to launch a new channel for testing and see negative 30% to negative 70% against the return targets that you've set, but after optimization, the channel ends up being highly performant for you at scale.”
+
+So how do we avoid this challenge? We need to test channels at the right time, ensuring that we have enough runway to scale. We want to plan our tests with enough time to prove out the new channels before the next budgeting period, in order to have a few wins and build in enough spend to really scale to the next level.
+
+Another strategy for ensuring that you have an adequate runway to scale a new channel is to plan to test and scale new channels in favorable seasonal environments. The specific timing can look different for every business, market, and industry, but media costs have high and low periods across all verticals.
+
+Almost all paid media channels increase in cost in late November and December in the US, due to the holidays. For example, let's say you test a channel like Twitter in October and see efficient performance early on, and then a deterioration in November and December. It will be harder to tell if this was an effect of lack of scale for you on the channel, or if the change in efficiency was due to seasonal media prices.
+
+The second foundation for scaling new channels is that we need to set the right performance expectations. Marketers will often launch new channel tests and try to scale them with the wrong performance expectations.
+
+They overestimate potential upside, under-estimate the effort required, or have a weak understanding of the opportunity to improve. They’re often unclear on how new channels will be assessed in the context of the other portfolio.
+
+For example, a marketer might decide to allocate a larger share of their budget to start testing and scaling some new channels. Though this was included in the budget notes, their finance partner didn't understand that those channels would perform at a much lower level than the existing channels. Or their finance partner looks at the performance of all of the channels in aggregate, and sees that your test channels are bringing down the performance of the overall portfolio.
+
+As a result, you need to quickly shut down the new channel tests in order to return performance to the target thresholds.
+
+How do the best marketers avoid this challenge? First, they set up a separate test budget that has realistic performance expectations.
+
+And second, they estimate the effort required to operate the channel at scale before they test. New channels often require rebuilding creative, spending money to adjust targeting, crafting new messaging, landing pages, and more. Some new channels require specific skillsets that you may or may not have. And, some channels have upfront costs that make it harder to scale them up.
+
+For example, a channel like TV has a high effort required to start. There are high upfront investment costs in creative, and you need a large campaign size to get a meaningful read on performance. Testing a channel like TV without considering these effort costs can lead to unexpected surprises, derailing what could have otherwise been a successful channel for your business.
+
+Further, growth marketers tend to underestimate the effort required to scale up on owned channels like email, SMS, or push notifications. While it’s true that the dollar investment required to effectively leverage these channels is lower than what’s required for paid channels, the effort required comes in the form of time and resources to develop an effective strategy.
+
+Moreover, while the target audience is more accessible on lifecycle channels, they also have the ability to turn off these channels by unsubscribing. A growth marketer who assumes scaling up on lifecycle channels is as simple as sending a bunch of emails risks losing contact with their users.
+
+The last tool for rightsizing expectations is sensitivity analysis. How much of an improvement could you get from the learning period?
+
+- We talked about the learning curve for new channels, where most marketers will stop scaling at point A instead of point B. However, it’s also important to assess if where the channel will stabilize is too high to reasonably work at scale. As Mark says, “Growth marketers will often keep chipping away at a new channel, even when the improvements needed for the channel to become a viable option are unrealistic.”
+
+To mitigate this challenge, you can build a sensitivity analysis that estimates your ability to improve channel performance as the learning curve subsides. A sensitivity analysis includes factors like: creative optimization for the channel, targeting optimization, landing page improvements, and team experience and learnings.
+
+When you apply your sensitivity analysis assumptions to channel performance after the learning curve and find that there’s still a gap, you have clear decision criteria to call a channel.
+
+So, we need to rightsize performance expectations. We can do this by clearly aligning on parameters in our test budget and creating a sensitivity analysis that helps inform what performance at scale could realistically look like.
+
+This brings us to the last foundation for scaling new channels, which is to choose the right channels. Like with emerging channels, too often we pick test channels for the wrong reasons. Sometimes we believe a channel has more potential upside than it does because it's new and exciting. As Mark says, "Shiny object syndrome is very real.” Other times, the channel has less concrete data available and we overestimate the potential upside.
+
+Mark shared an example from his time at Ancestry, where they tested experiential mall kiosks as a channel for selling kits. At the time, other companies like Rosetta Stone were seeing huge success with mall sales of boxed products.
+
+- Mark notes that he was eager to test mall kiosks and was optimistic about the potential impact, but ultimately the test had minimal success in converting customers and proving the potential to scale. Mark says, “This channel test was a big failure. In hindsight, had I thoroughly evaluated what would have had to be true for this to work, I would've crushed the idea before testing.”
+
+So, to increase the likelihood that we pick the right channels, we need to have a structured assessment approach. There are a few different approaches that improve your ability to choose new channels. One approach is using a prioritization framework.
+
+A lot of marketing teams use the ICE prioritization framework—which stands for impact, confidence, and ease. This is a common prioritization approach, but it leads to subjective assessments when you're prioritizing new initiatives.
+
+It's challenging to assess things like the confidence or ease of scaling a new channel, because you haven't done it yet and only have a few data points.
+
+Instead, we recommend leveraging another approach that has less subjectivity. There's another great framework out there from Right Percent. It helps prioritize within your new test channels by considering two dimensions.
+
+First, the level of targeting needed for your product. Can most people buy your product? Or is your target customer pretty specific? Channels are placed along the X axis based on their targeting levers and scale.
+
+And second, the level of intent a customer has for your product. Is your customer actively looking for a product like yours? Or are they not actively looking for a product like yours? Channels are placed along the Y axis based on the level of intent users bring to the channel.
+
+Channels are plotted based on their ability to deliver against both dimensions. And channel plot size is based on the potential scale you can expect to get from the channel.
+
+Channels have been color coded based on the relevance of the channel for your business model, where oranges and yellows are more relevant for B2C and e-commerce, blueish channels are better for B2B, and green is relevant for both.
+
+To use this grid to prioritize test channels, first determine which quadrant your use case or product fits in. Then, start by testing the largest bubbles first because they provide the most scale.
+
+The second way to ensure that you’re choosing the right channel is to prioritize test channels where you can get the quickest read on their ability to scale.
+
+Ultimately, when we scale a new channel, we are testing the channel's ability to deliver against certain objectives or KPIs within a cost threshold. If it performs, then you can continue scaling the channel to a larger investment threshold. When we're choosing new channels to scale, we want to bias towards channels where we can get learnings quickly.
+
+This is important because the faster you’re getting learnings from the channel, the easier it is to scale the channel up within a tight timeframe.
+
+- For example, let’s say a company like Figma was facing a short runway for testing a new channel, and was prioritizing between testing and scaling two new channels: PR or YouTube. They should choose the more immediately measurable channel, which would be YouTube, so that they can get earlier proof of whether to continue trying to scale the channel or not. Mark shares that, “All else equal, if there’s a tradeoff between getting learnings quickly or saving on a test budget, prioritize getting faster learnings.”
+
+And finally, the third way you can ensure you’re choosing the right channel is by leveraging peer review to pressure test new channel prioritization. Because we can be optimistic about our own ideas, and we’re operating without access to historical data, a helpful strategy for mitigating this effect is leveraging peer reviews when you size the potential upside or effort required to scale a new channel.
+
+- If we think back to the Ancestry mall kiosks example, Mark mentioned that his optimism about kiosks being a future value lever for Ancestry biased the initial opportunity sizing. He says, “Don't underestimate the value of back-of-the-envelope math—like how many people would need to walk by the kiosk, at what rate would they need to convert, etc.—and checking these estimates with a peer who is less invested in the idea, to filter things out.”
+
+So instead of one person suggesting the new channel and providing all of the details, we should leverage a peer review to size or validate the potential upside of the new channel.
+
+So, now we’ve covered the three foundations necessary for scaling new channels: running tests at the right time, setting the right performance expectations, and choosing the right channel.
+
+In the next lesson, we’ll talk about taking an audience-first approach.

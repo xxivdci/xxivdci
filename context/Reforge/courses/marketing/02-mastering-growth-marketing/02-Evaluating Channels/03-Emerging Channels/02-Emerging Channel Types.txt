@@ -1,0 +1,93 @@
+Emerging Channel Types
+----------------------
+.In the last lesson, we talked about the opportunities and challenges that emerging channels present for growth marketers.
+
+In this lesson, we’re going to talk through a framework that provides a broader view of emerging channels.
+
+Emerging channels can be new in three different ways. They can be new to the world, new to a platform, or new to an industry.
+
+New to the world channels are what we typically think about when we picture emerging channels. These fast growing new platforms are gaining traction with users, expanding their advertising or partnership capabilities, and refining their growth models. Some current examples of these types of emerging channels are TikTok, Clubhouse, and Poparazzi. These emerging channels are new to pretty much everyone who is considering using the channel, from a Fortune 100 advertiser to a small startup. They’re considered emerging channels because they often need to find traction with new audiences, expand beyond their early adopter base, or figure out their monetization model. Due to their relative infancy, they often lack the data and proof points that most established channels can provide.
+
+New to a platform emerging channels occur when an established platform introduces a new feature within the platform.  Though the platform overall may be proven in your portfolio, these new features are unproven and untested. There are countless examples of this occurring: Google launching Google+ in 2011, Instagram launching Stories in 2017, and Slack allowing companies to build Bots in 2018. These new features are considered emerging channels when there are few proof points around adoption, performance for different marketing objectives, or case studies from other marketers. While new features may not be as robust, reliable, or trustworthy as the core platform due to their untested nature, they’re often less risky than an entirely new platform.
+
+One notable example is when network effects are essential for the platform’s success. Instagram already had a large user base when they introduced their Snapchat Stories clone, Instagram Stories. Now the Stories feature is core to Instagram’s product.
+
+And a product like Twitter Spaces could be well positioned over a similar emerging channel like Clubhouse, since the core product habit of logging into Twitter is already formed with Twitter users.
+
+- But the risk is not totally eliminated. Scott Tousley, head of startup marketing at HubSpot, advises, “I still consider new features within existing platforms emerging channels, even when network effects could mitigate risk. You could argue that Google had a bigger network effect than any other company on the planet. That didn’t stop Google+, their attempt at a social network, from absolutely tanking.”
+
+Emerging channels that are new to an industry are significantly different. These are channels that may have been in existence for a long time, but have not been used by your company, or companies like yours, to reach your target audience. This might look like a B2B company, such as SurveyMonkey, adopting a mature social platform like Facebook, which had traditionally been used by B2C companies. Or it might look like a marketplace company, such as Uber, using Craigslist to hire drivers.
+
+- While none of these channels are necessarily “new,” these companies were using them to reach their target audience in a new way for their industry. As Scott explains: “An ‘emerging’ channel doesn’t need to be a new trendy social channel. It just needs to be an emerging opportunity relative to who else is leveraging that platform in your industry.”
+
+We’ve identified three types of emerging channels: new to the world, new to a platform, and new to an industry. Now let’s explore the benefits and drawbacks of each in detail.
+
+We’ll start with new to the world platforms. Some examples of these could include connected TV, TikTok, or very early channels, like Clubhouse and Poparazzi.
+
+The first benefit that new to the world platforms can provide is upside. They often come with a captive, engaged, and growing audience. As the channel gains traction, so does your opportunity to reach, acquire, or engage a meaningful audience.
+
+For example, Squarespace, Stamps.com(opens in a new tab), and Audible were all early entrants to the podcast advertising space, around 2010. Podcasting was in its infancy, and these companies were early enough to seize a meaningful opportunity. Today, Stamps.com(opens in a new tab) is worth close to $5 billion, and Squarespace is worth around $4 billion.
+
+The second benefit that new to the world platforms provide is cost.Because these channels are so new, they typically offer less expensive—and less competitive—opportunities to reach audiences.
+
+For example, consider the photography app VSCO. They tested VSCO early on TikTok, and saw a high volume of app installs. Though a lot of the app installs converted at a significantly slower rate than their other established channels, it was still a successful channel for them because the media cost was so low.
+
+The third benefit of new to the world platforms is learning time. By exploring the channel early, you have the chance to establish learnings and refine your strategy before competitors arrive and increase the cost of learning.
+
+For example, the online retail brand Shein began leveraging influencers before other brands realized the value of this channel. Jumping in early gave Shein time to develop their strategy and refine learnings quickly before their competitors.
+
+But new to the world platforms also come with drawbacks. First, they introduce the most risk. The more immature a platform, the greater the chance it will fail to gain traction, ultimately introducing more risk to you as a marketer testing this channel. New platforms that fail to gain traction can waste your time, resources, and attention. And they typically have the least amount of data and tracking capabilities, case studies, or other proof points to inform your decision.
+
+Second, they require more resources to test and scale than other emerging channel types. Since you may be the first in your industry to the channel, the channel may still be figuring out how to serve customers like you. The channel will need to iterate, and you’ll need to evolve your approach as well. Also, there are no frameworks internally on how to approach this channel, and no resources already allocated to it.
+
+Now, let’s look at the benefits and drawbacks of new to a platform emerging channels.
+
+Emerging channels that are new to a platform provide new opportunities to engage with an audience in an established platform, typically in the form of a new feature or product.
+
+One example we can look at is the meditation app Headspace exploring Snapchat Minis in 2020. Snapchat was an established platform by 2020, but they were launching a new product experience, called Minis, which were apps made by third-party developers that live inside of Snapchat. Around this time, Headspace was exploring ways to make significant strides in discussing mental health and mindfulness with an under-18 audience. Headspace discovered that they could serve this young audience through the social media platforms that it was already using, like Snapchat, and decided to explore Minis as an emerging opportunity.
+
+Another example of a company putting new to a platform emerging channels to use is when HotelTonight explored Facebook Mobile Ads when they first launched in 2012. At this time, Facebook made a big announcement that they were shifting their priorities to focus on mobile. HotelTonight became an early test partner for mobile ads, since they had prior experience with mobile on other platforms and were already utilizing Facebook desktop ads.
+
+Let’s look a little more closely at the benefits that new to a platform emerging channels can provide. The first is upside. The most successful features are transformational for the platforms that introduce them. They change the platform trajectory, including how users engage with it, and provide new opportunities for you to engage with your target audience.
+
+- And when these new features do succeed, companies that are early to adopt them gain access to massive returns, as well as the ability to shape and direct what the feature looks like on an important platform. Keya Patel, Director of Product Growth at Headspace, shares her experience with Snapchat Minis: “Headspace was one of the first to try out the Minis experience. In the first month of being live, over 5 million Snapchatters engaged with Headspace Mini, indicating mental health tools and resources were welcomed by the Snapchat audience.”
+
+- The second benefit is cost. New features are typically less expensive opportunities to reach your target audience, especially if you already have conviction that they are on the existing platform. Adam Grenier shares his experience from HotelTonight: “By helping Facebook test their mobile ads platform, we had exclusive access to mobile ad inventory before any of the traditional travel companies could start bidding against us.”
+
+The third benefit is effort. New features often require less effort to test than an entirely new platform. You likely have existing resources dedicated to the platform, making it easier to test this emerging channel, as opposed to having to find or hire a new team. You’ve already learned about your audience on the broader platform. What has worked on the platform in the past can inform your strategy for the new feature.
+
+Returning to our HotelTonight example, when Facebook introduced mobile ads, the HotelTonight team knew they could leverage their learnings from what had worked with their desktop ad targeting, as well as the mobile advertising they had done on other platforms.
+
+The fourth benefit is reduced risk. As we mentioned earlier, there’s often less risk with a new feature than there is with an entirely new platform when the feature benefits from network effects and the existing platform has traction within an existing user base.
+
+But once again, new features also come with drawbacks. First, they may provide limited upside. Many new features are still not fully baked when they launch, and they may require a large amount of time to unlock the full value of the feature. Also, many platforms will completely abandon a new feature if they don’t see the results they’re looking for, even if the feature is working for you.
+
+For example, Gap Inc. found success with Google Catalogs until Google unceremoniously decided to abandon the product as a whole.
+
+Second, while new features can mitigate risk, they can also present risk, since there’s no guarantee that they’ll gain traction.
+
+For instance, only 10% of daily active users on Facebook use Facebook stories, but 60% of daily active users on Instagram use Stories.
+
+You can find over 250 examples of abandoned features on the website KilledByGoogle.com(opens in a new tab).
+
+Finally, let’s look at the benefits and drawbacks of the last type of emerging channel, those that are new to an industry. These emerging channels are new to your industry, but have been in existence for a long time. They can be existing features or platforms.
+
+One notable example is when HubSpot used WordPress to diversify their user acquisition portfolio. WordPress is a content management system that’s been around since 2003. Until recently, no one in the CRM industry was leveraging WordPress as an acquisition channel. In 2019, HubSpot needed to diversify their user acquisition marketing portfolio. The majority of their user growth was concentrated into two reliable channels: organic search and paid social.
+
+To introduce a new acquisition channel, they explored building a free WordPress plugin. HubSpot connected their organic search rankings to their partners’ WordPress plugins and themes, which connected back to HubSpot’s freemium WordPress plugin. This wound up converting to paying customers.
+
+Another example is when Uber used Craigslist to acquire drivers. In 2013, Uber had just launched UberX, their most basic service, and they were focused on getting drivers to attend in-person onboarding sessions in each of their markets. Driver acquisition was mostly a local recruiting effort, with operations teams calling professional drivers and engaging with them in local offices.
+
+Through in-person customer interviews, the growth team learned that some drivers were finding out about the onboarding from a single Craigslist post that the operations team had placed a few days earlier.
+
+They reviewed across markets, and learned that several cities were using this strategy. Within a short amount of time, Craigslist became an efficient driver acquisition channel with little upfront investment from Uber.
+
+Emerging channels that are new to an industry can provide a number of the benefits we’ve already discussed. These include less competition, since no one in your industry is using this channel yet. As such, it’s inherently less saturated by your competitors. Once again, we can see lower costs, because there are fewer competitors, which means there’s often a higher response rate and lower media cost to reach your audience. They also provide increased learning time.  Because you’re first in your industry to explore the channel, you have the chance to establish learnings and refine your strategy before competitors arrive and increase the cost of learning. And finally, they can provide lower risk. It’s less likely that the channel overall will flop, because they already have traction with an audience and an established growth model.
+
+However, there are once again drawbacks to consider as well. There can be limited upside, because these are mature, established channels. As such, they aren’t likely to grow dramatically like a younger channel might in its emerging or takeoff stage. There’s a ceiling to how much benefit you can get from being an early mover on this channel in your industry. They can also require more effort.  Since there’s no playbook specific to your audience or industry for this channel, you have to pave the way independently.
+
+So, we’ve now talked about the three types of emerging channels, and explored the benefits and drawbacks of each.
+
+In your template(opens in a new tab), you can identify a couple emerging channels of each type that you might consider for your growth marketing portfolio. Take note of any benefits or risks for each.
+
+In the next lesson, we’ll talk through how to adapt your assessment approach to evaluate these emerging channels.

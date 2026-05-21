@@ -1,0 +1,27 @@
+So far in this program we’ve learned about how to set your martech stack up for success and built our technical acumen to enable us to pursue opportunities for improving our stack. Now we want to focus on utilizing data for measurement and analytics.
+
+We all know that working with data is messy. You’ve likely already encountered various scenarios involving data that’s less than ideal. For example, it might be taxonomically inconsistent in terms of using different casing, rules for how and when to collect fields, or field names among events on different platforms or environments. Or it might be poorly documented, by which we mean it’s unclear when data is actioned or created, or it lacks proper descriptions and attributes to make it easy for others to understand. It could even just be erroneous, a problem which could range from containing bad data due to programmatic or other errors to showing a false positive in terms of action—meaning that the event is working but not tracking the correct thing. As Austin reminds us, “Data will always be imperfect. This is a simple and unavoidable truth.”
+
+While Martech managers can work with counterparts to clean data, after a certain point, they’ll face diminishing returns. This is because applications are constantly changing and the people writing code will inevitably change data, add new data, and create data debt.
+
+The result of all of this is that teams are faced with combing through the messiness, which exposes them to a number of common pitfalls, such as simply leaning into the data that’s most easily accessible. When it's hard to find something, marketers will often tend to drift to the spaces where data is accessible and easy to consume. Data teams, meanwhile, can accidentally reinforce this behavior by encouraging marketing to use their pre-crafted visualizations. The issue with this is that if you don't understand how a table or chart was created, you can't change it, making it hard to apply learnings and further actionability.
+
+Another common pitfall around messiness is that it can easily lead to teams making decisions based on incorrect data.
+
+Part of the problem here is that self-serve dashboards are often left un-tailored to the audience, prohibiting the dashboard itself from being particularly useful. Or worse still, if the data team sets a taxonomy that isn’t obvious or standard, when it comes time for marketing teams to write queries or create charts, they’ll run a high risk of accidentally pulling the wrong query. For this reason, data teams often suggest that marketing teams use their pre-crafted visualizations, which only further compounds the problem.
+
+This leads to the third common pitfall we see, which is that marketing teams wind up relying on data teams to interpret the data for them. Data teams have a much deeper understanding of the data schema and object orientation which help them write custom queries, which marketing teams typically don't have access to—and which may well be beyond their level of technical ability in the first place. This is a fine way of doing things, but it leads to significant inefficiencies, since data requests can take days or weeks at different companies, which inhibits the real-time decision making that’s critical to win in a competitive market.
+
+Together, these pitfalls slow teams down, create confusion, sow system doubt, and are not the best practices of high-performance marketing teams. Misinterpretation of data creates a loss of trust in the system, and this can become hard to quickly correct.
+
+We’re going to walk through a toolkit you can use to avoid these pitfalls and work with messy data to yield robust measurement and meaningful analytics for your business. The toolkit is called AMA. This doesn’t stand for “ask me anything,” but rather refers to the three parts of the toolkit: accuracy, measurement, and accessibility.
+
+“Accuracy” teaches you how to prevent and triage data discrepancies. This will help you clean data in a way that doesn’t result in diminishing returns.
+
+”Measurement” teaches you how to decide what to measure, how to analyze data that comes from non-conventional sources, and how to work with more advanced measurement methodologies, including multi-touch attribution and mixed media modeling. This will help ensure you capture a robust, holistic data-set that isn’t too overwhelming—and that you use that raw data to measure meaningful metrics.
+
+Finally, “accessibility” teaches you how to best display the data and metrics you’ve worked so hard to measure. This will help make sure that your hard work on measurement wasn’t in vain, enabling marketing to access the most relevant metrics while minimizing the custom data-team requests that can easily slow your team down.
+
+Using this toolkit will help you better work with messy data to yield robust measurement and meaningful analytics from your Martech stack. Altogether, the AMA toolkit may not explicitly stand for “ask me anything,” but by deploying this toolkit based on accuracy, measurement, and accessibility, your counterparts will be able to ask you tough data questions, and you’ll be equipped to utilize messy data to give them answers.
+
+So now that we’ve got a handle on the common problems that messy data can cause, let’s get started with our deep dives into each part of the AMA toolkit. We’ll begin with accuracy in the next lesson.

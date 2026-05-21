@@ -1,0 +1,51 @@
+The map identified four key elements: the target audience, the audience’s pain points, alternatives in the market, and product differentiators.
+
+From there, we defined the strategic emphasis, which helps to position a product’s differentiation in the market and drive its success. We boiled the strategic emphasis down into four key archetypes: pain-point-based, audience-based, differentiator-based, and change-based.
+
+In order to deliver great products successfully, our ultimate goal as PMMs is to build a successful go-to-market plan. The work we’ve done so far on positioning is foundational, but to ensure success, we also need to define several key inputs before we bring them all together in a GTM plan. In this section, we’ll address our first input: messaging. Messaging involves adapting our internal positioning document into guidelines that help creative teams bring messaging, or customer-facing product communications, to life.
+
+Creative teams generally include cross-functional marketing units, like digital marketing, web strategy, content marketing, and social, as well as external groups, like agencies. These teams create the visuals and copy that customers see, which are referred to as creative assets. These assets include website mockups, packaging designs, social media ads, search and display ads, television spots, product demo videos, and much more.
+
+To help ensure that the final creative assets are aligned with the positioning strategy, product marketers must craft a creative brief. This document provides the guidelines that creative teams need in order to successfully produce these assets, acting as the bridge between the positioning strategy and the final creative assets.
+
+This makes the creative brief exceedingly important. Since a positioning strategy is never seen by the target audience, it’s only as strong as the messaging that animates it. But there are a number of common missteps that PMMs make when building creative briefs.
+
+The first is that creative briefs often don’t provide additional guidance outside of the positioning map. While the positioning strategy should be the backbone of the creative brief, by itself, it’s too high-level and doesn’t provide enough insight into messaging requirements. As our program collaborator, Mary Sheehan, says, “If you just send the internal positioning doc to the creative team without any context or a live meeting, you have not done it justice.”
+
+A second misstep we often see is that even when briefs do provide additional guidance, it can easily be ineffective. This usually manifests in guidance that is too long, too short, or too prescriptive.
+
+Guidance that is too long often shares every positive customer anecdote or benefit in the creative brief. This level of detail is overwhelming and leads to too many, often competing messages that lack clear prioritization. Cross-functional teams may not know where to focus and, as such, may gravitate toward diverging aspects of the messaging guidelines depending on their own understanding of what’s most important.
+
+Guidance that’s too short, meanwhile, often doesn’t provide enough background for creatives to develop compelling assets because it lacks customer perspective, audience insights, or visual cues, leaving too much room for interpretation.
+
+And guidance that’s too prescriptive often doesn’t leave room for creative teams to work their magic. This happens when PMMs create their own taglines or suggested messaging, leading to strained relationships and inconsistent messaging as teams try to interpret and expand the tagline to different channels.
+
+The third, and final, misstep is that creative briefs that aren’t effectively socialized can result in misalignment and disagreement with cross-functional partners. In order to be bought into the process, collaborators need to be brought into the process. When there isn’t a feeling of mutual respect between teams, creatives might allow their natural biases to overtake guidelines that they believe have been arbitrarily handed to them. Additionally, if messaging doesn’t align with a cross-functional partner’s KPIs, they’ll be even less likely to prioritize a PMM’s priorities.
+
+Meghan Keaney Anderson, our program partner, recalls a comparable situation during her time at HubSpot, whose CRM had been on the market for a few years as a “free product.” In order to upsell free customers to higher paid tiers, the positioning changed to explain how the CRM was built to scale with your company. However, the web strategy team’s KPIs were based around site conversion—regardless of whether users became free or paid customers. As a result, they were hesitant to switch their messaging. They anticipated that emphasizing paid tiers might create a higher barrier to entry and result in lower conversion, negatively affecting their team goals.
+
+Instead of incorporating new messaging, they preferred to keep the original “easy to get started” copy. To remedy the situation, Meghan worked cross-functionally to determine which channels would focus on which objective. Ultimately, they decided that all messaging tied to the identity of the product, including the homepage and sales decks, would prioritize the new upmarket positioning. However, they compromised by maintaining “free to sign up” language on search ads, while also continuing to use a secondary “freemium” message. By bringing the creative partners into the process, Meghan and her team were able to create updated, unified messaging without sacrificing the needs of valuable collaborators.
+
+The missteps we’ve just looked at can put product success at serious risk. It’s all too common for excellent products with fantastic positioning to still fall flat because the creative brief did not communicate the guidance that was necessary to create compelling messaging.
+
+This might, for example, lead to a situation in which messaging varies significantly across creative teams, with the social team focusing on the product’s ability to solve one pain point while the digital ads team is focusing on another, leading to cross-channel inconsistencies.
+
+Whether you’re in a very crowded market or working tirelessly to build a new category, maintaining consistent messaging as target users move from display ads to your website and email newsletter is critical to avoid confusion and create strong product associations.
+
+Another common result of these missteps is messaging that strays too far from positioning, leading to assets that don’t reflect the positioning strategy. When this happens, the messaging is unlikely to have the impact that you’re hoping to create. Since the positioning strategy is backed by in-depth customer research, it’s vital that this customer-first perspective isn't overshadowed by any biases within the creative team.
+
+To avoid these outcomes, this section will discuss how to build an effective creative brief that sets creative teams up for success and, in turn, helps generate powerful assets that drive product success. Throughout, we’ll be referring to the creative brief template(opens in a new tab), which you can find in the course materials.
+
+To use our time most effectively, we’ve split the traditional creative brief into two parts: output specifications and messaging guidelines.
+
+Output specifications are tailored to each specific cross-functional team that receives a creative brief. They include goals, timelines, specs, and KPIs. Since these will vary by company and product, we won’t discuss them in-depth, but you’ll be able to find a few examples in the creative brief template(opens in a new tab).
+
+Instead, we’ll spend the bulk of our time on messaging guidelines, which are the link between your positioning strategy and end-state assets. Messaging guidelines remain consistent across teams and include guardrails explaining how assets are expected to market the product. The goal of these guidelines is to provide enough context, ensuring that you don't wind up with five different messages from each cross-function, without constraining the parameters, resulting in creatives feeling like they’re being handed messaging. We want to inspire creativity, not restrict it. Within the guidelines, we’ll look at three critical components. First, we’ll discuss how to craft background information, guardrails, and wording restrictions.
+
+Then, we’ll zoom in on one key takeaway, or OKT, that identifies an overarching insight that should inform messaging across all assets.
+
+We’ll round out the guidelines by drafting proof pillars, which are product benefits that support and augment your one key takeaway.
+
+Once we’ve defined our guidelines, we’ll wrap up this section by explaining how to socialize guidelines through a creative brief presentation and how to run productive content reviews. Before we dive in, it’s important to remember that developing creative briefs should not be a solo activity; often, the best briefs are made with cross-functional and stakeholder input. To this end, we’ve also provided a sample questionnaire that will allow you to collect partner perspectives and inputs that can be used while producing your creative brief.
+
+Mary used a similar questionnaire to generate messaging alignment at TalkIQ, a Series A company that was acquired by DialPad. She sent the document to the Head of Engineering, the CEO, the Head of Sales, and a Product Manager to gather their thoughts on a few key areas.

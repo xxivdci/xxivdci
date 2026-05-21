@@ -1,0 +1,23 @@
+Once you've collected all the data, it's time to start building the model. Given the technical nature of this step, it's best left to a data scientist or a marketing analyst with prior experience with Marketing Mix Modeling. Having said that, with recent advances in this technology, it’s more accessible than ever before. So, feel free to try it out on your own using the steps below.
+
+Even before the actual process of model building starts, you'll want to run a variety of checks on your source data to ensure the input data lends itself well to this exercise. For example, you want to check for multi-collinearity, which means two or more of your marketing channels are highly correlated. Multi-collinearity makes it harder to detect the differences between the channels that are correlated themselves and might require you to group those channels before modeling. Another example is conducting outlier detection and removal.
+
+We're finally ready for the modeling. There are various data science techniques and open source libraries (Google's LightweightMMM, Meta's Robyn, Uber's Orbit, PyMC Marketing) that can be good starting points.
+
+Assessing the performance of a marketing mix model is critical for gaining an accurate understanding of its effectiveness. We recommend using a variety of ways to interpret how well the model "fits". Fit is a way to understand how well the model predicts the target metric.
+
+Mean absolute percentage error (MAPE) is a good yardstick for this assessment. It represents the average of the absolute percentage errors of each entry in a dataset to calculate how accurate the predicted quantities were in comparison with the actual quantities.
+
+Another best practice is to use a holdout or “out of sample” period where you test the model’s prediction against the actually observed data. This allows you to calculate a MAPE for that holdout period and test whether your model has high or low predictive power.
+
+The process doesn't stop there. If your MAPE is relatively high, we recommend studying the results and the raw data to find ways to improve your model.
+
+Review your target metric with a cross-functional team of marketing, sales, and finance teams to brainstorm other ways to explain this observation.
+
+Look for patterns in your residuals, which are calculated by excluding your predicted outcome metric from the actual outcome metric. — Do they spike around the holidays? — Are they higher for days where you spend more / less on a given channel?
+
+Come up with ideas to test — Adding extra variables that can explain the residuals might help — Merging / splitting media channels
+
+Tip
+
+Please consider setting up automated data pipelines with your data engineering and analytics team to make this step easier. Tools like Fivetran and Funnel make this relatively easy and the automation allows you to refresh your model whenever you want.

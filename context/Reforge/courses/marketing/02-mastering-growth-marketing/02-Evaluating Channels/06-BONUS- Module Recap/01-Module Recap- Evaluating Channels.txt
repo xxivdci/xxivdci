@@ -1,0 +1,85 @@
+Module Recap- Evaluating Channels
+---------------------------------
+  .We know that a diverse portfolio of channels is necessary to drive long-term growth. But many growth marketers struggle to build a diverse portfolio, instead relying on known channels at the expense of driving effective outcomes in the growth model.
+
+  To avoid this challenge, the best growth marketers develop a structured approach for assessing channels, modify their approach for understanding emerging channels, and create a system for testing and scaling new channels.
+
+  Let’s look at the first step, channel assessment, in a little more detail. Instead of assuming that one channel will function just like the next, we need a system for understanding the dynamics of an unfamiliar channel. The channel assessment pyramid provides an approach to understanding the dynamics of an unfamiliar channel. This approach evaluates unfamiliar channels through three lenses: channel fit, channel behaviors, and channel controls.
+
+  When we assess channel fit, we start with an understanding of our users’ relationship with the channel. Then we assess whether or not the channel is a “fit” for our business, based on the foundations of our strategy.
+
+  We're trying to understand how confident we are that the channel will fuel our growth model by starting with an understanding of how our target user or ideal customer experiences the channel.
+
+  We’ll consider a few questions to understand channel fit. First, is your target user or ideal customer accessible on the channel? Second, what is the channel context? By this we mean, what are our target users or customers doing on the channel, and how does this compare with their use case for our product? Third, what level of intent do users or customers have in the channel to solve their problem with our product? Fourth, what function does this channel serve in the growth model? And fifth, what outcome does this channel drive in the growth model? When this channel succeeds, which metrics does it move?
+
+  Next, we assess channel behaviors to understand the channel’s likely performance, as well as the channel mechanics in order to determine our investment. To evaluate channel behaviors, we'll look at 6 components: scale, s-curve stage, effort, cost scaling, reliability, and impact timeline.
+
+  So, first, what is the scale of the channel? To answer this, we want to consider questions like: How many target users or ideal customers can we actually reach on the channel? Does this channel have a replenishing pool of our target audience? Or is it finite? And if we’re exploring a channel for re-engagement in our lifecycle strategy, what is the match rate of our users or customers on that channel?
+
+  Next, we’ll talk about s-curve stage. Channels typically follow an s-curve of performance over time. Where the channel is on the s-curve influences the behaviors of that channel. There are four stages in the s-curve: testing, takeoff, maturity, and discontinuity. Channels earlier in the s-curve have limited competition and high potential, but come with more uncertainty and risk. In contrast, channels that are farther along the s-curve are more reliable, but come with increased competition and declining performance.
+
+  Next, we'll look at the effort required to be successful at the channel. This breaks down into two components: the effort to start running on the channel and the effort to maintain scale on the channel.
+
+  After we’ve looked at effort, we can move on to our fourth step and ask, how does this channel scale costs over time? There are three common ways that costs change as you increase your investment. The first is when the channel gets more expensive as you increase your investment. Another way cost can change is when the channel gets less expensive as you increase your investment. And finally, cost can scale in a non-linear way when there are a variety of dynamics that determine price.
+
+  Our fifth question is, how reliable is it? In other words, what's the repeatability and predictability of this channel? We can assess this as high, medium, or low.
+
+  And finally, we can ask: what is the impact timeline of this channel? This allows us to understand whether we can expect the channel to have an immediate impact, or if its benefits might take a while to manifest. We can think of this in terms of whether the channel has a short-term, medium-term, or long-term timeline for impact.
+
+  Once we understand channel fit and behaviors, we can consider the third piece of the attributes framework: channel controls. Controls are what give you the ability to adjust your approach on a channel and assess performance over time.
+
+  There are three components to channel controls: targetability, measurability, and incremental visibility.
+
+  Targetability is our ability to segment users by demographics, interests, or behaviors on the channel. Measurability is the availability of data on how your marketing influenced consumer behavior. And visibility into incremental reach describes how much visibility the channel gives you to assess whether you're reaching an incremental audience or doubling up on the same individuals.
+
+  The second area we need to understand in order to excel at channel expansion is emerging channels.
+
+  We identified s-curve stage as one of the components we can use to evaluate channel behaviors. We said that channels typically follow an s-curve of performance over time, and that there are four stages in the s-curve: testing, takeoff, maturity, and discontinuity. Those channels that are in testing and takeoff stages of the s-curve are often called emerging channels. These are marketing channels that are “immature” for your specific use and objective. They’re unproven or untested for your market or your company’s use in reaching your target audience.
+
+  The fastest growing companies evaluate emerging channels in three ways. They expand their view of what emerging channels might look like for their company, target audience, and product. This opens the aperture of possibilities, and ultimately enables a more diverse portfolio of channels. They also adapt their assessment approach based on the often limited information available for an emerging channel to make better evaluation decisions. And finally, they thoughtfully consider their needs, the role emerging channels could play in their broader portfolio, and their investment constraints.
+
+  Emerging channels can be new in three different ways: they can be new to the world, new to a platform, or new to an industry. New to the world channels are what we typically think about when we picture emerging channels. These fast growing new platforms are gaining traction with users, expanding their advertising or partnership capabilities, and refining their growth models. Some current examples of these types of emerging channels are TikTok, Clubhouse, and Poparazzi. These emerging channels are new to pretty much everyone who is considering using the channel, from a Fortune 100 advertiser to a small startup.
+
+  New to the world platforms come with many benefits, including potential upside, lower cost, less competition, and the chance to establish learnings and refine your strategy before competitors arrive and increase the cost of learning. However, new to the world platforms also come with some drawbacks. They introduce the most risk, since they may fail to gain traction, and they also require more resources to test and scale than other emerging channel types.
+
+  New to a platform emerging channels occur when an established platform introduces a new feature within the platform.  Though the platform overall may be proven in your portfolio, these new features are unproven and untested. There are countless examples of this occurring—some particularly noteworthy instances would include Google launching Google+ in 2011, Instagram launching Stories in 2017, and Slack allowing companies to build bots in 2018. These new features are considered emerging channels when there are few proof points around adoption, performance for different marketing objectives, or case studies from other marketers.
+
+  There are several benefits to adopting new features within an existing platform. They transform ways to engage with your audience, they’re relatively low cost, they require less effort than new platforms, and they come with reduced risk, since the user base already exists. But again, new features also come with drawbacks. First, they may not be fully baked at launch, so the upside might be limited. And second, while the risk of testing these channels is mitigated, they’re also not guaranteed to gain traction. New features can be shut down at any time.
+
+  New to an industry emerging channels are significantly different. These are channels that may have been in existence for a long time, but they haven’t been used by your company, or companies like yours, to reach your target audience. This might look like a B2B company, such as SurveyMonkey, adopting a mature social platform like Facebook, which had traditionally been used by B2C companies. Or it might look like a marketplace company, like Uber, using Craigslist to hire drivers. While none of these channels are necessarily new, these companies were using them to reach their target audience in a new way for their industry.
+
+  New to an industry emerging channels come with a number of benefits. There’s less competition, and because of that, lower cost. There’s also the chance to establish learnings and refine your strategy before competitors arrive, as well as less risk in general. However, these unique channels also come with their own set of drawbacks. There’s limited upside due to their relative maturity, and as such, low potential for growth. They also require more effort, since there’s no established playbook for your industry.
+
+  With these benefits and drawbacks in mind, there are four primary sources of conviction that growth marketers can use to assess emerging channels: audience alignment, portfolio adjacency, strategic overlap, and upside potential.
+
+  Audience alignment can be a strong signal that an emerging channel can drive growth outcomes in your growth marketing portfolio. An emerging channel has audience alignment when you have conviction that the people who have the problem your product solves are on that channel.
+
+  Emerging channels have portfolio adjacency when the channel has notable similarities with other channels in your portfolio. Portfolio adjacency can be a strong source of conviction because channels often converge on a similar set of dynamics and attributes.
+
+  Emerging channels have strategic overlap when your use on the channel is well aligned with a critical component of the channel’s strategy. This can include how they create value for users, how they monetize users, or how they will grow.
+
+  Finally, the fourth source of conviction is upside potential. Part of the risk that comes with emerging channels is that if they don't grow and gain traction, you will have wasted time and effort figuring out a platform that flops, or that shifts priorities and solves for something else. Especially with fast growing new platforms, it’s important that the growth potential for the channel is substantial and the likelihood of success is high.
+
+  The third and final critical area to understand if you want to exceed at channel expansion is testing and scaling new channels.
+
+  To successfully scale new channels, you need to establish the right foundation and use an audience-first approach.
+
+  The right foundations help us get more channels to effectively scale. There are three important foundations: you need to run tests at the right time, rightsize your performance expectations, and make sure you choose the right channel.
+
+  First, we need to get started on the channel. We do this by finding our audience, finding the right value proposition, and developing effective creative. Then we'll increase our investment gradually to observe any unintended effects on KPIs, incrementality, marginal returns, or value metrics. These steps all take time, or "runway," for the channel to pick up speed.
+
+  Next, we need to set the right performance expectations. Marketers will often launch new channel tests and try to scale them with the wrong performance expectations.
+
+  How do the best marketers avoid this challenge? First, they set up a separate test budget that has realistic performance expectations. Then, they estimate the effort required to operate the channel at scale before they test. And finally, they use sensitivity analysis to determine how much of an improvement they can get from the learning period.
+
+  The last foundation necessary is to choose the right channels. As with emerging channels, too often growth marketers pick test channels for the wrong reasons.
+
+  To increase the likelihood that we pick the right channels, we need to have a structured assessment approach. There are a few different approaches that improve your ability to choose new channels. You can use a prioritization framework, prioritize test channels where you can get the quickest read on their ability to scale, or leverage peer review to pressure test new channel prioritization.
+
+  Now, we’re going to dive into the second item: taking an audience-first approach. Instead of copy and pasting a strategy from one channel to another, the best growth marketers start a new channel test with the right inputs. The inputs to their new channel strategy begin with how the audience experiences that channel.
+
+  Growth marketers often assume all channels should operate like the ones they know, and think about channels in top-down categories, applying principles from the category to individual channels.
+
+  Instead, the best growth marketers define their channel strategy for new channels from the ground up. They do so by defining six key inputs to channel strategy. The first is our audience: what is our audience doing on the channel? And how does this compare with their use case for our product? Next is the objective: what action or result are we trying to accomplish with this channel? Third is targeting: how are we finding and focusing on the potential users or customers with a use case for this product? Fourth is the value proposition or messaging: how are we positioning the "why" behind our product use case? After this is creative: how does our presence on the channel look and feel to someone on the channel, in terms of things such as the timing of CTAs, branding, etc.? And finally, there’s the measurement approach: how are we measuring results from the channel?
+
+  And with that, we’ve now covered how to leverage a diverse portfolio of channels in your growth marketing strategy.

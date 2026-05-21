@@ -1,0 +1,71 @@
+Product Positioning is a company's internal strategy for defining where its product fits in the market, and what benefits it offers compared to alternatives.
+
+We’ll explain how to create a great positioning strategy, using three key steps. The first is to conduct effective research.
+
+Two primary factors impact the value PMMs can generate through effective research. The first factor is the stage of product development, and the second is effectively tailoring research tactics.
+
+Specifically, there are two considerations that affect how PMMs tailor their research tactics: how accessible the target audience is within your customer base and the density of competitors in the market.
+
+If it’s difficult to access the target audience, it will also be harder to gain an in-depth understanding of their needs and pain points.
+
+In the second step of creating a great positioning strategy, PMMs need to synthesize and validate the quality of the research.
+
+To do so, we’ll use a tool called a positioning map. This map includes the four components of a positioning strategy: target audience, pain points, alternatives, and product differentiators.
+
+A great target audience definition crisply communicates who is being targeted, and how to reach them in order to shape their purchase decisions.
+
+A pain point is something that causes friction in the target audience's day-to-day life that a product or service aims to solve.
+
+The alternatives in the market are the competitive offerings or status quo a target audience can choose instead of choosing your product.
+
+Differentiators, meanwhile, are the characteristics that make a product stand out while also solving a pain point that moves a customer to action.
+
+The next step of creating a positioning strategy is to choose a strategic emphasis. This is the positioning component used to identify and lean into differentiation; it enables the product to succeed in the market.
+
+To help select a strategic emphasis, we’ve identified the most commonly successful positioning archetypes. These are pain point-based, audience-based, differentiator-based, and change-based.
+
+The pain point-based archetype positions the product as the best solution for a specific problem that exists in the market.
+
+The audience-based archetype positions the product as the best solution for an underserved audience segment.
+
+The differentiator-based archetype positions the product as a solution unlike any other in the market.
+
+And the change-based archetype positions the product as a thought leader guiding the market through a transformation.
+
+PMMs use both their positioning strategy and strategic emphasis to create guidelines that help creative teams bring messaging, or customer-facing product communications, to life.
+
+Creative teams generally include cross-functional marketing units like digital marketing, web strategy, content marketing, and social, or external groups like agencies. These teams create the actual visuals and copy that customers see, which are referred to as creative assets.
+
+To help ensure that assets are aligned with the positioning strategy, product marketers craft a creative brief. This document provides guidelines for cross-functional teams to be successful in the asset production process, acting as the bridge between the positioning strategy and the final creative asset.
+
+Our creative brief is split into two parts: output specifications and messaging guidelines.
+
+Output specifications are tailored to each specific cross-functional team that receives a creative brief. They include goals, timelines, specs, and KPIs.
+
+The messaging guidelines section is composed of five parts: background information, guardrails, wording restrictions, and a final part that includes the one key takeaway and proof point pillars.
+
+The background information is intended to ground the creative teams in your customer research findings while the guardrails and wording restrictions prevent inconsistencies.
+
+Next, PMMs turn their attention to the one key takeaway, or OKT. The OKT is a single, clear, and compelling message that should be the north star for messaging efforts.
+
+In the first step of creating an OKT, PMMs refer back to the positioning strategy and strategic emphasis to ground their thinking. In the second step, PMMs use an expand and contract methodology to help zoom in on a crisp takeaway. They write a blog post, condense it down to 150 words, and choose a pithy, five-word-long headline for the blog post. This headline becomes the OKT. In the last step, PMMs pressure test their OKT by comparing it to stakeholder questionnaire responses.
+
+To help bring the OKT to life, PMMs also create proof point pillars which are additional talking points that creative teams can use to develop creative assets.
+
+These pillars are created by brainstorming product benefits in three categories: functional, emotional, and accrued.
+
+Next, they filter these benefits through the OKT and strategic emphasis. If the benefits don’t align with both, they are removed.
+
+Then, PMMs prioritize one or two benefits per category and document why the benefit is important and how it helps solve the customer’s pain point. All of this information is added to the creative brief as proof point pillars.
+
+Once the pillars are included, the creative brief can be shared with creative teams.
+
+As a final measure to guide asset development, PMMs will socialize their brief by holding a creative brief presentation.
+
+This presentation recaps background information and positioning strategy, summarizes questionnaire results, and presents the OKT and proof point pillars.
+
+Weeks or months later, it's time for the content review, where the creative team presents the creative assets to the PMM group. To deliver feedback that advocates for the positioning strategy, rather than the creative execution, PMMs should follow several best practices.
+
+First, PMMs should develop an objective checklist that limits their feedback to strategy. Second, they should create space to process assets, aiming to deliver feedback in 2-3 business days. Third, PMMs should prioritize questions rather than comments during reviews. Finally, PMMs should remember that not all channels are created equally; some channels require more adherence to the positioning strategy than others.
+
+With positioning and messaging created for the product, PMMs can turn their attention to the additional inputs that will inform their go-to-market strategy.

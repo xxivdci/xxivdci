@@ -1,0 +1,115 @@
+Define Acquisition Loops & Linear Sources
+-----------------------------------------
+.In the last lesson, we started building our growth model by defining our engagement habit loops. Our growth-marketing strategy restarts habit loops through manufactured or environmental triggers.
+
+In this lesson, we'll focus on the second question we need to answer to build our growth model: what are the acquisition loops that generate new users and customers and get them into the habit?
+
+- We’ll map out our acquisition loops in the Growth Marketing Foundations template(opens in a new tab) under “Growth Model.”
+
+So, what is an acquisition loop? Like our habit loops, acquisition loops are a closed system where the inputs, through some process, generate an output that can be directly reinvested in the inputs. They tend to follow three steps. The input—a new or returning user or customer—goes through some series of actions to generate an output, and then that output is directly reinvested in the input.
+
+Engagement and acquisition loops together create the compounding effects that we see in the fastest growing companies. Loops are like the interest you earn off of a principal investment. Linear sources provide the "principal" that "feeds" the interest for our loops.
+
+There are many different types of acquisition loops. At Reforge, we identify these three as the most prevalent: viral loops, content loops, and paid loops.
+
+A viral loop is where a new user signs up, they try the product, and they invite others. This leads to more new user sign-ups, which repeats the steps of the loop. Viral loops come in different types, depending on the reason why a user would invite others to the product. Your growth marketing strategy accelerates viral loops by promoting the value proposition of the personal, financial, or social capital, thus creating an optimal path for virality to take hold.
+
+Let’s look at some common types of viral loops. There are personal viral loops, where users share the product because they get personal utility out of more people using it. There are financial viral loops, where users share the product with others because of a financial reward. And there are social viral loops, where users share the product with others for social rewards.
+
+Let's consider the product Front, which helps organize communication among teams.
+
+A new user signs up, they try the product, and then they invite others—because as they invite more coworkers to Front, the product becomes more valuable to the team.
+
+This is a personal viral loop, because the new user gets more personal utility as they get more of their coworkers to use Front. At Front, the growth marketing strategy accelerates the acquisition loop in a few ways, including by leveraging messaging strategies that position the value prop the user could get from using the product with coworkers; by Increasing the number of marketing touchpoints with CTAs to invite teammates; and by adjusting the timing or velocity of marketing touchpoints.
+
+For example, let's look at their brand search channel. Front positions themselves early on as the "inbox for teams" in this channel and others. By amplifying this value prop in various channels, they accelerate this viral loop.
+
+Next, let's take a look at the case of Gusto, which manages payroll for small and medium-sized businesses.
+
+In their loop, a new customer creates an account on Gusto. They use the product to manage payroll, see how easy it is, and then they invite other business owners. In exchange for inviting other business owners, the original user gets $100—and the new business owner gets $100. So, here, the reward for sharing is financial.
+
+The growth-marketing strategy at Gusto can accelerate the acquisition loop in a couple of different ways. They can build awareness of the product, so the other business owner recognizes the Gusto brand when they receive the referral. Or, they can add referral CTAs in other marketing touchpoints, like email or notifications.
+
+Another example could be a product like Allbirds.
+
+A person buys a pair of Allbirds because a friend told them that the company makes comfortable and stylish shoes. They try it, and find that the product is even more comfortable than expected. As a result, they end up telling others about how soft and comfortable the shoes are. The original user doesn’t get any additional personal utility by sharing—their shoes still fit and feel the same—and there is no financial reward for sharing. Instead, what they get is social capital. Their friends will remember them as the person who recommended these cool, comfortable shoes.
+
+Allbirds’ growth marketing strategy can accelerate this loop via PR and paid social advertising to amplify this value proposition and make the social viral loop spin faster. For example, Allbirds runs aggressive look-alike models on Instagram, and then leverages targeted PR to keep awareness of their product high and the viral loop spinning quickly.
+
+Another common type of acquisition loop is the content loop.
+
+In this loop, a new user signs up to try the product, content is created, and then the content is distributed, which attracts more users, repeating the steps of the loop. Just as with viral loops, a growth marketing marketing strategy can accelerate content loops.  Content loops vary both based on who is creating the content and who is distributing the content.
+
+Let's consider a few examples, starting with G2, a review site for B2B SaaS companies.
+
+After a user signs up, they write reviews on the SaaS products, and then the company distributes those reviews to search engines to get indexed, which attracts more new users, repeating the steps of the loop. So here we have a user-generated, company-distributed content loop.
+
+The growth-marketing strategy can accelerate this loop in a couple ways. It can improve SEO to increase the distribution of content, or it can run targeted media on paid channels that communicate the value prop of writing content on G2.
+
+Let’s also consider HubSpot, a marketing platform that has heavily leveraged content loops.
+
+When a new lead signs up, they generate revenue. That revenue is then reinvested in generating content. Then either the company distributes this content to search engines or users share the content with coworkers and friends, both of which in turn drive more leads, repeating the steps of the loop.
+
+Their growth-marketing strategy accelerates the loop by improving SEO to increase the distribution of optimized content through search-engine channels.
+
+Finally, the third category of acquisition loops is paid loops.
+
+Here, a new user signs up for the product, they generate revenue, and then that revenue is distributed to attract more users. Paid loops vary in terms of how the capital is reinvested to attract more new users, but two common examples are ad loops and sales loops.
+
+For example, a company like Credit Karma has an ad loop as one of its core acquisition loops.
+
+A new user signs up to get their credit score on Credit Karma and they click on ads for relevant financial products, which generates revenue. This revenue is then reinvested to attract more new users, which repeats the steps of the loop. Their growth-marketing strategy accelerates the loop by better targeting customers who can get the most value from the products advertised on the platform.
+
+Another example is Gainsight, a platform for Customer Success teams. Gainsight leverages a sales loop.
+
+A lead signs up for Gainsight, generating revenue. This revenue is then reinvested into hiring more sales reps. These sales reps can then work on more leads, which attracts new customers, repeating the steps of the loop. Their growth-marketing strategy can accelerate the loop by scoring and prioritizing high-potential customers, or by nurturing high-potential customers with channel touchpoints that increase the likelihood that they’ll see the product’s value.
+
+When working on acquisition in a growth marketing strategy, we have to think beyond the funnel framework, and beyond the first step of the loop as well.
+
+A growth-marketing strategy accelerates acquisition loops, and therefore can deliver compounding results. The loops for something like a social network are probably more obvious than for a direct-to-consumer furniture product.
+
+But most of today’s tech companies are leveraging loops for growth. As a marketer, you just need to be creative. You should collaborate with the Product team to find and develop marketing messages to fuel, accelerate, or restart these loops.
+
+We'll answer these three questions to determine how growth marketing can accelerate the acquisition loops in our model: Which types of acquisition loops are core to our growth model? What are the high-level steps of those loops? And how can we use channels, messaging, and personalization to amplify the value proposition to potential users?
+
+You can answer these questions in the acquisition loops section of the Reforge Growth Marketing Foundations template(opens in a new tab).
+
+We’ve filled out an example for Credit Karma, showing the steps of their paid ad loop and social viral loop. We’ve also filled out examples for SurveyMonkey and FanDuel for your reference.
+
+So now we’ve covered acquisition loops, as well as why growth marketers should prioritize loops, not funnels. But what about growth-marketing sources that don’t generate compounding results? Linear sources are methods of acquisition that do not generate compounding results; rather, they provide the principal that feeds the interest for our loops. We often need a certain amount of volume in order to get our loops going to a sustainable point, or to run more cycles. We can feed these loops by leveraging linear sources.
+
+Let's look at a company like Yelp, which depends on a user-generated content acquisition loop.
+
+New users sign up, some percentage of these new users write reviews, search engines index these user-generated reviews, and then people find the reviews, become new users, and repeat the steps of the loop.
+
+To have enough pieces of content to rank in Google and power this loop, Yelp needed a pretty strong base of content. In the beginning of Yelp's business, they had to invest a lot of resources in linear channels in order to build up this initial base of content and get the loop spinning. They focused heavily on building the Yelp Elite community, hosting local events, and going door-to-door with restaurants and businesses to build an initial network of reviewers.
+
+You can tell the difference between a compounding loop and a linear source by evaluating how one cohort of users leads to another cohort of users. There are three key questions to ask here: Can we directly and repeatedly reinvest the results from one cohort into a new cohort? Do results from one cohort compound in a relevant timeline? And how much ceiling is left in the loop to reinvest in the next cohort?
+
+Let’s return to the first question, and look at an example from Stripe that will help us see how it can clarify whether we’re dealing with a compounding loop or a linear source.
+
+If they get mentioned in a news story, this can generate a bunch of new visitors, which might bring more users or customers to Stripe. But how do we get more press mentions in a sustainable, repeatable way? Does having more users lead directly to more press mentions? No. We can't connect the output from one cohort to the input of the next cohort via press mentions, so this is a linear channel.
+
+- Let’s look at the second way to evaluate linear sources vs. loops, which is by asking, “Do the actions of one cohort compound in a relevant timeline?”
+
+A question we get a lot around the topic of loops is whether something like acquiring another company’s users through M&A is an acquisition loop. You could say that when you acquire a company, you get more users from that acquisition, you make more money from those users, and you can use that money to acquire a new company.
+
+Though you could connect the output and the input here, the timeline is really long for these types of acquisitions. So in practice, M&A to acquire users doesn't generate the compounding effects we expect to see in loops. We should always sense-check if the timeline is relevant for the loop.
+
+The third way to tell whether something is a loop or linear is based on how much ceiling is left in the loop, as loops have to have high ceilings to create compounding effects. Otherwise, they're more like linear sources.
+
+Let's look at the viral loop. As the viral loop spins, it will eventually degrade. It degrades when a high enough percentage of a user's audience is already exposed to the product. Think about something like Uber in major U.S. cities or Facebook in the U.S. Their viral mechanisms won't work anymore because a high percentage of any user's audience and population are already exposed to the product. So, the viral loop isn't going to repeatedly generate a new cohort of users from an existing cohort.
+
+What we see here is that our channel strategy needs to leverage loops and linear sources to acquire users. Loops generate the compounding impact we need for exponential growth, and linear sources can feed these loops to get them going.
+
+We'll want to answer the following two questions to define the linear acquisition sources in our growth model. Which types of linear sources are core to our model? And which loops do these linear sources feed?
+
+You can identify the linear sources in your growth model at the bottom of this template(opens in a new tab).
+
+We’ve included an example from Credit Karma. Linear sources like press and sponsorships fuel both of their acquisition loops.
+
+We’ve also included an example for SurveyMonkey, where head-term SEO fuels the user generated content loop, and content syndication or webinars fuel the sales loop.
+
+And we’ve included another example for FanDuel, where PR and sponsoring sports teams and leagues fuels both their incentivized viral loop and their paid ad loop.
+
+So we've built out our growth model, including engagement habit loops, acquisition loops, and linear sources. In our next lesson, we’ll touch on the third component of growth: monetization.

@@ -1,0 +1,85 @@
+Assessing Channel Fit
+---------------------
+.In the last lesson, we talked about the challenges that many growth marketers face in assessing channels.
+
+We said that instead of relying on categories or assuming that all channels operate like the ones we already know, we should seek to understand them individually by using an assessment-based approach.
+
+In this lesson, we'll describe the first element of this approach: assessing channel fit.
+
+When we assess channel fit, we're trying to understand how confident we are that the channel will fuel our growth model. To do this, we need to start by developing an understanding of how our target user or ideal customer experiences the channel. We’ll consider a few questions to understand channel fit.
+
+First, is your target user or ideal customer accessible on the channel? This is usually an obvious first step for most growth marketers vetting a channel, and it should have a yes or no answer.
+
+Second, what is the channel context? What are our target users or customers doing on the channel, and how does this compare with their use case for our product?
+
+For example, let’s consider a channel like Instagram, where most users go to the channel on a mobile device to see images from their friends, influencers, and favorite brands. This channel context makes sense for products where users solve the problem on a mobile device or are in a consideration window for the product when they are visiting the platform, like a DTC e-commerce brand. However, this context is less of a fit for something like a customer data platform product, where potential customers are more likely to be evaluating the product on desktop. As such, they probably aren’t visiting a channel like this while they are in their consideration window and actively solving their problem.
+
+Another example could be with a channel like Reddit. The conversation and user behavior on Reddit is really unique. Redditors value authenticity over everything, and, historically, the relationship between Redditors and those who market to them has been contentious. If the problem your product solves, or the motivation for using your product, doesn’t align with community building, authentic conversation, or unique interests, the channel context may misalign with your product.
+
+An extreme example of misaligned context could be with a product like Robinhood running ads on a platform like YouTube Kids. The motivation for why a customer chooses Robinhood is to easily trade stocks and other financial products on a mobile platform. Because Robinhood is a financial product, they’d be misaligned with the programming on a youth-oriented channel like YouTube Kids. So, for context, this also should be a simple yes or no answer. Does the channel context align with our product’s use case?
+
+Next, we'll figure out the level of intent users or customers have in the channel to solve their problem with our product.
+
+Here, we have to consider things like: What are they doing when they go to the channel? Are they going there to do something specific, such as typing a product into a search bar or watching a video to learn something? Or are they just meandering through, such as passing by a sponsorships table at an industry event or consuming “recommended content”?
+
+We also have to consider how they consume other content on the channel. Are people actively engaging with the content, such as adding likes, comments, or reviews? Or are they passively absorbing the content, like with television or long-form video?
+
+And finally we need to look at how the environment creates purchase intent by asking questions like: How close is the channel to the point of conversion? Can users or customers access or purchase the product right there, like with a Facebook Product Ad or app-store optimization? Or is the channel far from the point of conversion? Are there multiple steps to get to a point of purchase, like when users are driving by a billboard or watching a pre-roll video?
+
+We can think about intent on a spectrum. High-intent channels are where users are going to do something specific, actively engaged in the content, and the environment is close to the point of conversion.
+
+Some examples of high-intent channels are search-engine marketing, product ads, and app store optimization. These channels are often positioned close to where consumers convert and have very direct messaging.
+
+Low-intent channels, on the other hand, are where users are meandering through the channel while passively consuming content, and the environment is far from the point of conversion.
+
+Some examples of channels that are often low-intent are billboards, affiliates, and sponsorships. These channels often offer marketers the ability to use sight, sound, and motion to connect with users and customers. In general, low-intent channels create awareness or interest in a product, brand, or feature, while high-intent channels have a stronger influence on conversion.
+
+You can qualitatively assess level of intent for most channels, and validate your assessment quantitatively by comparing cohort differences in conversion or behaviors.
+
+Let’s consider this in the context of SurveyMonkey, where they would evaluate the basic-to-paid rate of cohorts of users from different channels. Because anyone could sign up for a free SurveyMonkey account, the upgrade rate was an indication of stronger intent across channels.
+
+Another way to validate level of intent is by looking at Google Analytics reporting. If you compare the numbers of first-touch and last-touch conversions for different channels, the channels with disproportionately high last touch values typically have high intent. So, we can register the level of intent as low, medium, or high.
+
+Next, we need to ask ourselves, what function does this channel serve in the growth model? As you may recall, there are three components to the growth model: acquisition, retention, and monetization.
+
+Let’s start by considering a couple different ways channels can drive acquisition. If the channel is a source of acquisition, does it act as a loop or a linear source in our model? Remember: loops are compounding, while linear sources are transactional.
+
+For example, a channel like an event sponsorship would be a linear source, because one cohort of users from the channel does not directly lead to another cohort of users. In contrast, viral channels, such as referrals or word of mouth, are loops, because one cohort of users directly leads to a new cohort of users.
+
+Alternatively, if the channel is a way to re-engage existing users or customers to improve retention, the question we need to ask is, does the channel provide an opportunity to restart the habit loop via a manufactured or environmental trigger?
+
+Remember, manufactured triggers are cues created by your product or marketing strategy that reinforce a habit loop. And environmental triggers are cues inserted into places and products near where the organic trigger takes place.
+
+An example of this could be email marketing or product notifications. Parachute’s email marketing is an example of a manufactured trigger, while Figma’s product notifications are an example of an environmental trigger.
+
+Last, we want to ask, how does this channel influence monetization friction?
+
+If we think back to our Figma monetization model that we built out in the previous module, there is a Starter use case that has a low-friction monetization model. And on the other side of the spectrum, there is an Organization use case that has a high-friction monetization model.
+
+If we were evaluating a channel for the Starter use case, we could consider lower-influence channels, such as user-generated content or display.
+
+While if we were evaluating a channel for the Organization use case, we would want to consider higher-influence channels like CGC, inside sales, or enterprise sales to adjust for the level of friction.
+
+So we can now recognize that for the growth model, a channel can be an acquisition loop or a linear source;  the delivery mode for a manufactured or an environmental trigger; and a low- or high-influence channel to offset monetization friction.
+
+Next, let’s consider outcomes. The question here is: what outcome does this channel drive in the growth model? Or in other words, when this channel succeeds, which metrics does it move?
+
+Let’s take Credit Karma as an example. Their growth model has an acquisition loop that drives new members per month, as well as habit loops focused on driving monthly active members. Different channels can affect these outcomes in different ways. For example, channels like TV and experiential are more likely to drive new members, while channels like email and display are more likely to increase activity in their member base. In our channel assessment, we are trying to identify what outcome we intend to drive with this channel.
+
+So these are our five channel-fit attributes: use case, context, intent, growth model, and metrics.
+
+There are two important things to remember when assessing channel fit. The first is to validate our assumptions. When we don’t, it’s easy to run into the trap of optimizing a channel that is fundamentally misaligned.
+
+Let’s consider the Uber Freight example again. If Uber Freight had assumed that paid search would operate like it does for other Uber product lines, they would’ve missed the difference in audience behavior and wasted resources trying to optimize a channel that was never going to work.
+
+Marketers also often run into problems when they don’t revisit the channel fit of their existing channels at a regular cadence. Channels and user behavior are constantly evolving, and that evolution changes what channel fit looks like.
+
+An obvious example of this could be with a channel like Facebook. A few years ago, Facebook was really just for accessing younger demographics, and now it offers access to older consumers.
+
+It’s important to note that channel fit is by far the most important element of the channel assessment framework. If you find that a channel has a low fit for your growth-marketing strategy, you shouldn’t keep evaluating whether it should become part of your portfolio.
+
+You can choose a few unfamiliar channels and flesh out their fit attributes in your channel assessments template(opens in a new tab).
+
+We’ve included an example from Credit Karma for your reference, using channels like SEM, TV, direct mail, app push notifications, and experiential. This example shows how you could evaluate these channels across multiple objectives.
+
+We also included an example for Guru, a knowledge-management solution. In the Guru example, we’re evaluating channel attributes based on how they would perform for engagement objectives. In the template, you’ll find channels like SEM, email, webinars, Slack integration, LinkedIn, direct mail, and Chrome extension, all of which are common in a lifecycle strategy.

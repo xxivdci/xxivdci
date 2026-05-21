@@ -1,0 +1,63 @@
+Timing, as they say, is everything, and timing your launch spend is no exception.
+
+Still, PMMs make a few common mistakes here. Let’s take a look and discuss how to avoid them.
+
+The first mistake is spending all research funds pre-launch. While your positioning strategy should be backed up by strong research, front-loading this data gathering isn’t a magic spell against things going wrong. In case of an emergency, it’s helpful to have funds to figure out why it’s occurred. Setting aside 15%-30% of research spend for post-launch testing is a simple way to remedy this.
+
+The second mistake is ineffectively timing awareness and acquisition spend by defaulting to one of two extremes: the big splash or the slow burn.
+
+A big splash involves a large-scale launch event, a PR blitz to announce brand partnerships, or a carefully timed micro-influencer campaign. It focuses on awareness with acquisition ads to support resulting conversions. When done well, it drives tremendous momentum for the product.
+
+Conversely, a slow burn focuses steady spend on performance marketing over the launch window, and relies on trackable, performance-based acquisition spend. This tends to ramp up as success is found, and allows more time to course-correct.
+
+While these have their advantages, both extremes can fail to set organic acquisition loops in motion—defeating the ultimate goal of any launch. By definition, a big splash means you have limited to no capital left to adjust if something goes wrong. On the other end, the slow burn is not set up to ignite excitement among potential customers.
+
+To avoid falling into these defaults, in this lesson we’ll discuss how to use organic channels and the strategic emphasis archetypes to decide the right awareness and acquisition timing for each launch.
+
+For clarity, we’ll rely on a 3-month launch window benchmark, as a successful launch period is usually between 2-4 months.
+
+First, let’s examine how organic channel access determines whether or not it’s advantageous to attempt a big splash. In most cases, the answer is “no.” In order for a big splash to work, companies need well-developed, mature organic channels with a built-in audience and virality.
+
+One example of this is Apple, which has entire websites dedicated to speculation about new releases. The company receives consistent traffic to both their website and brick-and-mortar stores. They also receive high viewership for their streamed launch events. If they announce a new tech product category, like AirPods or Apple Watches, they can be reasonably confident that their organic channels will prompt purchases. These channels allow Apple to lean towards expensive, awareness-based launches.
+
+Truly robust organic channels take time and money to build. Unless your product has access to organic channels like Apple’s, a big splash is probably ill-advised.
+
+Happily, a slow burn isn’t the only alternative to a big splash. Instead, we can think of a “splash spectrum” with options for a restrained splash, a small splash, or no splash at all. A restrained splash is a 50/25/25 split of awareness and acquisition funds over the three-month period. In other words, 50% of the budget is spent in the first month, with 25% in each remaining month. A small splash is slightly different, at a 40/30/30 split, and involves spending 40% of awareness and acquisition in the first month, while leaving 30% for the next two. Finally, there’s no splash, otherwise known as a slow burn. This is when awareness and acquisition dollars are distributed evenly across each month, or a split of 33/33/33.
+
+To help us decide the right size of splash, we can return to our strategic emphasis archetypes. Just as with allocating across spend buckets, each archetype’s go-to-market approach has implications for launch timing. Let’s examine the risks of each archetype to identify the size of splash that best mitigates those risks.
+
+Looking first at the pain point-based archetype, we see that the key risk is overestimating the severity and awareness of the pain, along with customer willingness to switch. Ideally, you’ve allocated budget pre-launch to objective, effective research to mitigate most of this risk.
+
+However, it’s still wise to dedicate extra acquisition and awareness funds to the first month of the launch. Here, a 40/30/30 split allows for both a small splash and time to course-correct if needed.
+
+To lay the groundwork for the pain point, consider focusing on acquisition spend in the form of paid search in the first month. Search trend data is a good proxy for whether your pain-point is substantial enough, but it can take time for your content to rank.
+
+Meghan used this approach at HubSpot with a new customer success product. Ahead of the launch, her team introduced a blog dedicated to customer success strategies. The lead-time gave the blog time to rank in search, enabled inbound traffic, and helped the team test topics and messaging. It ultimately worked well as a small splash tactic because it built credibility and thought leadership on the topic; this enabled acquisition dollars to go further in the first month.
+
+For the audience-based archetype, the risks are failing to reach a niche audience, or reaching a niche audience but with unsuccessful messaging.
+
+These risks are best mitigated with the no splash approach of an even split. This involves a slow and steady spend on acquisition marketing, but could also include mini-splashes every month, such as sponsoring a newsletter or hosting invite-only events.
+
+Meghan used this strategy to launch Operations Hub. She realized that ops professionals would require more time and money than HubSpot’s existing users, necessitating a no splash approach. To start, her team invested more attention and capital to research. They then avoided brand advertising spend, instead investing in search marketing and scattered communities where ops professionals spent time. From there, they created a home for ops professionals within the HubSpot ecosystem through generating thought leadership, a training and certification program, and a forum for community development. These tactics represented small, repeatable activities that slowly built momentum, rather than a big, one-time activation.
+
+The differentiator-based archetype poses a distinct risk; namely, attempting a splash that doesn’t connect with the audience. This can happen for a few reasons.
+
+Perhaps the positioning strategy is incorrect about how much differentiation matters, or there may not be enough capital to go after key competitors. Or perhaps creative might have missed the mark.
+
+To mitigate these risks, we recommend a restrained splash. If an incumbent can’t be outspent, pre-launch research should focus on understanding the customer: What do they not like about the competitor? What is their willingness to switch? From there, attempt a restrained splash with a budget reserved for latter months.
+
+Remember our ThirdLove example? They used this approach in calling out Victoria’s Secret in a full-page manifesto in The New York Times, taking a big swing against an established leader in a relatively cost-effective way. The ad generated tremendous follow-up coverage, social media activity, and growth for the company.
+
+Lastly, let’s look at our change-based archetype. The risks vary depending on awareness and acceptance of the change. If it is widely accepted, the biggest risk comes from failing to implement a launch that takes control of the narrative.
+
+A good example of this type of change is COVID-19. When the pandemic hit, dozens of existing and new video platforms tried to position themselves as market leaders. However, Zoom was the one that took control of the narrative. They stood out from the crowd and quickly became a household name.
+
+Conversely, if the change isn’t well-known or accepted, the market might not believe or understand its impact. A good example of this is the cryptocurrency market in 2020-2021. As prices rose dramatically, it was uncertain if crypto was a fad or not. Coinbase and Crypto.com(opens in a new tab) both made “big splash” bets in traditional marketing channels to establish their legitimacy. The former bought a premium Superbowl ad spot, while the latter took over ad rights at one of Los Angeles’s most iconic event venues.
+
+To mitigate these risks, we suggest a restrained splash; under both circumstances, a splash is required, followed by a consistent flow of content on the awareness front–preferably with organic channels, rather than paid.
+
+Let’s see this restrained splash in practice. As mentioned, Coinbase went big with a QR code Superbowl ad. This choice, which was rarely used just two years prior, communicated an underlying message that change happens quickly. Positioning themselves as the leader in the market, Coinbase’s ad declared crypto’s legitimacy and longevity. The QR code also acted as a nifty conversion tool: by scanning it, individuals received free cryptocurrency when they signed up.
+
+Throughout this section, we’ve taken a 360 degree view of defining and allocating PMM budgets. By taking a systematic approach, and by rooting it in specific company circumstances, we hope the topic of budgeting has become less daunting. There’s one more pain point we’ll navigate, however: how to ask other teams for support.
+
+1 of 12

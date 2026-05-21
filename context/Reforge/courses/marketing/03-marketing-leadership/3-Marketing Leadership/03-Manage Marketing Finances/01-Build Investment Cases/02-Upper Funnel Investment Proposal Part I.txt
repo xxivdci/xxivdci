@@ -1,0 +1,45 @@
+In the last lesson we discussed three common marketing investment decisions in which marketing and finance define success differently: when making upper funnel investments, upgrading martech, or structuring promotions.
+
+In this lesson, we’ll walk through how to create a compelling proposal for upper funnel investments to win signoff from finance.
+
+Specifically, we’ll focus on those harder-to-measure offline channels, like TV, radio, and out-of-home. These investments do make a difference, but it’s much harder to measure their impact in the ways that finance will find valuable than it is for digital channels.
+
+So in order to build a bridge with finance and win their signoff, we want to do three key things: estimate a realistic impact, sequence the investment, and flag the time-to-impact. In this lesson, we’ll discuss how to estimate a realistic impact. And in the next lesson, we’ll dive into sequencing the investment and flagging the time-to-impact.
+
+So, let’s look more closely at estimating a realistic impact. To make the investment proposal compelling, we should lead with the hypothesis around its potential return. It should be an estimate that relies on the most relevant source of data available.
+
+There’s no data more compelling than real performance data on the channel or campaign itself. However, when launching a new upper funnel channel, or executing a campaign that’s fundamentally different from anything that’s been run before, this won’t be a possible data point. The next best option is to make an estimate based on real performance data from a similar campaign or channel that will serve as a benchmark. The estimate should include a reduction or surplus adjustment based on different expectations around this new investment compared to the benchmark.
+
+The question is, how do we identify the most relevant benchmark? There are three things we consider benchmark qualifiers. The first is a similar format. We define format here as the way in which target users consume the content. Whether that’s as an image, video, audio piece, or other marketing touchpoint, the performance will vary depending on that format.
+
+For example, if your Linear TV Return on Ad Spend, or ROAS, is 350%, or 3.5 times the original ad spend, you might apply this as a benchmark for Connected TV, or CTV, campaigns, because the length and format of ads is likely very similar. If you don’t have Linear TV as a benchmark, you can look at adjacent video formats—like shorter YouTube pre-roll ads, or even short-form TikTok ads.
+
+Similar audio formats for radio might include Pandora, Spotify, or podcast advertising.
+
+Or take an out-of-home example. If we’re trying to launch non-digital billboards, we could look at digital billboards or transportation ads as a similar large image ad format.
+
+If you don’t have any of these channels available, direct mail and print can also work as benchmarks for image ad content.
+
+Another benchmark qualifier is a similar audience. Different audience segments will respond differently to advertising, so aligning your benchmark to ad performance for a similar target audience will ensure a more accurate impact estimate. Let’s use FanDuel, the online sports betting and fantasy football company, to illustrate this.
+
+FanDuel had built campaigns around two key segments: NFL fans and multi-sport customers. NFL fans were recreational users, while multi-sport customers were frequent, goal-oriented users in comparison. Each target audience would react differently to different ads.
+
+So if FanDuel’s marketing leaders were planning to launch an upper-funnel campaign targeting NFL fans and wanted to forecast net returns for that campaign, they should use the net return from another campaign targeting NFL fans as an estimate for that audience—not one targeting multi-sport customers.
+
+The third qualifier is a similar funnel step. Let’s say we don’t have a good similar-format or similar-audience benchmark. Instead, we can turn to our digital channels and look at the performance of upper-funnel campaigns launched on those channels.
+
+Let’s take our CTV example, and imagine a world in which you don’t have data for Linear TV, YouTube, or TikTok, because almost all of your advertising is through Google and Facebook. Not having those data points makes it difficult to forecast CAC for CTV.  That is, until you remember that you run two different types of ads on Facebook. One is the lower funnel, conversion-driven ads that directly link to the point of purchase, which isn’t similar to CTV’s upper funnel purpose. But the second is brand ads that focus more on generating awareness and consideration.
+
+This second bucket of Facebook ads provides a little window into “upper funnel” performance data because you can see how similar upper-funnel touchpoints have performed in the past. So when forecasting CAC for CTV, you can look to CAC for your Facebook brand awareness campaign. Let’s say it shows $100: you can use this amount as your starting point estimate for CTV CAC. If you find yourself deciding between benchmarks, select the benchmark that checks the most “similar” boxes to get the most realistic impact estimate.
+
+Once we’ve landed on a reasonable benchmark, it’s important to account for uncertainty by making a risk adjustment, or a slight reduction to our estimate. We’ll call this reduction a “haircut.” The size of the “haircut” should depend on how confident we are that our new investment will perform similarly to our benchmark. For his “haircuts,” Kiran shares, “If I’m not confident in what to expect for my new investment, I’ll cut off as much as 75% from the benchmark. If I have conviction in my estimate based on how similar my benchmark is, I’ll trim only 25%.”
+
+With that in mind, we can use the three benchmark qualifiers to guide this adjustment. Benchmarks that check all three boxes should get a 25% haircut.
+
+Benchmarks that check zero boxes should get a 75% haircut.
+
+Benchmarks that check one or two boxes should fall somewhere in between; say, a 50% haircut.
+
+Once real performance data has been collected, that data should inform the actual impact estimate, replacing the haircut. Kristi says, “Finance understands marketing may not always have the most accurate data up front—and that’s okay! If we’re working with rough estimates, let’s haircut to account for that uncertainty.”
+
+So now we’ve discussed how to estimate a realistic impact based on the most relevant benchmarks available. But this estimate is really just a hypothesis. To create a compelling upper-funnel investment proposal, we’ll also need to plan for how and when we’re going to achieve that impact. We’ll talk about that in the next lesson.

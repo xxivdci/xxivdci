@@ -1,0 +1,81 @@
+We’ve already touched on the primary dilemma PMMs face around briefs: How do PMMs strike a balance between informative guidelines that set creative partners up for success, and prescriptive direction that stifles creativity? The answer is the one key takeaway, or OKT.
+
+This is a single message, clear and compelling, that should be the north star for your messaging efforts. It’s not a tagline, although in some cases it may be shorter than one. The OKT should guide all of your marketing efforts, and serve as the glue that binds together your customer’s journey across different touchpoints.
+
+This doesn't mean that your creative partners are unable to add their unique creative spin on the OKT; rather, it provides a focal insight for teams to rally around. The OKT shouldn’t be final wording or phrases, but it should present the right idea that all creative assets fall in line with. As we mentioned in the first lesson of this section, the goal here isn’t to restrict creativity but to inspire it.
+
+So, how do we go about creating an OKT? In this lesson, we’ll guide you through the three-part process. In the first step, we’ll refer back to the positioning map and strategic emphasis to guide our thinking. Step two will involve writing a blog post that’s gradually refined into a single meaningful takeaway. Finally, in step three, we’ll pressure test the OKT with stakeholders. Remember, positioning work is not a solo enterprise; it requires outside input.
+
+To start, we’ll look at the product’s strategic emphasis and customer research in order to ensure that we filter all our OKT efforts through this strategic lens.
+
+This may seem obvious, but it’s often tempting to crown an insight as the OKT when it's commonly referenced by customers or prevalent in the market. However, if that insight isn't grounded in your strategic emphasis, it's not likely to differentiate you from competitors, making it an ineffective OKT. For example, customers might mention that your platform is the “most user-friendly on the market.” If your strategic emphasis is pain point-based, and customers complain that competing platforms are difficult to use, this takeaway might be the right approach. However, if it’s audience-based, it’s unclear how the takeaway is speaking to a subset of the audience. Leaning into your OKT differentiates your product in the market, and, in turn, helps you win.
+
+Let’s look at our project management examples from the previous section to see how the strategic emphasis can impact OKTs.
+
+Since Asana’s positioning is pain point-based, their OKT is: “The Easy Way to Manage Work.” Within their research, they likely heard customers lament how project management software is too complicated and cumbersome. Their OKT is a way of saying, “You don’t have to deal with your existing pain anymore, thanks to our product.”
+
+Rocketlane, with its audience-based positioning, wants to speak directly to the onboarding team, emphasizing the ease of adoption. While they’re still talking about the usability of their tool, their OKT takes on an audience-based spin: “Collaborate easily with your team and your customers.” This may feel like a small nuance, but it speaks directly to their niche audience which helps differentiate them in the market. Here, the OKT communicates: “We understand you best and are here for you.”
+
+Airtable's strategic approach was differentiator-based. Their consumer research likely demonstrated that while other platforms are easy to use, they’re rigid and lack the flexibility for customization. As a result, they landed on an OKT that isn't just about ease of use, but focuses instead on the platform’s adaptability to help your team work better and faster. Their alternative is better because of its flexibility, landing on an OKT that reads: “Build a better way to work.”
+
+Finally, Monday.com(opens in a new tab) chose a change-based approach. While some of their second-tier language talks about ease of use, they wanted to position themselves as a category creator in a new market landscape. Their OKT, “A platform built for a new way of working,” distances them from the status quo, and establishes that “things are changing, and Monday.com(opens in a new tab) will help you be a part of the change.”
+
+Insights from customer research might cause PMMs to lean in one direction with their OKT, but it’s necessary to run that insight through the lens of our strategic emphasis to ensure that positioning is strong. When thinking about research, it’s equally important to understand both what customers are saying and why they’re saying it, as well as how the product can uniquely speak to their concerns.
+
+Now that we’re grounded in the right mindset, we’ll move to step 2. Employing the research and positioning, we’ll use an expand-and-contract methodology to help zoom in on a crisp takeaway.
+
+We’ll start this process by writing a 500-word blog post that identifies the emotional impact of the product on the target audience. You might be familiar with Amazon’s infamous approach of “writing an internal press release,” and then writing the headline of that release to signify the product’s key message.
+
+Although a sound approach, our program partner, Meghan, discusses some of the drawbacks: “Press releases are full of jargon, more focused on the company than the impact of the customer, and are often devoid of emotion. Messaging should feel conversational and identify the emotional effect on the audience.”
+
+To write an effective blog post that keeps the consumer front and center, think about how you’d conversationally describe the product to a friend, family member, or coworker. The description should be easily understood by the average person, grounded in emotional weight, illustrative of audience impact, and underpinned by the strategic emphasis.
+
+In general, each blog post should answer the following questions: Who is the target audience for our product? What problem does our product solve? How does our product solve that problem? Why is our product the best solution to that problem? What are the product’s core features? How does the product make the customer feel? And what are the benefits of using our product? In our template, we’ve provided example blog posts for Monday.com(opens in a new tab), Jasper, HubSpot, and Glass.
+
+Next, we’ll take our blog post and distill it down to 150 words. We’ll start by getting rid of explainer sentences and keeping the big ideas we see emerging. It might help to bold sentences that resonate and cut around them. We’ve taken our Jasper blog post and condensed it down. Let’s take a look.
+
+While we won't share the entire blurb here, we can see that this condensed version succinctly states the problem, the impact of the pain point, and an explanation of the solution.
+
+Here’s the problem: “An ever-increasing demand for content has changed writing into a chore.” Here’s the impact: “Writers are expected to produce more than they can possibly write with any real quality or originality.” And, finally, here’s the solution: “That’s where Jasper comes in.”
+
+Through this exercise, we can also see a theme begin to emerge, which is that the incessant demand for content is causing writer's block and taking the joy out of writing. Jasper, by helping fill in the blanks, is helping content creators reclaim what they love.
+
+Now that we have our 150-word blurb, we can pick out our OKT, which should be a concise headline for your blog post, generally not more than five words long. This is what will capture the audience’s attention and communicate the most important aspects of your product in the shortest amount of time.
+
+For their OKT, the Jasper product marketing team landed on “Writers, Unblocked.” This OKT is hyper-focused on the pain point. Writers were feeling blocked in more than one way throughout our blog post, and the big revelation that we saw in the 150 word blurb is that Jasper’s role is to unblock the writer.
+
+It can also be helpful to tack on a sentence that elaborates slightly on the OKT. However, this should not be a second takeaway, but simply a clarification of the OKT. For example, in the Jasper OKT, we might add that “Jasper helps creators break through writer's block, repackage content, and adjust for tone and language—instantly.” This adds to the OKT by showing that Jasper unblocks writers by taking on the repetitive and easily automated aspects of being a content creator, instantly, with AI.
+
+Before locking in the OKT, remember: you’re just one voice and one perspective. This exercise is helpful to do with a number of different people across the product and executive teams, and even creatives, if they’re familiar with the product or simply want to be more involved.
+
+So now we’ve generated our OKT and feel good about it. At this point, it’s time to pressure test our insight with stakeholders.
+
+As we previously mentioned, we suggest sending out a questionnaire to select stakeholders. We recommend sending this questionnaire to five or six key individuals, including the product manager, one or two executives, and one or two cross-functional or creative partners. We all have cross-functional partners who like to voice discontent or derail a presentation with their perspective; these partners are what we call “squeaky wheels.” It’s a good idea to include the most vocal partners—your squeaky wheels—at this stage, as they’re most likely to disagree or raise concerns. Getting their input early can build trust and make them feel like their concerns are heard and validated.
+
+As you'll see in the sample stakeholder positioning questionnaire(opens in a new tab), we've included the blog post narrowing exercise for stakeholders to complete. This data can be extremely valuable in ensuring alignment, but depending on company culture, not all stakeholders will be amenable to filling it out. As such, it's important to be selective about participants, provide context, and explain the impact of their contribution.
+
+With this compiled data, it's helpful to conduct two layers of analysis. First, identify themes and overlaps. Then, objectively compare each idea to your work using the strategic emphasis. To prevent bias, you should avoid looking at other stakeholder responses until you’ve gone through the blog post exercise yourself.
+
+Let’s start with identifying themes and overlaps. There are two different processes we like to use to find overlapping themes. In process A, you’ll create a word cloud. Start by compiling all responses to the stakeholder positioning questionnaire—blog posts, 150-word blurbs, and OKTs—into a single document. From there, run this copy through an online word cloud generator. There are several free options you can find by doing a quick Google search. Once your word cloud is created, you’ll see which words and themes are consistent across all responses.
+
+In process B, you’ll organize post-its. Write everyone’s OKT on a virtual or physical post-it and sort them. You’ll see which touch on similar themes, allowing you to easily identify overlap. Using both methods will prevent you from missing any hidden gems.
+
+Once you've identified the themes and overlaps, it's time to analyze the results. If responses are harmonious, you’re probably on the right track.
+
+If your OKT is the outlier amongst all the responses, you’ll need to evaluate why you’re landing in a different space. You might find that stakeholders didn’t anchor their messaging to the strategic emphasis or realize that you’re too close to the product and messaging to accurately distill insights. Either way, you need to identify and reconcile the issue so that you’re on the same page with collaborators. Asking a close work colleague for their objective opinion is one way to gain clarity.
+
+If there’s dissent within the stakeholder group, it's likely because the positioning is still ambiguous, or because stakeholders are struggling to understand how the product fits into the company’s vision. Go back to the drawing board and work together as a team to better understand both where you are today and where you want to be in the future.
+
+Now, let's move to the second layer of questionnaire analysis, which is objectively comparing each idea to your work using the strategic emphasis.
+
+In this exercise, try not to look at the comparison in terms of preference. Instead, objectively assess whether it would be more effective in the market by considering two data points.
+
+First, does the stakeholder’s OKT adhere to the strategic emphasis? If not, you can feel confident in choosing your idea.
+
+Let's say, for example, you landed on "Asana is easy to use" as your OKT, while someone else landed on "Asana is incredibly robust." If you compare these two, one appears objectively stronger based on the customer research and strategic emphasis. We know that Asana has pain-point positioning, and that customers identified their biggest pain point as alternatives being difficult to use. Your OKT is obviously more successful.
+
+If the answer is “yes” and the stakeholder’s OKT does adhere to the strategic emphasis, you should ask a second question: Does the stakeholder’s OKT align with customer research? If it doesn’t, then your alternative is likely a better choice. If it does, it’s worth exploring whether the concept is better than yours. To make a final decision, you could do a quick consumer test with a few sample homepages, or deliberate with a small group of stakeholders.
+
+Let's say, after going through this process, there are two or three really strong takeaways, and you're not sure which to choose. A consumer test can provide you with additional data points. Mock up a few sample homepages, each identical except for the unique OKT, and ask customers for their preference. Ideally, the customer pool should be in your target audience.
+
+You’ll end up with a single OKT that’s internally pressure tested, based on consumer research, and aligned to your positioning map—a combination of traits which indicate a great OKT.

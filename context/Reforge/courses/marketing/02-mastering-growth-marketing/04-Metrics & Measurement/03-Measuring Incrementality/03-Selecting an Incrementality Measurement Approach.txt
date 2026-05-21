@@ -1,0 +1,113 @@
+Selecting an Incrementality Measurement Approach
+------------------------------------------------
+.In the last lesson, we discussed how to determine the potential upside of measuring incrementality for your growth marketing strategy. We identified the qualitative factors that indicate incrementality is worth measuring, and also walked through an approach for estimating the value of incrementality using last click and first click.
+
+The next step in setting up your incrementality measurement program is selecting a measurement method. There are a variety of different ways to measure incrementality. In this lesson, we’ll walk you through a framework for assessing the different options available, so you can select the right method for your use case.
+
+- The different approaches to measuring incrementality vary in two key ways:
+
+Level of accuracy: How accurate will my measurements be?
+
+And level of effort: What does it take to use this method in terms of cost, time, skills required, and data availability?
+
+At a high level, there are three different types of methods we recommend considering. The first are advanced models. These models leverage statistical analysis and machine learning to measure incrementality. They can be powerful and very accurate for the touchpoints they measure, but are costly in terms of time, money, data, and effort required to run.
+
+The second type are lift tests. Lift tests are structured experiments that assess the incremental impact a marketing touchpoint has on user or customer behavior. They are the next best solution where more advanced solutions aren’t possible, yielding accurate results when set up and run properly.
+
+The third are ad hoc measurements. These are non-experimental methods that gather contextual data points as customers naturally progress along the customer journey. These approaches are typically the easiest to set up and give you some data to work with, but yield less accurate results than the other methods.
+
+As a growth marketer, you should select the most accurate method available to you, based on the level of resources you are willing and able to dedicate. This means targeting the top right of the 2x2, and moving down and to the left as needed depending on the lever you’re trying to measure and the resources you have available.
+
+Let’s walk through each of these approaches, starting with advanced models that sit in the upper right corner of the quadrant.
+
+Advanced models use existing performance data, like spend, traffic, and sales volume, to estimate the historical contribution of different marketing levers to growth model outcomes. Advanced models include regression models that look at the correlation between different touchpoints and your performance. These can be owned by you or your data team, or run by platforms or vendors like Google, Facebook, Rockerbox, and Fospha. They also include machine-learning models, which can predict future contributions based on how different variables impact one another along the customer journey.
+
+- Advanced models have a few benefits for assessing incrementality: They can be very accurate with the right amount of data. They leverage your own historical data (not competitor or platform benchmarks) to estimate what each growth marketing lever contributed. They can be forward or backward looking. By using a large amount of your existing data that captures performance across different points in time, you can control for external factors like seasonality that can muddle your analysis when looking at smaller data sets
+
+However, there are significant drawbacks. Depending on the provider, these models may be expensive to leverage today. Regression-model approaches that work across your portfolio can require a substantial investment cost to cover the internal resourcing or third-party costs needed to carry them out. They really only make sense when you're spending a lot on marketing, and a significant portion of the spend is on view-based channels to justify the cost. They also require a lot of data to be effective. You need a lot of performance data, tracked over time across your channels, in order for the model to identify a signal that is meaningful for your business. And there isn’t a great way to incorporate offline media in many turnkey advanced data-driven models. And because of the complexity of these models and the way that they measure incrementality at one point in time, they can be challenging to operationalize. They can feel like a black box to people not involved in the analysis, making it difficult to get buy-in on the results and what they mean for your strategy. Advanced models can unlock highly accurate incrementality estimates. However, they can be very expensive and require a ton of data, two barriers that make them difficult to use—especially for early-stage companies.
+
+- Program partner Mark Fiske shares his experience working with advanced models at Credit Karma. He says, “For over 3 years, we spent over $100 million on marketing, plus daily impression data that we could use to feed the model. But if you’re an emerging company that just started testing paid marketing on Facebook, you’re not going to be able to run a regression and actually get a good signal, and you probably wouldn’t have the budget to do so anyway.”
+
+Lift tests are a promising alternative to advanced models. While having good customer data is a prerequisite to running the data-based models, lift tests enable you to capture customer data as an output. Lift tests are structured ways of assessing the incremental impact a touchpoint on a channel has on user or customer behavior.
+
+All lift tests try to isolate a control group that is not shown your touchpoint, and an exposed group that sees your ad or touchpoint, to understand the effect of that growth marketing lever on performance. Then, we compare the impact of the touchpoint on the exposed group to channel reporting to determine the % of channel-reported impact that was actually incremental, and apply that % to future channel reporting to get a more accurate sense of the true impact of the channel.
+
+Ultimately, lift tests are one of the most accessible ways to get an accurate read on incrementality relative to the other options available. There are three types of lift tests: platform audience hold-out tests, creative lift tests (also called PSA, or ‘public service announcement’ tests), and geographic lift tests (also called matched market tests). We'll talk more about how to use each and their benefits and drawbacks.
+
+Let's start with platform audience hold-out tests. They can be run by the platform itself, such as on Facebook, or be tailored to a specific platform and run through a third party vendor like Measured.
+
+Platform audience hold-out tests give you a read on incrementality by removing a part of your target audience from the campaign. Then, you can see how many users or customers in the holdout group took an action anyway, to assess the impact of your touchpoint on performance. Platform audience hold-out tests present a lot of benefits. First, they provide a fairly accurate read on incremental performance. The cost of running the test will be lower than a creative or PSA test because you’re not paying for impressions served to the holdout group. And the platform or third party vendor can structure the test for you, removing the burden of having to set up and run the test yourself.
+
+However, they present a few drawbacks as well. First off, the platform has to offer this type of test on their channel. A lot of digital channels don't offer this type of testing, and it's not generally available for "offline" channels like linear TV, OOH, radio, and others. There’s often meaningful spend required to get a read on performance, and this can be cost prohibitive for some early stage marketers. It can be challenging to “keep the pools clean” internally. Platforms and agencies are notorious for muddying the hold-out groups, compromising the validity of these tests. Because of this, many organizations struggle letting the platforms "grade their own homework,” so to speak.
+
+The second type of test is a creative lift test, or a public service announcement (PSA) test. You may ask yourself, “Why is this called a PSA test?” This test is the equivalent of a placebo study, where the control—or the unexposed group—is served a non-branded ad, most frequently a PSA such as “Don’t text and drive” or similar alternatives. Creative lift tests are very similar to head-to-head creative testing, which can be used to assess the relative difference in impact between two branded creatives. Here, however, you’re testing the difference in impact between a branded creative and a non-branded touchpoint - in other words, the incremental impact you gain from having this touchpoint vs. not having it at all. For example, if you were structuring a creative lift test for Coinbase, you'd structure the test so that 90% of the audience sees an ad for Coinbase, and the other 10% sees an unrelated creative asset, such as a generic PSA for a non-profit like the American Red Cross.
+
+There are a couple benefits of a creative lift test. First, it provides a clean assessment of incremental impact from a channel. For example, if Coinbase saw similar conversion rates from people exposed to the American Red Cross PSA as those exposed to their ads, then we know that the touchpoint on that channel is not providing incremental lift. There’s also more flexibility to use a creative lift test across channel types.
+
+The drawbacks are that you have to spend money on the test inventory, increasing the cost of running a test, and the minimum spend required to reach statistical significance may be large.
+
+Another type of lift test is a geographic lift test, also known as a matched market test. With geographic lift tests, we identify several geographies that have consistent characteristics, and use one market as a hold-out group and expose the other market to marketing touchpoints. These geographies can be set up in a number of ways, depending on your market. Many US-based marketers use DMAs (demographic marketing areas), or states. Outside the US, marketers use different cities, states, or regions. When running a geographic lift test, it's important to recognize that there are no standard market pairings.
+
+Instead, we want to consider things like our target user or ideal customer profile from our use case map, and what their defining characteristics were.
+
+For example, if DoorDash knows that their target customer profile is urban millennials, then they should anchor around markets that have a similar number of urban millennials.
+
+In contrast, if they know that the common characteristic for their target customer profile is people who experience extreme weather seasons, they would focus on geographies that have a wide range in temperature throughout the year.
+
+A common shortcut brands use to identify such characteristics is to index against customer penetration across each market, and existing awareness or usage of the category across each market. If markets are “live” at the same time and have similar customer penetration, it’s likely other characteristics will correlate. Customer penetration is the most common because it normalizes for all other variables. For example, if 5% of all customers in DMAs 1 and 2 are DoorDash customers, you can use these two geographies for your marketing and hold-out groups.
+
+There are benefits and drawbacks to geographic lift tests. The benefits are, you can use geographic lift tests for a wide range of channels, including offline channels with low measurability and low visibility into incremental impact -- things like TV, radio, and out-of-home billboards. Also, matched market tests are immune to tracking blocking and device privacy restrictions that might otherwise muddy the data available, such as with iOS14.5.
+
+However, you need to be able to use geographic targeting on the channel in order to be effective. This is unavailable for many channel types. For example, podcasts have low measurability, but don't offer the same ability to geographically target. In addition, geographic-specific targeting can be expensive for some channels—for example, local TV is typically much more expensive than national TV, unless you’re willing to run on remnant inventory. It may be expensive to get these tests to a statistically significant scale because you’re segmenting your market into geographic slices. You might also need to run multiple pairs in order to normalize any “noise” in a given geography. And there's also an opportunity cost, because there are some markets where you're not serving ads regularly. You’re potentially leaving growth on the table by not serving ads to those markets, while you get a read on incremental performance.
+
+So, we’ve walked through the three common types of lift tests you can use to measure incrementality. But what if the channel you’re interested in measuring doesn’t give you the ability to run this test on a 50/50 split of your audience at a given point in time?
+
+In situations like this, pulse tests can be a good alternative to running holdout groups in parallel. Pulse tests are lift tests accomplished by turning a lever off and gathering data on impact, and then turning it back on and evaluating the difference. You can do several “pulses” of turning a lever on and off to gather additional data, and correct for time-related variables like seasonality. They are most helpful on channels like linear TV or terrestrial radio, where splitting your audience into 50/50 samples isn’t possible.
+
+Pulse tests should really only be used when it’s not possible to run the lift test in parallel. Because you’re gathering data at different points in time, seasonal variables may impact the accuracy of the data. In addition, you need to hold all other lever exposure constant while you gather this data; otherwise, this becomes variable that could impact your results.
+
+Brittany Bingham says, “Pulse tests have plenty of constraints, but the benefit is that they can give you some directional sanity when used on touchpoints where running a parallel-track lift test is out of the question.” To sum up: lift tests are an effective way to get a read on incrementality.
+
+There are these three types of lift tests: Platform Audience Holdout, Creative Lift, and Geographic Lift. Based on the benefits and drawbacks of each approach, we recommend starting with platform specific tests wherever possible, then exploring creative tests. If neither of those are possible on your channel or for your product, then explore a geographic lift test.
+
+You should aim to run your samples in parallel—although if that’s not possible, you can use a pulse to gather data points from samples at different points in time.
+
+Lift tests are great alternatives to advanced models when you want to capture the performance of offline channels or don’t have the data or budget to leverage those models; they provide reliable estimates and can be done with less effort. We’ll cover how to set up these tests in more detail in the next lesson.
+
+The next way to analyze incrementality is with ad hoc measurement. On our 2x2, ad hoc measurement is lower effort, but also lower accuracy, than the other methods. Ad hoc measurement methods gather contextual data points as customers naturally progress along the customer journey.
+
+- There are a few different ad hoc methods to explore: post-conversion surveys, link tracking, and promo codes. Let’s start with post-conversion surveys. Upon purchase—or following a key acquisition or retention milestone—you can have a survey that asks "How did you discover us?"
+
+We discuss survey design in more detail in the User Insights for Product Decisions program.
+
+The main benefits are that post-event surveys are an acceptable proxy for understanding which touchpoints had the greatest influence on a user or customer, especially for less measurable channels. Surveys can also help validate hypotheses for how you believe credit should be allocated for existing models. Surveys give you the ability to collect fast feedback. Because they are relatively simple to implement, you can start getting a read on impact almost immediately, while other methods may require you to aggregate weeks and weeks of data to pick up a signal.
+
+- And finally, surveys can provide additional granularity for channel optimization. For example, when a brand asks “How did you hear about us?” if a user selects “Creator or influencer I follow,” they have the opportunity to add the follow-on question: “Can you share what creator or influencer?”
+
+However, there are a few drawbacks. Post-conversion surveys are limited in their ability to measure other aspects of your touchpoints beyond the channel itself. For example, it’s difficult to gather meaningful input on messaging in a “How did you hear about us?” survey. Surveys like these need to be structured well to catch known biases and get a read for error levels. A common example is if you add TV to almost any 'reason for purchasing' survey, it will get a decent percentage of clicks, even if no TV ads ever ran for that brand. And the reliability of responses will vary. For example, some users or customers still just choose the most recent platform they visited, whether or not they saw you there. This is particularly true for products with a longer purchase consideration cycle, where the customer may not even recall how they first found out about a brand.
+
+To account for this variability, you should run surveys with a variety of channel options to establish a baseline response rate for each. For example, you might see 2% of respondents select the “podcast ad” option, even if you don’t run a podcast ad. This gives you an idea of how much variability you can expect in future survey data once you do have a podcast ad.
+
+Next, there are Vanity URLs or link tracking. If Grove Collaborative were running a podcast campaign on the show RadioLab, they may create a URL for that specific campaign to measure performance. The incrementality of the podcast campaign is then estimated based on the number of customers who make a purchase through that URL.
+
+There are two benefits to using link tracking. It can be pretty effective at capturing incrementality for high clickthrough rate environments, such as integrations and web app directories. And, you can set up and use a unique URL relatively quickly to start gathering data. However, there are also some drawbacks. You’ll have limited success in getting people to actually enter the URL, which may undervalue the actual impact of the channel, and it’s typically restricted to online channels and online conversions.
+
+The last type of Ad Hoc Measurement is promo codes. Here, we use “promo” to refer to a variety of different code-based methods, like referrals, promotions, and loyalty programs. Let’s keep going with the podcast example. When you use promo codes, you essentially give a specific code to the podcast campaign, then measure how many people use that code so you can tie it back to that podcast.
+
+There are a couple of benefits to this method. Similar to link tracking, setting up and using a promo code is relatively straightforward and fast. And using a promo will incentivize users to input the code, which will ensure you don’t undervalue the impact of the channel or touchpoint.
+
+However, it diminishes your brand if you're not already a promo-driven brand. Promo codes in particular will erode profit margin for measurement value. It can lead to code leakage, with people posting the promo codes on affiliate sites like RetailMeNot, so the data you collect may overstate the impact the touchpoint really had on performance.
+
+Ultimately, ad hoc measurement can be leveraged when you would otherwise leverage a lift test but the channel or tactic makes it difficult to do so. Common examples of channels where you’d want to explore ad hoc measurement are webinars, speaking events, influencers, and sponsorships. Let’s take speaking events as an example. Speaking events are typically offline, which means without your own measurement approach, you might not attach any incremental value to them. If a survey shows that 5% of organic visitors heard about your product at a speaking event, you can then reasonably re-attribute 5% of your organic traffic to those events.
+
+When looking at the different options available for measuring incrementality, it’s important to remember that you can combine methods to increase the accuracy of your estimate. For example, attribution platform Rockerbox allows for integration with some post-purchase survey tools. This means you can use customer survey responses as a weighted variable in your Rockerbox data-driven model.
+
+This works even if you don’t use an advanced model. For example, Grove Collaborative might create its own promo code for podcast ads, and also include a “How did you hear about us?” survey on the post-conversion landing page.
+
+Let’s take Grain, the Zoom recording and transcription tool, as another example. As of 2021, Grain has raised two seed rounds; for the sake of this example, let’s assume Grain is an early-stage startup with limited resources to spend on measuring performance and primarily markets to customers using paid search, Google AdWords, and some offline channels like podcast sponsorships.
+
+With limited resources to spend, Grain would likely eliminate the advanced models and choose to run holdout tests for its digital channels. Doing so through Google’s testing platform will get them an accurate estimate of incrementality without the hassle of setting up the test themselves. For podcast ads, they might choose to leverage promo codes and eventually run a test if the channel becomes big enough in their strategy.
+
+So, the second step in building your incrementality program is determining which method to use to measure incrementality. You can use the Incrementality tab in the template(opens in a new tab) to select the incrementality measurement method you think is best and document your rationale based on the benefits and drawbacks we’ve walked through in this lesson.
+
+In the next lesson, we’ll discuss how to define key parameters when setting up an incrementality measurement test.

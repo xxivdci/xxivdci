@@ -1,0 +1,119 @@
+American poet Robert Frost famously wrote about two roads diverging in the woods. In his poem, a traveler opts to take the road less traveled, which, by his account, made all the difference.
+
+When building a martech stack, businesses face a similar choice. On one hand, they can take the more commonly traveled path. This choice is often the path of least resistance, and involves building a martech stack with tools and vendors that are familiar or quick to implement.
+
+For instance, perhaps you work at an early-stage tech company that's focused on aggressive growth. Your team needs to implement a CRM, and prioritizes near-term results over a thorough vendor research process. A colleague vouches for a vendor that he used while at his previous organization. So instead of thoroughly exploring a range of potential options, your team decides to go with your colleague’s recommendation without further scrutiny.
+
+The common path may be quicker, but it’s usually not the better path in the long run. As Austin Hay, Reforge Partner and Head of Martech at Ramp, says, “Unintentionally negligent choices today lead to painful consequences down the road.”
+
+For one, these choices may create an ongoing need to build workarounds to make a tool operable. They may also underestimate the longer-term needs and limitations associated with choosing a specific vendor. Additionally, they might place a burden on your engineering resources, because they can’t be easily ripped out and replaced later, which limits your ability to scale your martech.
+
+Therefore, it’s crucial for companies to make judicious choices when it comes to their martech stack, which means taking the less common path.
+
+On the less common path, companies build their martech stack based on two things: company attributes, such as the stage, maturity, and business model; and the specific problems that martech needs to solve for the company today and in the future. Let’s consider each of these.
+
+We’ll start with company attributes, which can create guardrails that expedite and streamline how a company approaches its martech stack. The stage and maturity of a company can signal how much time and resourcing is appropriate to invest. For example, early-stage startups are expected to change rapidly, so investing in a stack approach that is too resource-intensive to be justified, or that can quickly become obsolete, wouldn’t be wise.
+
+Similarly, business model is another company attribute that can create guardrails. For instance, a B2C model will call for fundamentally different things than a B2B from a systems perspective.
+
+B2C companies often have more simple marketing data models because they’re just selling to individuals. On the other hand, B2B or B2B2C companies often have to sell to individuals and companies, requiring more complex data models.
+
+To illustrate, we’ll discuss this in the context of CDPs, or customer data platforms. These are vendors that help marketers capture, store, federate, and enrich their data. Some CDPs are built to handle the more complex data models of B2B companies, while others are designed for the simpler needs of B2Cs.
+
+For this reason, a CDP like mParticle might work well for a B2C company, but won't work well for a B2B company, which is better served by CDPs like Segment, Amplitude, Rudderstack, or Snowplow.
+
+Now, let’s think about the specific problems that martech needs to address.
+
+Understanding the problems that vendors should solve at specific moments in time enables companies to build stacks that reflect the best-in-class characteristics we highlighted earlier in our program.
+
+Austin recalls a time when Ramp overlooked specific problems and faced the downstream effects of that choice. Back then, Ramp had chosen HubSpot for email marketing, but eventually Ramp started using HubSpot for its CRM solution as well. CRM wasn’t a problem that Ramp needed to solve, but since the capability was there, the team figured they might as well make use of it.
+
+However, Ramp later realized that Salesforce’s CRM solution was a better fit for their CRM needs, so they decided to integrate Salesforce, which meant that they then had two CRM solutions.
+
+As we’ve previously discussed, sometimes having multiple vendors that offer a similar sub-function is okay, because it gives you the flexibility to use different capabilities to analyze or utilize your data.
+
+But in Ramp’s case, this redundancy resulted in an unfocused and clunky stack with poor data hygiene.
+
+The lesson here is that instead of adopting tools out of convenience, adopt tools based on the need to solve active problems.
+
+We now understand when it’s better to take the less common path when building a martech stack.
+
+Next, we’ll give you a framework to help you assess and audit your stack. The Reforge Martech Audit Process is a five step process where you’ll set objectives, embark on a listening tour, conduct tool discovery, draw a martech diagram, and share recommendations.
+
+Before we walk through the entire process, however, we’re going to spend some time with diagrams first. In the martech context, a diagram is a visual representation of a set of vendors. It illustrates the vendors in use, fosters shared understanding, and gives you a tangible artifact that you’ll use to build cross-functional alignment.
+
+You’ve seen that diagrams are part of the audit process, but we’re going to cover them first because they allow you to visualize a martech stack concretely. Once you understand diagrams conceptually, we’ll demonstrate how they apply to your own business by showing you how to audit your martech stack. So let’s dive into diagrams.
+
+When people attempt to capture every detail of their martech stack, they end up creating diagrams that are overly complicated and difficult to follow without technical expertise. To avoid this, diagrams should only illustrate data flow at a level of detail that’s sufficient for documenting tools and building cross-functional alignment.
+
+For our diagram, we’ll use a template that focuses on the four key martech components: data inputs, data storage, data capabilities, and data federation.
+
+This simplified approach will represent key flows between the entities, making it digestible enough for cross-functional partners, but flexible enough to accommodate granular details, such as event instrumentation.
+
+To set up the template, we’ll draw three large vertical columns for three of the key martech components. In the left column we have data inputs, in the center column we have data storage, and in the right column we have data capabilities.
+
+Then in each of these columns, we’ll put smaller symbols to represent individual containers within that category.
+
+Note that when you’re creating your own diagram, you’ll want to distinguish between third-party and in-house capabilities by placing vendor logos and owned designations on the container symbols. To avoid showcasing certain vendors, we won’t do that here.
+
+As we discussed, data federation, which is our fourth key martech component, is the movement of data between the other three components. For our diagram, we’ll show movement on the category level, meaning that we’ll show federation between inputs, storage, and capabilities.
+
+The best way to learn about diagramming is by doing it, so we'll spend the rest of this lesson building a hypothetical one. In this example, we'll use Notion, a project management and note-taking workspace. We’ll start with a column for data inputs, which are owned and third-party sources of data. We’ll list the internal platforms where the customer interacts with the product. Notion would have three containers for this.
+
+In the top container we have transaction data, which determines whether a user on any owned platform is an individual or an enterprise. In other words, this container qualifies the data received from product interactions as either B2C or B2B.
+
+This received data, known as event data, is represented by the bottom two containers. The middle container, meanwhile, represents event data from mobile and native apps, while the bottom container includes event data from the web app and mobile web app.
+
+For each of these inputs, we would work with our engineering partners to create a strategy for measuring the events or actions.
+
+For example, when someone clicks a button, logs in, makes a purchase, or even hovers over a specific landing page for a certain period of time, we can record that information. This is called event instrumentation, which is the process and product of tracking users and their activities across both owned and third-party platforms. We’ll also need to record the time and date in which users perform those actions.
+
+Additionally, under inputs, we’ll add any external data sources. This might include things like social media data, which is useful to have if your app doesn’t require users to log in.
+
+If that’s the case, we have what’s called an unknown state, so we’d need to pair social media data with user actions to better identify users.
+
+Now that we have our inputs, we can draw our next column, which represents data storage. Here, it’s important to work with your cross-functional partners to choose between a CDP-first or warehouse-first approach.
+
+In most cases, you’ll have both, regardless of the ultimate source of truth. Each storage facility will have its own container in the diagram. We suggest putting the ultimate source of truth at the top. Notion would likely use a warehouse-first approach because of its need to combine both B2B and B2C data.
+
+Additionally, Notion would identify users by both their individual identity for personal accounts, and as company representatives for corporate accounts. A CDP customization level would fall short, pushing Notion into a warehouse-first stack. So warehouses would be their ultimate source of truth, and we’d put it at the top.
+
+The third, and final, column represents your data capabilities. For companies that operate as both B2C and B2B, it’s helpful to indicate which capability serves which part of the business.
+
+In the case of Notion, we can expect them to have B2C capabilities, such as attribution and web sales engagement, as well as B2B capabilities, including lead generation and a CRM. Lifecycle marketing and data analytics are capabilities that we would expect to support both parts of the business.
+
+It's also useful to add a designation for enrichment to the diagram, since this allows you to easily communicate which capabilities add new data and which don't. We’ve done this by marking capabilities that enrich data as pink, and capabilities that don’t as yellow. By nature, attribution vendors enrich data, necessitating a send back to storage. Meanwhile, visualization vendors work purely with existing data.
+
+Having a visual indicator of which capabilities are endpoints and which are enrichers helps your engineers know which ones are going to send enriched data back to storage.
+
+Let’s recap the basics: Inputs send data to storage and storage sends data to capabilities, some of which send new data back to storage. This is what data movement on the category level looks like.
+
+This level of detail on the diagram is generally sufficient for cross-functional partners to understand the mechanics of the stack. However, some contexts require diagrams with a higher level of detail. For those contexts, we’ll go a half-step further and show federation on the container level as well.
+
+You’ll recall that Notion took a warehouse-first approach, making these their ultimate source of truth.
+
+That said, taking a warehouse-first approach doesn’t mean that everything flows through it. The CDP is still an incredibly helpful federation tool, and plays a critical role in the process of event instrumentation for owned data. Therefore, Notion’s owned inputs would send data specifically to the CDP, which would then send that data to the warehouse.
+
+The CDP also sends data to Notion’s B2C-focused capabilities, which are attribution, web sales engagement, data analytics and lifecycle marketing. The data is enriched and then sent back to the CDP.
+
+Showing federation on the container level adds complexity to your stack. Your specific context and needs might well call for this level of complexity. Otherwise, it’s okay to take a more simplified approach that’s sufficient for documenting tools and building cross-functional alignment.
+
+Now that we’ve finished our more complex stack, let’s take a step back and diagram a simplified B2C stack, using Postmates as an example. While Notion was both a B2B and B2C company, Postmates is solely B2C. Postmates would have two inputs: one for their website data, which would include mobile web, and one for their app data.
+
+As a traditional B2C company, Postmates would opt for a CDP-first approach. While they do have a warehouse, most of their data will flow between containers through the CDP. The warehouse will primarily be used for its original purpose, which is storage.
+
+For capabilities, Postmates has a traditional B2C set, including attribution, deep linking, cost and spend data, customer ticketing, lifecycle marketing, in-app reviews, and data visualization.
+
+We’ll also add federation to the diagram to illustrate data movement on both the category and container level, as we did before with our Notion example.
+
+In the Postmates diagram, inputs flow to the CDP and are stored on a long-term basis in the warehouse.
+
+And since Postmates takes a CDP-first approach, data moves from the CDP to the seven capabilities we just listed.
+
+Only five of Postmates’ capabilities enrich data, after which that new data gets sent back to the CDP and, ultimately, to the warehouse. The other two capabilities are designated as endpoints, as the data doesn’t get sent anywhere.
+
+You’ll notice that the only connection to the warehouse is data flowing between the warehouse and the CDP. That’s because, in this case, the warehouse is used purely for storage.
+
+With our federation arrows drawn, we have a diagram that visualizes our martech stack and maps the flow of data between containers, acting as an alignment tool for internal stakeholders.
+
+Now that you know how to capture the right level of detail for best-in-class diagrams, you’re ready to move on and investigate your martech stack, which we’ll do in the next lesson.

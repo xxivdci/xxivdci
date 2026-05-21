@@ -1,0 +1,115 @@
+In the previous lesson we explored how Buffer evaluated the impact of its podcast campaign. Buffer's tracking and baselining enabled them to execute testing and assess lift in DTC customers and a shift in brand consideration.
+
+In this lesson, we’ll turn to Netflix. Let’s explore how a company can evaluate the impact of brand marketing with greater fidelity when their impact pillars are more sophisticated.
+
+First, we’ll provide the background you need on Netflix’s business at the time of this case. Then, we’ll explore the state of their impact pillars at the time. And finally, we’ll look at how they evaluated impact. Let’s start with some background about Netflix’s business.
+
+Today Netflix is one of the largest entertainment services in the world. To get there, Netflix has had to keep up with an evolving category definition and changes in consumer behaviors. Back in 2013, brand marketing was essential for Netflix’s repositioning. You might remember from the previous section that Netflix wanted to be seen as more than just a utility brand for streaming. The streaming category didn’t have many barriers to entry, and studios were pulling their content from Netflix’s platform to start their own streaming solutions.
+
+So Netflix wanted to differentiate itself and be perceived as a premium entertainment brand, able to compete with HBO. To accomplish this, Netflix needed to not only evolve its product offering, but also evolve its value proposition as a brand.
+
+To do this, Netflix substantially increased its investment in original content. The company poured hundreds of millions of dollars into creating hit original shows like House of Cards and Orange Is The New Black. Netflix believed that investing so heavily in original content would help them shift brand perception. However, the success of Netflix’s original content relied on cross-functional partners like product, PR, and of course, marketing. Let’s take a quick look at how each of these teams contributed to that success.
+
+The product team ensured that original content was emphasized on the platform in a way that was personalized to users. Tom Willerer, who was at Netflix at the time, recounts, “We ran countless tests on the user interface and algorithms to ensure that personalization was based on data and not subjectively promoting content.” The PR team partnered closely with influential publications and writers in the entertainment industry. This generated conversations about upcoming original content and led to activation events before the release of original content.
+
+And of course, marketing had a role to play. In the short term, the marketing team wanted to drive site traffic, original content consumption, and word of mouth acquisition loops via earned media. In the longer term, the marketing team wanted to shift awareness, perception, and consideration to fortify acquisition growth.
+
+Shifting these brand metrics would allow Netflix to expand into an audience segment that cared less about how the content was being delivered (like cable versus streaming), and more about what content was being delivered (like original Netflix content versus content available elsewhere).
+
+If Netflix could raise awareness of its original content and shift brand perception, then they could increase consideration, which would drive acquisition downstream. With context set, let’s now look at Netflix’s impact pillars, and see how these affected their ability to evaluate their brand marketing initiatives.
+
+As we discuss Netflix’s impact pillars, we’ll draw comparisons to Buffer’s impact pillars from the previous lesson. This will illustrate the insights that increased pillar sophistication can unlock. We’ll start with Netflix’s infrastructure pillars: tracking and baselining.
+
+When it came to tracking, Netflix kept a healthy pulse on business, marketing, channel, and media metrics, as well as brand metrics. This enabled them to establish strong company-level and brand-level baselines.
+
+Given the company’s tracking and baselining capabilities, we can describe these pillars as having high sophistication.
+
+To calibrate our understanding of “high” sophistication, let’s think back to Buffer from the previous lesson. There are a few key tracking and baselining capabilities that differentiate Netflix and Buffer. First, Netflix used multi-touch attribution, whereas Buffer relied on first-touch and last-touch attribution.
+
+While Buffer could deduce impact of individual touchpoints,
+
+Netflix could understand how a collection of touchpoints work together to impact a user’s journey.
+
+Second, Netflix tracked their brand more holistically. While Buffer ran a quarterly brand survey to track awareness, loyalty, and advocacy,
+
+Netflix used a brand tracker and platform tools to track each of these metrics, plus perception, consideration, and preference as well.
+
+These differences indicate more sophistication in Netflix’s infrastructure pillars than Buffer’s. This additional sophistication will enable Netflix to unlock deeper, more statistically significant insights about their brand marketing.
+
+Now, let’s hone in on Netflix’s application pillars: testing and modeling. We’ll start with testing. Netflix had a robust experimentation and data science team. This enabled Netflix to regularly run tests, including incrementality studies and geo matched market tests. Additionally, Netflix employed creative testing that involved the consumer research team running nationwide focus groups to understand how original content resonated with the target audience.
+
+For instance, before the launch of Orange Is The New Black, the team showed clips to participants, derived qualitative insights from the focus groups, and then shared back the learnings with the marketing team to inform campaign creative.
+
+Let’s reflect again on Buffer for comparison. Netflix’s testing was more sophisticated in a couple of key ways. For one, Buffer didn’t invest much in paid media and lead generation, which meant Netflix had more touchpoints to test across and more dollars backing their tests. Two, Buffer’s tests were primarily quantitative in nature. They didn’t have a research team running qualitative studies on a regular basis. Given what we know about Netflix’s testing capabilities, we can describe this pillar as having high sophistication.
+
+Let’s now turn to Netflix’s modeling capabilities. Netflix was able to forecast what brand marketing was expected to contribute to marketing’s overall performance, but this forecasting was not specific to brand marketing for original content. That’s because for Netflix, a model would need at least a year’s worth of data to be normalized for seasonality. Since Netflix was leaning heavily into original content for the first time, they didn’t have this historical data back in 2013.
+
+Therefore, we can describe Netflix’s modeling as having low sophistication.
+
+Since we described Buffer’s modeling pillar as also having low sophistication, we’ll skip making a deeper comparison. But it should be clear that Netflix’s application pillars overall were more sophisticated than Buffer’s pillars.
+
+Now that we understand Netflix’s impact pillars, let’s take a look at how Netflix evaluated the impact of their brand marketing. In 2013, Netflix oriented its brand marketing around its original content.
+
+The goal of their brand marketing was to drive site traffic, content consumption, and word of mouth in the short term, and shift key brand metrics over the longer term.
+
+However, not all original content warranted the same level of brand marketing support. Original content fell into one of three tiers. Lower-tier originals were expected to resonate with very specific audiences, or still needed to build up their audience base. Take Turbo FAST, an animated show for children. This show is an example of a lower-tier original.
+
+Next, mid-tier originals were expected to generate popular consumption either in niche categories or in specific markets. A show like Hemlock Grove, an American horror show, was considered a mid-tier original. Lastly, tentpole originals, or the top tier, were titles that Netflix placed a significant bet on. These were expected to generate global consumption. Typically, this content was launched throughout the year, starting in Q1, then the summer, then around the end-of-year holidays.
+
+Shows like House of Cards, Orange is the New Black, and Narcos were considered tentpole originals.
+
+Netflix backed tentpole originals with heavy support from product, PR, and marketing. Patrick says, “We didn’t have the manpower or budgets to provide heavy support to all titles. Launching a tentpole original was a global effort that required a lot of planning.”
+
+This is not to suggest that lower- and mid-tier originals didn’t receive promotional support. However, support for lower- and mid-tier titles was significantly scaled back and came primarily from marketing. Patrick continues, “Netflix was still learning how to drive business goals with original content, and tentpole originals represented big bets. So it was critical to determine what impact brand marketing for tentpole originals could deliver.”
+
+The first tentpole original to be the center of a major brand marketing campaign was House of Cards, a massively popular political thriller. For the rest of this lesson, let’s focus on how Netflix evaluated the impact of brand marketing for House of Cards.
+
+When the first season of House of Cards launched in February of 2013, Netflix ran a brand marketing campaign across several paid media touchpoints, including TV, OOH, and sponsored ads on social and premium publishers like The New York Times. Since Netflix had never run brand marketing to support original content at this magnitude before, they couldn’t clearly distinguish the impact of brand marketing. Netflix could see directionally that significant media spend impacted content consumption, and that specific touchpoints were driving site traffic, but they couldn’t correlate those changes with their brand marketing spend and media mix. Netflix also couldn't evaluate at the campaign-level if brand awareness, perception, and consideration were shifting.
+
+So Netflix decided to test brand marketing by running smaller scale campaigns for their lower- and mid-tier originals. Since lower- and mid-tier originals were primarily supported by marketing, rather than product and PR, Netflix could more easily attribute impact to brand marketing.
+
+Moreover, these brand marketing tests would run between tentpole releases. Over time Netflix would accrue learnings that they could use when evaluating the impact of their brand marketing for House of Cards season 2.
+
+Two of the things that Netflix wanted to learn about were: the optimal mix of touchpoints and the amount they should invest in each touchpoint.
+
+One mid-tier original that Netflix used to start generating these learnings was the previously mentioned Hemlock Grove, a horror show that first launched in April of 2013. To support Hemlock Grove, Netflix ran brand marketing on TV, OOH, and cinema. They also bought sponsored ads on social and various publishers, but opted for less premier publishers than The New York Times. With the Hemlock Grove campaign, the team was really focused on learning about cinema. More specifically, was cinema a valuable touchpoint for their brand marketing media mix, and if so, how much should they invest in it?
+
+They did this through an A/B test. Using DMAs, or designated marketing areas, Netflix created 2 cohorts: coastal cities and smaller cities. Then, each cohort was divided into two subsets. One subset received cinema advertising, while the other did not. The team compared consumption data for Hemlock Grove between these subsets.
+
+For example, they compared consumption in one large coastal city, like Los Angeles, with consumption in another large coastal city, like New York. This approach with the Hemlock Grove campaign enabled Netflix to determine the value of cinema relative to other touchpoints.
+
+With other lower- and mid-tier originals, the team repeated similar approaches to uncover additional learnings. For instance, they withheld TV or OOH instead of cinema to determine the respective value of each of those touchpoints. But we know that media performance only tells one side of the story. To understand how brand marketing impacted brand metrics, Netflix ran consumer research in parallel with its smaller scale original content campaigns. This was critical because Netflix’s brand tracker didn’t provide a campaign-level view on brand metrics.
+
+For example, Netflix interviewed a panel of viewers who watched Hemlock Grove and were both exposed and not exposed to the brand marketing campaign.
+
+Although this qualitative data took longer to collect, it gave the team key information about brand metrics on two levels. First, they could understand how the Hemlock Grove campaign affected awareness of the show title. Second, they could determine how the campaign shifted overall brand perception of Netflix from a utility streaming brand to a premium entertainment brand.
+
+By evaluating brand marketing using A/B tests and consumer research, Netflix determined the optimal mix of touchpoints and appropriate investment across touchpoints.
+
+Netflix could also correlate their level of brand marketing spend and media mix with changes in site traffic, original content consumption, and brand metrics.
+
+Altogether, these learnings gave Netflix a better understanding of their brand marketing. And after amassing considerable learnings throughout 2013, Netflix could then extrapolate those learnings to how they evaluated the impact of brand marketing for House of Cards season 2, which launched in February of 2014.
+
+Ultimately, high sophistication across Netflix’s tracking, baselining, and testing pillars enabled them to evaluate the impact of brand marketing. However, Netflix’s strong culture around brand marketing played a critical role too.
+
+Given the high stakes associated with launching tentpole originals, Netflix needed to be confident in the brand marketing investments that they were putting behind these titles. To use a sports analogy, we can think about brand marketing for lower- and mid-tier originals as practice, while brand marketing for tentpole originals symbolized “game time.”
+
+Brand marketing for House of Cards season 1 reflected a rookie season. We won’t call it a failing performance, but Netflix didn’t yet know what worked. But when it was time to run brand marketing for House of Cards season 2, Netflix came ready to play. The marketing team had ample time, over the course of a year and multiple campaigns, to glean learnings about brand marketing. When it was time to invest heavily in tentpole campaigns, Netflix was no longer learning. They were suited up for competition, positioned to evaluate impact with greater fidelity.
+
+The key takeaway here is that with brand marketing, increasing the sophistication of your impact pillars will only take you so far. A strong brand marketing culture compounds the effectiveness of your pillar capabilities. Many marketers may not be at companies where leadership fundamentally understands brand marketing, and recognizes that brand marketing generally requires more time to show impact than performance or growth marketing.
+
+If you find yourself in this situation, there are a couple of things you can do. First, the categories of brand distribution you learned in the previous section have already given you language to ground brand marketing in business growth, and dispel misconceptions about brand marketing as expensive, upper-funnel work. Later on in this program, we’ll walk through the process of developing a robust brand strategy, bringing that strategy to life, and evolving it over time. These frameworks will equip you with the tools you need to gain buy-in for brand marketing initiatives from leadership.
+
+Another thing that you can do, if you find yourself in an environment where brand marketing is not well understood, is base your approach to brand measurement on what you want to achieve and in what time frame you need to deliver impact.
+
+For example, say you want to double acquisition within a single quarter. With this time frame, you’ll need to pull on levers beyond brand marketing to achieve growth. You might explore a product integration strategy, similar to Spotify’s product bundle with Hulu and Showtime. This approach allows both companies to reach new users more immediately. Regardless of what levers you decide to pull on, you’ll want to ground your approach in what you need to deliver and the time frame allotted.
+
+In closing, let’s reflect on what we learned in this section. We walked through each of the pillars needed for effectively evaluating the impact of brand marketing.
+
+Then we explored how real-life companies evaluated their brand marketing, and how their varied pillar sophistication affected their approach to measurement.
+
+From these case studies, we learned that the overall structure of your pillars—specifically the relative sophistication between the infrastructure pillars and the application pillars—is critical to your ability to measure impact. And we also learned that the culture around brand marketing affects the fidelity of brand measurement over time.
+
+Overall, understanding your company’s tracking, baselining, testing, and modeling capabilities helps you evaluate the impact of your brand marketing and prove that your initiatives drive growth. This will enable you to clear up the dissonance surrounding brand marketing and do gold-standard brand marketing work.
+
+In the next section, we'll return to the Brand Marketing Wheel, and focus on developing a strong brand strategy.

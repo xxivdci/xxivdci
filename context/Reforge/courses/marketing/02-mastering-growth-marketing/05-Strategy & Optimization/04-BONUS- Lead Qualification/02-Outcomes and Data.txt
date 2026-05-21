@@ -1,0 +1,73 @@
+Outcomes and Data
+-----------------
+.In the last lesson, we talked about the four major shifts that are bringing new complexity to lead qualification strategies: the emergence of self-serve situations, usage as a decision criteria, tiered subscription pricing, and the low reliability of onboarding data.
+
+We also introduced the process that we'll leverage to develop or refine our lead qualification strategy, which is based on five key questions around outcome, profile, potential, score, and improvement.
+
+Over the next few lessons, we'll flesh out our lead qualification strategy by answering these questions in the “Lead Qualifications” tab of the Bonus Material Template.
+
+In this lesson, we're going to cover the first two questions: What is the outcome you're trying to achieve with these leads? And what are you looking for in a lead?First, we want to figure out what outcome we're trying to solve for based on the lead type. We talked about how with the shifts to product-led growth, we see a wider variety of paths that any customer can take. How we score the customer depends on the path or the outcome we're assessing.
+
+There are three different outcome categories: conversion, cross-sell, and expansion. Conversion, or push to convert, means getting one or more users to upgrade from a free product to a paid one, or from an existing paid product to a more premium tier of the product.
+
+For a product like SurveyMonkey, this would mean pushing a free account into Individual Advantage, Individual to Team Advantage, or Team Advantage to Team Premier—or any combination of these paths.
+
+Next is cross-sell, or pulling intent into other business units or products.
+
+For example, maybe an HR leader creates a SurveyMonkey account to send a survey about the upcoming holiday party. They likely have other needs that could be met by other SurveyMonkey products, like SurveyMonkey Engage, which could be used to understand and increase employee engagement. This is a lead that you would pull into another product.
+
+And then there’s expansion. How do we leverage existing users to spread more product adoption and increase the number of users on the accounts that are being used?
+
+If we think about our SurveyMonkey example, this would be encouraging users to add collaborators to their survey.
+
+Note that the target action can be a combination of these categories, depending on the product and what we're trying to achieve.
+
+For example, SurveyMonkey could both try to push the user to convert to a paid plan and encourage expansion to more members of the team.
+
+It's important to identify what outcome we’re solving for, since this changes how we approach the rest of our questions. What we look for in a lead depends on what we want them to do. And how we score their potential and what the right outreach looks like depends on the action we need to take.
+
+Now, let's flesh this out in the “Lead Qualification” tab of our template, noting the outcome you’re trying to achieve with these leads.
+
+We’ve included a hypothetical example with Dropbox for you to follow along with. Here, we noted the desired outcome for these leads.
+
+In this example, let's assume Dropbox is focused on pushing leads currently using their free product to convert to a paid business plan for the whole team.
+
+This is a combination of the conversion and expansion objectives.
+
+So now that we've identified the outcomes, let's talk about what we're looking for in a lead.
+
+With this question, we're ultimately trying to figure out what profile and what behaviors indicate a lead is likely to push to convert, pull into a new product, or expand.
+
+To assess this, we need to evaluate three sets of data: demographic data, marketing data, and product usage data. Let’s look at each in a bit more depth.
+
+We’ll start with demographic data, which includes information about the lead like personal details, company type, company size, geography, and other details from our first- or third-party sources.
+
+We use our demographic data to assess if the lead fits in the ideal customer profile, or ICP.
+
+We talked about ICPs when we fleshed out our use case maps in the Growth Marketing Foundations section. Our ICP describes the profile of a customer who has problems that our product solves.
+
+An example of this could be with SurveyMonkey. If they had a lead come through who was a VP of HR, a problem they might need to solve would be keeping a pulse on employee satisfaction. Their use case would be employee engagement surveys. And their ICP is their role, the size of the company they’re at, and other personal details.
+
+Next, marketing data comes from how a potential customer interacts with our marketing touchpoints.
+
+Different interactions indicate different levels of interest in the product. For example, if a new lead submits a “contact us” form or requests a demo, they have interest in the product and are ready to engage with a higher touch channel.
+
+In contrast, if a lead is just opening an email or viewing a piece of relevant content, they likely have less preexisting interest in the product, and are less ready for a high-touch outreach. And in between, there are a wide range of other marketing interactions that signal variable levels of readiness and intent. These might include things like attending a webinar, commenting with a chat box, opening an email, reading multiple whitepapers, or visiting the pricing page.
+
+Let's talk about the third aspect of your lead profile: product usage data. This data comes from our existing users who are leveraging the product. The availability and type of product usage data differs depending on your growth model and customer type.
+
+For a lot of B2C businesses, this looks like free trial or freemium product usage influencing how different channels are used to convince users to push to a paid model (we would see this with companies like Spotify and Audible), or to pull as a cross-sell into other products and features (like we see with Uber and UberEats).
+
+For B2B, meanwhile, this is often used in bottom-up SaaS, where free versions of products are given to individuals, and then sales teams can target organizations where many people are already using their product. This allows sales to give a compelling value proposition to company decision-makers to adopt a product company-wide that many people within the company already use.
+
+When we have access to product data for qualifying leads, we should use it. The first category of product usage data is the velocity of usage. This is about the speed with which the user has signed up, explored, and started using features or built engagement. The second is breadth of feature use. So, what features are our users using? Do those features predict or indicate a higher willingness to pay or convert, or do they indicate that they might be the type of user who is our target buyer? Things like advanced features or more customizable features might fit within this bucket. The third bucket is depth of feature use. So, how engaged are they with a certain key feature? And the fourth is the volume of accounts. So, how many users does a single company or domain have?
+
+We can see here how Dropbox would use these categories.
+
+Let's consider our three types of data and flesh out what we are looking for in our leads in the Bonus Material template. We’ve continued to fill out the Dropbox example. In terms of demographics, Dropbox would likely look for a team leader or manager at a company with more than 40 people. This profile fits the ICP that makes decisions on software upgrades at most companies, and the company size indicates that they could be a good fit for an Enterprise plan.
+
+In terms of marketing interactions, they might look for signals like visiting the pricing page or reading content about tips for better document management. Reading content indicates that they are looking for ways to improve their product experience, while visiting the pricing page suggests that they are in the mindset to have a pricing conversation.
+
+And for product usage, Dropbox would want to look at the number of users per domain, average storage space per user, and months since the first Dropbox account was opened. The number of free accounts in the domain is predictive of converting to an enterprise account, because it shows how many people in an organization are getting value from the product. Average storage space, meanwhile, is predictive because it shows that the product is being used.
+
+But, this is just a hypothesis. In order to start making real decisions on this, we want to validate our hypothesis by analyzing how this data correlates with our desired outcome. The first way we can start to do that is through regression analysis. We'll talk more about this in the next lesson.

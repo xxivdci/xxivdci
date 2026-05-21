@@ -1,0 +1,27 @@
+So far, we’ve defined three of the four boundaries of our promotion sandbox: contribution margin, revenue recognition, and cost accrual.
+
+In this lesson, we’ll define the final sandbox boundary. Promotion spend typically shows up on the P&L in two places: as a component of net revenue, or as a component of operating expenses. Marketing leaders who understand where that promotional spend falls can use that information to stay within budget on the promotions they structure.
+
+At the highest level, the big difference between these two components of your budget is whether or not it directly drives revenue. Promotion spend that directly drives revenue will get included in net revenue calculations, while promotion spend that can’t be directly tied to revenue generation gets included in operating expenses.
+
+Take FanDuel for example. A promotion that offered a $10 site credit when users pay to enter a fantasy contest would likely fall into the net revenue category.
+
+But if FanDuel offered free entry into a contest with no strings attached, then there’s no revenue generated from that entry. And because this promotion can’t be tied to any revenue, it would likely fall into marketing operating expenses. Your finance counterparts will be the experts on what types of promotions can be covered within each pool of expenses. The important thing for you to remember as a marketing leader is that these are two distinct budgets that can’t be used interchangeably.
+
+Finance will likely be hesitant to increase marketing expenses that factor into net revenue. This is because net revenue is used to calculate gross margin, which is a critical metric that leadership, the Board, and investors typically monitor very closely as an indication of overall business performance.
+
+If marketing were to increase its promotion spend here or try to shift some budget from operating expenses into net revenue, those additional costs would hit gross margin.
+
+In general, significant shifts in spend across either net revenue or operating expenses could stick out and require explanation, so finance will likely want to minimize how much is shifting across these two budgets.
+
+Stephanie’s team at FanDuel experienced this firsthand. Her team had some extra budget in operating expenses—or OpEx for short—because there were some programs they had historically run, but had decided not to run anymore. Instead of using that leftover budget for more free contests and offers, they wanted to see if they could run more incentivized promotions and use that budget to cover them.
+
+When they spoke to finance, however, finance told them that leveraging this budget for incentivized promotions wouldn’t be possible. If they had gone ahead with using the budget, those new expenses would’ve needed to be accounted for in net revenue, which may have negatively impacted gross margins.
+
+By having this conversation with finance before moving dollars around, Marketing was able to avoid inadvertently impacting the P&L. Instead, the team talked to finance about types of promotions they could run with this additional OpEx budget.
+
+This illustrates exactly why it's important to sit down with finance and understand where your promotion budget shows up on the P&L, as well as what types of promotions can be covered by those budgeted amounts. From there, you can creatively build your promotions, and allocate your spend across those promotions, accordingly. Kiran sums it up. “Having this financial acumen empowers marketers to experiment with ideas quickly, dodge any downstream confusion, and eliminate friction with finance around future promotions.”
+
+Now we have all four walls standing up around our promotion sandbox. But before taking off to create those incentivizing offers, we’ll want to make sure our communication bridge is sturdy.
+
+In the next lesson, we’ll walk through best practices for developing longstanding communication with finance.

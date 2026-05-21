@@ -1,0 +1,85 @@
+Setting Up Parameters
+---------------------
+.So far in this section, we’ve determined the potential upside of measuring incrementality, and selected a measurement method from our matrix of possible options.
+
+The next step is to execute our measurement plan.
+
+This looks different depending on the option you chose. For advanced models, you’ll work with the platform, vendor, or your own in-house data team to set it up. Assuming you have enough data to build the model, the results from the model will then be enough to inform your growth marketing strategy.
+
+For ad hoc measurements (link, QR code, promo code and survey), you’ll create it, launch it, and monitor how many hits you get. You can then use the absolute volume of clicks to estimate what that channel or tactic contributes to overall performance.
+
+For lift tests, the process is a little bit different. Because these methods gather data from a sample of your population, you need to ensure you gather enough data so that the results are representative of your full customer or user base. But how much is enough?
+
+Lift tests are often the most complicated method that you as a growth marketer will be involved in setting up. In this lesson, we’ll focus on addressing one of the biggest challenges in setting up a lift test: determining your sample size. We’ll then show you how you can use sample size to estimate test length and structure your test within existing constraints.
+
+Even if you’re not the one responsible for directly gathering the data from these tests, you’ll likely be responsible for leveraging the gathered data to make growth marketing decisions. So it’s important that the end result of this test is something that you can use. The worst thing that can happen to any testing program is to have people not believe the results. In order to prevent this, growth marketers need to ensure that tests are run with statistical integrity.
+
+Some growth marketers don’t think about the statistical integrity of their tests until the results from the program come in. At this point, it’s too late to change anything about the test, so you risk waiting longer than expected to gather the data you need, or gathering data you won’t be able to use. This leaves you spending more time and money on the program than you had initially planned, or wasting resources entirely on a test that didn’t yield helpful results. What we’re aiming for is a test that gathers enough data to be statistically significant. Simply put, statistical significance tells us whether or not we can trust the signal we see in our sample enough to change our strategy.
+
+Let’s say you ran a holdout test to determine the incremental value Instagram ads brought to your paid acquisition loop.
+
+The results of your test indicate that Instagram is driving incremental value, but you didn’t gather a large enough sample for the test to be statistically significant.
+
+If your test is not statistically significant, then the actual incremental value estimated from the test doesn’t matter. You can’t be sure that Instagram is actually driving that much value for your strategy because you don’t have enough data to know whether the results reflected a pattern or were due to chance.
+
+The best growth marketers start with the end in mind. They determine how big of a sample is needed to achieve statistical significance, and they can then use that to estimate test length and build out the rest of their incrementality program.
+
+Let’s start by determining sample size. For a given test, we can actually calculate the number of data points we need in order to get a statistically significant result. A larger sample will more closely resemble your customer population, so a test with a larger sample will be better at predicting the behavior of your customers and therefore provide more reliable results.
+
+But how many data points are needed for the sample to be large enough? The actual formula for sample size is a bit complicated, but fortunately there are lots of online tools that can simplify the process for you. These online calculators can differ slightly in their calculations based on a couple of different assumptions, but are generally pretty close. We recommend Evan Miller’s as one of the most robust.
+
+More important than the actual formula are the inputs that it requires to calculate. There are 4 total inputs: the p-value tolerance, the statistical power or false error rate, the baseline of the outcome metric for the test, and the minimum detectable effect of the test. You don’t need to be deeply familiar with the statistical theories behind each of these inputs in order to use the calculator. In this lesson, we’ll walk through what you need to know about each of them to choose the right number for your situation.
+
+The p-value is a probability that your test is a false positive. A false positive error is when the results of your test look statistically significant, but in reality there isn’t actually a statistically significant difference. In our Instagram example, a false positive error would be if our lift test made it look like Instagram ads were driving incremental value, but in reality they were not.
+
+A commonly accepted p-value is 5% or less, meaning there’s a one-in-twenty chance of your test result being a false positive. P-value is particularly relevant when the results of your test look important in some way. In these situations, you want to know the probability that the observed outcome is false.
+
+Let’s take our Instagram example again. If the p-value is 5%, then we can be fairly confident in the results of our test—confident enough to update our assumptions for how incremental Instagram ads are.
+
+But let’s imagine that the p-value is 25%. This means that there is a 1 in 4 chance that the results we’re looking at don’t reflect reality. As a growth marketer, you probably don’t want to change your strategy based on these results.
+
+Now, let’s talk about statistical power. Statistical power is a measure that equals 1 minus the false error rate. The false error rate is the probability of a false negative. A false negative is when the test data suggests that your results are not statistically significant, when in reality they are.
+
+Looking back at our Instagram example, a false negative would be if the results made it seem like there was no incremental value, when in reality Instagram does drive incremental value for our strategy.
+
+A commonly accepted false error rate is 20% or less, so the commonly accepted statistical power rate is 80% (1-0.2). False error rate is particularly important to calculate when your test looks like a null outcome—that is, when it looks like there is no difference between your test and control variations. You need to know the probability that the observed null outcome is actually false.
+
+In our example, let’s say the results actually point to Instagram not being incremental, with an 80% statistical power rate. We can be reasonably confident that the results of our test reflect reality.
+
+If our statistical power rate was instead 50%, that means there’s a 50/50 chance that the channel actually does have some incremental value in our strategy. We wouldn’t want to rule out Instagram based on data that has a 1 in 2 chance of being correct.
+
+The lower the p-value and the higher the statistical power, the more precise your test will be — that is to say, the lower probability of having a false positive or false negative result.
+
+The baseline metric is the baseline outcome metric you are comparing to—in this case, the % incremental of the channel you’re testing. When first setting up your incrementality program, you’re going to need to form hypotheses around what % of conversions the lever is claiming are actually incremental.
+
+If you haven't yet established channel or touchpoint incrementality, this table summarizes common % incremental ranges that you can use as your initial hypothesis. We recommend choosing a % within this range as your starting point hypothesis for testing. In reality, your % incremental will vary on a number of factors—like business model, audience, and media mix—that you will determine through measuring it yourself.
+
+Once you have your program up and running, this baseline metric should change to the previously forecasted value. For example, let’s say we run a geographic lift test that indicates email was 60% incremental in conversion amongst our target audience. This would then become your new baseline in future tests. Those tests would then tell you whether your initial forecast of 60% was still accurate, or needs to be updated.
+
+The fourth input is Minimum Detectable Effect (MDE). MDE is how big a difference your two variations have to have in order for them to be considered different. The larger the MDE, the fewer samples you will need to get statistical significance. This is because larger differences are more obvious to detect, and therefore require fewer samples, while smaller differences between variations can be harder to differentiate from random chance. You want to aim for a relatively small difference between variations to get precise results, so generally you should use 5 or 10% as your MDE.
+
+Let’s say that we’ve historically believed Instagram to be 70% incremental, but we want to test that assumption. We would then input a 20% false error rate (80% statistical power), 5% p-value, 70% baseline metric, and 5% MDE. Based on this, we need 1,335 samples for the control group and 1,335 samples in the exposure group to reach statistical significance.
+
+Let’s look at another example. Let’s say we’re a B2C company interested in understanding the incrementality of paid search. We would then use the following inputs: 20% False Error Rate (80% Statistical Power), 5% p-value, 80% baseline metric, and 5% MDE to determine that we need 1,030 samples in each of our groups to have a statistically significant answer.
+
+So, we’ve walked through how to determine the right sample size for your test to achieve statistical significance. You can use the Incrementality tab in the Metrics and Measurement template(opens in a new tab) to note your p-value, false error rate, baseline, and MDE, and then use the calculator to determine the sample size you need for statistical significance.
+
+Once you have sample size determined, you can also estimate the length of the test. Knowing this in advance is critical for planning purposes, and it’s relatively straightforward to determine once you know your sample size.
+
+The test length formula is the sample size required divided by the volume of traffic.
+
+Returning to our Instagram example, let’s say we typically get 50,000 impressions per day on the Instagram ads we run. This means our time to get results is 1,335 samples per variation times 2 (to get to the total number of samples needed), divided by 50,000 impressions per day, which equals 0.1 days needed to run the test and gather the required amount of data. So in this example, we’d be able to gather all the necessary data points in one day and quickly move on to analyzing and optimizing our strategy.
+
+Determining the length of your test is critical, because it can help you see whether or not a test is worth running based on how long it will take to get results. Most growth marketers will not need to do hands-on calculations on these concepts, but it's important to be able to understand and validate sample size and expected length of tests. Specific calculations can and should be done by data scientists where possible, but that doesn't excuse growth marketers from responsibility in ensuring test results are valid.
+
+In addition, growth marketers who understand what drives sample size and test length can structure incrementality tests around existing constraints.
+
+For example, let’s say your Instagram incrementality test is time-constrained—your test length estimate says you need 11 days to collect data, but you only have 7.
+
+A growth marketer who understands how test length was calculated might consider increasing daily spend to boost impressions per day, or gathering results at the 7-day mark to provide a directional estimate of the incrementality of the channel.
+
+Even if these levers are not available, defining test parameters up front can help you avoid beginning a test that you can’t finish. If you need to make a decision in a matter of days, and an effective lift test will take weeks based on your sample size required and volume of traffic, you need to identify that early and look for alternatives—either a different lift test with a smaller sample size, or more qualitative methods like surveys or interviews.
+
+Now you should be able to estimate the length of each lift test you want to run. You can add this estimate to the Incrementality tab in the Metrics and Measurement template(opens in a new tab).
+
+In the next lesson, we’ll walk through how you can turn this measurement approach into a repeatable incrementality measurement program.

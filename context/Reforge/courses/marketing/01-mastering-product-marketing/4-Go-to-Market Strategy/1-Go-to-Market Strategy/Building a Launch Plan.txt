@@ -1,0 +1,99 @@
+An effective launch plan is critical to pulling off a successful launch.
+
+If the GTM Roadmap represents where you want to go for the year, launch plans are all the tools and activities you need to get there.
+
+And since PMMs typically don’t own the marketing channels through which those activities are executed, it’s crucial that they use the launch plan to marshal those resources. As Mary puts it, “Great product marketers bring rigor to launch plans. They build relationships with other teams, pushing the barriers to get the information they need. Then, they show their value by hitting their targets and impacting business goals. When they’re able to do that, they get buy-in, generate support, and increase credibility.”
+
+In this lesson, we’ll discuss how to do this by walking through four steps. We’ll start by identifying our launch goals, and then we’ll identify our launch activities. After this, we’ll validate that these activities can meet launch goals. Finally, we’ll wrap things up by aligning with stakeholders to ensure that we have the necessary resources for the launch.
+
+You can follow this process in the Launch Plan template(opens in a new tab).
+
+Before we move on, we should note that unlike the GTM roadmap, which is built at the beginning of the year, PMMs should start building launch plans 2-3 months prior to any launch, especially those that are high priority.
+
+This includes fleshing out the key GTM inputs that we’ve discussed so far in this program: product positioning, creative briefs for messaging, budget allocation, and any relevant pricing and packaging decisions. These inputs are key to a successful launch, and some even inform the activity mix and timing of the launch plan itself. Now, let’s dive into building the launch plan.
+
+To begin this process, PMMs need to reconnect with the product team to identify launch goals. We can think of these goals as the definition of “successfully delivering the product to market.” We’ll use them to measure launch performance and ultimately decide when the product can be handed off to other marketing teams.
+
+Launch goals are more granular than the high-level product goals on the GTM roadmap. While those high-level goals help ensure that the year's GTM activities will drive business goals, they need to be broken down further into launch goals that marketing activities can actually drive.
+
+For example, in the HubSpot Free Email plus CRM example from the last lesson, Meghan identified a product goal of 10,000 new users by end of year. This is too high-level to be able to chart out the specific launch activities that will help the product reach that goal.
+
+To define the launch goals, PMMs should work with the product team to identify specific goals for each audience segment included in the launch, as well as the measurement timeframe, by which we mean the timeline for meeting those goals. If that timeline doesn’t extend beyond the launch period, it’s important to also determine the product team’s longer-term or year-one goal. This is because a launch needs to set up the product for long-term success, not just success in the launch period. And as we’ll see in the next section, understanding the year-one or longer-term goal will enable post-launch measurement and optimization to ensure the product’s long-term success.
+
+Let’s return to the HubSpot Free Email plus CRM example to see what this looks like in practice. Recall that the high-level product goal was 10,000 signups by end of year and that there were two audience segments: net-new users—specifically, small businesses in North America, Europe, and Latin America—and existing HubSpot free CRM users.
+
+To determine how they’d deliver those 10,000 signups, Meghan and her team connected with the product team three months before launch. Together, they identified that 5,000 signups would come from the net-new segment, with 20% of these from non-US regions, since this would impact the regions where launch activities would focus. This left the remaining 5,000 signups from existing Free CRM users. For both segments, the measurement time frame was end-of-year.
+
+It’s also important at this stage to specify the type of goal: reach, conversion, or engagement.
+
+These are the three things needed to deliver the product to the market successfully: reach the right prospects, convert them into customers, and ensure they engage with the product. Understanding which goal we’re trying to drive will set us up for more effective post-launch measurement and intervention if anything goes awry.
+
+In most cases, PMM launch goals will be focused on conversion. For example, both launch goals for Free Email Plus CRM are conversion-focused, as they’re aimed at driving signups.
+
+But there are situations in which launch goals will be grounded in reach or engagement. For example, Jasper Art, the AI content generator, might announce the milestone of generating five million pieces of art with a reach goal of generating 500,000 impressions across all channels in a one-month timeframe. In this case, the launch aims to generate awareness by announcing a milestone that demonstrates the strength of the product. As a result, the focus is primarily on reach goals, as opposed to converting users or driving monetization.
+
+On the other hand, a launch meant to drive retention would have an engagement goal. For example, if the fitness app Strava launched a campaign with the aim of deepening retention by increasing the days per week that users use the app, the launch goal might be to drive a 20% increase in users who exercise five days per week.
+
+Once we’ve defined the launch goals, the next step is to identify the launch activities. These are typically marketing activities, like press releases or blog posts, that are geared toward awareness and acquisition. The right launch activities will be highly specific to your context, available budget, and launch goals. But we can revisit the work we did in positioning and budgeting to provide a starting point.
+
+Recall that we used the strategic emphasis archetypes to identify how to allocate the launch budget across spending for research, creative, awareness, and acquisition. We can use this allocation here to guide both activity selection and final budget allocation.
+
+To help you get started, we’ve shared a list of common awareness and acquisition marketing activities in the template(opens in a new tab).
+
+Let’s return to the Free Email plus CRM example to see how this could look in practice. First, the team worked to identify the awareness and acquisition activities by revisiting the positioning and budgeting inputs. The Free Email plus CRM product was pain-point based.
+
+This implies a budget allocation of 10-15% to research, 15-20% to creative, 20-25% to awareness, and 50% to acquisition.
+
+Using this context as a starting point, Meghan’s team selected launch activities for each audience segment. We’ll examine the net-new segment here, but you can see the full details in the template(opens in a new tab).
+
+Since the launch was timed to coincide with INBOUND, the team planned to use awareness funds to capitalize on that event with press releases, product-specific media, and out-of-home advertising placements around the event. For acquisition, the team planned to run an email campaign, co-marketing, and paid promotions. They also included organic search and SEO in the launch plan, based on monthly search activity for email tools.
+
+After identifying the marketing activities, we need to validate that the activities can hit the launch goals. This involves calculating the expected conversions for the launch activities.
+
+Note that while we’ll discuss goals in terms of conversions since this is the most common category for product launches, it’s also possible to use this approach if your goal is around reach or engagement. But also keep in mind that this exercise may not be possible for every launch activity you identify, since not all launch activities can be quantitatively tied to a product goal. In that case, you can exclude those activities from this exercise, but be sure they’re still included in the final launch plan. For example, public launch announcements are impactful in creating exposure, media coverage, and social media mentions, but it’s difficult to tie those activities to conversions and signups.
+
+We’ll begin this validation process by identifying two points in the customer journey: the first launch-related customer action and last launch-related customer action.
+
+The former is the top-of-funnel activity that first reaches your customer.  The last launch-related customer action, however, depends on whether the launch goal is focused on conversion, reach, or engagement.
+
+Again, most launch goals are conversion-focused, making the last customer action the conversion point, or the furthest point that product marketing can influence. For B2C, D2C, and even self-serve B2B companies, this is likely to be a purchase or signup. For a B2B company with an inside sales motion, however, it’s likely to be demo requests.
+
+For reach launch goals, the last launch-related customer action will depend on your best metric for awareness.
+
+For example, let’s say that when Jasper released its Jasper Art, one launch goal was to increase awareness by 20%. In that case, they could measure reach by the number of visits to Jasper Art on their website, making the last launch-related customer action “website visits.”
+
+If your launch goals are around engagement, the last launch-related customer action will usually be the engagement metric set by the product team.
+
+For example, when Figma launched an in-product chat feature, the product team’s engagement goal might have been for 10% of existing users to use the chat feature in the first month. In that case, the product marketing team would adopt that metric as the launch goal, making the last relevant customer action “use the chat feature.”
+
+The second step to validating the launch activities is to identify conversion rate baselines for each activity. There are a few ways to do this.
+
+The first approach is to look at historical company baselines and use the experience of channel owners to set comparative targets. This works particularly well at a company with more established channels. If your website or marketing software doesn’t already show you conversion rates for emails or forms, it’s wise to set up goals in an analytics platform, such as Pendo or Google Analytics, so you’ll have numbers to rely on in the future. Another approach is to use your experience working at other companies, especially if you’ve worked with comparable products. If the products are not comparable, however, like B2C versus B2B, you’re better off leveraging the knowledge and experience of your team and channel owners. The third approach is to conduct external research. In most cases, you can find industry standards to help you define success for different input metrics. For example, online events have an average conversion rate of 15-40%, while email has an average conversion rate of 3-15%. This approach works well when you’re new to the market or don’t have a lot of internal historical data. Finally, there’s also the test-and-learn approach. Here, you’d start with a hypothesis, set target numbers, and then fine-tune targets during the launch process—or for future launches—to reflect more realistic goals.
+
+After identifying conversion rate baselines, the third step is to identify the target number of conversions for each activity to reach the launch goal.
+
+Here, the aim is to identify a conversion target for each activity, so that the sum of all the conversion targets add up to the launch goal. This allows you to identify gaps in your plan so that you can adapt your activities to make up for the difference between the targets and the goal.
+
+Finally, we’ll complete our validation process by using the conversion rate baselines and conversion targets to back into the required target audience number needed to reach that conversion target.
+
+This can be done by dividing the conversion target by the conversion rate baseline.
+
+Let’s return to the Free Email plus CRM example to illustrate this process.
+
+First, the team identified the two points of the customer journey. In this case, the launch goal is conversion-focused, making the last launch-related customer action the conversion point. For example, for the email campaign, the team identified the first customer action as “receiving an email” and the conversion point as “completing a sign-up.”
+
+Next, by looking at historical company conversion rates, Meghan’s team determined that the conversion rate for email is 1%. In other words, for every 100 customers emailed, one signs up.
+
+Then, by examining previous launches and conferring with the channel owner, they decided 800 signups was a feasible conversion target.
+
+After repeating the process for the remaining launch activities, they added up the targets and compared the total implied conversions to the launch goal. The net-new segment activities added up to 5,040, while the existing user segment activities added up to 5,300. This put the baseline numbers right on target with the 5,000 new user goal and the 5,000 existing user goal.
+
+Finally, they identified the implied top-of-funnel target audience for each activity. For example, by dividing the email campaign’s 800 conversion target by the 1% conversion rate, they identified an 80,000 top-of-funnel target for emails delivered.
+
+Once you’ve validated that the marketing activities in your launch plan will achieve the launch goal, it’s important to secure the participation of respective channel owners of every activity in the launch plan. This includes owners for the awareness activities that were excluded from the goal validation. As we noted earlier, a launch plan cannot be successful without the buy-in of channel owners. This step is key, because it allows you to expose resource shortages early, and where the activity can be tied to a goal, to use data to back up your requests. In Meghan’s words, “The main point of the launch plan is to make sure you’ve got the marketing activities lined up that will get you to your goal. I need to be able to go to our content team and say, ‘We need three blog posts in the next two months to generate enough top-of-funnel traffic to reach our sign-up goals.’ If they can’t build that into their editorial calendar, I need to ring some alarm bells.” In addition to aligning on resources, the launch plan is also a key opportunity to align your stakeholders on launch roles, responsibilities, and meeting cadence. Without clear communication, alignment, and accountability, launches are likely to flounder.
+
+One way to do this is to use a RACI chart to track roles for each audience segment. RACI stands for responsible, accountable, consulted, and informed. For a GTM launch, the “responsible” party is the team member responsible for executing tactics for that audience segment, usually the channel owner. As the PMM, you’ll likely want weekly meetings with this person leading up to the launch. The “accountable” party delegates work and ensures on-time, quality deliverables. This will generally be the PMM. “Consulted” individuals provide input into the positioning, planning, and creative execution, and should be included early in the planning process. These will be functional leaders on the product, marketing, and creative team. Finally, “informed” individuals are stakeholders affected by the launch, usually some combination of marketing, sales, and product teams. They need to hear about launch progress, timelines, and results, usually on a monthly cadence leading up to and following the launch. Your final launch plan should include all activities, owners, and, where relevant, the targets necessary to reach launch goals. In some orgs, the final launch plan will also track creative assets and other GTM inputs. Regardless of the format, the goal is to stay aligned with your stakeholders in whatever way works best.
+
+With this last step complete, you’ll have a strategic launch plan that demonstrates how PMM activities drive business outcomes and an accountability and communication mechanism for stakeholders that prevents future misalignment.
+
+In the next lesson, we’ll walk through the final component of our go-to-market strategy: the measurement plan.

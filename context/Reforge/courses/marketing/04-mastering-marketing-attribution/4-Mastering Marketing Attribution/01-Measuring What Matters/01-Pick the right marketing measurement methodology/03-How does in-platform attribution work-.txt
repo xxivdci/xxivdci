@@ -1,0 +1,37 @@
+.There are three type of platforms — paid, owned, and earned. The majority of this section will focus on paid platforms. Some of these concepts apply to owned platforms too. Earned platforms (e.g. press) don’t have a way to measure or model conversions because there’s no direct linkage between earned platforms and your first party data. Paid and owned platforms usually have two methods of measuring (or modeling) conversions.
+
+Pixels / tags. If you’ve worked in marketing, you’ve likely heard of the Facebook Pixel, the Google tag, and equivalent browser-side tracking methods.
+
+These methods rely on a piece of code that you install on your website or app. When a prospect clicks through from a platform, this piece of code
+
+established an identity for that prospect that carries over from the platform
+
+listens to the “conversion events” that happen on your website or app, and
+
+sends back information to the platform to about whether the prospect converted or not
+
+This method of tracking has suffered from several gaps:
+
+Ad blockers prevent this browser-side code from running
+
+If the prospect visits on one device but converts on another device, the code has no way of tying those two events together
+
+If the prospect ONLY allows strictly necessary cookies, these pixels don’t work
+
+Conversion API. This is a relatively new evolution in tracking. Because of the gaps in pixel- or tag-based tracking, major ad platforms have launched new server side tracking APIs called Conversion APIs or CAPI in short. This is a piece of code you install on your server (as opposed to on your website) to send data back to the ad platform without relying on what’s happening on your website. When you send data back using CAPI, you have to send some identifier (e.g. email, phone) in a hashed (anonymous) way. Then, the ad platform attempts to match that identity to their database. Meta, Twitter, LinkedIn, Pinterest, TikTok, and Spotify — all support CAPI.
+
+CAPI has some gaps too:
+
+While CAPI allows matching your first party conversions with the ad platform’s database, it’s possible those conversions came from another ad platform or organically.
+
+Your privacy policy and your industry regulations might prevent you from sharing any and all data you want using CAPI.
+
+As of 2024, the platforms that support both types of tracking will often model on top of both sources to attribute conversions to specific campaigns. This is usually a black box.
+
+Common Mistake
+
+Some marketers believe the native attribution / conversion reporting at face value. While there’s no nefarious intent from ad platforms, it’s important to recognize that there’s no cause and effect established in these tracking methods. These are behavioral analytics tools.
+
+Tip
+
+CAPI has advantages beyond measurement/tracking. It also helps the ad platform find more prospects who are similar to your converted customers. Wherever possible, please use CAPI or other server-side tracking for that reason alone.

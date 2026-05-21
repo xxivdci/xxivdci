@@ -1,0 +1,115 @@
+Opportunity from Marginal Performance
+-------------------------------------
+.In the last section, we walked through how you can build out your own incrementality measurement program. We started by defining incrementality as the true impact of a marketing lever on your growth outcomes at a given point in time. Compared to other common attribution methods, like rules-based models, measuring incrementality is a more accurate way to assign credit to your marketing levers and determine future investments in them. We then walked through four key steps to build out your own incrementality program: determining potential upside, selecting a measurement method, setting up your testing parameters, and operationalizing your program.
+
+In this section, we’ll continue to talk about measurement—specifically, we’ll discuss measuring marginal performance.
+
+Growth marketers are responsible for optimizing their levers to drive growth outcomes. A critical part of this is measuring performance to inform how much to use each lever—channel, campaign, strategy, and tactic—in your growth marketing strategy, at a given point in time.
+
+For example, Smile Direct Club is a telehealth company that provides teeth straightening care through a mix of virtual and in-person touchpoints. Smile Direct Club’s growth marketing team has a budget they can spend on touchpoints to drive acquisition. Even if the team knows how each lever is performing now, what they really need to know in order to be able to allocate budget across their levers is what will happen if they invest more, less, or the same into each one.
+
+Another example is Miro, the collaborative whiteboard platform. They likely already know that email adds value as a lever—for example, they see a spike in platform visits and engagement after sending educational and promotional content via email. However, the question then becomes: how many emails should we send to users? The goal is to get them thinking about Miro enough to be convinced to go to the website, without feeling like the emails are spam and unsubscribing.
+
+This “how much” question is important to consider when optimizing your growth marketing strategy. However, many growth marketers take an unrefined approach to answering it. It can be tempting to look at average performance to determine how much to pull your marketing levers. Here, we define average as the total impact divided by the total input. Averages are so prevalent that sometimes growth marketers look at them without even knowing that they’re averages.
+
+For example, monthly open rate looks at the total opens from a given month across campaigns, and divides that by the total number of emails sent that month.
+
+Similarly, revenue per customer takes your total revenue and divides it by your customer base. This metric will tell you the dollars you get from each customer on average.
+
+Averages are tempting to use because they’re easy to understand and the data needed to calculate them is typically readily available. But averages are misleading.
+
+Let’s look at our monthly open rate example. Here, we would know what to expect on average in a given month. But we don’t know whether that open rate changes depending on the campaign, messaging, and creative that we’ve used.
+
+Similarly, if we look at our revenue per customer metric, it could hide the fact that the vast majority of our customers pay nothing, while a handful make large purchases. It also doesn’t tell us whether certain types of customers tend to pay more or less than others, and may or may not be more responsive to emails at points in their lifecycle. Averages would work well if you could always expect the same amount of impact for every dollar spent or email sent.
+
+But in reality, marketing levers follow an s-curve of effectiveness. This means that at any one point in time and level of effort invested, you could be facing one of the following situations. You might see increasing returns, where as you input more resources, you get increasingly more output. Or diminishing returns, where as you input more resources, your marginal performance begins to taper off. And it’s also possible to see negative returns, where as you input more resources, you get less output. Most marketing levers will face diminishing marginal returns at some point, even when the average performance looks okay.
+
+This happens for a few reasons. The first is, message frequency. Each additional touchpoint with a customer tends to be less effective at changing the customer’s perception or behavior.
+
+For example, the first time someone sees a targeted Instagram ad for Capsule, the digital pharmacy, they might stop, read the caption, and tap “Learn More” to check if they deliver in the user’s area. But by the fifth time they see the same or a similar ad, it offers nothing new and they’ve already done their research, so they’ll likely scroll past it.
+
+Another example might be Notion, the project management and note-taking product. Notion sends a variety of re-engagement emails to users: notifications, product updates, product educational materials, and virtual event invitations. The first time a user receives a notification or product update email, they’ll likely pause to read the full message and then re-enter the product to address the notification or try out a new feature. But there are limitations on how much time users need to spend in the tool to collaborate and work effectively in it. Once users are at that point, the additional touchpoints are more likely to be skimmed or left unread.
+
+The second common reason for diminishing returns is audience expansion. As your acquisition strategy evolves and you expand outside of your core audience, it becomes harder and more expensive to convert those potential users or customers.
+
+Early customers usually have the strongest natural alignment to the use case for your product. As you expand from your target audience to a diverse mass audience, your acquired customers are often less aligned to the core use case for your product, which means they require additional investment to be convinced to convert.
+
+And the third common reason we see behind diminishing returns is changes in marketplace dynamics. Paid channels are often set up like marketplaces, where inventory costs more as you try to buy more of it, and prices change depending on whoever else is looking for that audience. As such, each additional dollar you invest, especially on common target audiences, tends to get you fewer ads, and therefore fewer returns. Beyond this, it’s common to see auction costs increase in general as the channel matures.
+
+Averages don’t capture diminishing marginal returns. Instead they assume that every additional dollar or email will yield the same impact as the last one. Because of this, growth marketers are left wondering: is another dollar or message too little? Too much? Or just right?
+
+If a marketing lever is profitable on average it means it’s highly likely that some portion of your dollars are being spent unprofitably. Let’s say your average return-on-ad-spend target is 2 to 1; that is, for every dollar you spend, you want to make $2. But this is an average. In practice, this might mean that for some of the dollars you put in, you’ve made $4. But for the next dollar you spend, you might only make $2.50; for the one after that, $1.50; and less and less after that. Growth marketers who rely on averages leave money on the table, and they don’t question their performance, because the average looks okay. Though this is a simple example, growth marketers often fall into this trap when analyzing marketing efficiency averages across channels or campaigns and creative performance within campaigns.
+
+Focusing on average performance puts growth marketers in a reactive position. They only adjust their strategy once average performance starts to decline. At this point, the marketing lever is well past its prime and has likely been exhibiting diminishing impact for the same dollars or effort invested.
+
+So growth marketers need to know how to identify when they’ve reached the point of diminishing returns, or gone past it,  in the s-curve, and adjust their strategy accordingly.
+
+So what should growth marketers do instead of relying on averages? They should measure and optimize based on marginal performance. Marginal performance is the effectiveness of your marketing levers at different levels of investment or usage. Marginal performance captures the s-curve of effectiveness for your marketing levers, while average performance does not. It enables you to be proactive, rather than reactive, in your growth marketing strategy. In this section, we’ll show you how to measure and operationalize marginal performance for your growth marketing strategy.
+
+First, we’ll walk through two common use cases for marginal performance across acquisition and lifecycle channels. In the remaining lessons, we’ll walk through the steps for collecting marginal performance data for these two purposes. Second, we’ll talk about measuring marginal performance for acquisition strategies, starting with defining the metric that you’ll use to measure marginal returns. Third, we’ll discuss the different ways to measure that acquisition marginal performance metric, as well as how you can choose the best approach for your use case. And fourth, we’ll show you how you can measure marginal performance for your lifecycle strategies. You can build out your plan for measuring marginal performance as we go in the “Marginal Performance” tab in the Metrics and Measurement template(opens in a new tab).
+
+Let’s start by showing you how you can use marginal performance across your acquisition and lifecycle strategies. We’ll start with acquisition, using Monday.com(opens in a new tab) as an example. Monday.com(opens in a new tab) is a customizable web and mobile work management tool. The growth marketing team operates on a set of paid channels that they use to bring potential customers into the product. They’d like to know whether the amount they have invested in each channel is the right amount, or if they need to increase or decrease it. For the sake of this example, let’s assume Monday.com(opens in a new tab) uses a 33% return rate as their target metric—meaning that after they remove costs, like ads, sales commissions, cost of goods sold, and cost of building product, they ultimately get to keep at least 33% of the new revenue generated.
+
+This table is how Monday.com(opens in a new tab) tracks its current channel investments. Average cost per is the amount they currently pay per impression or customer.
+
+Spend is the average cost per multiplied by the number of impressions purchased.
+
+Revenue is the dollars generated through customer acquisition, adjusted for incrementality, based on first-term average contract value.
+
+Gross return takes the revenue and subtracts spend.
+
+- And net return is what they ultimately keep after removing other costs, like product and sales commissions
+
+One note before we move on. Different businesses will use different metrics to analyze marginal returns, depending on their investment thesis. We’ll cover this in more detail in the next lesson; for now, let’s assume that Monday.com(opens in a new tab) wants to focus on net return.
+
+This table currently captures average performance. Some growth marketers would be tempted to say “we’re doing a great job!” and stop here. However, growth marketers should really be focused on how much better they could be doing if they altered their investments. They can answer this question by looking at what would happen to net returns if they decreased or increased their average cost per for each channel.
+
+Let’s look at what happens when we decrease costs by 10%. Relative to the original state: net return from channels like SEM, LinkedIn, and direct mail increase; net return from Facebook, YouTube, and programmatic display all decrease; and on average, net return only slightly decreases.
+
+Now, let’s look at the results when we increase by 10%. Channels like Facebook and programmatic display have higher net return, while all others show a lower net return.
+
+Pulling all of this together, we can identify the scenario that resulted in the best net return for each channel. This will inform how Monday.com(opens in a new tab) should adjust its investment. They should decrease cost per on SEM, LinkedIn, and direct mail.
+
+They should increase cost per on Facebook and programmatic display.
+
+And they should keep average cost per the same on YouTube.
+
+If we make those adjustments, the new portfolio’s spend is lower than original spend, and net returns are 16% higher than the original returns. So, that’s how measuring marginal performance can improve your acquisition strategy. Now, let’s talk about lifecycle.
+
+One of the most common pitfalls in lifecycle marketing is assuming that more touchpoints equals more revenue. When you’re using paid channels, this might be true. Running more ads will give you more impressions, which should hopefully drive more traffic and conversions. And there’s less risk when applying this on paid channels. If a customer sees more ad placements, they don’t turn off that channel or become less likely to convert, even if each additional ad is less effective.
+
+A second pitfall is that it’s easy to continue adding touchpoints, even without results. You have more control and lower variable costs on owned channels, so adding an additional touchpoint is easy. It doesn’t typically need to go through as much scrutiny as an increase in paid channel investment would.
+
+- Growth marketers who adopt this mindset may find it hard to see any downside associated with adding more lifecycle marketing touchpoints. But unlike with acquisition, overuse of these levers can lead to permanent negative consequences for your growth outcomes. While a potential customer who sees too many ads on Instagram will likely just scroll past, a user who receives too many emails can unsubscribe, preventing that channel from being used again to drive engagement and retention. Our program collaborator Brittany Bingham has witnessed this firsthand. She says, "Frequency is so important in lifecycle marketing because there's a sense of finality to it that doesn't exist in acquisition. As soon as someone unsubscribes, you've lost every other opportunity to have a touchpoint with them on that channel."
+
+- Understanding marginal performance requires a mindset shift from “more touchpoints equals more revenue” to “the right number of touchpoints maximizes the positive while minimizing the negative.” As our program collaborator Mark Fiske says, “Because lifecycle channels don’t have a monetary variable cost, you can’t look at them the same way you look at paid media. Otherwise, your analysis will almost always tell you to send more emails. Instead, we need to look for the inflection point in positive and negative outcomes in our data.”
+
+Let’s walk through an example of how you can use marginal performance to inform your lifecycle strategy. Let’s say you’re on the growth marketing team at Duolingo, and you oversee the lifecycle strategy. Duolingo’s lifecycle strategy aims to bring users back into the app to complete language lessons. It does so primarily through push notifications and emails.
+
+Since these are owned channels, the growth marketing team is less concerned about the cost of sending another notification or email. Instead, they want to make sure they only use the channel so much as it motivates users to enter the product and work on a lesson. Too many notifications or emails could lead users to opt out of notifications or unsubscribe, which ultimately could negatively impact customer engagement, retention, and LTV.
+
+To address this, Duolingo will establish brand guardrails—in other words, thresholds for how many touchpoints a user can receive from an owned channel in a period of time. These guardrails will prevent Duolingo from creating too many touchpoints and degrading the user’s experience.
+
+Duolingo can measure marginal performance to identify the optimal communication frequency for the users they reach via email and push notifications. They’ll do so by building a hypothesis using qualitative factors, and then pressure testing those estimates using real user data. Let’s start with Duolingo’s guardrail hypothesis. They would first select which user segment they wanted to focus on for this particular guardrail. In this example, let’s imagine Duolingo is focused on a segment of its most active learners—people who have demonstrated repeated use but could use marketing nudges to remind them to practice or increase their frequency of use.
+
+Qualitatively, Duolingo knows from mapping out its use case that this segment has a natural frequency that is daily or weekly. High intent users who have signed up for a course will likely experience the use case problem—that is, saying to themselves, “I want to become more fluent in this language”—on a pretty frequent basis.
+
+However, Duolingo also knows that its product’s core value is to teach a language, and that daily practice significantly boosts knowledge retention. They also have a recognizable and well-liked brand persona, which may influence a user’s tolerance for touchpoints from Duolingo vs. other comparable products. Based on an understanding of the user, the brand, and the product, Duolingo might set its guardrail hypotheses at no more than two notifications per day for push notifications, and no more than three emails per week for emails.
+
+Quantitatively, the team can then go about validating these hypotheses. They might choose to set up a holdout test that compares the retention and engagement of users that receive two emails per week to those that receive three. Or, instead, they might set up a dashboard of performance metrics and see how metrics change based on different email or push frequencies over time.
+
+Let’s say one of Duolingo’s North Star metrics is weekly active users, or WAU. This becomes the positive impact metric to monitor. On the other hand, Duolingo monitors counter metrics to avoid over-optimizing. For email, this would be unsubscribe rate; while for push, it would be opt-out rate. By plotting out the impact of different frequencies on the dashboard, Duolingo can confirm or reject its hypotheses on frequency guardrails.
+
+For example, let’s say that WAUs taper off and unsubscribe rate spikes after three emails are sent in a given week. This data suggests that the guardrail of no more than three emails sent per week is one that captures the optimal WAUs without spiking unsubscribes.
+
+For push, let’s say that there was relatively little change to WAUs by sending more push notifications. Here, the data suggests that more than one notification per day does not drive additional WAUs.
+
+The versatility of marginal performance is what makes it exciting for lifecycle strategies. With this information, Duolingo now has an idea of how much its users on each channel benefit from additional touchpoints. But they can also use marginal performance to understand their users and strategies at a deeper level.
+
+In this example, Duolingo was focused on an active user segment. But Duolingo can also develop these estimates for other user segments. They could segment by language or course difficulty level. They could also assess different thresholds for power vs. casual users, or travelers vs. students vs. other adult learners.
+
+Similarly, Duolingo could estimate the efficacy of specific email campaigns, instead of looking at all email touchpoints. Using our example above, if they know that users are accustomed to emails three times per week, and one email campaign performs best when sent two times per week, then they can slot an email from another campaign into the third slot for that week.
+
+These marginal performance slices are one critical input into a lifecycle marketing strategy that communicates effectively with users across lifecycle channels.
+
+So, we’ve walked through two use cases for marginal performance. In the next few lessons, we’ll explain how you can measure marginal performance for your own acquisition and lifecycle strategies. At the end of this section, you’ll be equipped with the tools necessary to use marginal performance measurements to build more effective growth marketing strategies that drive outcomes. Let’s dive in.

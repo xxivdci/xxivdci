@@ -1,0 +1,97 @@
+In the previous lesson, we looked at a case study from Yext wherein they invested heavily in a national brand campaign. Since Yext’s approach to testing was more sophisticated than their tracking and baselining could support, they weren’t able to observe a significant shift in brand awareness or brand perception. To avoid situations like this and effectively evaluate the impact of brand marketing, make sure that the sophistication of testing and modeling does not exceed that of tracking and baselining.
+
+To explore this further, let’s turn to our next case study. This lesson will focus on Kevan Lee’s experience at Buffer.
+
+First, we'll provide the background you need on Buffer's business at the time of this case. Then, we'll explore the state of their impact pillars at the time. And finally, we'll look at how they evaluated impact. Let's start with some background on Buffer's business.
+
+Buffer is a social media marketing platform for brands and businesses. At the time of this case, Kevan Lee led their marketing organization. Kevan is a seasoned marketing leader with over a decade of experience, primarily in B2B SaaS technology.
+
+When Kevan first joined Buffer, the company focused on B2C, catering to power users on Twitter, personal brands, and influencers. Buffer provided these customers with a tool for managing social media posts.
+
+As the company looked towards its next phase of growth, they executed two phases of repositioning. First, they pivoted from B2C to B2B in 2015, focusing on small and medium-sized businesses. Then, Buffer repositioned again in 2019. They narrowed their focus from small and medium businesses generally, to direct-to-consumer - or DTC - brands specifically. The DTC audience was a strong fit. Data indicated that these companies were highly invested in using social media to build their brands, and Buffer’s product matched this use case. The tool provided an efficient way for companies to build a consistent brand across social media platforms.
+
+In order to drive acquisition amongst DTC companies, Buffer decided to invest in brand marketing.
+
+They already had strong awareness within the social media management product category, because when Buffer repositioned from B2C to B2B, they invested in content marketing and PR.
+
+Now, they needed to improve consideration. Through stronger messaging that reinforced the new positioning, Buffer believed they could increase consideration. In turn, this would drive acquisition.
+
+In response, Kevan developed a collection of brand marketing initiatives that called for direct investment in owned media and paid media touchpoints. With owned touchpoints, Kevan honed in on Buffer’s website. The team highlighted DTC customers using logos and case studies.
+
+Another owned touchpoint that he leaned into was Buffer’s blog. The team published more content on DTC-oriented topics and iterated on their SEO strategy to increase the visibility of their posts on search. The team also leveraged the blog for thought leadership, publishing pieces on how "social media is not for clicks" and interviews with DTC brand leaders.
+
+For paid touchpoints, Kevan led the team in running a national podcast campaign. The campaign included 5 episodes that were released weekly over a four-week period, with two episodes debuting during the first week of the campaign. The podcast, entitled “Breaking Brand,” went behind-the-scenes with an agency called Pattern Brands as it set out to build a direct-to-consumer business and launch its first brand to market.
+
+To support the podcast campaign, Buffer ran campaign-related content on its owned channels, including email, its blog, and social media. The team also leveraged earned media, working with PR and media outlets to get press mentions about the podcast. Buffer also engaged in teamwork. They partnered with the DTC brands and influencers featured on the podcast to co-author and publish social media content surrounding each episode.
+
+With context set, we can now think about Buffer’s impact pillars, and how these affected their ability to evaluate their brand marketing initiatives. Let’s start with our infrastructure pillars: tracking and baselining.
+
+When it came to tracking, Buffer was already tracking a range of metrics. This included: business metrics like revenue, number of users, number of new trial starts, and lifetime value; marketing metrics like qualified leads and website conversions; channel metrics like blog traffic and time on site; and media, including content syndication and press mentions, as well as social media reach and engagement.
+
+Where possible, Buffer utilized cookies and UTM parameters to assist last-touch attribution.
+
+Altogether, this tracking enabled Buffer to establish robust company-level baselines. Buffer also tracked brand metrics by running a quarterly brand survey. The brand metrics tracked included awareness, loyalty, and advocacy.  This enabled Buffer to establish brand-level baselines.
+
+To get a more complete view on the touchpoints customers were interacting with, Buffer also leveraged first-touch attribution. Using tools like a signup survey, the team asked customers how they heard about Buffer. This enabled the team to understand what touchpoints were raising awareness.
+
+However, because Buffer hadn’t instrumented multi-touch attribution, there were gaps in their ability to follow customers throughout their journeys.
+
+Considering these points together, we can describe Buffer’s tracking and baselining pillars as having moderate sophistication.
+
+Now, let’s look at Buffer’s testing and modeling pillars. When it came to testing, Buffer regularly ran A/B tests on their website to understand how landing pages performed. They also regularly tested other owned channels like email and the blog. Although less rigorous, the team ran pre- and post-tests for brand initiatives. Given Buffer’s testing habits, we can describe their testing pillar as having moderate sophistication.
+
+When it came to modeling, Buffer maintained forecasts for what brand marketing was expected to contribute to marketing’s overall performance forecasts. They had not yet developed capabilities to estimate the impact of brand marketing on the company’s overall revenue or long-term financial forecasts. This means we can describe Buffer’s modeling pillar as having low sophistication. Now, let’s take a step back and consider all four of Buffer’s impact pillars.
+
+The tracking, baselining, and testing pillars had moderate sophistication, while modeling had low sophistication.
+
+Since testing and modeling were not more sophisticated than tracking and baselining, Buffer was positioned to effectively evaluate the impact of their brand marketing.
+
+Now, let’s take a look at how Buffer evaluated the impact of their brand marketing. Recall, Kevan developed a collection of brand marketing initiatives in order to drive acquisition amongst DTC companies.
+
+For the rest of this lesson, we'll focus on the national podcast campaign and see how Kevan evaluated the impact of this brand marketing initiative.
+
+To evaluate impact, Buffer treated the podcast campaign as a pre- and post-test. The plan was to run the campaign and compare DTC acquisition and brand consideration after the campaign with baselines established before the campaign.
+
+Buffer established its DTC acquisition baselines by combining two sources of historical data. First, Buffer already had baselines for the number of DTC customers being acquired. And second, Buffer had run podcast campaigns before, so they already had baselines for what this channel contributed to acquisition. Buffer believed they could bring their historical understanding together to establish a DTC acquisition baseline for this campaign.
+
+Buffer also believed that they would be able to cleanly attribute incremental lift in DTC customers to the podcast campaign. That’s because Buffer was not running any other brand marketing campaigns at the same time as the podcast campaign.
+
+With a testing approach in place, Buffer identified the metrics that they needed to track and measure. This included podcast performance, specifically the number of podcast listens, downloads, and clicks to the campaign landing page, and DTC content being distributed via their emails, blog posts, and organic social.
+
+Buffer also needed to measure the social media metrics associated with their influencer marketing partnerships. Finally, the team tracked their signup survey, which indicated if a podcast episode brought a customer to Buffer. Kevan says, “We knew that the signup survey was not representative of the overall impact of this podcast, and so we also considered changes in direct traffic and branded search to assess the incremental lift that the podcast drove.”
+
+Although the final episode of the podcast aired during the fourth week of the campaign, Buffer continued to track the campaign and attribute performance to it for four more weeks. In total, this brand marketing initiative lasted for two months.
+
+This approach enabled Buffer to measure the incremental impact of the podcast on the key company-level metric, acquisition of DTC customers. To understand this better, let's look at hypothetical investment numbers that illustrate how Buffer quantified impact.
+
+Buffer invested about $20 thousand dollars producing the podcast episodes. Distribution had no cost since the podcast was made available to listeners via the platforms Apple Podcasts, Spotify, and Anchor. And as previously mentioned, Buffer supported the podcast through owned media, earned media and partnership agreements, so marketing costs were marginal as well.
+
+Now let’s think about the return Buffer saw from the podcast campaign.
+
+Here we can see Buffer tracked actual DTC trial starts against the trial starts baseline for each week of the campaign.
+
+Using a benchmark for conversion from trial start to customer, Buffer determined their lift in DTC acquisition.
+
+Layering in Buffer’s average customer LTV, Buffer could quantify total revenue impact.
+
+Factoring in Buffer’s campaign costs, they were able to quantify a positive return on investment.
+
+While the data shown here is illustrative to protect Buffer’s privacy, this depiction helps us understand how Buffer evaluated the impact of the podcast campaign. However, this was only partial impact that indexed on the campaign’s short-term impact. Recall, Buffer also wanted to shift consideration amongst the DTC segment. They hypothesized that doing so would also play a role in driving acquisition.
+
+But consideration wasn’t a metric that Buffer tracked via its quarterly brand survey. Also, brand metrics, like consideration, generally take longer to move than just a couple of months.
+
+So to understand the podcast campaign’s impact on consideration, Buffer looked at click-through rates on the campaign-related content distributed via email and the blog. Buffer observed lifts in CTR across these touchpoints, which told them directionally that the campaign had shifted consideration.
+
+In the end, Buffer deemed its podcast campaign a success. They had quantifiable evidence that the campaign drove acquisition, as well as directional evidence that the campaign shifted consideration.
+
+It’s important to recognize that the state of Buffer’s impact pillars influenced what brand marketing impact Buffer was—and was not—able to evaluate.
+
+For example, while Buffer could quantify and attribute DTC trial starts and acquisitions to the podcast campaign, this was restricted to an eight week timeframe. Similarly, while their signup survey helped them complement last-touch attribution with first-touch attribution, without multi-touch attribution, Buffer was unable to capture the full impact of the podcast campaign. Buffer also wasn’t able to quantify the impact the campaign had on consideration, since this wasn’t a brand metric that they tracked.And overall, none of their results could be considered statistically significant.
+
+Still, these results are better than none at all. Kevan says, “Companies should evaluate brand campaigns with whatever level of measurement, tooling, or resourcing they have. Don't let shortcomings in your capabilities be an excuse not to evaluate impact.”
+
+Many brand marketers may find themselves working with impact pillars of moderate sophistication. In this position, it’s key to understand the limitations you face and align with stakeholders about what impact you can and cannot prove.
+
+If your company wishes to measure brand marketing with greater fidelity, then pillar sophistication must increase. If given this opportunity, align with stakeholders on the capabilities needed to yield desired measurement outcomes.
+
+In the next lesson, we’ll turn to Netflix and see how a company can evaluate the impact of brand marketing with greater fidelity when their impact pillars are more sophisticated.

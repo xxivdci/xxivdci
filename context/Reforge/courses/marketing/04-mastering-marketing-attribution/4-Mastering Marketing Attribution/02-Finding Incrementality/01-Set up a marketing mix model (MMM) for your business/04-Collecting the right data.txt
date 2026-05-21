@@ -1,0 +1,23 @@
+Once you've picked a target metric, you need to start collecting all the marketing and other variables that may have an impact on that target metric. The data you use for MMM will have a much bigger impact on the results you get than the model itself.
+
+Consider all your paid, owned, and earned marketing channels. E.g., advertising (online and offline, brand and performance), events, organic social, email, content marketing, sales outreach, partners.
+
+Start with one input metric per channel, but consider merging or splitting them as you iterate. This decision should be based on the underlying marketing strategy. For example, it's possible you have both audience building (reach focused) and conversion (activation-focused) ads on Facebook. In this case, it's useful to split those into separate input metrics.
+
+Collect two data points for each input metric - impressions and costs. We recommend using impressions as the core input metric. Costs are used for all the return on investment calculations. In some cases, e.g., where impressions data isn't unavailable, it's possible to use cost data in the place of impressions data.
+
+Collect at least two years of data with daily or weekly aggregation. Monthly aggregations reduce the number of data points and will necessitate a longer period (four to five years).
+
+In addition to your marketing input variables, consider including other variables that might impact your target metric. For e.g., a financial services firm might want to include interest rates and an ecommerce firm might want to include an index of prices. Think deeply about potential relationships between those variables and your target metric before including or excluding them.
+
+For advanced businesses with multiple geographies, products, or brands, it's worth developing multiple models to get a more fine grained understanding of marketing investments and their impact on your target metric.
+
+In conclusion, accurate, comprehensive, and up-to-date data is vital for effective Marketing Mix Modeling. In today's environment, with a modern data stack, it's possible to automate data pipelines to ensure near-real-time data collection.
+
+Common Mistake
+
+Often teams add inputs representing activities that may have happened after the target metric. For example, if an email is sent out after the first order is placed on an ecommerce website, you shouldn’t include that volume of emails as an input in the model for new customers because the email can’t possibly have caused the order.
+
+Tip
+
+Please consider setting up automated data pipelines with your data engineering and analytics team to make this step easier. Tools like Fivetran and Funnel make this relatively easy and the automation allows you to refresh your model whenever you want.

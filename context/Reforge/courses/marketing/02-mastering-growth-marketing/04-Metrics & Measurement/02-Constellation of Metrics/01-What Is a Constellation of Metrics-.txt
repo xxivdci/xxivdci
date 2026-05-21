@@ -1,0 +1,43 @@
+What Is a Constellation of Metrics-
+-----------------------------------
+.Growth marketers are data-driven by nature. They obsess over metrics, and know how to work with data to optimize a single channel, strategy, or moment in the customer lifecycle.
+
+Defining the right metrics is the first step in effectively leveraging data to make informed growth marketing decisions. There are two types of metrics growth marketers need to know well: North Star metrics and input metrics.
+
+North Star metrics are the metrics that measure the success of our growth marketing strategy. These metrics should measure outcomes in our growth model.
+
+Products almost always have multiple North Star metrics to capture the many dimensions that determine a business’ health. The most common North Star metrics are for acquisition, retention, and monetization. Growth marketing teams may focus on all or some of those North Star metrics. Even when you aren’t directly responsible for choosing North Star metrics, you need to be able to influence the leaders who make those decisions. This means that you need to develop a strong perspective which enables you to push back if the metric doesn't represent the right outcomes.
+
+Input metrics represent the actions that drive your North Star metrics. They should be leading indicators that cause, or are highly correlated with, our North Star metrics.
+
+We need input metrics because you can’t focus exclusively on North Star metrics—they’re too big, too broad, and not actionable. Think of North Star metrics like the scoreboard in a game. To win the game, of course you want to score more points. But just saying “score more points” isn’t a strategy. It’s an outcome. To score more points, you need to design the plays that will get you that score. These plays are our input metrics. They’re the actions that drive the score. You should monitor North Star metrics to ensure you’re driving the right growth outcomes, but your growth marketing strategy should focus on the input metrics you can directly influence.
+
+- Andrew Silard, SVP at Grove Collaborative, observes that, “You can’t set Lifetime Value as your retention leader’s goal. Even though that’s what the team should contribute to, a growth marketer’s job is to try to find the best leading indicators of those metrics for their team to then work with.”
+
+Together, North Star metrics and input metrics form the constellation of metrics that growth marketers monitor and optimize in order to drive growth outcomes.
+
+There are two key reasons why growth marketers need a well-defined constellation of metrics. The first is that these constellations build team alignment. Input metrics set priorities and make driving growth outcomes actionable day-to-day. Identifying the right input metrics to move builds alignment on how the team should drive growth.
+
+- And the second reason that these constellations are important is that they drive growth outcomes. North Star metrics are the bridge between what growth marketers work on day-to-day, and which growth outcomes ultimately move based on that work. They exist to make sure that what growth marketers prioritize is actually driving growth outcomes. As Andrew says, “The thing that is characteristic of high-performing growth marketing teams is that they all have very clear metrics that very directly tie back to the growth model and growth economics.”
+
+So, metrics are at the core of how growth marketers operate. They define what success looks like, and how to achieve that success. Because of this, defining the wrong metrics can lead to big problems.
+
+- But many growth marketers don’t define a constellation of metrics. Instead of laying out their full constellation of metrics, many growth marketers remain hyperfocused on the local metrics that drive performance for a specific channel, campaign, or tactic. This lens may lead to short-term success for specific growth marketing levers, but it can ultimately lead growth marketers to fail at driving the growth outcomes that matter most to the business. As Andrew reminds us, “Growth marketers have an exceptional optimization mindset. However, sometimes they work really hard to optimize things that just don’t matter.”
+
+When metrics are focused on the wrong outcomes, or are poorly defined, this leads to misaligned incentives and mismanagement of time and channel resources.
+
+One common example of this is when growth marketers focus their teams on free trial sign-ups instead of bill-thrus. The team might be successful in optimizing those sign-ups, but the end result won’t necessarily tie to outcomes,  like revenue or active users, that the company actually cares about driving. Another example might be a team that increases email open and clickthrough rates with a neutral or negative impact on the number of active users. We can see that when the metrics are focused on the wrong outcomes, growth marketers might be able to hit their local metrics, while still missing the broader growth marketing outcomes.
+
+But even growth marketers who do begin to define their constellation often struggle to ensure that the constellation is properly connected. There are two common mistakes we see growth marketers make when constructing their constellation. On one hand, they might choose input metrics that don’t actually drive the North Star metrics.
+
+And on the other, they might optimize one metric at the expense of other inputs that also impact the North Star metrics.
+
+- This is even more challenging and important to get right for lifecycle and retention marketing, where ownership of North Star metrics and input metrics may be split across product and growth marketing. Without a global viewpoint on which metrics you’re impacting, or are impacted by, growth marketers won’t be able to successfully drive growth outcomes. Our program collaborator Brittany Bingham notes that, “When defining lifecycle input metrics, you need to make sure you're not setting your targets solely on the basis of what is directly under marketing's control, but actually having shared accountability for the constellation established across the product and marketing organizations.”
+
+In this section, we’ll walk through how to define your constellation of metrics, starting with the outcomes you want to drive.
+
+We’ll begin by defining your North Star metrics. These are growth marketing’s output metrics that drive the growth model. Effective strategies begin with the end in mind, rather than starting with the inputs we have available. Our North Star metrics identify the outcomes we want to accomplish.
+
+Then we’ll walk through how to back into your input metrics based on your North Star metrics. These “ground level” metrics are the ones that are granular enough for you and your team to optimize day-to-day. We’ll also identify some common pitfalls, and show you how to avoid them in your own constellation.
+
+By connecting the dots between your inputs and North Stars, you can be more confident that the work you focus on day-to-day will actually bring you closer to the growth outcomes you want to achieve. Let’s get started.

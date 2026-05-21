@@ -1,0 +1,43 @@
+Module Recap- Metrics & Measurement
+-----------------------------------
+.Data-driven decision-making is at the foundation of a strong growth marketing strategy.
+
+Growth marketers use performance data to build new strategies and improve them over time. It takes the guesswork out of determining what’s working and what’s not, and it gives growth marketers the evidence they need to get buy-in from other teams on a new or updated approach. And because it’s at the core of how growth marketers make decisions, it’s really important to get it right.
+
+But there are many unforeseen complexities growth marketers face when they move into roles that require them to define what data they care about and, in some cases, to go out and measure it themselves. One challenge is defining the right metrics to focus on day-to-day. Growth marketers often don’t connect those ground-level metrics to the growth outcomes they care about driving. Another challenge is measuring success across the growth marketing portfolio. Growth marketers often get stuck trying to figure out the best way to measure how much each marketing lever contributes, or what level of investment drives optimal performance. And because the value of conducting these measurements isn’t always clear, they instead use readily available, yet less accurate, data to inform their decisions.
+
+In this module, we walked through frameworks to help growth marketers overcome these challenges with metrics and measurement. We started by introducing the constellation of metrics: a collection of input and output data points that growth marketers monitor and optimize in order to drive growth outcomes.
+
+To tie your constellation together, you need to start with the end in mind: define your outputs, and then walk backward into the inputs that drive those outputs.
+
+We call these outputs North Star metrics. These are the primary outcome metrics that measure the success of our growth marketing strategy. As such, they should measure key outcomes in our growth model.
+
+North Star metrics are made up of three components. The first is unit of value, which defines what we’re measuring. The next is quality, which defines what type of value “counts.” Quality measures are a sub-component of unit of value: they modify our unit of value to be more specific or adjust to nuance in the growth model. And the third component is frequency, which defines the relevant timeframe.
+
+The way you define unit of value, quality, and frequency depends on the growth model lever you’re trying to move: acquisition, retention, or monetization.
+
+Acquisition North Star metrics focus on capturing volume of new users. Retention North Star metrics focus on capturing “active” users. And monetization North Star metrics should capture dollars earned.
+
+Once you’ve identified your key North Star metrics, build out the constellation by breaking those outputs down into their input metrics. Drill down until you’ve got a set of actionable input metrics that you and your team can impact directly, and then build your strategies and experiments to move those metrics.
+
+These input metrics are often “slices” of your North Star metric that make it more actionable. You can slice in five different ways: by action, by use case, by channel, by product or product feature, or by market or geography.
+
+There are two common pitfalls to avoid when building your constellation. The first is using vanity metrics, or input metrics that don’t actually drive the North Star metrics. You can avoid these by running correlation analysis to confirm that the inputs actually cause or correlate with the North Star metric. And the second is optimizing one metric with unintended consequences. You can avoid this by defining counter metrics, or counterbalances to your defined North Star metrics and input metrics. These are data points that capture the externalities associated with optimizing your defined input metrics.
+
+After building out the constellation of metrics, we shifted our attention to measuring incrementality. Incrementality captures the true impact of a marketing lever on your growth outcomes at a given point in time.
+
+We can measure incrementality to get a better read on performance by assessing the difference in behavior between people who were exposed to marketing on the channel and people who were not. This is the best way for growth marketers to approach attribution, or the process of assigning credit to marketing levers for investment purposes.
+
+We walked through the four steps to building out an incrementality measurement program. First, determine the potential upside of measuring incrementality. Next, select a measurement method by choosing the most accurate method available to you based on the level of resources you’re able to dedicate. Then set up your measurement parameters by estimating sample size and test length. And finally, operationalize your program by making the insights actionable and determining how often you’ll refresh estimates.
+
+The last section in this module focused on measuring marginal performance, which is the effectiveness of your marketing levers at different levels of investment or usage.
+
+Marginal performance captures the s-curve of effectiveness for your marketing levers, while average performance does not. As such, it enables you to be proactive instead of reactive in your growth marketing strategy.
+
+Marginal performance is valuable for optimizing both acquisition and lifecycle strategies. You can use marginal performance to adjust your investments in acquisition marketing levers like paid channels. You can also use it to determine the efficacy of lifecycle campaigns and prioritize different campaigns in your lifecycle strategy.
+
+The process for measuring and operationalizing marginal performance looks different depending on whether you’re using it for acquisition or lifecycle purposes. For acquisition, you should start by defining your marginal performance metric as total revenue, net returns in dollars, or net returns percentage. The right metric will depend on your investment thesis as defined in Module 2. Then, you need to select a measurement method, using our “accuracy vs. level of effort” map.
+
+For lifecycle, you should start by developing a hypothesis using qualitative factors, and then validate this through a selected measurement approach. Next, you can set up your dashboard of metrics by defining the impact metrics and counter metrics that you care about. Finally, operationalize your results at the channel-level, campaign-level, or both.
+
+With this module complete, we now have the frameworks necessary to define and measure success across the growth marketing portfolio.

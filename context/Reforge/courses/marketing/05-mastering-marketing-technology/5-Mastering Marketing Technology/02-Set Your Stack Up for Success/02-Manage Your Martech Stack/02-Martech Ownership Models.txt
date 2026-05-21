@@ -1,0 +1,139 @@
+In the previous lesson, we covered the six core competencies that empower tech companies to do martech well; we also discussed how to build these competencies.
+
+You might notice that we haven’t said anything yet about where exactly those competencies should show up across an organization, nor about who owns the martech activities that are associated with each competency.
+
+That’s the subject of this lesson, where we’ll explore where exactly martech fits in an organization, which martech competencies must be present, and who are the ideal players for managing martech responsibilities. We can group these topics under the category of martech ownership.
+
+Adopting effective martech ownership sets you up to establish and manage an evolving martech function that can effectively maintain the durability and scalability of your martech stack.  Martech ownership is particularly challenging because martech doesn’t neatly fit into one business unit; it spans across the entire org, including product, engineering, marketing, IT and legal.
+
+In fact, Austin recommends that you “Don't think of martech as a specific group or as having a static position on an org chart. Martech relies on a ‘village’ mentality. Without many functions coming together, suboptimal results are expected.” However, the downside of this is that people might not have clarity on who owns what aspects of martech, leading to a bystander effect where martech is left without an owner.
+
+Let’s consider the case of PlushCare, a telemedicine company that Austin advised. When Austin worked with PlushCare, martech ownership was very ambiguous. There was a growth engineer who was informally completing martech tasks, like managing pixels via Google Tag Manager and updating event code via Segment. There was also a paid advertiser who was using many of the tools.
+
+PlushCare lacked a centralized and concerted ownership of martech, which eventually led to paralysis. And when issues arose, like data not matching expectations, not getting captured, or not being sent to the right tool, no one knew whose job it was to investigate these problems.
+
+Additionally there was a common understanding that PlushCare didn’t have the right mix of tools, particularly since no one was in charge of evaluating tools or leading tool procurement. Ambiguous martech ownership impacted PlushCare on a day-to-day level, but it also hampered their ability to improve their martech over time.
+
+For instance, when Austin audited PlushCare’s martech stack, the company was not positioned to act on any of his recommendations because they didn’t have effective martech ownership in place. Reflecting on this experience, Austin says that, “Companies can do all the work of identifying problems, but those efforts are in vain without clarity around who owns implementing solutions.”
+
+As the example shows, it’s critical for martech to always have an owner, but it’s not always clear when to invest in a person or team. That said, martech ownership should evolve over time. So it’s helpful to determine where an organization is in its growth journey and use that as a reference point for making these important ownership decisions.
+
+Since most tech companies have priorities that cluster in similar ways, we can think about them using four archetypes: PMF Discovery, Traction, Growth, and Maturity. We’ll explore each archetype one by one to see how martech ownership should evolve.
+
+The first archetype, PMF Discovery, represents companies that are straddling their market’s problems and their product’s solutions. At this stage, the emphasis is on figuring out what to build, and for whom. These companies are usually small, with fewer than 50 employees, seed through Series A, and generate less than a million dollars in ARR. Overall, these companies have relatively simple businesses, so they can be agile when it comes to adopting or modifying technology.
+
+So for them, martech ownership should lean toward engineering and product, because these companies need to focus on implementing basic capabilities, like event tracking, advertising, and performance measurement. Usually, a product manager or engineer knows how to get these things implemented, so they end up becoming the leader of martech, even if they’re not adept at martech.
+
+The requisite competency for PMF discovery companies is generalized system understanding. Generalized system understanding is foundational for companies who are in the early stages of growth, as they have no time to waste and need to find PMF and use tools to help them in that endeavor.
+
+And while they do also need to engage in capability assessment, tool management, and tool procurement, they don’t need to be fully competent in these areas yet. They just need enough generalized system understanding to do these activities in a minimally viable way. To this effect, Austin says that, “Complete competence isn’t going to get you to PMF, and what’s most important at this stage is staying alive. This looks scrappy; it’s picking up tools and just figuring out how they work. Generalized system understanding enables you to do that.”
+
+Similarly, it’s premature for these companies to invest energy in matters like envisioning the future of the stack or building a martech team. Neither of these will matter if the company can’t find PMF and survive.
+
+A common challenge for martech ownership at PMF discovery companies is that it’s often completely lacking. Without an ownership model for martech in place, knowledge about the stack and how tool choices were made is scattered and at risk of being lost.
+
+This creates inefficiencies for companies down the road, as they’ll need to spend time tracking down the people who made individual martech decisions in order to unearth the rationale underlying those choices. And if there’s been turnover or this context can’t be found, then they may have to make new choices haphazardly, which increases the chance of future rework.
+
+The solution is not to stand up a fully scaled martech function. Rather, set up an effective ownership model in the form of a martech pod, which is an egalitarian model composed of key folks who bring together a relevant mix of martech expertise.
+
+Separately, these folks can only partially own parts of the martech stack and are operating based on siloed information. A pod structure sets up a forum for knowledge-sharing and the opportunity to make decisions together. Pods also make information about ownership visible.
+
+To better understand how martech pods work, let’s turn to Runway, a financial software company where Austin led go-to-market operations and systems. Back then, Runway was a series A company with about 20 employees. Runway had yet to find product-market fit, so their main objective was to build a product that people would buy and use tools to evaluate the few customers they had.
+
+To move quickly, they set up their martech so that it was owned by a pod that included Austin, who brought deep expertise of marketing technology and systems; a colleague who was responsible for sales and customer success; and a colleague from the product function. There were also engineering resources who weren’t in the pod but who were available to action martech decisions made by the pod.
+
+The pod was a small working group, which meant that they could align quickly and execute rapidly, and they always knew who was owning which part of the martech stack.
+
+After achieving product-market fit, companies move into what we call the Traction stage. They may be cash-constrained, but they’re gotten their core business activities, such as product, engineering, marketing, sales, and operations, to a minimally viable state.
+
+These companies usually have between 50 and 200 employees, have raised their series A, B or C, and generate up to $10 million in ARR. As a result, their business has become more complex, and they’ve made some technical decisions that decrease their agility when it comes to adopting or modifying technology.
+
+Martech ownership should sit in the middle of engineering, product, growth, and marketing for traction companies. That’s because these companies need to demonstrate rapid growth, which means reaching more users and customers by running more ads, standing up more channels, and adding new capabilities.
+
+To achieve these goals, companies need to quickly implement tools for advertising, messaging, push, and email, among other capabilities.
+
+They also need to ensure that marketing and growth take a more active role in martech, so that they don’t have to continually turn to engineering and product with their requests. And as growth and marketing use more tools and manage more vendor relationships, they should assume more influence over the martech stack.
+
+The requisite competencies for traction companies build on generalized system understanding by including capability assessment and tool management.
+
+Now, traction companies don’t have bandwidth to fix all of their problems at once, but they do need to make sure that further scaling their martech stack doesn’t create new issues. Capability assessment and tool management help traction companies add tools and vendors that align with their long-term scaling goals in a responsible way.
+
+Like PMF Discovery companies, Traction companies will engage in tool procurement, but don’t need to be fully competent in this area yet.
+
+It’s also not recommended to invest in architecture vision and org management, because while it's important for traction companies to set the stage for what they need to scale martech, it’s still too premature to plan the future of the stack or the team for managing that stack in great detail at this point.
+
+The common challenge for martech ownership at Traction companies revolves around poor architecture choices being made in haste. These decisions might involve poor data planning, such that as a company scales and needs to track more events, instrumentation happens haphazardly and data becomes unwieldy; duplicated capabilities, such that unnecessary tools are implemented that increase costs; hasty vendor selection choices, resulting in bad contracts, overages, and poor indemnification language; data connections between tools being made that create tech debt and poor stack hygiene; and other problematic changes made to the stack due to imperfect knowledge and documentation of how things work.
+
+Martech ownership at traction companies are planting the seeds for martech to become its own fully scaled function one day, so they start to move away from an egalitarian pod structure to more consolidated forms of ownership.
+
+To that end, they might consider hiring a marketing operations manager, martech manager, or electing a product manager to own and manage the martech stack.
+
+At a B2C company, this owner often comes from the growth org, whereas at a B2B company, multiple owners might need to manage both the top and bottom of the funnel.
+
+Consolidation is critical because the work for owning martech can become too overwhelming for a pod of folks who have responsibilities beyond martech.
+
+Let’s consider Ramp, which went through its A, B, and C funding rounds over a two year period of time. During its PMF Discovery phase, a pod composed of growth and engineering counterparts owned martech. This pod included Ramp’s co-founder, who eventually felt that he didn’t have sufficient bandwidth for martech.
+
+As the company moved into its traction phase, martech ownership became the sole responsibility of someone from the product team. Although martech had yet to become a formal department, the new owner was well supported by two designated engineers to help with execution. Under this model, Ramp had someone who could effectively manage tools, control tech debt, and answer all organizational questions about martech.
+
+In our Ramp example, martech ownership shifted from a pod to an individual, a change that was needed as Ramp went from a PMF Discovery company to a Traction company. But it’s important to note that the traction stage is part of the messy middle for martech ownership.
+
+The exact moment for shifting your ownership model will vary, depending on your specific resources and their talents. You’ll know it’s time to change when Martech ownership becomes too overwhelming for a single pod, as evidenced by increasing tech debt or a lack of clarity on how to procure new tools. Some companies may not see evidence of these gaps and will hold on to their martech pod until they evolve into our next archetype: Growth.
+
+After the Traction stage, companies move into what we call the Growth stage. For these companies, cash is not a significant constraint, so instead, they prioritize achieving immediate business objectives tied to growth.
+
+These companies usually have anywhere from 200 to 750 employees, are series D to post-IPO, and generate up to $500 million in ARR. As a result, their businesses become quite complex in their process of growth. Given their scale, Growth stage companies aren’t very agile when it comes to adopting or modifying technology, so for them, martech ownership should move even closer to marketing.
+
+At this point, companies likely have processes around requesting and onboarding technology. And with product usually acting as a gatekeeper to engineering at large organizations, martech tends to drift toward marketing.
+
+For Growth companies, all six core martech competencies are requisite.
+
+Tool procurement is now important because the capabilities you buy or build can have a lasting impact for several years; so given the costs at stake, it’s critical to make wise choices.
+
+Architecture vision is now important because you need to educate many more people about how tools and tech work, and in a scalable way. At this size of company, folks can’t just tap on your shoulder for answers. As you’re building the next version of your martech stack, you need your colleagues to understand and buy into that vision.
+
+Org management is now important because at larger organizations, the potential for inefficiency rises. Therefore, it’s essential to staff appropriately to meet your organization’s needs, while keeping inefficiency at bay.
+
+At Growth companies, functions like security, IT, and legal have become important parts of the business. As the steward of tools and the data those tools hold, martech needs to serve these newer stakeholders. This means that an even broader cross-functional alignment is required for martech now than in previous stages.
+
+An enhanced process is needed to ensure that projects and tasks are well documented, and that all the folks who need to be brought along for the journey are accounted for.
+
+All in all, martech needs to be more formal in nature, so by the Growth stage, companies will have outgrown their martech pod model. The appropriate ownership model may manifest as consolidation within an individual who has designated support, akin to what Ramp did during their traction phase. Alternatively, you might see a formal martech team start to take shape.
+
+This is what has happened at Plaid, a fintech startup, that raised its series D in 2021 and was estimated to be generating less than $500m in annualized revenue as of 2023.
+
+As a Growth company, Plaid established a formal martech team that reported up into the head of growth marketing. The team consisted of a couple of generalists who focused mostly on the website, email, CRM, and offsite retargeting.
+
+This martech team worked closely with key counterparts, including growth marketers who regularly used martech tools, analytics for audience lists, and a sub-team within engineering that was dedicated to supporting martech needs. Both Plaid and Ramp examples illustrate the different directions that Growth stage companies might take as they outgrow their martech pod models.
+
+The last archetype we’ll explore is Mature. These companies are larger and more established, and, because of their size, have stricter processes around flexing investment or shifting priorities.
+
+They tend to have many employees, are post-IPO, and may be described as enterprise businesses. They often generate more than $500 million in ARR, and their businesses reflect very high complexity. It’s much harder for these companies to adopt or modify technology.
+
+And by this point, martech for mature companies will have evolved into its own standalone function. As a function, martech may be organizationally aligned to another function like marketing, growth, or even product; but the point here is that martech is now operating as an important primary pillar rather than as a secondary task for another function.
+
+For mature companies, all six core martech companies remain requisite for doing martech well. And since complexity for martech is at its highest at mature companies, it’s important for companies to grow their proficiency in each competency even more.
+
+Now on the one hand, mature companies are often best positioned to build world class martech systems, because they now have time and resources that might not have been available at earlier stages.
+
+But on the other hand, many mature companies struggle to quickly align and communicate among a vast number of employees. This is because teams have competing priorities, which leads to in-fighting for martech ownership, as well as confusion about budgets.
+
+Establishing martech as a fully scaled team enables mature companies to build a high-performing martech system. These teams wear multiple hats to advise, assist, and confer with stakeholders to help them do their best work. A fully scaled team includes a head of marketing technology, as well as defined martech sub-teams that are staffed with at least one designated owner. Austin says, “World class martech teams will not just invest in people to manage their tools and keep the trains running, but they will invest in people to think about how to evolve the technology and stack over time.”
+
+Reforge expert Kiki Burton worked at Credit Karma when the company was both a Growth company and a Mature company. As Credit Karma evolved from a Growth to a Mature archetype, Kiki saw martech shift from being a team that reported to the head of growth into a fully scaled team that reported to the CMO.
+
+This larger team consisted of individual, specialized PMs with focuses across audience orchestration, including the data warehouse, CDP, and DMP; audience creation, which involved working closely with the analytics team; marketing operations, which focused on complex campaign configuration; the CRM; and the website.
+
+The fully scaled team also worked closely with stakeholders in growth marketing, product, engineering, analytics, and data science.
+
+We’ve now covered martech ownership based on four archetypes that companies tend to cluster in. We’ll end by noting that, in terms of size, series, and ARR, companies won’t always fit neatly into the PMF discovery, traction, growth and mature archetypes.
+
+Runway, which we spoke about earlier to illustrate what it looks like to rely on a martech pod, aligned very closely with the PMF discovery archetype in terms of size, series, and ARR, at the time of our example.
+
+However, Plaid, which we spoke about as relying on a formal martech team, aligned in terms of series and ARR, but had more than 750 employees. To drive home the point, Austin says, “Even in the face of an obvious event like raising a new series, a company won’t immediately go out and hire a new martech person.”
+
+Moreover, movement in between stages is not discrete, and there is a degree of messiness for the middle stages. What’s important to recognize is that martech ownership is not static and must evolve in step with a company’s growth.
+
+You don’t have to master all of the martech competencies at once to effectively resource martech. However, building your competencies over time and shifting your ownership model along the way enables you to establish and manage martech in a durable and scalable way, capable of withstanding the test of time.
+
+We've now reached the end of this section; we’ll start the next section by diving deeper into the most foundational competency for tech companies: generalized system understanding, and we’ll do so by building tech fluency.

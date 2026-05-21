@@ -1,0 +1,131 @@
+Identify Monetization Friction
+------------------------------
+.In this section so far, we’ve been discussing how when marketers transition from owning a narrow part of the growth-marketing strategy to driving broader growth outcomes, they need to have a broader strategic foundation.
+
+One component of this strategic foundation is an understanding of the growth model. The growth model helps you identify priorities that connect your work to what will drive growth outcomes.
+
+So far we've built out our growth model, including the habit loops, acquisition loops, and linear sources, while noting where our channels are providing fuel, accelerant, or points of restart.
+
+However, our understanding of our growth model would be incomplete without touching on the third component of growth: monetization.
+
+We can think about monetization as an overlay on our acquisition and retention loops. Monetization creates friction in our growth model, and it’s the growth marketer’s job to counteract that friction to keep the loops spinning. To do this effectively, we need to pinpoint the friction within our monetization model.
+
+Most marketers have a good understanding of price points. However, your monetization model is about so much more than the amount you charge.
+
+To develop a deeper understanding, we will follow a three-step process. First, know your model by answering four questions: How does your price scale? What features or attributes do customers get from each use case? How much do we charge? And when do we charge? Next, assess the level of friction. The level of friction corresponds to users’ decisions to convert and retain on a use case. And finally, identify points of friction. The monetization model will place friction in specific places within the growth model.
+
+Throughout the lesson, we'll talk about each of these concepts, share examples, and add to our monetization model, which is located on the “Growth Model” tab of the Growth Marketing Foundations template(opens in a new tab).
+
+We'll start by defining the model. As marketers, we’ll leverage a foundational understanding of the monetization model to inform messaging and audience-driven strategies. Defining the model requires answering four questions.
+
+First, we want to answer: how does our price scale?
+
+Price can scale in a few different ways. It can scale by feature, since as users add more features, we can charge them more. For example, Dollar Shave Club offers a different set of premium products in higher subscription tiers. It can also scale by product usage, since as users use the product more, we can also charge them more. For example, Mailchimp scales pricing based on the number of contacts that you store with them. And it can scale by outcome. In this case, we have instances where as users get more out of the product, we charge them more. For example, Eventbrite charges event hosts based on the ticket sales for that event.
+
+The next part of our monetization model is the “what.” Here we want to ask: what features or attributes do customers get for each use case?
+
+The third part of our monetization model is the amount. The question here is: how much do we charge for the “what” in the value metric?
+
+Successful products exist across the spectrum, from free products like Pinterest and Facebook, all the way to enterprise products like Workday or Palantir that end up costing companies six figures per year or more.
+
+The last piece that we look at in our monetization model is “when.” For each use case, the question we're trying to answer here is: when do we charge for the “what”?
+
+There's a spectrum of when we charge, and there are five primary methods. For free products, like Pinterest and Credit Karma, there is never a charge. Many consumer products, like Uber Eats, Eventbrite, and Allbirds, charge for every transaction or use. Some subscription products, like Netflix and Classpass, charge every month, while others subscription products, like Calm and AllTrails, charge yearly. And for products that typically require a multi-year commitment, like Workday and Marketo, the charge is every few years. Keep in mind that some companies may have use cases that live on different parts of the spectrum, depending on the different frequencies for each use case.
+
+Let’s walk through what the monetization model would look like for Figma. For all three of their use cases, the price scales per editor, on a continuous basis.
+
+Moving on to the “what,” we see that Figma's Starter plan allows users to have three projects, a 30-day version history, and unlimited cloud storage. For their Professional plan, users get unlimited projects, unlimited version history, custom file and user permission attributes, and private projects. And at the Organization tier, they get design systems, centralized teams, SSO analytics, and more.
+
+Next, let’s look at the amount. The Starter plan is free for users; we'll talk about how that contributes to the monetization model a little bit later. Meanwhile, the Professional tier is around $15 per month per editor, and on average ends up being around $1000 average annual revenue per customer. The Organization use case is $45 per editor per month with a minimum of 10 editors, and on average a customer would end up likely paying $8,000 per year.
+
+Finally, let’s look at the “when.” The Starter use case is “never” or “free,” so we never charge the user. The professional use case charges every month, while the Organization use case requires a yearly commitment, which means they’re charged every year.
+
+Now, let's add the scale, the what, the amount, and the when to the Growth Marketing Foundations template(opens in a new tab) for each of the use cases for your product. Once again, we’ve also included examples from Credit Karma, SurveyMonkey, and FanDuel.
+
+Next, based on the four components of your model, we can assess the level of friction.
+
+It’s important for us as marketers to understand the level of friction in the monetization model, because it can enable or disable certain channels and loops. How does this work? Well, the elements of our monetization model create friction in our users’ decisions to convert and retain on a use case, and thus in our ability to acquire, engage, and retain customers.
+
+Our choices on the four elements of the monetization model—the scale, the what, the amount, and the when —affect how much model friction each use case has. We can think about the four elements on a model friction spectrum. We have low friction on one end and high friction on the other.
+
+The lower the friction of our monetization model, the easier it is for someone to convert. With these models, we can use lower-influence channels like referrals or user generated content.
+
+Let’s consider Pinterest. It’s a free product, monetized via ads with very low friction, and it grew via loops like virality, referrals, and user-generated content.
+
+In contrast, the higher the amount of friction in the model, the harder it is for someone to convert. When there is a lot of friction in the model, we need higher-influence channels, such as inside- or enterprise-sales teams.
+
+If we think back to our HubSpot example, their model has much more friction as a high-price subscription business, so we need higher influence channels like inside sales or B2B content.
+
+Growth marketers need to understand how much friction users experience in the model in order to be able to appropriately adjust their channel strategy.
+
+For the scale and the “what,” we need to ask ourselves, “Does my growth marketing strategy need to educate customers or users on what we're charging for and how it scales?” If so, we need higher-influence channels that offer more time and space for educating customers and building awareness.
+
+For the amount, we need to think about how the price itself—and how high or low it is compared to alternatives in the use case—will cause friction.
+
+And for the “when,” we need to be sure our growth marketing strategy aligns timing with critical monetization events.
+
+So let’s talk about a few examples of how each element of the model can create friction, starting with scale. When value metrics are easy to measure and predict for our customer, they create low friction. But when the value metrics are hard to measure and predict, and it's hard to understand what the true costs will be, they create more friction.
+
+For a well-known product like Dropbox, this is pretty straightforward: more users, higher price; more storage, higher price. It’s pretty easy to understand, and therefore low friction. On the other hand, if it's hard to measure and predict the value metric, it becomes challenging for a customer to understand how their price will scale as they deepen their usage of the product.
+
+- The product Segment charges for something called MTUs. When a user looks at this page, the first question they ask is, "What are MTUs?" And then the second question is, "How many MTUs will I use and need?"
+
+The lack of clarity creates friction for new customers, who will have trouble understanding how much they're going to be charged. So Dropbox has less friction than Segment around scale in their model.
+
+The second element of our model, the “what,” comprises the features or benefits we charge for. If they’re well known and users are familiar with them, then the friction is low. But if the features and attributes are unfamiliar, then the friction is high.
+
+Take Miro, the online collaborative whiteboard platform. When they first launched, consumers were unfamiliar with online whiteboarding and the different features that they charged for. So this is probably higher friction than something like Google Docs or Microsoft Office, since those products are built off of well-known features and attributes in the marketplace.
+
+Similarly, Classpass first launched with a relatively new concept of paying up-front to access multiple studios and classes. This would be higher friction than, say, a traditional gym membership, which is a much more familiar concept for the target market.
+
+Over time, and within a specific segment, something that starts as an unknown can become better known. Eventually, the friction decreases as the target audience gets more used to it.
+
+For example, there is less friction to buy a lower priced product, like a pen, than a higher priced product, like a new laptop. We think about this in terms of AARPC, average annual revenue per customer.
+
+The last element of our monetization model, when we charge, also affects friction. On one hand, free use cases of products that never charge have the lowest friction. Somewhere in between are transactional and monthly recurring plans. These have lower friction than things like annual recurring plans or, on the highest end of the spectrum, multiyear contracts, where we're committing upfront for two to three years.
+
+Our choices on each of the four model elements put us in different places on the model friction spectrum. Let's compare some businesses and see where they end up on this spectrum. We’ll look first at the popular game Fortnite, which is a free product that lies on the low-friction end of the spectrum. The “what” is pretty well-known:  it's a game. The scale is free, or you can also pay on a per-premium-item basis. The amount is anywhere from free to $85 on average per user, and when we charge them is either never, or per transaction. All of these things combined end up putting Fortnite on the lower end of the friction spectrum.
+
+On the other hand, we have a product like Workday, which is on the high end of the spectrum. They have a known offering and a predictable value metric, but their price is $100,000+ on average per customer, and it's at least an annual to multi-year contract.
+
+Somewhere in the middle we would have a product like Shopify, which has medium model friction. The value metrics they charge for are pretty predictable. They have about $1000 average annual revenue per customer. And they also charge on a monthly basis, putting them at the medium end of the spectrum.
+
+Let’s return to Figma and examine their friction by use case. Their free plan has the lowest model friction of the three. It offers two editors, which can be a little confusing, since it might not be clear to users what exactly an editor in the service is, who in the organization needs to be one, and how they’re different from somebody else using the product. So this creates a little bit of friction, but apart from that, it's a free product, which keeps the model friction pretty low.
+
+The Professional plan has medium model friction. It's about $1,000 on average for a customer, but it's charged on a monthly basis.
+
+And the Organization plan is $8,000 on average for a customer, and it’s an annual subscription, so it's toward the higher friction end of the spectrum.
+
+Finally, let’s look at Thumbtack. For pros, it's a kind of a known offering. They get leads, but it takes a little education to know what an actual lead is, and when they're going to be charged. They charge on a per-transaction basis, but the value metric is an outcome-based value metric, so it's on the lower end of the spectrum. They charge about $2,000 per year, depending on the number of leads that they purchase, so the amount is on the medium to higher end of the friction spectrum. But they’re charged on a per-transaction basis, which is on the lower end.
+
+For the consumer side of the equation, Thumbtack is a free product. It's a pretty well-known offering, and they never get charged, so it's on the low end of the friction spectrum.
+
+In your Growth Marketing Foundations template(opens in a new tab), let's add the level of friction. Once again, we’ve included examples from Credit Karma, SurveyMonkey, and FanDuel.
+
+Now that we know the level of friction in the model, let's look at where the friction is placed in our growth model. Your monetization model doesn't just create an amount of friction, but it places that friction in specific places within your growth model.
+
+As marketers, it’s important for us to understand where the monetization model will add friction when considering new channels or loops. These points of friction can enable or disable the success of certain channels.
+
+Let's consider Mailchimp. One of the core acquisition loops from Mailchimp's use case is that a new user signs up, they try the product by sending email campaigns, recipients of those email campaigns see the Mailchimp branding on the emails, and a certain percentage of them click through that branding and convert to becoming new customers, repeating steps in a loop.
+
+But let's say that instead of having a free tier, they decided to start charging for that low-end tier, something as little as $5 per month. What that's going to do is increase the friction of the model, and as a result it's going to decrease the conversion rate from that last step of the loop into new customers. And as that conversion rate decreases, we're going to see the conversion rate on all of the other steps decrease as well. In other words, it's going to make this loop much less effective for Mailchimp.
+
+As a growth marketer, you want to consider ways to reduce the impact of this friction near the monetization event, or consider other channels or loops to add to the model.
+
+Let's go back to our Figma use cases, beginning with the Starter plan. It's a free plan, which reduces friction in the viral loop of inviting other editors. In addition, they don't charge for viewers or commenters, which is key to the value prop of Figma over alternatives like Photoshop. Because the model has low friction, Figma can use channel strategies like virality and UGC to drive growth with these plans.
+
+In contrast, let's look at the Enterprise plan, which has a high amount of friction. Here, Figma needs to use a high-influence channel, like an inside sales rep loop, to drive growth.
+
+Let's take Thumbtack as another example. Pros pay for each lead that they get, so the friction to sign up on the platform, set up their preferences, and list their business is extremely low. Instead, they experience friction when they receive leads. Thumbtack’s growth-marketing strategy should consider these points of friction and ways they can offset them earlier in the loop with more education on how they'll pay for the lead. And maybe the growth-marketing strategy can consider higher-influence channels that offer time and space to educate pros on how the model works. They could also adjust their messaging and the frequency of touchpoints as the pro account receives a lead.
+
+On the other hand, the customer side has very low friction. There's no friction for users to sign up, list projects, and see reviews and contact pros, which means that points of friction have a limited impact on channel choice.
+
+In your Growth Marketing Foundations template(opens in a new tab), let's add the points of friction from your growth model. We’ve once again included examples from Credit Karma, SurveyMonkey, and FanDuel.
+
+So, to recap, we've fleshed out the monetization model, the level of friction, and key points of friction.
+
+This will inform areas of leverage in the growth model where our growth-marketing strategy can offset friction. This will also inform the types of channels that are enabled or disabled by the monetization model.
+
+We’ve now fleshed out the three components of our growth model: retention and engagement loops, acquisition loops and linear sources, and the monetization model.
+
+We’ll use this to inform how we build and evolve our growth-marketing strategy in future modules.

@@ -1,0 +1,63 @@
+In the last lesson, we saw how audience influences which touchpoints are selected for brand distribution.
+
+In this lesson, we'll see how narrative affects selecting touchpoints.
+
+Narrative is the core communication goal that your external-facing messages are based upon. It’s what you want people to take away from your brand touchpoints.
+
+At the highest level, your brand’s narrative ladders up to your company’s mission. However, when supporting specific business goals, narrative is usually more focused. That’s because you’re trying to speak to your audience at a specific point in their journey rather than appeal to the audience more broadly.
+
+So, the business goals you need to drive are one factor that will influence your narrative.
+
+For example, if your goal is to upsell customers, then your narrative will be less focused on basic product awareness, and more focused on demonstrating incremental product value that would enhance the customer’s current experience.
+
+But business goals alone don’t offer enough context to inform a brand marketer’s narrative choices. Understanding business goals is a brand marketer’s best context for winning internal buy-in. But when it comes to narrative, there’s an important external stakeholder to consider: your customer. According to Kira, “Your customer doesn’t care about your business goal, so you need to understand what they do care about. Then, take that into account when defining narrative for brand distribution.”
+
+To get the context needed for narrative, marketers like Kira use the 4 Cs Framework. The 4 Cs framework gathers insights along four dimensions: customer, company, competition, and culture. By providing a deep understanding of the landscape affecting their customers’ decisions, this framework helps brand marketers craft more intentional and differentiated narratives.
+
+Without this context, brand marketers risk going to market with a narrative that appears at the wrong time in the customer journey, doesn’t stand out from competitors, and registers as tone deaf. So, let’s walk through what insights you’re trying to uncover with each of the four Cs, starting with the customer.
+
+This “C” seeks to understand your customers’ behaviors, needs, goals, or desires? The Customer “C” is important because it helps you recognize gaps or opportunities that your narrative can address with your target audience. Kira says, “You don’t have to be super sophisticated or go layers deep to uncover useful insights about your customer. If you’ve already done some user research, then some of these details may be right under your nose.”
+
+There are a few different ways to build this picture of your customer. One is to use internal customer data that provides a view of your existing customers. Another is to use primary research, such as surveys and interviews, to build a picture of your current or prospective customers. Let’s explore when you would use one over the other.
+
+You might be able to utilize existing internal customer data if your company gathers comprehensive user data, you have a sizable user base, and your current users are reflective of your target audience. You can talk to your sales or customer support partners to get a good idea what customer data exists today. However, you might utilize primary research if your company doesn't gather comprehensive user data, you have a small sample size, or you want to target an audience with a different profile than your current users.
+
+With primary research, interviews are great for qualitative discovery. They can help you identify themes among your customers.
+
+Surveys are better for quantitative validation. They can help you understand if the themes you identified in your qualitative research are broadly representative. In some cases, you'll have existing data through previously conducted surveys and user interviews to mine for insights. Collaborating with a user researcher or product marketing partner is a good place to start in order to understand what insights already exist within your company.
+
+When Kira and her team were working on their first international, integrated brand campaign, they sourced customer insights from customer-facing teams like customer support, sales and GTM (or go to market), social media, and community. Each of these teams validated their belief that the target audience has a richer overall experience when using Notion across both their work and personal lives.
+
+The next “C” is company. When we talk about the company, we’re mostly gathering two types of insights: First, your company’s short- and long-term vision for growth. This will inform narrative choices because it will reveal opportunities to lean into today and tomorrow. And second, plans for the product roadmap. Your company’s product roadmap signals how the customer experience may change, which your narrative needs to account for.
+
+For example, when Casper first launched, they only offered one mattress. Their brand narrative was supported by messaging like “The perfect mattress for everyone.” However, as their catalog expanded to other sleep products, their narrative evolved in line with the company’s vision for growth and the product roadmap. We see this in messaging like “Sleep is the answer.”
+
+Common ways to source these insights include talking to company leaders — or by proxy, your manager — and key stakeholders or functional experts. If you can arrange structured interviews with core project stakeholders at the brief-forming stage, these conversations are likely to reveal possible contradictions or gaps in the vision. They may also reveal where the vision is strongest or weakest that you’ll want to lean into with the narrative. If you don’t have access to leadership, Kira says, “Insights can be sourced from your manager, the product team, or other individuals. Turn to all-hands meetings or other resources. Anything that helps you contextualize your narrative with the long-term plan for the business is useful.”
+
+To inform narrative choices for the Notion brand campaign, Kira and her team sourced company insights from interviews with the leadership team. They asked about their vision for Notion as a company, as well as their hypotheses for how Notion would continue to grow — both within the next 6 months and the next 1-3 years. These conversations highlighted the importance of the flywheel effect in personal to professional use cases.
+
+The next “C” is competition. Here, we’re looking for insights that help us understand where a company sits within the competitive landscape. The competition “C” is important because it contextualizes how your target audience is currently operating and what solutions are already available to them. Insights about competition also inform what differentiates a narrative. This gives you a pulse on the headwinds your competitors may create for you, or what white space opportunities exist for you. Essentially, anything that is capturing your customer’s attention is fair game, including direct competitors and other alternatives.
+
+A common misconception is that competition is limited to direct competitors — companies that offer a similar product in the same category or industry. However, many products compete most with the alternatives your customers use to solve their problems. For example, when Pinterest emerged, its biggest competition was not WeHeartIt or other early clones of the product. Instead, the primary alternative for their users was cutting and pasting images out of magazines, or copying and pasting digital images into document files. There are a few ways to build your set of competitive alternatives, such as reading secondary market research reports to identify top direct competitors, and reviewing customer data on churned users.
+
+For example, if you are in a B2B company with a sales team, account managers often know why churned clients have left and what they’re doing instead. For more self-service companies, you might survey customers who are canceling subscriptions about why they’re leaving. If you do have the resources to invest in external support, then you can use comprehensive brand-tracking surveys operated by a third-party research company, or similar strategic analyses.
+
+Once you’ve compiled your set of competitors, you can analyze how these companies visually portray themselves. For example, what are the key themes on their website, and why they might be making these choices?
+
+Returning to our Notion example, Kira and her team sourced insights about their competition by auditing their competitors’ messaging and brand campaigns. Kira says, “Notion already had a competitively distinct look and feel — with a limited color palette and bespoke illustration style. But we weren’t yet using photography or videos in our campaign creative.”
+
+The audits also revealed another important theme, which was that most competitors focused on productivity as the main value prop, or left personal use cases completely out of their messaging. For example: The project management app ClickUp used the messaging “Save one day a week, guaranteed.” The work management platform Monday used the messaging “Work without limits.” And the work management platform Asana used the messaging “Make work work for you.”
+
+Notion saw an opportunity to take its messaging beyond productivity and address the fuller spectrum of its customers’ day-to-day experience
+
+The final “C” is culture. The insights that we’re looking for here contextualize the broader cultural nuance facing the target audience. In other words, what trends, themes, or cultural shifts are emerging — on both macro and micro levels. These can be based on a specific location, demographic, age bracket, or even life stage. The culture “C” is important because it gives you additional context on why people are making a given decision. It also helps you approach new markets aware of sensitivities that can cause you to be perceived positively or negatively.
+
+For instance, we can think about the #DeleteUber trend. In 2017, many users deleted the Uber app in response to accusations that the ride-hailing service intended to profit from a US political protest. Other ridesharing apps like Lyft, or even Uber themselves, want to understand how that moment happened in order to inform future narrative choices.
+
+Common ways to source these insights involve interviewing customers and prospects, and talking with other teams within your organization that touch the customer. You could also work with third-party agencies like YouGov or Kantar Millward Brown to survey the broader cultural landscape, along with agencies like Culture Co-Op that specialize in generational trends.
+
+To gather cultural insights that would inform narrative choices for the brand campaign, Kira and her team relied heavily on input from regional sales managers, and Notion employees who were from the countries they were targeting. They asked them to weigh in on overall campaign concepts, particularly the aspect of managing both work and life in one tool. Then, Kira and her team turned to “transcreation” and translation partners to further develop messaging and taglines that were tailored to the tastes of individual markets.
+
+So, we now understand how to gather insights about your business goals, audience, and narrative. These inputs play a key role in your touchpoint selection. By anchoring on business goals, you’ll be able to connect your brand marketing efforts to growth. These business goals will inform your target audience. And knowing your narrative ensures that you choose touchpoints at the right point in your audience’s journey.
+
+In the next lesson, we’ll see how these inputs come together to inform touchpoint selection for brand distribution.

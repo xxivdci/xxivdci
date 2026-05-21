@@ -1,0 +1,101 @@
+Strategic Allocation
+--------------------
+.In the last lesson, we started to refine our investment thesis.
+
+We talked about three common archetypes—monolithic and mature, growth seekers, and learning and emerging—and said that companies within each archetype tend to have common investment priorities and make similar tradeoffs.
+
+We talked about the four components of an investment thesis: financial objectives, investment constraints, certainty, and risk appetite.
+
+At the end of that lesson, you built out the investment thesis for your own business.
+
+In this lesson, we're going to take our investment thesis and use it to guide the strategic allocation of our marketing funds. We can use this as a starting point for building out budgeting guidance across our three priorities: always on, long-term investments, and test and learn.
+
+In the last section on Prioritizing Levers, we discussed how to prioritize across channels, campaigns, strategies, and tactics. We began the prioritization process by removing levers that weren’t a good fit for our growth marketing strategy.
+
+- Then we ranked the remaining levers based on payback period,
+
+and we determined payback period by evaluating levers across scale, intent, effort, and impact timeline.
+
+- Next, we assessed the short payback period levers for the level of risk,
+
+and the long payback period levers for level of upside.
+
+On this spectrum we identified the always-on strategies as having a short payback period with low risk, and the test & learn strategies as having a short payback period with high risk.
+
+Long-term investments have high upside and a long payback period. And those in the deprioritized category have low upside and a long payback period.
+
+This framework gave us a list of potential levers for each of the three categories.
+
+In this lesson, we’re going to combine our knowledge of these three buckets of growth marketing levers with our investment thesis archetypes to allocate funds. Specifically, the amount of funds you allocate towards each bucket is dependent on your investment thesis archetype.
+
+Let’s start with always-on strategies. Our investment in always-on growth marketing levers is the largest bucket of spend, because these are our levers with the least risk and the shortest potential payback period.
+
+In our Credit Karma example from the last section, always-on strategies might include levers like SEM, email, and push notifications.
+
+And in our FanDuel example, always-on strategies included time-sensitive notifications and incentive notifications. This prioritization group is usually the bulk of investment for most of our archetypes because they’re fast and somewhat proven.
+
+For monolithic & mature, this can be as high as 90% of their budget, because they value stability and predictability. That percentage may vary depending on how much a company is focused on building vs. maintaining long-term investments.
+
+For growth seekers, always-on strategies are also a large share, because they value levers with a short term payback period. The share percentage varies depending on how focused they are on high-risk, quick-return levers in the test and learn bucket.
+
+The main exception to this structure is with learning & emerging companies, because these archetypes are still exploring their growth marketing levers and put a much larger emphasis on testing and learning and long-term investments.
+
+For now, you can fill out the investment thesis and budget structure template(opens in a new tab) for the first row: Always-On Strategies. You’ll note your priority levers in this bucket, the share and size of investment, and the rationale for your structure based on the priorities in your investment thesis.
+
+Next, we’ll look at long-term investments. From our prioritization exercise, we recognize these as the levers that have high potential upside but longer payback period.
+
+In our Credit Karma example, these are levers like TV. These also include levers that require infrastructure investments, such as tooling, data platforms, or CRM systems for a robust email infrastructure.
+
+And in our FanDuel example, these are levers like branded out-of-home. When we structure the investment for long-term levers, the share of spend ranges anywhere from 5 to 20% for most marketing budgets.
+
+We might see variance across our three archetypes for a few reasons. First, long-term investments carry an inherent risk because of the extended payback period. Many things can change in the short term: we might see new competition, customer preferences might change, and your product can evolve.
+
+Because of this, the more certainty you have in your investment thesis, the lower the potential risk of investing in long-term levers. Monolithic & mature companies have high certainty, and thus can take on the risk of a larger investment in long-term levers than our other two archetypes.
+
+Another consideration is the financial objective—specifically, how quickly do you need to reach the financial objective? The faster you need to prove results, the less room for long-term investments. So, growth seekers tend to have a smaller share of investment in long-term, whereas monolithic & mature and learning & emerging have a wider range.
+
+Let’s consider monolithic & mature examples like Apple or Intuit. Each has more certainty in their target audience and product value, and more stability in their financial resources. Thus, the risk of a long-term investment is lower, and they can take on larger long-term investments.
+
+Now, you can fill out the investment thesis and budget structure tab for the second row: Long Term Investments. You’ll note your priority levers in this bucket, the share and size of investment, and your rationale for structuring it that way based on the priorities in your investment thesis.
+
+Finally, we should build out our testing & learning budgets. This should include the lever candidates from our prioritization exercise: short term payback period, and high risk. The size of the test & learn budget is dependent on the level of risk appetite in your investment thesis, considering things like: how much variance in performance can you take on?
+
+- For test and learn budgets, the strategy is to launch and optimize. Therefore, their performance is generally very poor early on, and over time they slowly improve until they perform. According to Brittany Bingham, “It's not uncommon to launch a new lever for testing and see negative 30% to negative 70% against the return targets that you've set, but after optimization, the lever ends up being highly performant for you at scale.”
+
+The second consideration for structuring the test and learn budget is: how much budget and time do you need to test the marketing levers from the prioritized shortlist?
+
+Especially if you’re testing a budget for a notoriously difficult lever, it can take anywhere from 1 week to 6 months to fully scale and “break even,” depending on the level of complexity, competition, and expertise of the team. With testing, there is always an opportunity cost of your time and investment.
+
+If you have conviction in the set-up and hypotheses for the test, the timeline should be accelerated to get learnings sooner.
+
+- Mark Fiske’s recommendation is, “Set up your budget to bias towards tests where you can get a read quickly. All else equal, if it's a tradeoff between getting learnings in two weeks or two months for the same amount, I'd aim to get the learnings in two weeks.”
+
+Third, we need to consider all the potential aspects of a new lever test.
+
+Most marketers underestimate all of the aspects of testing a new lever. Sizing the test budget requires considering all the potential things you’ll need to test when scaling a new lever, including new creative asset production, testing new value propositions, and adapting targeting.
+
+The fourth question is: How concentrated is your investment in always-on lever strategies?
+
+Though some people think about test budgets as an innovation fund, this logic often falls flat when your investment thesis has a low risk appetite. An alternative perspective is positioning your test & learn investments as an opportunity to de-risk the overall marketing lever portfolio.
+
+A lot of marketers have the bulk of their investment allocated to just a few levers. However, we know that levers evolve, competition encroaches, and performance degrades over time. Your test & learn area provides an opportunity to diversify investment and develop other avenues to reach your target user or customer.
+
+- Brittany says,"Many companies are skeptical of ‘innovation’ investments from their growth marketing team. However, most leaders and cross-functional partners are on-board with de-risking the growth marketing strategy."
+
+So testing and learning is the last category, and it ranges anywhere from 5 to 50% of the budget structure, depending on the investment thesis archetype. This budget share is largest for the learning & emerging archetype, because they are still validating their growth levers.
+
+Test & learn is also large for growth seekers. Growth seekers have a high risk appetite and highly value getting to a new lever before their competitors, so they need a pipeline of new levers to explore and scale up.
+
+Test and Learn is lowest for monolithic and mature. They have a lower risk appetite, they value stability and predictability, and they have more certainty about what lever types will work for their product and audience.
+
+Let’s consider our examples of growth seekers like Uber and Postmates in the early days. Despite a lack of certainty in their investment thesis, both companies had a high risk appetite. Both were building out marketplaces and warding off competition, and were willing to take on more risk to build stability in different markets by leveraging a large test & learn investment.
+
+Now, you can fill out the investment thesis and budget structure tab for the third row: Testing and Learning. You should note your priority levers in this bucket, the share and size of investment, and your rationale for structuring in that way based on the priorities in your investment thesis. In the last column, note the considerations for your test and learn budget, including how much variance in performance you can take on, time needed to test those levers, and how these levers could offset the level of concentration in the always-on bucket.
+
+Note that though we’ve provided example benchmarks, we recommend that you interpret these benchmarks as guidelines, and not hard and fast rules as you set up your budget.
+
+So, to recap, we have the three components of our budget—always-on strategies, test and learn, and long-term investments—and we explored the relationship between these three groups of levers and the investment thesis archetypes to allocate spend across each of the types of levers.
+
+We offered specific structures for test and learn levers and long-term investments.
+
+In the next module, we’ll show you how to use performance data to make the most effective use of these marketing levers using metrics and measurement.

@@ -1,0 +1,59 @@
+So far in this program, we've walked through each component of the Brand Marketing Wheel. We’ve explored not only what brand marketing is, but also how it drives business growth.
+
+Now it’s time to think about what happens to brand marketing over time. After all, brand marketing is dynamic. Brand strategy, identity, governance, and distribution must change to stay relevant.
+
+As consumers, we’re used to seeing these changes to brand marketing happen. For example, Spotify’s tagline changed from “Music for everyone” to “Listening is everything” as their product evolved. Google has changed their logo six times since 1997. Facebook rebranded and changed their name to Meta in 2021. And we've seen throughout this program how Josh navigated changes to Wealthfront’s brand marketing as the company targeted a new audience. All of these changes to brand marketing stemmed from a business need, but the companies had to recognize which signals were worth responding to. It’s in this process of sorting through signals and determining the appropriate response that we see brand marketers make three common mistakes:
+
+The first is overusing the word “rebrand” to describe a range of significant changes to brand marketing. Josh explains, “‘Rebrand’ as a term has lost its meaning. It’s used so freely in tech that stakeholders aren’t sure what about the brand is changing or how to best allocate resources to support that change.”
+
+The second mistake brand marketers make is changing brand marketing too frequently as a knee-jerk reaction rather than as a methodically planned move.
+
+Frequent changes erode the effectiveness of brand marketing by creating inconsistency across touchpoints. These inconsistencies may not land as intended, creating confusion for both your customers and your colleagues as people try to sift through the noise. Back in 2020, Yext made frequent brand marketing changes. Josh recalls, “When COVID-19 started affecting the business, our leadership team felt like it had to react. The marketing team immediately adopted a somber, ‘unprecedented times’ approach, in line with the sentiment of the world. However, at this time, Yext was simultaneously trying to accelerate its business pivot into enterprise search. So the sudden change in messaging led to employees struggling to clearly articulate the company’s positioning.”
+
+The final mistake brand marketers make is changing their brand identity and distribution without rooting those changes in their brand strategy. This can happen when brand marketers become too focused on executing individual campaigns or operate in a silo. Brand marketers lose sight of big-picture strategy, and overlook company and audience needs.
+
+Kira found herself in this situation at Brex. In the early days, Brex needed to find product/market fit. So they constantly iterated on their product and who they targeted as their core customer.
+
+To keep up, brand marketing cycled through new messaging in real-time, alongside each new feature release. However, this proved problematic. Kira says, “Our focus at that time was too narrow. The company and brand strategies were shifting, but we weren’t rooting our messaging updates in brand strategy. Instead of zooming out, we were zooming in on each campaign, what Brex stood for wasn't always as clear or consistent as it could've been.”
+
+In order to avoid these mistakes when sorting through signals and determining the appropriate brand marketing changes, brand marketers need a few tools. First, they need the language to clearly communicate brand marketing changes. This way, they’re not overusing the term rebrand and creating internal confusion. Brand marketers also need a process for getting out of their silos and checking in with cross-functional partners about the health of their brand. This way they have greater visibility on the signals that a brand marketing change is necessary. As a result, brand marketers can be methodical in how they approach change so that responses aren’t too frequent or knee-jerk-y. Finally, brand marketers need to be able to assess the scope of brand marketing changes to be made. This will ensure that changes are rooted in brand strategy.
+
+So, in this lesson we’ll focus on developing the language to clearly communicate brand marketing changes. To do this, we’ll use the Brand Marketing Change Indicator. This indicator contains three types of changes: update, refresh, and rebrand.
+
+Visually, you can think of the indicator like a speedometer. The metaphorical speed relates to the amount that you need to change your brand marketing. Most often you will be oscillating between the update and refresh speeds, which require light to medium lift changes to brand marketing.
+
+But when a situation calls for you to put the gas pedal to the floor, you hit rebrand territory, which calls for heavy lift changes to brand marketing.
+
+To understand this better, let’s dive a little deeper into what each of these changes mean.
+
+On the far left side of the indicator are brand marketing updates. Updates are limited to a few parts of your identity, governance, and distribution. Your core brand strategy does not change. Implementing updates will be a light to medium lift. They should require little-to-no executive oversight or buy-in, since these updates are generally small-scale changes.
+
+For example, in 2022 Instagram updated key elements of their brand identity to celebrate the global community of creators on the platform. These updates included a subtle change to the color scale on the logo, an additional layout, and the release of a new font that was adaptable to many more global alphabets, including Arabic, Thai, and Japanese. These subtle changes suggest that Instagram was simply trying to attract and retain a global audience, and wasn’t brought on by a major shift to their brand strategy.
+
+In the middle of the indicator is a brand refresh. Here, parts of your brand strategy are changing, such as the positioning or audience. However, fundamental aspects of your brand, like your company’s mission or vision, are not dramatically changing. Executing a refresh requires a medium to heavy lift, with implications for changes across all touchpoints.
+
+We discussed Josh’s experience with a brand refresh at Wealthfront earlier in this program. When he recognized that brand marketing could be a catalyst for audience growth, Josh and his team worked to understand the new audience and evolve their brand strategy. Then, they decided to refresh elements of their brand identity, such as tone, voice, and color palette.
+
+The brand refresh was a medium lift, with existing elements of the brand identity changing to resonate more with the new audience, without alienating the legacy audience.
+
+Finally, at the far right end of the indicator are rebrands. Rebrands signify a long-term, permanent shift in the life of your brand. In these moments, every component of the brand marketing wheel is on the table to change.
+
+Rebrands are a heavy lift, but they are usually necessitated by a fundamental change in company strategy—something along the lines of “We used to believe X, and now we believe Y.” For sweeping changes like this to succeed, big changes to your brand marketing are usually in order.
+
+Consider when Yext rebranded. The company saw an opportunity to reposition and become a disruptor in a much larger category: enterprise search. This called for evolving their product from a single-point product solution to a comprehensive platform with an infinite total addressable market. It also called for a total overhaul of the brand.
+
+Yext needed a rebrand to align with this new company direction and mission. That meant defining a new brand strategy, and then bringing it to life through new brand identity, distribution, and governance.
+
+While rebrands should be infrequent and purposeful, it’s important to note that they are far more frequent among early-stage companies. These companies are usually still finding product/market fit, which increases the likelihood of fundamental shifts in their company and brand strategies.
+
+To summarize, there are three types of brand marketing changes: update, refresh, and rebrand.
+
+With this language, you can more clearly communicate to other stakeholders about the ways in which brand marketing can significantly change.
+
+In the next lesson, we’ll help you avoid knee-jerk reactions, by walking through how to check in on the health of your brand.
+
+Later in this section, we’ll discuss how to assess the scope of brand marketing changes needed.
+
+Here, we’ll revisit brand strategy and determine if an update, refresh, or rebrand is in your future.
+
+Finally, we’ll end this section with a discussion on brand reflection moments. You’ll learn how to identify reflection moments that threaten the viability of your brand, and how to respond appropriately. In the end, you’ll be well-prepared to manage your brand marketing over time.

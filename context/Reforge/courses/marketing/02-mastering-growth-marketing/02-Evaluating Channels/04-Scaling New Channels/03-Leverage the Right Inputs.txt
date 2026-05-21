@@ -1,0 +1,111 @@
+Leverage the Right Inputs
+-------------------------
+.We talked about how scaling a new channel is kind of like getting a plane off the ground. First it needs to pick up speed, then it can take flight and start to scale up. We introduced the two things necessary for successfully scaling new channels: establishing the right foundations and taking an audience-first approach.
+
+In this lesson, we’ll dive into the second item: taking an audience-first approach.
+
+Instead of copy-and-pasting a strategy from one channel to another, the best growth marketers start a new channel test with the right inputs. The inputs to their new channel strategy begin with how the audience experiences that channel. We know that expertise in one channel can bias growth marketers and, in turn, detract from their ability to make effective decisions.
+
+One common mistake here is that growth marketers misunderstand new channels.
+
+This misunderstanding comes from two places: assuming all channels should operate like the ones you know, and thinking about channels in top-down categories, applying principles from the category to individual channels.
+
+Instead, the best growth marketers define their channel strategy for new channels from the ground up. And they do so by defining six key inputs to channel strategy.
+
+The first input is audience. What is our audience doing on the channel? How does this compare with their use case for our product? The next input is the objective, or what action or result you're trying to accomplish with the channel. Third is targeting, which is how you're finding and focusing on the potential users or customers with a use case for your product. Then there’s the value proposition or messaging: how you're positioning the "why" behind your product use case. Fifth is creative, which is how your presence on the channel looks and feels to someone on the channel, including the timing of CTAs, branding, etc. And finally there’s the measurement approach, or how you're measuring results from the channel.
+
+For example, imagine you’re a company like Tia, a modern healthcare provider for women, and you’re testing Spotify as a channel. You’ll want to ask questions like, how does our audience show up on Spotify? Is our objective with the channel to build awareness in a new market? Or is it to increase interested follows? Are we leveraging our existing audience list to find lookalikes, or leveraging interest-based or geographic targeting? Are we leveraging existing value propositions, or modifying for a new channel format? Are we leveraging existing audio assets, or developing new ones? And how are we determining incremental or marginal performance from the channel?
+
+For your existing channels, coming up with the right inputs as the building blocks of your strategy on any given channel is a continuous process of learning and iterating your approach.
+
+But when you're starting to test and scale a new channel, you don't have an existing baseline to work with.
+
+This means that the right inputs to the channel test depend on the attributes of that channel. When we misunderstand the attributes of the new channel, and don't have a baseline understanding of what the right inputs should be, we end up using the channel in the wrong ways.
+
+For example, a common challenge marketers face when trying to scale a channel like YouTube is avoiding the temptation to just re-use TV creative on the platform.
+
+Though both of these channels use a horizontal video format, the context for why a user is there is different. A lot of TV watchers are passively viewing content, maybe multitasking while doing so. So you have more time to build a story, and if you engage viewers with a simple value proposition that has some level of urgency, they're open to shifting their focus from the show to whatever you're asking them to do.
+
+In contrast, on YouTube, most users are there to watch something specific. They're less interested in your ad holding them back from the content they want to watch, let alone redirecting to your site instead of watching their video. You also have a much shorter window of time to land your message.
+
+- Our program collaborator Mark Fiske shared an experience from his time at Credit Karma, where they were testing and scaling TV: "We had a massive unlock with YouTube when we revisited our assumptions about what creative would work best. Taking a step back to understand the context our audience is in on the channel makes all the difference when trying to scale a new channel."
+
+When we use a new channel in the wrong ways during testing and scaling, we're not actually getting a read on how the channel could perform—we're getting a read on how the channel performs when used incorrectly.
+
+This leads to poor performance, a failed channel test, and a wasted opportunity to scale what could otherwise be a viable channel.
+
+And this is obviously not good—our target users and customers are accessible in a finite number of ways. When we write off what is actually a viable channel, we’re wasting one of our finite opportunities to reach our target users or customers, and ultimately stifling the potential for growth.
+
+Earlier, we said that when growth marketers consistently overestimate the impact of their test channels, they lose credibility and are given less leeway to experiment with scaling new channels—and sometimes even lose autonomy over the broader growth marketing strategy. Internally, you only have so many times you can test a given channel before your team and cross-functional partners all conclude that it will not work for your business.
+
+- Brittany Bingham says this condition can be amplified when you work in a B2B environment with sales teams: ”You have a very short window for when a sales organization is willing to take leads from new sources. If you're constantly running test channels that fail, or if you’re bringing in variable leads, you're eroding trust quickly.”
+
+So, when we scale a new channel, we want to use the channel in the right way. Our approach needs to work specifically for that channel. This requires bringing the right inputs to any channel we're testing and trying to scale up.
+
+Let's map the inputs for one or two channels you're testing and trying to scale up in your Channel Strategies template(opens in a new tab) from the first module, under the “Scaling New Channels” tab. Throughout this lesson we’ll consider what the right inputs would be for your new channel test, as well as our level of confidence in these inputs. In places where our level of confidence is low, we’ll focus on additional testing so we can continue to learn and adapt our approach on the channel.
+
+Before you dive in, ensure that you’re familiar with the attributes for the channel you’re considering testing. We discussed channel attributes earlier in this module.
+
+To provide guidance, we’ll talk about a few examples of each input along the way. The first example is with Tonal, a smart home gym, testing Instagram Stories. And the second is Guru, a knowledge management platform, testing LinkedIn.
+
+Let’s dive in, starting with audience. When we’re scaling any new channel, we need to start with understanding our audience on that channel.
+
+For Tonal on Instagram Stories, the context is a quick motion through social content. They’re not in the mindset to exercise, but they are likely getting lifestyle inspiration from other accounts.
+
+For Guru scaling LinkedIn, the channel context is that users are generally scrolling for news about their friends’ careers, industry publications, and other career development content.
+
+Next, let’s talk about objective. The objective for a channel test needs to align with the context and level of intent on the channel.
+
+In our Tonal example, there is low intent while their audience is engaging with Instagram Stories. So their objective should be to increase awareness or latent demand generated.
+
+In our Guru example, there is intent for informational content, but they’re still far from the purchase decision. So the objective would be to increase consumption of case study or whitepaper content.
+
+Next, let’s talk about targeting. Growth marketers typically take two approaches for targeting on a new channel. The first is starting broad by adding a wide variety of interest targets, geographies, and demographics that could work for your use case, and then testing to see what targeting generates the best results against your objective.
+
+And the second is starting narrow, by leveraging a baseline from other channels. When you start narrow, you might focus your targeting based on a look-alike model of your highest intent users, content adjacency that closely or exactly aligns with your product, and other levers to get as close as possible to your known audience.
+
+So when should you start broad? One instance might be if you've tried the channel a few times and tests have failed to prove out. Or, on the other hand, if you have high conviction that the channel should work for you. You might also choose to start broad if the channel provides a lot of data and targeting levers. This makes it easier to start broader and then narrow in on the inputs that are working for you. It also makes sense to start broad if risk appetite is high, since it will take more time to figure out the strategy for your business on that channel. And finally, you should start broad if you have strong alignment on time and resources needed to test a custom approach.
+
+In all of these cases, you’ll need to make sure you set and align on learning milestones from the beginning.
+
+Now, when should you start narrow? One case where this would be the right approach would be if your new channel has very similar attributes to the new channel—specifically, if the channel context and level of intent align. You might also do this if the channel has less measurability and targeting levers. If there’s less data to work with, then you may want to get as close to your audience as possible, from the beginning. You’ll also want to do this if risk appetite is low. And finally, starting narrow is a sound approach if you need to prove credibility in the testing approach, or if investment resources are fixed.
+
+When starting narrow, you’ll need to make sure you look at frequency, since too narrow of a target often results in hammering some segments over the head.
+
+- As Mark says, “Starting broad focuses on maximizing your total opportunity and biases towards scaling channels. Starting narrow prioritizes maximizing your odds of success, but risks limiting your total opportunity by missing some channel pockets.”
+
+For Tonal on Instagram Stories, let's hypothesize that they haven't run on another platform in a stories format; they have alignment internally on the time and budget they need to invest in getting learnings; and Instagram provides a lot of targeting levers.
+
+They should plan to start broad with targeting, test into what is demonstrating results, and use those learnings to get more specific.
+
+For Guru on LinkedIn, let's hypothesize that they've tested other feed-based channels before. They have a strong hypothesis on how to find their ideal customer profile on LinkedIn. And they have a shorter window of time for testing, because the sales team is distrustful of outbound leads.
+
+They may choose to start more narrow with their targeting initially, generate learnings, and then test into broader targeting.
+
+Next, let's talk about value proposition and creative. Both move hand in hand with the targeting choice.
+
+Since Tonal is choosing a broader targeting, maybe they start with mass messaging in their value proposition, and get more personalized or segmented as they get learnings about their target audience.
+
+Similarly, Tonal may take creative that resonates more broadly, and cut it to fit better with the skippable Instagram Stories format by frontloading CTAs and branding.
+
+- For Guru, since they're taking a more narrow approach, they may leverage their highest performing value propositions and creative for their existing audience. Mark notes, “Always ensure the creative format is relevant to the channel context. It's better to test with a lower quality creative that is relevant with the context than to use a high quality creative that doesn't work with the channel.”
+
+Last, let’s look at measurement approach. We want to define how we'll evaluate success from these channels from the beginning. This is important for structuring your new channel test, but it's also important for building credibility internally. One of the fastest ways to lose credibility with a test and learn budget is through revisionist history. The revisionist history effect in marketing is when you reinterpret unfavorable results in a favorable way based on a new interpretation or intention.
+
+For example, let's say you're testing a less reliable channel, like press or PR. This means that the channel has less repeatability and predictability from campaign to campaign. Both of these channels also have lower measurability, so it's harder to assess the true performance.
+
+If you're not aligned internally on the dynamics of the channel and potential constraints, it may seem like you're justifying the limited performance of a campaign after the fact, when really it was less measurable to begin with. Especially with less measurable or reliable channels, you want to avoid the perception that any response was exactly how you intended by defining how you'll measure success early.
+
+There are a couple of other considerations here. All new channel tests should have a defined test brief with success criteria agreed upon prior to the launch of the test. And keep in mind that for any impression-based channels, initial results will look more favorable than in reality. Impression-based channels often initially give you view-based conversions, or the answer to the question, how many people viewed my ad on this channel and later converted" But really, a lot of those viewers would have converted anyway. So in your scaling plan, build in time to test incremental performance of the channel.
+
+For Tonal, they may decide on doing an incremental lift test to evaluate the impact of the channel.
+
+Guru might leverage a cohort analysis to evaluate the qualification and closed-won rate, directly resulting in the Cost Per Closed-Won of leads from LinkedIn vs. existing channels. This is not necessarily assuming the case study being the closer, or the last touch for these leads; rather, it’s looking at the leads originating from this channel, and closing or converting self-serve afterward.
+
+So those are the inputs to a new channel test. We’ve included the Tonal and Guru examples in the Channel Strategies template(opens in a new tab) for your reference.
+
+For each input, also gauge your level of confidence. When you’re planning the scaling timeline, you need to prioritize what to test into when scaling the channel.
+
+With that, we’ve wrapped up this module on evaluating channels. We’ve walked through strategies to assess established and emerging channels, as well as scale new ones—all to create a diverse, balanced growth marketing channel portfolio.
+
+In the next module, we’ll move on to prioritizing and investing in that marketing portfolio.

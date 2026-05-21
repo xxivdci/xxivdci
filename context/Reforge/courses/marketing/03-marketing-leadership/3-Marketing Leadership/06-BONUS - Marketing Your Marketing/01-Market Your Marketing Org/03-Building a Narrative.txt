@@ -1,0 +1,75 @@
+Now that you’ve developed your purpose statement, your next goal is to build narratives around that purpose.
+
+Demonstrating the impact of your work is key to building credibility, and narratives are one of the most effective ways to make sure that the marketing orgs’ impact is surfaced across the organization.
+
+We define a narrative as the story you use to connect context, evidence, perspective, and next steps when communicating with key stakeholders.
+
+Successful narratives accomplish a desired outcome, like a decision or a perception. A decision might look like signing off on a rebrand or aligning on positioning and messaging for a new product launch. A perception, on the other hand, might look like someone at your company saying, “Wow! I didn’t realize investing in this new marketing channel could drive so much new revenue.”
+
+The narrative is just as important to get right as the information you’re trying to share. Without it, you can bore, confuse, or even frustrate your audience, preventing you from achieving your desired outcome. And not just any story will do. In order to build maximum credibility, great marketing leaders share narratives that are confident, informed, and relevant to the listener. Let's look at why each of these is important.
+
+We’ll start with confidence. There is something infectious and powerful about having a strong belief in the work you’re doing and the confidence with which you share it. Evangelists do this well. They simply tell great stories about what they love… and the next thing you know, people are lining up to hear more and be involved in what they’re doing. When it comes to your narrative, you want to inspire stakeholders to believe in the work that you’re doing. You can do that by conveying a confidence that strikes the right balance between excitement and authenticity.
+
+Let's think about narratives on a spectrum of confidence that a marketing leader projects about the outcome. On the left-hand side is underconfidence. On the right-hand side is overconfidence. Leaders at both extremes of this spectrum risk making their narratives less effective. We’ll look at a couple of examples to show how this might happen.
+
+Now, let's imagine two marketing leaders, Drew and Brittany, telling two different narratives that sit on opposite sides of the spectrum. Let’s start with Drew, who projects an underconfident narrative about the work that his team is doing.
+
+Drew’s team is focused on building authority in their company’s industry, residential housing. For months, they’ve worked on establishing a program that rewards individual writers and content publishers for producing content across a predefined set of housing topics, which is expected to drive direct and SEO traffic to specific landing pages.
+
+It took significant effort to develop a writer outreach plan, engage and onboard signed writers, produce and optimize landing pages, and establish tracking.
+
+So far, the results of these efforts are very promising, and the team is excited. The relationship with onboarded writers strengthens daily, the new content is showing a clear upswing in traffic and lead conversion, and the program is also generating unexpected virality via social media. Despite the momentum in performance, Drew remains cautious. He'll feel more confident when the program starts driving a significant share of organic traffic.
+
+Because Drew is uncertain about the future and about what his team will achieve, he expresses a lack of confidence to stakeholders across the business. When sharing progress to the executive team, Drew hedges his bets. Despite the early momentum, he speaks instead to the substantial share of topics and pages that have not yet seen volume, and the relatively small base of writers they are starting with. He calls out UI issues on the current landing page template. And he downplays the lift because the team was unable to run a proper A/B test.
+
+With a heavy focus on what didn’t go well, the marketing leader struggled to get additional support it needed from the executive team, including additional funding to support program growth and encouragement from other functional teams to further boost the program’s potential.
+
+Given the underinvestment, the program does not grow quickly enough to drive results.
+
+Drew is asked to deprioritize the effort in favor of more obvious ROI efforts like low-funnel performance marketing. Other functional units see this as yet another example of marketing’s ineffective and wasteful side projects, and the team’s morale and inventiveness suffer.
+
+We call this narrative mode "underselling," which can leave other stakeholders across the business wondering if the marketing leader and their team have any control or measurable business impact at all, even if the marketing leader and their team perform well.
+
+Now, let's look at the second marketing leader, Brittany, to illustrate how a leader expresses overconfidence about her team's impact.
+
+Let’s say Brittany is at FanDuel, sharing the marketing plan for the September NFL Launch at the August Town Hall. The NFL season is critical for FanDuel, so Brittany wants to let the company know about all the plans the Marketing team has created to ensure strong results.
+
+Brittany shares the new ads the creative team has developed, the new customer offer the acquisition team has created, and the promotions the retention team will offer. She shares all of the positive feedback and data the team has collected, and emphasizes that the ads got resoundingly positive feedback from their focus groups, and that the new customer offer was the clear winner when they tested during the Major League Baseball season. Brittany makes grand predictions for the future and bold statements about the marketing team's role in positive business results.
+
+While this all sounds great, Brittany glosses over risks and roadblocks, perhaps not mentioning these topics at all. She leaves out a couple of key pieces of context: First, that the team chose to go in a new creative direction for the ads than what they’ve done in the past. While the positive feedback from the focus groups is a good signal, there is still a risk that this won’t resonate with the actual audience. Second, that the MLB audience is different from the NFL audience; they are far more invested than casual NFL bettors.
+
+In spite of these risks, Brittany concludes by saying, “We’ve got a really strong plan, and I’m confident we’ll knock this out of the park.”
+
+However, if the marketing initiative falls short of Brittany’s grand projections, the perceived failure will hamper her credibility moving forward. Other cross-functional stakeholders and executive leadership will feel the need to triple-check risk assessments moving forward, and they may be unwilling to provide greater scope or autonomy on budgeting and investment decisions.
+
+We call this narrative mode "overselling," which can happen if a marketing leader is reluctant to acknowledge any risk, failures, or learning opportunities alongside successes because they worry that anything other than success will reflect poorly on them.
+
+The problem with overselling is that it can sound unbelievable, leading stakeholders to wonder if they can trust any of the grand claims the marketing leader is making. They might even wonder if the marketing leader is out of touch with the reality of the situation.
+
+To hit the sweet spot between over- and underselling, marketing leaders must project confidence in their communications, while still acknowledging risks, learnings, and roadblocks along the way.
+
+In Drew’s case, he could have called attention to the fact that while the program was nascent, it was still performing well across all predefined metrics despite all of the usual startup challenges, such as the landing page UI issues, limited topic coverage, and inconsistent contract terms across writers.
+
+Additionally, Drew could have balanced the team’s current plans to address obvious shortcomings with their excitement and enthusiasm. He could have also recommended resource investment and partnership from the executive team to accelerate and enable the program’s success. While it’s possible that the limits to the program’s potential would have eventually manifested, Drew’s confidence in the team’s ability to track the right metrics and react as necessary should lead him to also maintain confidence in their ability to pivot and shift priorities as appropriate. This would better position marketing as a strategic innovation factory rather than a team that unsuccessfully chases gimmicky ideas.
+
+Brittany, on the other hand, could have balanced her excitement over the initial findings with some caveats that the new concepts they’re trying in their ads might not perform as well in the wild. She could have addressed this uncertainty by doing additional focus group testing with the ads to gain a clearer sense for the new direction that they’re taking. She also could have emphasized that, even though they haven’t tested their new customer offer with an NFL audience, they could feel confident knowing that, because the MLB audience is so active, the new customer offer can perform below MLB levels and still hit acquisition targets.
+
+Both Drew and Brittany’s cases illustrate the importance of creating a balanced narrative that sits right in the middle of the confidence spectrum.
+
+The second characteristic of a good narrative is that it’s informed. Confidence alone is not sufficient — narratives must also be informed by data. Imagine a leader who projects confidence about future outcomes, but is not able to point to any measurable outcomes that can define their impact in a quantified way. The result is that their communications may sound unbelievable, also leading to a lack of trust with key stakeholders.
+
+Think back to Brittany’s example. The narrative she shared about her team’s progress was certainly on the over-confident side, but her narrative was still informed by testing results. If she hadn’t had any findings at all, her narrative would have been far less believable.
+
+Within marketing, we know that some work is easier to measure and support with data than other work. That being said, we share some approaches for gathering data and measuring performance for harder-to-measure areas, like upper funnel investments and martech, in the “Manage Marketing Finances” module.
+
+The final piece of a good narrative is that it is relevant. Narratives must feel relevant to the audience, or they won’t create the emotional buy-in needed to drive alignment and move work forward. A relevant narrative is tied to something that the stakeholder or audience cares about. In a business setting, especially for senior leaders, consider their team’s strategy and priorities, and how your proposal or initiative will impact those things. When speaking to a broader audience, think about the company’s overarching goals and the day-to-day work done across the org, and frame your update or announcement in the context of those things. When you frame what you’re sharing in the context of something your audience cares about, they’ll be more likely to listen, understand, and remember it.
+
+Kiran shares how he generally thinks about tailoring a proposal for the CEO versus for product and design leaders. He says, “The CEO solves for a broader set of problems and constraints. When getting buy-in, I typically walk in with a more well-rounded approach, while being prepared to go deep if necessary.”
+
+Here, you need to start with breadth. In other words, you need to speak to all of the considerations the CEO will care about instead of doing a deep dive into one aspect.
+
+A broad approach encompasses a number of things. First, it encompasses the near- and long-term financial implications, including incremental OpEx requirements, payback period for any upfront investments, and impact to margin profile. Second, the relationship to the business’ overarching growth goals, including potential business cannibalization, or opportunity for market expansion.  And third, the customer lens, which means understanding the benefits of this proposal to the end customer or user, seeing how their experience might change, any initial customer data that supports the proposal.
+
+When it comes to tailoring a proposal for product and design leaders, the best approach is depth, not breadth. In this context, Kiran spends less time talking about higher level budgeting implications or senior executive politics, like who should own the initiative. Kiran says, “I typically go narrower and deeper into the components of the proposal that will affect their team directly—things like customer or user experience, or how the proposal will impact their KPIs.”
+
+To summarize, great marketing leaders communicate with key stakeholders, build trust, and ultimately get the resources that a team needs for success, and they do this by continuously developing and sharing narratives that are confident, informed, and relevant to the right audience.

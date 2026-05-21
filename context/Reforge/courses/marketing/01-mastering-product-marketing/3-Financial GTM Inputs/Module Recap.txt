@@ -1,0 +1,81 @@
+To secure adequate funding, PMMs need to be able to build defensible budget requests which are clearly backed by data.
+
+We’ll begin by estimating the year-one revenue of each upcoming product release using either a top-down or bottom-approach approach.
+
+Once we have this for each release, we can determine the overall expected year-one revenue. From here, we can divide this number by the expected ROI on launch spend to calculate the year’s estimated product marketing budget. Given that the ROI benchmark will likely be a range, we’ll get a low-end floor budget and a high-end aspirational budget.
+
+Next, we’ll check this estimate against historical launch numbers to ensure feasibility and allow us to modify the budget if necessary to avoid potential issues with finance.
+
+We’ll then finalize the estimate by adding in fixed costs.
+
+After the budget is approved, it’s time to allocate it at both the annual and individual-launch levels. We’ll start by creating preliminary allocations based on launch priority.
+
+The first step is to set aside funds for rainy-day purposes and any fixed and variable costs.
+
+The next is to categorize the launches and other GTM initiatives for the year by priority tiers: P1, P2, and P3.
+
+A P1 is a strategically important product or feature that everyone, internally and externally, should be talking about. A P2 only impacts a specific audience. And a P3 is a core improvement that affects current customers.
+
+After we’ve defined our priority tiers, we can allocate the variable cost budget between them.
+
+To calculate the annual budget, we’ll multiply the respective budget for a launch in each tier by the number of those launches, and then add the values for each tier up. A P1 should carry a budget of about 10 times a P3, and a P2 should carry a budget of about 3 times a P3.
+
+The final step of the preliminary allocation is to account for nuances between launches in the same tier by examining each launch’s access to organic channels. Launches with stronger organic channels require less capital than those with weaker or non-existent organic channels.
+
+Next, we’ll define the allocation within each launch across four primary spend buckets: research, creative asset creation, awareness, and acquisition.
+
+This allocation differs depending on your strategic emphasis archetype.
+
+Now that we’ve allocated our budget at both the annual and individual-launch levels, we need to time our launches.
+
+We can think about launches on the “splash spectrum,” which includes the “restrained splash,” where 50% of the budget is spent in the first month with 25% in each remaining month; the “small splash” in which 40% of awareness and acquisition spend comes in the first month, with 30% each in the next two; and the “no splash,” in which awareness and acquisition dollars are evenly distributed.
+
+When making timing decisions, we’ll again need to take into account our strategic-emphasis archetype, since each carries key risks that our splash size can help to mitigate.
+
+Moving on, to determine pricing and packaging for a specific product, you’ll need to understand your company’s monetization strategy, which consists of use cases and the monetization model.
+
+To successfully drive adoption and generate revenue, the strategy must be aligned with the three factors in the monetization triad.
+
+First, we need to understand both what our consumers value and how much they value it. This understanding will inform our pricing and packaging decisions.
+
+These decisions will in turn impact the second factor, our growth loops, by introducing or removing friction, which can have an immense impact on product success.
+
+But even if our monetization strategy aligns with the customer view and growth loops, failing to take the third factor, cost of revenue, into account when making our pricing and packaging decisions can cause the product and business to struggle.
+
+We can also use the monetization triad to inform one of the most common pricing and packaging decisions: When launching a new product, how many tiers should it have?
+
+The triad can help us identify the number of segments in the use case.
+
+From the consumer view, we want to consider willingness to pay, or WTP, since different values here present opportunities to create tiers with different price points.
+
+We also need to know if there are multiple growth loops in each use case. Growth loops differ in their fuel constraints and levels of desirable friction.
+
+Finally, we need to look at cost of revenue to understand if our company incurs different costs depending on how a product is used. If this varies by segment, we should consider creating tiers with a variety of price points to support different user behavior.
+
+Next, we’ll map our segments to product features by looking at what each segment values.
+
+And then we’ll confirm that we will be able to go to market with these tiers.
+
+To do so, we'll need to consider three things: GTM channels, positioning and messaging, and conviction.
+
+If we're not confident in our tiering strategy hypothesis, it’s better to launch with a conservative number of tiers, even if it’s just one.
+
+Starting with fewer tiers allows us to collect more data, conduct more conversion analysis, and review engagement and retention data before deciding whether to add additional ones.
+
+Now that we’ve looked at launching new products, let’s do the same with a new feature or update for an existing product.
+
+Here we can either add it to all tiers or only select ones--typically those with a higher price point. In other cases, we might decide to charge for it as an add-on or use it as the basis to create a new tier. The monetization triad can help us break this complex decision down into manageable parts.
+
+For acquisition growth loops, our goal is to understand whether the new feature will drive acquisition for some or all of our segments.
+
+We also need to consider retention and engagement—specifically, habit loops. Features that help users create habits around using your product drive retention and prevent churn.
+
+When measuring the impact of a new feature on acquisition and retention growth loops, you have two options: rolling out the feature as a limited beta or conducting qualitative usability tests.
+
+Next, we need to consider the consumer view and gather three data points: Do customers value the new feature? Are they willing to pay for the new feature? And is there variance within existing segmentation or potential new segmentation?
+
+Finally, we need to understand the all-in, incremental cost of a customer receiving this feature and how it affects the company’s margins. We’ll also want to know whether cost scales with any variables.
+
+If the cost to our margins is nominal, we have a number of options. However, a high incremental cost signals that it might not make sense to introduce the new feature.
+
+If we do decide to add the feature, our choices are similar to those we discussed earlier for new products, with the added variable of determining whether it will involve a change in any existing pricing.

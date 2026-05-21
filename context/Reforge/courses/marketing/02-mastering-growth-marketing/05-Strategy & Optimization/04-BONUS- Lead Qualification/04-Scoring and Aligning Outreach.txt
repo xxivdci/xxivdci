@@ -1,0 +1,61 @@
+Scoring and Aligning Outreach
+-----------------------------
+.In the last couple lessons, we answered our first three key questions: What is the outcome we’re trying to achieve with these leads? What are we looking for in a lead? And how do we analyze lead potential?
+
+Now, we're going to move to the fourth critical question: What is the right scoring system and outreach for this lead? To answer this question, we’ll use the data attributes that we know are correlative with our desired outcome, in order to develop a scoring system that matches the right lead with the right outreach.
+
+In our Dropbox example, we ended with this chart, which stack-ranked companies by their potential expected value and drew a line at $2000 to represent the cost of a sales outreach. Each of the leads above the line has an expected value greater than the cost of sales outreach, and should be qualified for sales. And everything below the line should not qualify for sales, and should instead be routed to a lower-cost touchpoint, like in-product chat boxes, paid marketing, or direct mail gifting.
+
+Using this data, we have a lot of different options for developing a lead scoring system. We could index these results to a number like 100 to develop a score, or stack rank them and give them a score in order. We could find leading indicators of these behaviors or other data points that also correlate with the desired outcome. Or we could automate the analysis so the scoring system can run more regressions on a real time basis to make tweaks and adjustments.
+
+However, a perfectly data-driven scoring model isn't the reality for a lot of marketing teams. It's common to run into challenges. First, you might not have enough data to run multiple regressions to assess correlation with your outcome. This is particularly common when businesses start to enable a self-serve model and need more volume for quantitative assessments. Another common challenge is when you've correlated a ton of attributes and incorporated too many into the model. This can make it difficult to interpret, difficult to explain to cross-functional partners like sales, and ultimately ineffective. And you might make incorrect assumptions about what matters in driving your intended outcome.
+
+- Let's talk about a few ways to mitigate these challenges when developing a scoring model. First, what are the ways we can simplify the lead scoring model? Until you have enough data and really know what correlates with your desired outcomes, keep the lead scoring system simple. Ultimately, it should have no more than 10 categories of behaviors that you care about. As Brittany Bingham says, “Don't learn to drive in a Ferrari. Start simple, learn, and iterate.”
+
+- Simplifying the model makes it easier for you to observe and iterate, and it also makes it easier to build trust and alignment. The better your sales team understands how leads arrive in their queue, the more effective they can be at tailoring their approach and achieving the right outcome. When we're simplifying the model early in the development, try to keep it broad. Until you know your ICP, it benefits you to have more data points and avoid leaving customers on the table. Brittany notes, “The worst thing you can do is not qualify people that should be qualified, so it's usually better to be more liberal at the beginning and then train the model down.”
+
+The second way to mitigate scoring challenges is to consider strategic decisions or qualitative data points for your scoring system. You can use questions like these to make strategic decisions about how you score: To what extent do we consider hand-raising signals and disqualification signals outright? Are there any behaviors that immediately qualify someone to connect with the sales team? Or any behaviors or characteristics that immediately disqualify someone from sales outreach?
+
+For example, common hand-raising actions are things like “contact me” forms or “demo requests,” where any lead that takes those two actions gets a sales outreach. In a perfect world, these behaviors would show up as highly correlative with conversion in your correlation analysis and be included in your scoring system anyways. But, it’s still helpful to align upfront that these actions will automatically lead to sales involvement, in case these customers do not get captured purely through quantitative analysis.
+
+Similarly, common immediate disqualifications are things like product dependencies. For example, if the product requires Salesforce to be effective, immediately disqualify any lead for sales outreach that doesn’t have Salesforce implementation. Again, ideally this would show up in your correlation analysis as a characteristic that never converts, but some marketing and sales leaders will qualitatively align on it up front and incorporate it into the scoring system.
+
+Next, we want to consider rigidity: how strictly do we want to score based on these attributes? Sales orgs often set a very clear ICP. They know who their buyer is, the attributes of the company, and the dynamic of the team they're looking for.
+
+But early on, are there profiles on the fringes of this definition that are still valuable to us? For example, if the Chief Customer Officer or Head of Customer Experience is your ICP, are there other related profiles that could be influential, like managers on their team or ICs?
+
+It’s also good to consider category caps. Are there categories of behaviors that get redundant at high frequencies? Should we cap the influence of that category on a qualification score after a certain threshold?
+
+A common example of this is with reading pieces of content that are broadly educational, but not directly descriptive of the product. Does the difference between reading three blog posts and reading 20 really lead to a drastically different outcome?
+
+The last component that can help you mitigate scoring challenges is defining cold leads. When is a lead considered cold? And at what tenure and age do you decide to treat an unresponsive lead as fresh?
+
+This is different for every business, so you want to explore and test hypotheses for determining if a lead is cold. For example, if 98% of leads will not ever respond if they haven't opened an email in nine months, then can you give them a new offer? Or is it time to retire them? You might choose to stop sending emails, but retarget them with an infographic or something educational and interesting, rather than transactional and annoying. Ultimately, it doesn’t matter what technique you use, but rather that you have some system in place for identifying when to recycle a lead.
+
+So these are some important questions for refining your scoring methodology in the absence of an abundance of data for regressions and correlation analyses.
+
+Now that we have a scoring model and a way to assess the right outreach, we can fill out the next part of the “Lead Qualification” tab under “Scoring,” noting the ways that you’ll mitigate the challenges we’ve discussed so far. We’ve once again included our Dropbox example, which notes the hand-raising and disqualifying behaviors, level of rigidity in the model, profile categories, how they’ll recycle leads, and behavior caps.
+
+As mentioned, a good scoring system helps identify what the right type of outreach is for the lead, informed by their behaviors. Traditionally, the scoring methodology would evaluate if a lead was above or below the threshold for sales outreach. If they are below the threshold, you would then find another way to nurture them to get them ready for sales.
+
+Because of the emergence of self-serve, there is a wide variety of potential paths and touchpoints you can use beyond traditional sales outreach.
+
+The right outreach could include a variety of different things. You might choose to provide more nurture, such as additional marketing or product touchpoints like in-product chats, gifting, email drips, or even paid marketing. You could also leverage a sales contact, such as a cold call, demo, or custom pitch. Or you might choose to provide no outreach, if they're likely to convert on their own through the product experience.
+
+For companies with a strong self-serve motion, one risk of a good lead qualification system is that it will prioritize high-intent users who are likely to convert through self-serve and hand them off to sales, when really they just needed more time and would've converted on their own without human outreach. This means that sales resources are wasted on users who would have converted anyway. You're spending more on users who could be acquired cheaper, and in turn, you're reducing the ROI of your investment in a sales team by not unleashing them on leads that need more influence to convert.
+
+In a perfect scoring model, you would identify three mutually exclusive groups: those who won't convert to the paid product and need more nurture; those who are going to convert on their own with no sales or human assistance; and those who are going to only convert with sales or human assistance. But this can lead to a couple challenges. Elena Verna, the former SVP of Growth at SurveyMonkey, points out that sales is always going to push to get involved with as many prospects and leads as possible.
+
+When we define the right outreach, we want to ensure that we're also avoiding getting sales involved for leads that were likely to convert anyways, which is called cannibalization. Shaun Clowes, the SVP of Product Management at MuleSoft, makes the point that unchecked, the sales team is going to go after the highest potential candidates, even though they may not need any sort of sales assistance or efforts at all. This presents what we call the principal-agent problem. Most sales teams' incentives are built to go after those who are most likely to convert, regardless of whether those leads would convert on their own. This is because it's going to give them the most payoff and commission for the least work or time spent.
+
+When sales intervenes with those who are likely to convert on their own, a couple different things happen. Some will convert through that sales outreach, but their value will decrease, because more money is spent getting them to convert.
+
+In addition, we're going to move some people who would convert in that self-serve bucket to those who will never convert, because they'll be bothered by the sales outreach when instead they just want a self-serve experience.
+
+All of this can reduce the ROI of your investment in a sales team, by not getting them to engage on the leads that need more influence to convert. So, the net result is a graph that looks something like this, where we actually shrink the bucket that converts via self-serve, and at the same time, increase the bucket that converts via sales outreach, as well as the bucket of people who don't convert at all.
+
+We want to try to minimize cannibalization, where a sales team starts to intervene with leads that would have converted on their own in a self-serve, touchless way. In order to prevent this, we can't just look at how effective a lead qualification model is at predicting our desired outcome. We have to look at the incremental increase it drives in our desired outcome. This requires an A/B testing process, where some leads of different scores are held out as a control to assess the incremental impact the sales channel has on outcomes.
+
+Another solution is to change the design of the sales incentives entirely to better align with the profitability of leads they work on, rather than just conversion rates.
+
+So, we’ve now walked through the first four building blocks of building your lead qualification strategy. In the next lesson, we'll talk about improving our lead qualification strategy once we have these building blocks in place.

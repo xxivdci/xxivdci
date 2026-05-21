@@ -1,0 +1,87 @@
+In the last lesson, we discussed the building blocks of brand identity.
+
+These four components —brand personality, brand assets, brand guidelines, and brand collateral—together make up an effective brand identity. Now, let’s dig deeper into each component, starting with brand personality.
+
+Think back to Eco Deco, the Mexico-based hotel group, from the previous lesson. When the company expanded into new markets without established brand guidelines, it resulted in inconsistent brand collateral that undermined the brand's value. We saw how important it is to pay attention to sequence when building your brand identity. In a similar vein, it's important to start brand identity work with brand personality. Consider how a website or application functions: there is a backend and a frontend. The backend is the behind-the-scenes infrastructure that supports what the user sees and interacts with on the frontend.
+
+We can think of brand personality as the backend, and brand assets and brand collateral as the frontend. Without a proper backend, or brand personality, your frontend, or consumer-facing assets and collateral, won't render properly. You may wind up with compelling standalone items, but they won't align with your overarching brand strategy and won't consistently reflect your intended brand personality. So it’s very important to crystallize your brand personality first. But defining brand personality is challenging, even if you’ve done it before.
+
+We defined brand personality as the way your brand would sound, feel, think, and behave if it were to walk into a room as a person. While that may sound straightforward, teams often struggle with this building block, and develop some bad habits early on in the life of their brand.
+
+There are three clear reasons why. The first is that personality traits are incredibly subjective. Imagine you have a new coworker who sits in a different part of the organization. Through collaborating on a project, you come to know him as serious, passionate, and reliable.
+
+But someone else in your department who has only crossed paths with him at a happy hour has a different perspective, viewing him as funny and charismatic. Although the interactions were with the same person, you each landed on different descriptions of his personality.
+
+The same thing happens when teams set out to develop a brand personality. Because marketing team members have preconceived notions about their brand’s place in users’ lives, they often wind up with numerous interpretations of what the personality should be.
+
+Another reason that brands struggle to create a personality is that the personality of the brand often equals the personality of the founder. This is especially common at earlier stage companies. Josh faced this challenge at Wealthfront, where the personality of the co-founder and CEO dominated the brand’s personality.
+
+The CEO had a substantial social following as an influential entrepreneur and venture capitalist, and had a very particular style and tone. In addition to this, he was authoring the bulk of Wealthfront’s blog posts, and heavily steering the website copy. This led the brand personality to default to the CEO’s personality. But this posed a challenge for brand consistency: what would happen if the CEO left the company, and the brand's voice and personality was too closely tied to them?
+
+It's important to note that this is common and natural as companies launch. But as you scale, work needs to be done to determine the right voice for the brand since the audience and the environment can evolve and change dramatically.
+
+The last challenge with brand personality is that companies can get caught up in letting channels dictate their brand personality, creating inconsistency across touchpoints.
+
+When Josh was at Twitter, he remembers meeting with leaders at Walmart. Inspired by brands like Taco Bell and Red Bull, who succeeded with being humorous on Twitter, Walmart wanted Josh to help them to be funnier on the platform. But humor wasn’t core to Walmart’s brand personality. One might say that Walmart is a “friendly” brand, but “funny” is not a word consumers would use to describe them. So Josh had to challenge the leaders to think less about trying to act like other brands, and think more about being their most authentic self—which customers expected—on the platform. Josh explains, “At the end of the day, brand marketing is all about consistency over time to build connections with users.”
+
+When your brand personality, and therefore, your brand identity, is not consistent, you lose out on the repetition that drives recall. You also create confusion for users, which can jeopardize other brand-building efforts. You can even lose out on employees and users being advocates for your brand. In short, an inconsistent brand personality is a missed opportunity to have your brand stick in your users’ minds.
+
+We’ll use two exercises to develop and define our brand personality: the word game and attitudinal ranges. These exercises will make it easy to be objective while doing this work in a team setting. First, let’s look at how marketing leaders can use the word game to develop a strong brand personality. The word game is an exercise that helps participants focus on the personality traits that best describe a brand. This exercise is useful when you are developing a new brand personality. Kira says, "Doing these exercises sheds light on the implicit assumptions and preferences your stakeholders have about the brand. This gives you a clear picture of where you're starting from, where you’re already aligned, and where you might need to work out some differences of opinion."
+
+We’ve created the Reforge Word Game Template(opens in a new tab) so that you can lead this exercise with your team. It starts with an extensive list of randomized adjectives that could be used to describe a personality. We’ve provided a comprehensive word bank in the template, and you can also source a list via search engine research. Some of these words will resonate with your brand, and some won’t. The primary benefit of starting with a thorough list like this is that many of these words will not be top of mind, so you’re forced to expand your thinking. Think of this as a catalyst for brainstorming. You’ll want to pull in some key stakeholders to do this exercise with you.
+
+To avoid split decisions, it’s helpful to limit the crowd to small, odd numbers.
+
+Key stakeholders might include a marketing leader, your CEO, and a representative from the Design or Product teams. It’s important for product teams to understand what product modifications will need to be prioritized as brand personality crystalizes. If your effort is tied to a specific project, such as a rebrand, then you also need to make sure the approver of that project is brought along. We also recommend assigning a final approver—usually the CMO or CEO—so it’s clear who gets the final sign-off.
+
+When Kira played the word game at Brex, she included two co-founders, the CMO, the Head of Design, and herself—the Director of Brand at the time. In Kira’s case, her co-founders were also the final approvers.
+
+Once players are assembled, the game can begin. To get started, you’ll want to consider each word in the context of three prompts. First, “who we are.” This prompt is all about how people perceive your brand today.
+
+Next, “who we would like to be.” This prompt is aspirational, and reflects the way you want your brand’s perception to evolve.
+
+And finally, “who we’re not.” This prompt forces participants to be explicit about how the brand should not be perceived. These categories challenge participants to draw distinctions between what their brand is and isn’t. In making these tradeoffs, you’re more likely to land on a crisp, clear, and finite set of brand personality characteristics.
+
+Sort the words into these three boxes based on which prompt they best fit. If you use the Reforge template, you can drag the words into columns for the corresponding prompt.
+
+If you’re doing this exercise in person or using a doc-based program, then you might color code words that resonate with the first prompt using blue, words that resonate with the second prompt using yellow, and words that resonate with the third prompt using red.
+
+This exercise takes a “diverge and converge” approach. This means participants should sort the word list independently before coming together to discuss their choices.
+
+The richness of this exercise is found in the live discussion. Each player can pick their top three attributes per category that feel the most resonant. Players should then share their picks and offer context around their decision making. Through debating your choices, and balancing “who we are” with “who we’d like to be,” you should land on a set of about four words for a crisp brand personality. If you move forward with more words than this, making decisions about your expressive fundamentals or brand assets may become complex or unwieldy.
+
+Let’s take a look at how Kira and her colleagues at Brex approached this exercise. When focusing on the prompt “who we are,” the team began to converge on words like “bold,” “direct,” and “trustworthy.” It was important for them to convey that Brex was different from traditional banks. But they also wanted to let customers know that while Brex was disruptive and fast-growing, they could be trusted with time and money. When focusing on the prompt “who we would like to be,” Kira and her colleagues chose words like “discerning” and “reliable,” and they struggled with the word “ambitious.” While they were ambitious in their desire to take on big banks, they were worried that “ambitious” could be a turnoff to anyone outside of the “early adopter” category. While it was important for Brex to mirror the boldness and inventiveness of startups they were targeting, they did not want to narrow their appeal or scare away more established companies. They ended up replacing “ambitious” with “tenacious,” which they believed had a similar meaning but with less external connotations.
+
+When it came to the prompt “who we are not,” Kira and her colleagues wanted to clearly differentiate Brex from both traditional financial institutions, like AmEx and Silicon Valley Bank, and other tech disruptors, like Stripe and Square. They also wanted to avoid common tech tropes they were seeing from brands like Lemonade, Gusto, and Airbnb. To do this, they plotted out the words that they associated with these alternatives they were trying to differentiate themselves from. Stripe was given the words “expert,” “technical,” “approachable,” and “clear.” AmEx was given the words “trust,” “security,” “success,” “service,” and “established.”
+
+Silicon Valley Bank was given the words “expert,” “partnership,” “secure,” and “innovation.”
+
+Other common tech traits were identified as “friendly,” “quirky,” “warm,” and “approachable.”
+
+With this analysis and discussion done, Kira and her team settled on the brand personality words “tenacious,” “inventive,” “trustworthy,” and “discerning” to describe Brex.
+
+Since words can be interpreted differently, it helps to generate brief definitions for the words in your final set. This ensures true alignment on the final descriptors for your brand personality.
+
+If you’re at an earlier stage company, you may not be ready to solidify your brand personality with descriptor definitions. But as you mature, this is a North Star that you should aim for. Brex defined “tenacious” as driven, biased towards action, and relentless. They wanted to help their customers grow by creating opportunities for them to maximize their financial resources, no matter what roadblocks they might encounter.
+
+Keep in mind that the development of a brand personality does not need to be completed in a single day, or after a single round of this exercise.
+
+Once you’ve boiled your brand personality down into a few adjectives, you can use the attitudinal ranges exercise to sharpen your brand identity even further. Attitudinal ranges offer a sliding scale approach that helps you figure out where within a spectrum elements your brand identity lies. As you lean one way or another on the spectrum, it creates tradeoffs that shape your brand’s actions, like how you speak to your users or show up for them. We’ve created the Reforge Attitudinal Ranges Template(opens in a new tab) to help you and your team go through this process.
+
+Let's say you want the brand identity to be "bold," "informal," and "visionary." To scale, you'd use attitudinal ranges to define a spectrum of different manifestations of those attributes, and see where within the spectrum your brand fits.
+
+A bold brand, for instance, might fall more on the "daring" side of the spectrum, but not want to get into territory that feels "brash," or as if it’s coming on too strong.
+
+Kira recalls using attitudinal ranges to inform tone of voice for Brex. The team considered a number of spectrums for their core brand personality words. For “tenacious,” they considered relentless vs. stubborn, and decided they want to align with the former a lot more than the latter.
+
+Similarly, they considered “inventive” on a spectrum from creative to radical, and realized they leaned more towards creative. Brex wasn’t afraid of shaking up the status quo with a little calculated risk, but didn’t want to go so far as to lose trust with their customers.
+
+As a new company, Brex identified not only where they were on these spectrums now, but where they would like to be in the future.
+
+To sum up: start with the word game when the exercise calls for an open field and rich discussion, like developing a brand personality.
+
+If you need to tease out your attributes, attitudinal ranges can provide that much-needed clarity. Once you have your brand personality attributes, you’ll have the bounds within which you’ll need to stay when building upon your brand identity.
+
+Attitudinal ranges are also great for achieving greater precision. You can use attitudinal ranges to evaluate everything from colors to shapes, copy to fonts, and much more.
+
+Once you master the motion of these exercises, they can be applied to developing or refining other parts of brand identity—but not before you’ve solidified the first building block. With brand personality set, we’ll move on to developing brand assets in the next lesson.

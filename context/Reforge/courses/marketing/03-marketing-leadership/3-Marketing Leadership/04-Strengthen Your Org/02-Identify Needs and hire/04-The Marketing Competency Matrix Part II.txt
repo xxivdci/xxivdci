@@ -1,0 +1,57 @@
+In the last lesson, we discussed the competency matrix’s(opens in a new tab) main purpose: kick-starting your core competency development for a new role in one of the three primary marketing domains: brand, product, and growth marketing.
+
+But let’s say that you’re hiring for a new role that isn’t represented in these three domains. You can still use the matrix as a framework to map out and define key competencies for other domains.
+
+When building out your work scope for the new role, define what the work would look like within each of the four work categories.
+
+From there, you can select the one or two key work types that you want the role to own, and prioritize the associated competencies in your hiring process. We’ll walk through two examples of how you might break down the different work for two other roles: marketing operations and content marketing.
+
+Let’s start with the marketing operations role. If the role is scoped to include strategy work, one core competency might be defining an end-state vision.
+
+You’ll need this person to have a big-picture mentality and define the ideal end state for the marketing org’s processes, technology, and people management practices to enable effective delivery of the marketing strategy.
+
+If the role is scoped to include planning work, then roadmap development might be a solid key competency. The ability to develop a roadmap to address known process, technology, and people management pain points within the organization will be very helpful to both the team and the candidate’s success in the role.
+
+For execution work, you want someone who can execute changes to processes, technology, and people management.
+
+This requires strong communication skills, an ability to identify and manage dependencies across the org, and the ability to execute necessary steps on a timeline.
+
+If the role is scoped around insights, there should be special attention paid toward designing and facilitating focus groups and surveys. It’s also important for this person to be able to synthesize feedback into actionable solutions or recommendations.
+
+Next, let’s look at a content marketing role. For strategy work, developing a content vision and goals is key.
+
+Using that big-picture mentality that is required of most strategy work, they’ll need to define what content marketing can do for the business, and identify the key metrics to measure success.
+
+If the role is more about planning, developing content guidelines is key.
+
+They must be able to translate vision into the tone of voice, topics, formats, and channels you will use to distribute your content.
+
+For execution, copywriting is the main action. Creating high quality content in line with content guidelines and publishing that content on time is critical.
+
+And finally for insights work, you’ll want this person to have strong quantitative research and analysis skills.
+
+Gathering performance data across content marketing formats and channels and optimizing future content based on results is critical for success to your overall marketing strategy.
+
+Now that we’ve walked through the two main use cases of the competency matrix, let’s talk about actually evaluating whether or not a candidate has these hard competencies.
+
+We won’t be walking through the entire interview process here. But we will share the biggest unlocks our program creators have found during their search for talent. The first piece of guidance is to choose a case study format that closely mirrors the actual work, and the second is to bring structure to the interviewer experience.
+
+Let’s look at the first piece a little closer. Case studies are an effective way to move beyond asking behavioral or hypothetical questions, and actually see what a candidate is capable of.
+
+But while case studies used to entail live, on-the-spot questioning, more and more marketing organizations are shifting to take-home exercises that give the candidate time to plan their deliverables and responses ahead of time.
+
+This is because for most marketing roles, generating solutions on the spot isn’t the real competency that matters. Instead, it’s coming up with a quality solution, regardless of their process for formulating that answer. This delineation is important to recognize, especially because live case studies can disadvantage those who think best when they have time on their own to prepare, and benefit those who think best through live brainstorming.
+
+That being said, you’ll need to choose the format that most closely maps to your expectations for the work day-to-day. If you believe that success in the role requires someone to feel comfortable having these on-the-spot conversations, then a live case study is the best way to mirror that environment and test a candidate's ability to thrive in it.
+
+Now let’s take a look at the second piece: bringing structure to the interviewer experience.
+
+Defining competencies shouldn’t begin and end with your job description. They should be at the core of your evaluation criteria, and the starting point that guides how you structure your interviews.
+
+A structured interview experience means assigning each prioritized competency to at least one interviewer, providing suggested questions that will help interviewers understand the candidate’s ability in that area; and sharing rubrics for case studies or exercises that define success, and asking for feedback specifically related to those competencies.
+
+Stephanie’s team at FanDuel used a simple but valuable structure: a document for each interview round that included the key competencies they wanted to assess, and example questions to test them, along with requiring interviewers to submit feedback within 24 hours of the interview. Stephanie says, “This was an ‘Aha!’ moment for our team that made the structure of the interview much clearer for interviewers and the candidate.”
+
+Between the competency matrix and these interview tips, you’ll be able to accurately identify and hire candidates with the right hard competencies.
+
+In the next lesson, we’ll discuss some tactics for identifying and evaluating soft skills.

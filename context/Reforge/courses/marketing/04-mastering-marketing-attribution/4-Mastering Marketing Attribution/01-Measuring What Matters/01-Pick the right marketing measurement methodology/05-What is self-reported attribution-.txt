@@ -1,0 +1,17 @@
+There are multiple names for this method. Self-reported attribution. Post purchase survey. How did you hear about us (HDYHAU) surveys. All of these describe the same thing — asking prospects how they heard about your product/service.
+
+Depending on the length of the sales cycle and steps in buyer journey, you can choose to ask a single or a set of questions to that prospect. For example,
+
+On an ecommerce website, it’s common to see these at the end of the purchase flow.
+
+On business SaaS websites, it’s common to see these on the “book a demo” form.
+
+Because this method doesn’t rely on tracking clicks, touches, or taps, it’s free from a lot of the challenges that touch based attribution faces. However, it has its own set of problems.
+
+Recency bias. This is a cognitive bias that favors recent events over historic ones; a memory bias. Recency bias gives "greater importance to the most recent event", such as the final lawyer's closing argument a jury hears before being dismissed to deliberate.
+
+Lack of causal link. Just like touch based attribution, there’s no inherent causal relationship between this method and eventual sales. It’s entirely possible that someone would have converted even if they didn’t hear about your product/service from the channel they mentioned.
+
+Common Mistake
+
+You’ve likely come across a survey like this online. They are prone to the same issues as other surveys. For example — not randomizing the choices, pre-determining the choices rather than open text entries, asking for it too early in the journey making it less predictive of eventual sales.

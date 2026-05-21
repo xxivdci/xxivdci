@@ -1,0 +1,119 @@
+In the previous lesson, we introduced data creation, and focused our discussion of this topic on event instrumentation.
+
+There are two key complications relevant to event instrumentation that we need to discuss: client-side versus server-side, and known user states versus unknown user states. These concepts affect key decisions in our instrumentation process, so in this lesson, we’ll explore these complications to event instrumentation.
+
+We’ll start with the first complication: client-side versus server-side, which refers to the two ways that first-party data is sent into a martech tool.
+
+With client-side, data is stored and managed locally on a client’s device, like a phone or web browser. For client-side data to be collected, the user must physically do something on a device that is involved in the transmission of that data.
+
+On the other hand, with server-side, data is stored and managed on a server, which is an incredibly powerful computer that sits in a warehouse. Both individuals and enterprises can buy space on these servers; Amazon Web Services, Azure, and Google Cloud are a few examples.
+
+Secure servers that are only accessible to authorized individuals are used to store data, because first-party data often comprises sensitive personal information, such as a user’s name, address, or e-mail.
+
+The downside of using secure servers to store everything, however, is that data processing and storage can become expensive with larger volumes of data and traffic.
+
+For martech purposes, we often discuss client- and server-side data in the context of how marketing systems or business tools send data.
+
+For example, data that flows from one backend system to another is known as S2S, or server-to-server data. No humans are involved in this kind of data flow.
+
+On the other hand, client-side data requires a person to be using the device. Additionally, client-side tracking can be prevented by ad blockers and VPNs. For these reasons, there’s some hesitancy around sending client-side data. But the best approach will ultimately depend on the type of project you’re working on.
+
+For example, projects that involve sensitive user information, like financial transactions on online banking applications, are better suited to sending the data server-side.
+
+Ultimately the differences between client- and server-side data are important for martech contexts, because you need to understand where the data is in order to understand how a tool works.
+
+We’ll walk you through some examples to illustrate the differences between client-side and server-side data transmissions. Earlier, we explained how SDKs simplify event tracking by wrapping all the associated metadata up into a simple line of code.
+
+In Segment, for example, that line of code looks like what we see here.
+
+Meanwhile, the line of code that’s used to track users interacting with the chatbot at Ramp looks like the aone bove. These lines of code are written in JavaScript and are placed on your website. They’re examples of data being collected client-side.
+
+In comparison, data sent server-side can also be written in JavaScript, but is more typically written in Python or a similar back-end language, running automatically according to how an application is built.
+
+The code is going to look the same whether we’re collecting data client-side or server-side. The difference lies in where the code is written.
+
+Let’s say you have a line of code written in JavaScript. If the code is written on a website, that means we’re collecting data client-side, but if it’s written on a server in Github, then we’re collecting data server-side.
+
+Above is an example of what code written on a server, in Python, looks like. In this example, the code is calling for some user and event information to be sent to the server for storage. More specifically, the code sends a request to the URL, with a set of data containing user_ID and Event_name.
+
+We’ll visualize this with an example. Let’s say that you’re in the mood for some takeout, so you decide to order food on an app like DoorDash. When you hit the button that completes your order, data is sent from your phone to the DoorDash app.
+
+Then the data is sent simultaneously to the restaurant you’ve ordered from and to a nearby driver. The server then looks at how many orders are in the queue and where the closest driver is, and uses an algorithm to determine an estimated arrival time for the food.
+
+Finally, this new data is sent back to your phone to give you an estimated delivery time.
+
+This data can be sent to the CDP or Analytics tool in two ways: when it’s sent client-side, there’s code in the app that tells the CDP to capture your actions, like when you tap a button. After the CDP captures your actions, the DoorDash server kicks into gear to fulfill your food request.
+
+The process of DoorDash sending your restaurant order from its server to the restaurant is an example of server-side data. Usually, businesses have a mix of both client-side and server-side data transmissions.
+
+The restaurant receives your DoorDash order via a server-side transaction. The merchant then sees that order on a device such as a computer or tablet, and clicks to accept that order. Now, that data is sent client-side back to the DoorDash servers and to the delivery driver.
+
+When the order is completed by the merchant, they’ll likely tap a button on their delivery app. What’s happening now is that the merchant is sending client-side data back to the DoorDash server, which will then forward server-side data back to you to notify you that your food’s on the way.
+
+A general rule of thumb is that user-generated data gets sent client-side and computer-generated data is sent server-side, but this isn’t always the case.
+
+For instance, user-generated data is sometimes sent server-side in order to avoid ad-blocking. Let’s walk through one more example to illustrate a purely client-side interaction. This one involves pixels.
+
+Pixels are often used interchangeably with SDKs, and they refer to bits of code that are placed on a website for marketing purposes.
+
+One example is a pixel created by Meta; the Meta Pixel is an SDK that collects data whenever a user interacts with a website. Meta’s code is made available to developers so that businesses can use it to log user interactions on their websites, like adding items to their shopping carts. The Meta Pixel can only run when a user loads a webpage, making it a purely client-side interaction.
+
+Our previous Doordash example illustrates a primarily server-side interaction, while our Meta Pixel example illustrates an entirely client-side interaction. But it’s important to note that client-side and server-side data aren’t always mutually exclusive. And in fact, one of the challenges for Martech today is unifying server and client data. We’ll give you one last example to demonstrate this.
+
+Let’s say you go to Ramp.com(opens in a new tab) and enter your e-mail address on the homepage. This is a client-side event that’s tracked by Segment.
+
+On the server-side, Ramp’s servers then do two things simultaneously: instruct Clearbit and Madkudu to store the data in a database, and send an API call to HubSpot to create a contact.
+
+So you see that client-side and server-side data transmission can happen in tandem. On the front-end, you’re inputting your data onto the website, and on the back-end, the application, servers, and other processes power the website to store that data.
+
+This knowledge empowers martech leaders to understand that not all data creation happens on a client. Additionally, it’s important to know that data can be created and sent in different ways, and each has unique implications. Martech leaders who understand these nuances between client-side and server-side are in a better position to develop efficient data flows in their martech stack.
+
+The second complication that you can run up against while you’re doing your event instrumentation is dealing with known and unknown user states. Knowing how to deal with them is key to understanding consumer behavior in a digital environment.
+
+Known user states refer to situations where a user has identified themselves in an online platform, while unknown user states occur when the individual is anonymous or hasn’t yet identified themselves.
+
+Users move from one state to another when they participate in processes like signing up, logging in, registering, applying, onboarding, and checking out.
+
+Known user states typically collect more detailed information from the individual, such as contact details, e-mail address, or payment information. A user’s identity becomes fully known and locked in when an account is created.
+
+On the other hand, unknown user states can only collect what’s possible from the web browser, such as IP address and user agent string, which is an anonymous identifier.
+
+The data collected across known and unknown user states is used to establish a holistic view of a consumer’s journey. This helps companies understand their target market, identify potential sales or marketing opportunities, and optimize the overall consumer journey. It also gives companies insight into the consumer’s interactions with their website or app over time.
+
+However, access to this data has gotten more limited over time, particularly with the erosion of third-party cookies, which track user activity, and increased use of ad blockers. We’re now dealing with a lot more unknown users than known ones.
+
+Unless companies establish trust with their users and incentivize them to voluntarily become known users, there’s not much that can be done. And even while users want, and have the right, to safeguard their data, they also expect a seamless experience when they do things like logging in and out of websites or apps, which invites additional challenges.
+
+It’s martech’s job to deliver on the user experience, so martech teams need to think more creatively about how to merge known and unknown user states.
+
+We’ll show you how Ramp addresses these challenges.
+
+Ramp tracks users’ activities when they’re not signed in, unless the users have opted out of being tracked. Ramp does this by assigning a new anonymous ID every time a user visits their website. Imagine that a user named Phoebe wants to create an account with Ramp. She visits the website for the first time, and an anonymous user id is immediately assigned to her.
+
+Until Phoebe formally creates her account, all of her interactions on the Ramp website are happening in an unknown user state. Even if she gives Ramp her information, like an e-mail address to sign up for their newsletter, she is still an anonymous user.
+
+It’s not until she finishes creating her account that she is assigned a known user ID. So when she logs in for the first time, both the anonymous user ID and the known ID are merged as they share her email address as a common data point.
+
+In other words, Phoebe’s previous anonymous browsing activity can now be tied to her signed in browsing activity. Now, unless Phoebe has opted out of being tracked, Ramp has a more complete picture of her activity, both from before she registered as a user and after.
+
+Ramp is able to do this through the use of SDKs and APIs; Segment’s track and identify methods are two examples of this. The track method allows us to track actions, while identify links users to their previously anonymous activities when they complete the signup process.
+
+In Segment, the line of code for this is analytics.identify("UserId", {}), which calls Segment's identify API to identify a user. This code links event data to the user.
+
+While we’re using Segment for this example, we’ll note that many other CDPs, like mParticle, Rudderstack, and Snowplow, offer similar identify calls.
+
+In the code block example, this is how the user data gets tied to the event data. These are two different objects, linked by the user ID, which can either be known or unknown.
+
+In an unknown state, the user still has an ID, but it is an anonymous ID. When the user logs in, this anonymous ID gets merged with the known user ID, typically a user ID.
+
+For example, if Phoebe went to Ramp without logging in, she’d get an anonymous ID of 123 generated for her. But when she logs in, she’s now identified by her username, phoebe_smith, which is her known user ID. Phoebe’s profile merges the activity from both the known and unknown sessions, making her appear as one person to the CDP. This, in sum, is the process of identifying a user and connecting their activity to that profile.
+
+Understanding known and unknown user states gives martech leaders a comprehensive view of a consumer’s journey, which allows them to determine what kind of activity can be tracked.
+
+This knowledge also empowers martech leaders to make precise requests to their engineering counterparts. Sometimes marketing teams ask engineers to obtain information from unknown user states that can’t be captured or merged. Martech leaders who understand these nuances between known and unknown states are in a better position to communicate and work with engineers.
+
+This wraps up our lesson on the two key complications that are relevant to event instrumentation: client-side vs server-side, and known user states vs. unknown user states.
+
+This two-part lesson series walked you through the creation of first-party data.
+
+Next, you’ll learn about how first-party data is enriched by third-party data.

@@ -1,0 +1,97 @@
+We’ve come far in our martech journey. Hopefully by now you feel more empowered to make critical technology decisions for your team and business.
+
+In this lesson, we’ll establish an understanding of what it means for a martech stack to be best-in-class by discussing the four tenets that define a great stack. While your stack may change over the years, these characteristics will serve as guiding principles to both solve your existing problems and help you adapt to new problems.
+
+As we mentioned previously, there’s no gold standard or one-size-fits-all approach to assembling your stack. The rapid evolution of the martech ecosystem is one of the complicating factors in this dilemma. Not only has the landscape expanded, its composition has also shifted dramatically.
+
+By 2013, martech SDKs were widely accessible, which opened up the range of tools that were available to the growing number of developers in the field. In 2015, CDPs became the best-in-class solution for connecting SDKs to martech vendors. Then, in 2019, thanks to the introduction of ETLs and rETLs, warehouses became capable of performing the same activities as CDPs.
+
+This most recent evolution gave today’s companies the choice between going CDP-first, for a simplified, one-stop-shop solution, or choosing a warehouse-first approach, allowing for the mixing and matching of vendors to supplement the traditional federation and segmentation services of a CDP.
+
+This shift can explain why some companies operate with a CDP-first approach when, actually, a warehouse-first approach would be less expensive and offer more flexibility. More established companies with older stacks simply didn’t have access to the technology that’s available today.
+
+This gets to the heart of why it’s impossible to simply Google “martech solutions,” or use the blueprint of another company’s stack, and achieve effective results. The landscape will continue to evolve; stacks that were cutting-edge only a year ago will quickly become outdated.
+
+For this reason, instead of providing an optimal martech “solution,” we’ve chosen to focus on four universal principles that have stayed true since the proliferation of apps in 2011. We believe that it’s important to first understand the underlying concepts behind martech, as well as the types of vendors and capabilities that exist, and to then make customized decisions as an informed team.
+
+That said, let’s dive into the four characteristics that our program partner, Austin Hay, has seen make for the most successful Martech stacks of over time. These include good redundancy vs. bad redundancy, loosely coupled vs. tightly coupled, interoperability vs. incompatibility, and focused vs. unfocused. We’ll present an in-depth discussion of each characteristic, while continuing with our examples around Notion and Postmates.
+
+First, we’ll focus on the difference between good and bad redundancy, since there’s an element of redundancy in every stack. Good redundancy is when you have multiple vendors that offer a similar sub-function.
+
+For example, if you can use your CDP or an ETL to clean, transform, and deliver data to the warehouse, these two vendors have good redundancy. If you can use both your CDP or lifecycle marketing vendors to create user cohorts, this is also good redundancy.
+
+So what’s the benefit of good redundancy? It gives you the flexibility to use different capabilities to analyze or utilize your data, with the confidence that each vendor will have access to a complete and accurate data set.
+
+Let’s say you want to look at lifecycle marketing data and understand channel attribution for each user. A stack with good redundancy would allow you to find this data in any of four spots: a lifecycle marketing vendor, a data visualization vendor, a CDP, or a warehouse.
+
+Some amount of redundancy is advantageous, but too much redundancy results in an unfocused, clunky stack with poor data hygiene. Bad redundancy is when two vendors offer the exact same capability, inhibiting the team from knowing which to use.
+
+You don’t need multiple vendors, like two push notification or attribution vendors, within one capability archetype. Bad redundancy also exists when capabilities talk directly to one another, rather than communicating through the CDP or warehouse. Having bad redundancy isn’t the worst transgression, but it primes businesses to use tools improperly and in duplicative ways, creating systems that are hard to manage, enhance, and transform.
+
+You might think, “Well, I’d never have two vendors do the same thing,” but it’s an easy trap to fall into. Not only do organizations haphazardly add vendors to solve urgent problems without knowing if their current vendors have that capability, many vendors are also constantly adding new capabilities.
+
+Let’s take a look at our Postmates example to see if we can spot good and bad redundancy. We can see here that none of the capabilities are sending data between one another; rather, they’re pulling data from one central source: the CDP. This lays the foundation for good redundancy. If there are overlapping sub-functions within a capability, we can feel confident that the marketing team can use either vendor to perform the same sub-function, with the same complete set of data.
+
+There are no federation changes needed to illustrate good redundancy in this diagram. We’d simply want to highlight where there are overlapping sub-functions. In this case, the CDP, customer ticketing vendor, and data visualization vendor might all be able to visualize data or create audiences. To state the obvious, bad redundancy would show two vendors with the same core function.
+
+Next, let’s talk about  tight vs. loose coupling, which is our second characteristic. Coupling is the logical way that vendors are connected. Loose coupling is the systematic connection of vendors to avoid bottlenecks.
+
+Adding some redundant data flows will allow for one vendor to easily be removed or substituted with another. For example, you might choose to send newly instrumented data to your CDP and then, through an ETL, to your warehouse, while also maintaining the ability to pull data straight from the CDP and the warehouse before sending it to your capabilities. Although these are redundant flows, they ensure that if you choose to change out your CDP, or your CDP breaks, your stack can still function thanks to the warehouse, ETL, and rETL. Since loose coupling gives you the flexibility to easily remove a vendor, if multiple vendors have access to the same data, your optionality increases dramatically.
+
+However, there are downsides when a stack is too loose. Increased movement creates more opportunities for failure and poor hygiene. And when there are data inconsistencies, stack audits become challenging, since it might not be obvious which data flow is the problem.
+
+Tight coupling, meanwhile, is when one or more vendors rely exclusively on another vendor to receive data.
+
+As much as possible, data flows should be centralized to a single point, instead of federated between points, which can lead to chaos. And, ironically, centralizing data flows is what creates tight coupling, because it eliminates the movement of data between many tools and isolates federation to a single system—usually the warehouse, CDP, and a combination of ETL and rETL.
+
+This means that if you remove that vendor, other capabilities will break or stop being useful. Tight coupling can happen when two vendors are only connected to each other, or when all data flows in and out of a single vendor, making the entire stack reliant on that capability. For example, if a CDP sends data to all the other vendors in a system, and those vendors are only syncing back to the CDP, the system is coupled tightly.
+
+While loose coupling is a good thing, too much of it leads to bad redundancy. Meanwhile, tight coupling eliminates redundancy, but decreases flexibility. It goes without saying that there will always be trade-offs.
+
+So, how does a system end up tightly coupled? One reason is that loose coupling often requires extra steps that don’t always feel important, like adding extra federation you may or may not use. You might also hear about a vendor that does exactly what you want and onboard them without knowing the data format they use. Now you have this amazing capability, but it doesn’t talk to the rest of your stack, forcing you to create a special ETL or rETL to make it work.
+
+Let’s examine coupling through our Notion example. Notion falls somewhere in the middle on the coupling spectrum. It's tightly coupled on the left side of the diagram, in that each input is only connected to one form of storage. As such, they couldn't get rid of either the CDP or the warehouse without diverting an input to the other container.
+
+The right side of this diagram, on the other hand, is quite loose in its coupling, as there are a few vendors that receive data from, and send data to, both the warehouse and the CDP.
+
+But, if Notion wanted to change its warehouse or its warehouse broke, it couldn’t get input data to a new warehouse or CDP without some development work.
+
+Let’s imagine a looser version of this stack. In this diagram, the data flows throughout the stack, without relying on a single vendor or federation. As you can see, almost everything is connected, resulting in an extremely loose stack. This many flows would make managing hygiene quite difficult. More realistic improvements to coupling would simply add data flows from the inputs to the CDP, in addition to the warehouse. This revision allows for a bit more flexibility than the current state.
+
+Now, let’s move on to our third characteristic, which is interoperability vs. incompatibility. While coupling examines data flows, interoperability examines whether vendors can communicate with one another. Vendors that are interoperable, or compatible, have the potential to send and receive data between one another. In other words, interoperability is what helps enable loose coupling.
+
+In general, when setting up integrations and permissions, forward thinking should allow for interoperability, since this allows for flexibility in a stack. If you have vendors that accept and send similar data structures, it allows you to do most things through your first-choice vendor, while also using a different vendor to solve your problem in a pinch or if the first-choice breaks down.
+
+For example, let’s imagine that you have a warehouse-first stack, and that you federate primarily through ETLs and rETLs. If your CDP already has an integration with a specific capability, you could switch some of the federation over to your CDP in the event that the ETL stops working.
+
+Let’s look at another example. Interoperability between a CDP and customer messaging vendor might mean the vendor accepts all the same data types that the CDP does—not more, and not less. They are interoperable, regardless of whether you choose to take advantage of this interoperability by sending data between them.
+
+An incompatible, or “anti-operable,” stack consists of multiple vendors that do not “speak the same language”—as such, any federation between them will require extensive customization.
+
+For example, imagine that your customer feedback vendor doesn’t receive attribution data in the same format as your lifecycle management vendor, while neither have integrations with your CDP. This would mean that the federation between these three vendors would require the translation and reformatting of data.
+
+This begs the question, why would you choose vendors that can’t easily communicate with one another? You might find a vendor that solves all of your problems, has the exact capabilities you want, comes highly recommended, and falls within budget. However, they have very strict, narrow, or atypical data structure requirements. Some leaders may forget to ask about data requirements, or even prioritize functionality and user experience over interoperability. If Vendor A gives me everything I want, but is incompatible with my existing vendors, while Vendor B has a number of shortcomings but is interoperable, I might choose Vendor A. This is a valid choice, but it has consequences.
+
+In a diagram, it’s easier to spot incompatibility than it is to spot interoperability. Let’s look at our Notion stack with two edits, so that we can spot some clear issues with interoperability. The enterprise marketing vendor is not connected to data storage and, instead, pulls data directly from inputs. Additionally, the lead generation vendor is only connected to other capabilities. This indicates that the stack lacks interoperability, and that these vendors were not compatible with the warehouse.
+
+Finally, we have focused vs. unfocused, which is our last characteristic. A focused stack is one that solves specific problems with intentionality. It does a job in a precise way by narrowing the scope of the stack to solve discrete problems. In such a stack, every vendor provides a unique capability, each capability solves a specific problem, and federation is done in a uniform, strategic manner.
+
+Focused stacks help maintain strong data hygiene, reduce spend on extraneous vendors, and make the addition of vendors more logical. By knowing exactly what capability each vendor solves and having a clear taxonomy for data federation, you can quickly identify the right vendor in your stack to solve any new problems that might arise.
+
+An unfocused stack, in contrast, has bad redundancy, and doesn’t solve discrete problems well. Your stack might have a vendor without a specific purpose, or one that wasn’t fully implemented and adopted across the team. You might also have data flows that aren’t being used for day-to-day functionality. A lack of focus can happen easily.
+
+For example, let’s say you have a stack where all data flows through a CDP. You find an exceptional vendor that you’d like to add, but it doesn’t communicate with your CDP and instead requires an ETL function to send data to a warehouse. Do you make an exception? These are common traps that can quickly cause your stack to lose focus.
+
+Let’s make a couple of changes to our Postmates diagram to illustrate the benefit of increased focus. In this diagram, you can see that Postmates has different vendors for attribution and deeplinking, along with a few vendors that provide customer messaging capabilities. Instead of having all of these vendors, Postmates could explore if their attribution vendor offers deeplinking, or if some of the customer messaging functionality exists inside of the lifecycle marketing vendor. This would result in a more focused stack.
+
+Zooming out, we can see a common theme among these four characteristics, which is that they enable flexibility in the martech stack. Stack flexibility is a function of redundancy, coupling, interoperability, and focus. Flexibility gives you the ability to move data, create audiences, solve new problems, and easily onboard and remove vendors. It also allows you to quickly find, debug, escalate, and resolve issues when they arise. And, finally, it allows you to make changes to the stack without burdening or confusing the marketing team and cross-functional partners.
+
+As such, if we had to identify a common trait among martech stacks deserving of a “best-in-class” designation, it would be flexibility. This leads to our definition of a great stack, which is that it’s one with the ability to easily solve new problems as they arise. Moreover, thanks to its flexibility, a great martech stack can continue to be effective even in changing ecosystems.
+
+As you may have already noticed, it’s not possible to fully achieve all four characteristics, since when you improve one, it’s often at the expense of another. Striking the right balance to allow for a flexible stack can be hard to do when the characteristics themselves are often at odds. If you add more data flows to make a stack loosely coupled, it can make the stack less focused and more redundant.
+
+As you only allow for good redundancy and really focus the stack, you might find that you’re relying too much on a specific data flow or vendor too much, which creates tight coupling.
+
+And if you have strong interoperability, it becomes easier to fall into loose coupling, though this comes with an increased risk of becoming unfocused.
+
+While there’s no magic solution, we’ve shown how it’s possible to have an increased awareness about the outcomes that you’re creating. Martech is messy and constantly evolving; you’ll never create the world’s perfect stack. The best kind of stack is one that helps you achieve your goals. A good marketing technologist doesn’t strive to create a perfect stack, just one that solves the current set of problems and is easily adaptable to the future.

@@ -1,0 +1,51 @@
+Building Your Lifecycle Strategic Plan
+--------------------------------------
+.Marketing has historically been associated with the acquisition part of growth: how do we bring in new customers to purchase or engage with our product? But an equally integral part of a growth marketer’s job is to drive retention: how do we keep our users engaged over time?
+
+This is where the lifecycle part of a growth marketer’s job comes in. Lifecycle marketing strategies focus on driving retention and engagement among existing users. And they’re essential to driving sustainable growth for the business for two key reasons. First, retention and engagement are at the core of growth. They’re the power plant that drives acquisition and monetization.
+
+Strong retention will fuel strong acquisition, regardless of the acquisition loops in your growth model. If your growth model relies on viral loops, retained users will pass through more viral touchpoints, and therefore have more opportunities to invite new users to your product.
+
+If your growth model relies on content generation, retained users will likely create more content over time that can then be indexed and used to bring in more new users.
+
+If your growth model relies on paid marketing, your retained users will likely drive in more dollars over time that can then be reinvested into more ads to reach new customers.
+
+And if your growth model relies on sales, your retained users will likely drive in more dollars over time that can then be reinvested into more sales leads, who will bring in new customers.
+
+Retention also drives monetization in a similar way. The longer a user retains, the more monetization touchpoints they will encounter. Those users will see more ads, pay for longer subscriptions, make more transactions, and agree to more upgrades than users who don’t make it that far. All of these touchpoints will drive customer lifetime value up. So, strong retention can supercharge acquisition and monetization.
+
+But on the flip side, retention can be a silent killer, even when acquisition is strong. Let’s look at a few examples.
+
+The home cleaning startup Homejoy was at one time an extremely fast-growing company. Paul Graham, founder of Y Combinator and one of their early investors, said, "As far as I know, this is the fastest growing company of those that we’ve ever funded." A massive funding round of over $38 million came in afterward, but just a short 18 months later, they shut down.
+
+We saw this pattern again with Fab. They had top-line growth of 500,000 users in 10 weeks. Then a massive funding round of $150 million and a unicorn valuation. Only 18 months later they ended up in a fire sale.
+
+BranchOut had the same pattern: fast top-line growth, massive funding, and then a fire sale 18 months later.
+
+In all of these cases, acquisition was high, but retention was low. These users didn’t stick around long enough to drive sustainable growth.
+
+So, we can see that retention and engagement are critical for your product and business overall to drive growth. This brings us to the second reason why lifecycle marketing strategies are essential to driving sustainable growth, which is that they’re a core component of retention and engagement. Even if your product is outfitted with features and experiences that can build a habit amongst users, it’s no good if the user doesn’t return to the product in the first place.
+
+Let’s take Airbnb as an example. Let’s imagine a user experiences Airbnb’s organic trigger: “I’m planning a trip and need somewhere to stay.” But that trigger isn’t unique to Airbnb. Even if the user has booked with Airbnb before, they have a number of different products at their disposal to find lodging, including booking directly from hotel chains, such as Marriott; using credit card travel platforms, like American Express Travel; booking via an online travel agency platform, like Expedia or Kayak; or even turning to other vacation rental marketplaces, like Vrbo. Airbnb might have a product experience that’s set up perfectly to win over users who open the website or app. But if the user chooses to open Marriott or Vrbo instead, Airbnb misses out on the repeat purchases from that user.
+
+To counter this risk, growth marketers at Airbnb could send users tailored recommendations based on their prior stays over email in advance of a long weekend. The email would then link users to an Airbnb search results page, with dates and location preselected. Airbnb has the unique ability to inspire the desire to travel, use historical data to understand what attributes matter most to their customer, and make it easy to act on that desire in their product.
+
+By leveraging these strengths, Airbnb’s growth marketers can make it much more likely that users book an Airbnb and experience the product’s reward: a seamless booking experience and great local lodging. By connecting users to the action and reward that Airbnb provides, growth marketers can reinforce the habit of booking through Airbnb, making it more likely that users return to the platform over time on their own when vacation needs arise.
+
+Let’s look at a digital product like Mint as another example. Mint is a personal finance management platform that helps users monitor expenses, investments, and net worth across credit cards and bank accounts in one place. A user might organically wonder, how am I tracking against my spending budget for the month? But then they might open up their credit card statement, or even do nothing, instead of opening Mint. Alternatively, the user might set up a spending budget in Mint and then forget about it. Even if Mint makes setting up and monitoring spend against budget seamless in the product, it doesn’t matter, if it turns out that the user doesn’t have a sticky habit of using Mint to solve their problem. And with no mechanism to bring the user into the product to do that, they’ll continue to experience the problem and look elsewhere to solve it.
+
+Lifecycle marketing can be that mechanism. Mint’s growth marketers can use push notifications to alert users as their spend approaches their budget, or invite users to view a summary of their spend for the month.
+
+These notifications make it easy to reach users and remind them of the problems that Mint can solve for them. This ultimately reinforces the habit building necessary to retain these users over time.
+
+So, we can now see that lifecycle marketing is a critical component of an effective growth marketing strategy. But growth marketers often struggle to overcome two pitfalls when building lifecycle strategies. The first challenge happens when they focus exclusively on marketing levers and tactics that fall squarely within their scope, and miss the bigger picture. A common example of this happens when the lifecycle strategy is built around simply bringing users back into the product. Lifecycle strategies that just focus on bringing the user back in stop short of driving real impact, because a visit is a false endpoint. The real endpoint is the core action or behavioral change we want our users to take to establish or deepen their relationship with the product. Lifecycle strategies that stop short of identifying that real end goal and building a strategy around it won’t drive retention or engagement.
+
+The second challenge happens when they don’t coordinate effectively with cross-functional partners, especially product, often leading to confusion or dropoff before a user is actually retained.
+
+While the process of acquiring a customer tends to live mostly outside of the product, and therefore is largely owned by marketing and sales, the process of engaging and retaining existing users often floats between lifecycle channels and the product itself. Growth marketers often struggle with how to loop in product when forming their own strategies, as well as with how to get involved in critical product decisions that also affect them. This can lead to mismatched out-of-product and in-product user journeys. Growth marketing might have a campaign that is great at bringing users into the product, but this is wasted effort if, within the product, users are given no instruction, or are nudged to a different action than the one included in marketing messages.
+
+So, how can growth marketers overcome these two pitfalls and build effective lifecycle strategies? In this section, we’ll help you build out your own lifecycle marketing strategic plan. We’ll start by defining the key moments in your user journey. We’ll then use those moments and your organic habit loop to determine which type of loops—manufactured or environment loops— to focus on in your strategy. Finally, we’ll walk you through how to build your own manufactured and environment loops to drive desired user actions in the product.
+
+The steps in this strategic plan will help us ensure that our lifecycle strategies drive growth outcomes, while using the best levers available across marketing and product to do so. For each component of our plan, we’ll identify key cross-functional stakeholders—in product, and other parts of your organization—that you’ll need to work with to finalize the plan. The end result will be a summary of your lifecycle strategies that you can use to build alignment across your organization.
+
+You can build out the lifecycle marketing strategic plan for your product in the Strategy and Optimization template(opens in a new tab). We’ve also included two completed examples for FanDuel and LastPass in the template. Let’s dive in.

@@ -1,0 +1,91 @@
+The most foundational competency that companies need is generalized system understanding.
+
+This technical fluency is critical since it allows martech managers to accurately communicate with their technical counterparts.
+
+In this module, we look at four key topics: how data is structured; how first-party data is created; how third-party data enriches first-party data; and how data moves, which we refer to as data federation.
+
+Data structure is the way that data is encoded by a developer or an app.
+
+There are two key concepts that help us understand how data is structured: data schema and object orientation. Data schema tells us how lines of data are structured within a tool, while object orientation defines how we organize, categorize, and identify data in a data system. Combined, these two concepts will help us understand how data is stored and organized.
+
+Understanding data schema requires knowledge of both the key types of data, which include string, number, and boolean.
+
+It also requires understanding the relevant data formats, such as JSON and arrays.
+
+Object orientation, meanwhile, is a programming concept that organizes and represents data as distinct objects which can be connected to, or housed within, other objects. It is a way of organizing data into categories and associations so that the data can be more easily understood and manipulated.
+
+Moving on to our second area, martech data is typically created when first-party data is recorded through event instrumentation.
+
+First-party data is collected directly from the customer or user, and includes things like emails, user behavior, and purchase history.
+
+To understand first-party data creation, you need to understand event instrumentation, which is the process of capturing the events and actions that people take on your website or platform. For example, clicking a button, loading a web page, or creating an account.
+
+Beyond data schema and object orientation, there are two key tools we need to understand here. APIs, or Application Programming Interfaces, enable computers to talk to tools. They comprise computer languages or references that tell a software, product, or application what to do.
+
+SDKs, or Software Development Kits, are tools that help engineers access APIs in an easy way. They do this by enabling APIs to convert complicated engineering into something simpler. In doing so, SDKs make a convenient entry point for engineers to build and access a tool’s API.
+
+There are two key complications relevant to event instrumentation: client-side vs. server-side, and known user states vs. unknown user states. It’s important to understand these concepts because they affect key decisions in our instrumentation process.
+
+With client-side, data is stored and managed locally on a client’s device, like a phone or web browser. To collect client-side data, the user must physically do something on a device that is involved in the transmission of that data.
+
+On the other hand, with server-side, data is stored and managed on a server. A server is an incredibly powerful computer that sits in a warehouse.
+
+Known user states refer to situations where a user has identified themselves in an online platform, while unknown user states occur when the individual is anonymous or hasn’t yet identified themselves.
+
+Users move from one state to another when they participate in processes like signing up, logging in, registering, applying, onboarding, and checking out.
+
+Understanding known and unknown user states gives martech leaders a comprehensive view of a consumer’s journey, which allows them to determine what kind of activity can be tracked. This knowledge also empowers martech leaders to make precise requests to their engineering counterparts.
+
+It’s also crucial to understand how third-party data enriches first-party data.
+
+When first- and third-party are combined, this enhances the information we’ve gathered about users and their behavior. This process is called data enrichment. The three types of enrichment are traditional warehouse enrichment, data-driven enrichment, and automatic tooling enrichment.
+
+Traditional warehouse enrichment is a manual process in which engineers take data from first- and third-party sources to enrich an existing database or event stream. Since third-party sources aren’t necessarily connected to a stack, the data needs to be manually extracted and merged, which happens directly in the warehouse.
+
+Data-driven enrichment involves adding additional information to an object, increasing both the number of data points it contains and its value to a marketer. This typically involves purchasing a tool for the sole purpose of enriching data with other attributes. With this type of enrichment, the data is enriched in a warehouse or in a CDP.
+
+The final type of enrichment is automatic tooling enrichment, which occurs when a user profile is sent to another tool. This tool collects new information about the user and automatically enriches the data. Automatic tooling enrichment happens after the use of a downstream marketing capability, like lifecycle marketing, attribution, deep linking, or surveying.
+
+Moving on to the last cornerstone, data federation is the movement of data between the tools in a martech stack. There are three common ways in which data moves.
+
+First, data can be moved manually using code and API calls, with some exceptions, like webhooks. Second, data can be transformed and loaded automatically by one or more vendors through a direct integration. And third, data can be transformed and loaded automatically by an ETL or rETL. This is a type of vendor that sits between the origin and destination tools, creating an indirect integration.
+
+When it comes to federation, there are three nuances to consider: frequency, latency, and shapes.
+
+Frequency refers to how often data is sent from its origin to its destination. Data can be sent in real-time, meaning that it’s moved as soon as it’s received, or it can be moved in batches at regular intervals, such as hourly, daily, or weekly.
+
+Latency is the time it takes for data to move from one system to another. When latency is high, data takes a long time to move from one system to another, whereas when latency is low, data moves quickly from one system to the other.
+
+The third nuance is shape, which refers to the type of data that’s being sent. In the martech context, we often think about type in terms of events or audiences, as these are the most commonly used.
+
+Once we’ve developed technical fluency, we need to be able to use this knowledge to improve our stack. There are three key areas to consider here: ticketing and documentation; vendor selection; and build vs. buy decisions.
+
+Ticketing is used to assign tasks to specific individuals or teams and track progress on those tasks. A document, meanwhile, contains one or more tickets that have been brought together to form a project that will propose a larger, technical change.
+
+While selecting vendors can be dizzying, given there are over ten thousand vendors to choose from, it’s critical to be able to select vendors that add to or enhance a stack’s capabilities based on the key problems the company wishes to solve.
+
+When looking at a vendor, you’ll want to focus on five categories: problem-solution fit, implementation, future-proofing, existing relationships, and pricing.
+
+Regarding the first category, problem-solution fit, you should consider: Do they have partnerships or integrations with other vendors in your martech stack? Do they have testimonials that illustrate their ability to solve your desired use case? Does their platform have the security measures that you need?
+
+In the second category, you need to understand the ease of implementation and removal. To assess this, you should consider the following: Is the tool meant to be flexible or more rigid? How many engineering hours would it take to implement, or remove, this tool?
+
+It’s equally important to understand how the vendor can solve your problems in one, three, or even five years. Part of this assessment requires doing basic background research to gain an understanding of what their business looks like today. You’ll also want to ask about their product roadmap. This approach is designed to prevent you from investing time and money in a vendor that needs to be replaced within a short period.
+
+Next, it’s important to assess whether you have any preexisting relationships with the company. Having a preexisting relationship helps unlock closer partnerships, easier communication when you need customer support, and at times preferred business terms.
+
+Finally, there’s the question of price. To gauge the affordability of the platform, you should understand the following: What is their pricing model? Do they charge per seat? Per month? Based on the quantity of data? You’ll also want to assess how the price will evolve with your growth.
+
+Vendor meetings provide an opportunity to do three things: build a relationship; deepen the vendor’s understanding of your problems; and, if necessary, negotiate pricing.
+
+The last point to consider is when to build versus when to buy vendors for your stack. Building means you create the capabilities in-house using your engineering team, while buying means you select a third party vendor to meet your required capabilities.
+
+There are four key factors to consider when making these decisions: strategic value, available resources, cost, and vendor reliability.
+
+Strategic value helps identify whether a particular capability is core to the company strategy. A capability is strategically valuable if it’s central to how the company makes money or how the product is differentiated on the market.
+
+The second factor in our framework is whether you have the necessary resources for building and maintenance. This factor consists of two parts: skills and time.
+
+The third factor is cost. To evaluate cost, technical leaders can compare the estimated cost of building in-house versus outsourcing.
+
+The final factor is vendor reliability, which involves looking at the market of available vendors to determine whether they’ll meet your needs.

@@ -1,0 +1,51 @@
+Executing a marketing strategy at scale requires building a strong bridge with finance.
+
+If we can build that bridge, finance becomes a strong marketing advocate, locking in the support we need from the exec team to effectively deploy our budget.
+
+But marketing and finance define success in different ways. Even if we prioritize alignment and communication, there’s still the struggle of tying marketing work to finance’s needs.
+
+This manifests in three common scenarios. The first is when making upper-funnel investments. Upper-funnel investments are investments in the campaigns and channels that primarily drive awareness and consideration. These are notoriously difficult to measure.
+
+To create a compelling proposal for an upper-funnel investment, the first step is estimating a realistic impact. The proposal should lead with a hypothesis around the investment’s potential return, based on the most relevant sources of data available.
+
+When estimating impact, there’s no data more compelling than real performance data on the channel or campaign itself. But when that’s not possible, the next best option is to make an estimate based on a benchmark channel or campaign.
+
+The next step is to plan for how we’re going to achieve that impact. That plan should sequence the investment over time so that we can build finance’s confidence in the investment progressively.
+
+First, we need to identify the smallest piece of work the team can do to learn if the initiative is effective. This initial work is typically some kind of limited launch. Second, we need to define what success looks like for that minimum investment, and how we’re going to measure success with data.
+
+The third step of creating a compelling upper-funnel investment proposal is flagging the time-to-impact of our investment. Time-to-impact is the biggest source of disconnect between marketing and finance on upper-funnel investments, because there’s often a big gap between when costs hit the P&L and when revenue hits.
+
+Be mindful of this gap when informing finance of your timeline. It’s helpful to communicate your timeline up front and monitor your progress regularly, be explicit on the timing of costs, and be transparent about the timing of revenue.
+
+The second common scenario for misalignment with finance is when upgrading marketing technology. Martech upgrades are difficult to justify to finance because they can be large upfront or recurring costs, but their respective payoff isn’t obvious in top-line growth.
+
+To make a case for these upgrades, we need to hammer home two key messages: “This investment will drive cost and time efficiencies for the marketing team and the broader organization,” and “This investment may also drive additional impact on our top-line growth.”
+
+The Martech Investment Template can help us run the numbers to illustrate these points. Estimating cost and time efficiencies requires demonstrating the status quo scenario alongside the upgrade scenario. To estimate the investment’s impact on top-line growth, we need to tie the martech to key marketing or business outcomes.
+
+On top of these two key messages, there are a few supplemental data points that can bolster our case. These include customer perception data gathered via survey, competitor martech information, and publicly available rankings and recommendations.
+
+The third common scenario for misalignment with finance is when structuring promotions and discounts. Unlike many other marketing tactics, promotional spend has very real ties to the profit and loss statement, or P&L.
+
+Understanding what exactly impacts the P&L—and how—helps marketing leaders make informed decisions when structuring promotions. These factors make up the boundaries of the promotion sandbox.
+
+The first is contribution margin. Contribution margin is the profitability of individual products or sales. The formula for calculating contribution margin is revenue minus variable costs, divided by revenue. This gives us a percentage as a result.
+
+Contribution margin plays a critical role in two common promotion scenarios: offering a percent discount, and offering free shipping.
+
+When offering a percent discount, we need to have strong belief that the promotion will drive enough additional purchases to make up for the lost margin.
+
+And if we’re considering offering free shipping, it’s important to understand contribution margin to help determine whether the offer makes sense.
+
+The second promotion sandbox boundary is revenue recognition. Knowing when finance recognizes revenue can inform when to launch promotions. Whereas marketing tends to capture revenue at the time of purchase, finance defines revenue when customers actually receive the product or service. In addition, finance looks at net impact in set time periods, like quarters. When the cost of a promotion hits in one time period, but customers don’t actually receive the product or service until a later time period, it can create an imbalance on financial statements.
+
+Similarly, it’s critical to understand when costs will be incurred. Cost accrual is the third wall of the promotion sandbox. Marketing leaders can work with finance to understand when their company accounts for promotion costs, and use that information to inform how they budget their promotion spend over time.
+
+The final sandbox boundary is net revenue versus operating expenses. Promotional spend typically shows up on the P&L in one of these two places. Finance will be the experts on what types of promotions can be covered within each pool of expenses. The important thing for marketing leaders to remember is that these are two distinct budgets that can’t be used interchangeably.
+
+These four factors create the boundaries of our promotion sandbox. But even when marketing leaders understand the four boundaries, it’s still important to keep the communication bridge sturdy.
+
+To implement the promotion sandbox, marketing leaders should set the boundaries clearly up front, and loop finance in early on.
+
+Understanding finance’s success language in these three common scenarios will enable a strong bridge between marketing and finance, and ensure marketing leaders can make critical investments in their strategy over time.

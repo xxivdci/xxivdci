@@ -1,0 +1,19 @@
+At its core, MMM is an advanced statistical analysis. In recent years, machine learning techniques have further improved their strength and accuracy.
+
+MMM starts by interpreting one to two years of historical data to find a statistical correlation between each marketing channel and your chosen target metric (e.g. sales). Depending on whether you have data on other variables (e.g., price, competition, or macro-economic data), it can also find the correlation between those variables and your target metric.
+
+It then splits your target metric into the baseline (sales without any marketing investments) and the estimated incremental impact from marketing. It does so at both the overall level and at the channel/strategy/campaign level depending on the granularity of the source data. Finally, it creates a statistical model that enables both historical exploration and predictive forecasting.
+
+What is correlation? Imagine you have two friends, let's call them Alice and Bob. Now, let's say whenever Alice is happy, Bob tends to be happy too. And when Alice is feeling down, Bob's mood also tends to dip. In this scenario, we could say there's a correlation between Alice's and Bob's moods.
+
+Correlation is like a measure of how two things relate to each other. In statistics, it's often used to see if there's a connection between two sets of data. If one thing tends to go up when the other goes up, or down when the other goes down, they're said to be positively correlated. If one thing tends to go up when the other goes down, or vice versa, they're negatively correlated. And if there's no clear pattern, then they're said to have little or no correlation.
+
+For instance, in weather, there's often a positive correlation between temperature and ice cream sales. When it's hot, more people tend to buy ice cream. That's a simple example of positive correlation.
+
+On the other hand, there might be a negative correlation between the amount of time someone spends exercising and their weight. Typically, the more someone exercises, the lower their weight might be.
+
+So, correlation helps us understand how two things might change together or in opposite directions.
+
+Common Mistake
+
+It’s common for some to mistake MMM as causal. Correlation is not causation. At the end of the day, MMM or any other model is simply an estimate of what’s happening in the real world. It’s best to use the insights from MMM to inform experimentation rather than making conclusive decisions right away.

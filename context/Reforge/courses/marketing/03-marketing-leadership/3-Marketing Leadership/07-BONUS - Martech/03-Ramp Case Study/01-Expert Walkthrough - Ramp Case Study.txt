@@ -1,0 +1,9 @@
+In this case study, we’ll examine the martech stack for Ramp(opens in a new tab), a corporate finance platform that includes elements of both a B2B and B2C company. Austin Hay, our program partner and martech advisor to companies including Walmart, Warby Parker, and Notion, introduces the stack that powers Ramp’s robust marketing engine. Then, he talks through three unique martech challenges that Ramp’s stack faces in 2022.
+
+First, Austin discusses how Ramp identifies users and groups. To get a unified view of the marketing funnel, Ramp must link unknown and known user states, along with the user’s company.
+
+Next, Austin analyzes the implications of tight coupling in Ramp’s martech stack. Tight coupling is when one or more vendors rely exclusively on another vendor to receive data. For Ramp, this makes it more difficult to investigate and diagnose problems when they arise.
+
+Finally, Austin shares how Ramp uses chatbot data and the issues with how chatbot data is recorded. Transforming this data to be event-driven allows Ramp to use its chatbot like a more traditional growth channel.
+
+These three challenges highlight the complicated and evolving nature of martech stacks and provide a window into the level of problem-solving required to make any stack successful.

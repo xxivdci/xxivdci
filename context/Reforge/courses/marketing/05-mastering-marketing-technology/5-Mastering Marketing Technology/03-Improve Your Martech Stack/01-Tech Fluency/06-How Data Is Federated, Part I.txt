@@ -1,0 +1,129 @@
+In the last lesson, we discussed the third cornerstone in our four-part framework for technical fluency: data enrichment.
+
+In this lesson, we’ll talk about the last cornerstone: data federation, which is the movement of data between the tools in a martech stack.
+
+We’ve previously mentioned data federation in the context of how user and event data move along your CDP, which acts as a conveyor belt of sorts, and end up in the data warehouse, which is the ultimate destination for data in a stack. Now, we’ll take a closer look at different ways to move data, and a few nuances that impact how data moves.
+
+We’ll start by looking at three common ways in which data moves. First, data can be moved manually using code and API calls, with some exceptions, like webhooks.
+
+Second, data can be transformed and loaded automatically by one or more vendors through a direct integration; we’ll remind you that transforming data means restructuring the data so that it matches the object orientation and data schema of the receiving tool.
+
+Third, data can be transformed and loaded automatically by an ETL or rETL; this is a type of vendor that sits between the origin and destination tools, creating an indirect integration. The vast majority of Martech stacks move data using a combination of these methods, so Martech leaders will often have to choose between them.
+
+Let’s take a closer look at each form of federation.
+
+We’ll begin with manual forms of federation, starting with API calls.
+
+You’ll recall that APIs are interfaces that enable computers to talk to tools. They comprise computer languages or references that tell a software, product, or application what to do.
+
+Data federation typically involves APIs, and with manual federation, you write lines of code to connect one API to another in order to retrieve and send data.
+
+This example, which is in Python, shows an API request to Branch to create a QR code that leads to the Ramp website.
+
+Manually writing API calls is useful if, say, your company is in its early stages, and you haven’t yet decided which vendor you’re working with in the long term. Otherwise, it’s not an efficient process, as it’s time consuming, labor intensive, and prone to human error.
+
+That said, it’s important to understand API calls as they lay the groundwork for how most federations occur.
+
+Most federations are API-based, but there is a notable exception for manual integrations: webhooks, which are endpoints that accept data. They can act like APIs, but they are not APIs themselves.
+
+If APIs are request-based, webhooks are event-driven. Where APIs request data from sources and wait to receive responses, webhooks enable information to be sent from one program to another as soon as an event occurs.
+
+We can think of webhooks as a sort of “reverse API,” since communication is triggered by the application that is sending data, rather than the one that is receiving it. The way this works is that an event occurs in an application, A, which then serializes data about the event and sends it to a webhook URL at another application, B.
+
+Application B can quickly perform an action based on the notification, and then sends a response to Application A with a simple code, like “303,” to let the application know if the data was received successfully; or if it was not, like “404.”
+
+For example, let’s say you’re looking to receive Slack notifications whenever tweets containing a specific hashtag are posted. It makes more sense for Twitter to send a notification to Slack whenever this happens, rather than have Slack continually request new posts that meet your criteria.
+
+This is what webhooks enable; instead of having to constantly ask for the data, the receiving application can wait and get what it needs without having to issue repeated requests to another system.
+
+As web services become increasingly interconnected, webhooks are gaining popularity as a lightweight solution for providing real-time notifications and data updates without the need to develop a comprehensive API.
+
+However, while webhooks are great for quickly getting data from one system to another, they’re limited in their flexibility.
+
+We’ll now pivot back to our API-based federations and discuss integrations, which are vendor-built connections between two or more vendors.
+
+What this means is that the engineering teams at the origin and destination vendors have worked together to create a connection between them.
+
+Once the vendors are connected, all you have to do is enter an API key in the user interface of the origin platform. Integrations basically function as API calls that eliminate the amount of manual coding needed.
+
+Here’s an example to illustrate how this works. Imagine you’ve got a CDP that is integrated with your email provider. All you’d need to do is enter the API key of the vendor into the CDP in order to connect the vendors together.
+
+The API key is a string of characters that acts as an authorization code between the origin platform and destination platform, allowing the two to communicate securely with each other so that data can be transferred back and forth seamlessly.
+
+Entering the API key into the user interface of the origin platform authenticates a secure exchange between both vendors. To that end, the API key should be kept secure, and shouldn’t be shared with anyone who does not have authorization to access the data.
+
+APIs are used in both direct and indirect integrations. Direct integrations are set up directly between two tools, and indirect integrations feature ETLs and rETLs as a middle step.
+
+Before we begin with direct integrations, though, let’s first explain what we mean when we say that your vendor pulls data “automatically.”
+
+With automatic data pulls, the engineers have already built an integration between two vendors, so all that’s left for a martech operator to do is link the vendor accounts together, select the data to be transferred, and hit “go.” The data flow is accomplished in a matter of hours or even minutes, depending on variables that we’ll discuss in the next lesson.
+
+Direct integrations are very common with today’s leading CDPs. For example, on Segment, you can easily press a few buttons to link and add a source or a destination.
+
+The way direct integrations work between two vendors is via server-side data transmissions. What this means is that one vendor has a backend application that lives on a server and receives data, processes it, and sends it to the other vendor’s API. Let’s visualize this with a hypothetical example.
+
+Imagine you want to track an event; you call a track command, and it fires a client-side event from your CDP. This event data goes into your CDP’s database, and then flows to other tools via a server-to-server connection.
+
+It’s worth mentioning that some direct integrations offer client-side integrations; you typically see this with integrations for apps. There are also instances in which the CDP can’t control how the vendor wants to receive data; in cases like these, the vendor may require client-side data.
+
+Let’s illustrate this with an example where we want to take data from Segment and display it in Amplitude. Amplitude, which is the destination vendor, makes a call to Segment’s API. When setting up this API integration, a Martech operator can decide whether to use a client-side integration or a server-side integration.
+
+In a server-side integration, Segment sends the data to Amplitude’s server, server to server. Then, Amplitude’s client pulls the data from the server. This is a two-step process.
+
+In a client-side integration, Segment sends the data directly to the Amplitude client in parallel, which is the actual dashboard on the device. The data is then displayed in Amplitude, having bypassed the Amplitude servers completely.
+
+Integrations are custom-built engineering connections between tools. These can be one-way or bidirectional connections.
+
+In the case of a bidirectional integration, where tools are sending data back and forth, each tool will almost always see itself as the center of the stack. For instance, Segment thinks of Branch as a source when receiving data, and as a destination when sending data.
+
+This is an important concept to keep in mind, because every tool believes it’s the center of the universe, so it’s important to develop your own single source of truth in your system’s architecture.
+
+Now, direct integrations are ideal for their ease; however, not all of the tools you’ll use can be connected to an integration right out of the box. Additionally, direct integrations have limited customizations available.
+
+When we don’t have the option of using direct integrations, we have to orchestrate data flows using ETLs and rETLs.
+
+ETL stands for Extract, Transform, and Load; they extract data from one source and move it to another while also manipulating the data. ETLs work by connecting to a source tool via an API. It extracts the data, transforms it according to the rules set up in the data warehouse, and then loads the transformed data into the warehouse.
+
+This occurs when you need to move data from a database to a warehouse, but the database and warehouse are structured differently.
+
+If the database and the warehouse don’t have an integration set up, or if the integration quality isn’t up to standard, then you’d need to use an ETL to move the data from the database to the warehouse.
+
+The source for an ETL doesn’t necessarily have to be an end-state capability; ETLs are often used to move data from a CDP into the warehouse as well.
+
+rETL stands for Reverse Extract, Transform, and Load, and these are basically what their name implies: they’re ETLs in reverse. They send data from one system to another after the data has been extracted and transformed by an ETL.
+
+rETLs work by connecting to the target tool via an API and pushing the data from the data warehouse in the format expected by the target tool.
+
+Let’s consider a hypothetical example to illustrate how ETLs and rETLs work. In this example, data is captured in a CDP, but in a warehouse-first stack. There’s a direct integration between the CDP and the warehouse.
+
+However, there’s no integration between the stack’s CRM, advertising tool, or internal database with the warehouse. So we’d need an ETL to extract the data from these tools, transform the data in accordance with the warehouse’s data schema and object orientation, and then load it into the warehouse.
+
+Then, the tool uses an rETL to pull information from the warehouse, transform it for each of the end-capabilities and load it into the CDP.
+
+You can think of an ETL as a giant waste conveyor belt. You’ve got a pile of waste, and a giant claw picks it all up and puts it on the conveyor belt. The belt then moves the waste through a bunch of different contraptions that help sort the waste into trash, metals, plastics, and so on, resulting in uniform blocks of material for each type.
+
+An ETL is basically a mechanism that gets data of varying formats and object orientation from point A to point B. The ETL takes this variety of data, cleans it up, and gets it to your warehouse.
+
+ETLs and rETLs are incredibly valuable in situations where direct integrations don’t exist. That said, there are cases where you might actually prefer to leverage ETLs or rETLs instead of a direct integration.
+
+The issue with direct integrations is that they can only accept limited data inputs, like users and events, and data that has been already cleaned up or filtered. This is comparable to the way a recycling plant accepts recyclables that have already been sorted into plastics, glass, and so on. An ETL, on the other hand, can accept any type of data, sort it out, and clean it up.
+
+Knowing how powerful ETLs are, you might then think that you should probably use an ETL all the time. However, instead of having to rely on an ETL, it’s good practice to do your sorting in your martech stack, sort of like how it’s good practice to sort your recyclables before they get picked up and sent to the plant.
+
+Additionally, if you already have some of your data instrumented as users and events, then it makes more sense to federate that data through the CDP rather than rely on an ETL. So, you don’t often have cases where you’ll only use an ETL as most of the tools in your stack deal with users and events. In most cases, martech leaders set up their event instrumentation to collect users and events, which are then sent to a number of data capabilities, typically by using federation tools provided by a CDP.
+
+Martech leaders often opt to save powerful ETLs to pull in data that needs to be restructured to fit into the user or event model. This includes data like financial data, product data, marketing data.
+
+Let’s illustrate this with an example that uses Notion, which we’ve previously used to visualize martech diagrams. Notion will use their CDP to pull in their user and event data and deliver it to their warehouse. However, to pull their product data, they’ll use their ETL to deliver it in the right format directly to the warehouse, making the warehouse the single source of truth and center of the martech stack.
+
+You might be tempted to send all the data, that is the product, user, and event data, through the CDP, and for good reason; it’s much easier to debug and structure a Martech stack when everything flows through a CDP. This is because it’s complicated and messy to have some data flow through CDP and some other data flow directly to the warehouse, and then have to figure out how to merge them.
+
+But unfortunately, CDPs can be significantly more expensive than Warehouses as the cost per data point is lower in warehouses, so you can save money by bypassing the CDP.
+
+And if you have to use an ETL anyway, you can eliminate a redundant step by sending the ETL-transmitted data directly to the warehouse.
+
+However, there are advantages to sending everything through the CDP. For one, doing so provides a clear and concise strategy around how we send and receive data. And if anything goes wrong, we’d know to look in the CDP. Two, with a consolidated approach, you have more control over your audits, and it’s very easy to stand up new data pulls. And third, having the ability to view the data both from the ETL directly and through the CDP, gives you a bit of “good” redundancy; that is, good overlap that allows us to use multiple tools interchangeably.
+
+So, to recap, we’ve gone over several types of federation: API calls and webhooks, which are manual; direct integrations; and indirect integration, which use ETLs and rETLs as intermediaries. Most Martech stacks move data using a combination of these methods, so Martech leaders who understand them know how to choose the right combination for their stacks.
+
+In this lesson, you’ve learned that there are many different ways in which data is federated, so it’s critical to align on a sound federation strategy. In doing so, you set a consistent standard on which you can base future your federation decisions.

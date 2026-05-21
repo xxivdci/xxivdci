@@ -1,0 +1,45 @@
+How Constraints Constrain
+-------------------------
+.In the last lesson, we talked about three steps for working with channel constraints as a growth marketer.
+
+To start, we identify the constraint, which we do by leveraging the channel attributes framework. Then we assess how the constraint limits the opportunity from the channel. And finally we leverage offsets to reverse or work around the constraint.
+
+There are three options when you leverage offsets. First, you can try to directly offset the constraint. If you can’t directly offset the constraint, then you can explore indirect offsets. And finally, if you can’t directly or indirectly offset the constraint, you can adjust your objective for the channel or adjust your willingness to pay for the touchpoint on the channel.
+
+In this lesson, we're going to dive into the second step: assessing how a constraint limits the opportunity from a given channel. When a channel is constrained, the constraint affects the potential opportunity from that channel.
+
+Opportunity is made up of three pieces: the potential upside, the effort required, and the likelihood of success. Constraints act on one or more of the components of channel opportunity.
+
+Let's talk about a few examples, starting with upside. When a constraint limits potential upside, it limits the number of users and customers with your target use case accessible to you on the channel.
+
+For example, a company like Ancestry might find that on Facebook, an audience such as women gardeners, aged 60 to 64, from mid-sized suburbs activate and engage with the Family Tree product well. It takes low effort for Ancestry to reach them, but this audience segment is really small, so there is a scale constraint.
+
+Some other examples of this could be Thumbtack expanding in a new market from the last lesson, while trying to work with channels like SEO and TV that have long impact timelines. The potential upside from these channels would be constrained by the impact timeline, since it will take too long for the new users to activate for this channel to have meaningful upside for new user generation.
+
+Let's also look back on our example of Ancestry and TikTok. If Ancestry tried to run on TikTok, they would probably encounter a use case constraint, because the people with their use case are typically in an older demographic and not accessible on TikTok. The potential upside on TikTok for Ancestry could be constrained by use case.
+
+You typically see upside constraints in your existing channels when there’s an otherwise healthy conversion through steps in your loop or funnel but volume is flat or declining. You might also see this when you’re scaling a new channel and can’t maintain the efficiencies that you saw in testing at a larger volume.
+
+Next, let's think about some constraints around the effort required on a channel. When a channel is constrained by the effort required, it takes more resources to achieve success, including people, time, and cost of media.
+
+Let's consider Ancestry again. Let's say they found a much larger audience with their target use case for the Family Tree product accessible on Facebook, but they’re finding that it’s harder and harder to reach them because this strategy is reaching maturity on the s-curve. The media costs are increasing, so they need more complex strategies to reach the same audience, and it's taking more and more time and money to reach them on the channel, which means that the effort required is constrained by the s-curve stage.
+
+Another example with s-curve could be mattress companies like Casper and Purple on Instagram. Reaching potential mattress buyers on Instagram is a channel strategy that is in the mature stage of the s-curve. There is a lot of competition for those users, so the media costs to reach the target audience are really high. So, the effort required is constrained by the s-curve stage.
+
+Let's also consider a channel like TV.  The effort to launch TV as a viable channel requires a large initial investment—typically at least $100k. For most early-stage companies the effort required for TV is constrained by a high effort to start. Running TV as a channel also requires a high effort to maintain, since you need a variety of creative formats, need to maintain a relationship with agencies, and often need to plan your campaigns quarters ahead of time.
+
+Often you recognize effort constraints when you’re looking at incremental or marginal performance over time, see little movement, and expect costs to increase. We’ll talk more about how to assess incremental and marginal returns in Module 3.
+
+When a channel is constrained by the likelihood of success, there's less certainty that the strategy with the channel will be successful at influencing the behavioral patterns of our target users and customers. Behavioral patterns of users are the actions they take, like filling out a “contact us” form, adding to cart, or signing up for a free trial.
+
+For example, let's say Ancestry was considering launching a channel like PR, where measurability is low, targetability is low, and visibility into incrementality is low. If they have success with their PR campaign, it will nonetheless remain unclear how to replicate that success with another PR campaign. The channel controls available with PR constrain the likelihood of success because your ability to adjust performance and know how success from one campaign can be replicated is low.
+
+The likelihood of success can also be impacted by fit attributes. An example of this is with level of intent.
+
+Let's consider a company like Tia and a channel like TikTok. While TikTok has a ton of people that have the Tia use case, the environment on the channel is a fast motion through short videos. As such, while users from this channel might have high enough intent to sign up for an account, they might not have enough intent to complete a full onboarding flow. If Tia was trying to leverage TikTok for their “interested follows” metric, the level of intent on TikTok could constrain the likelihood of success on the channel.
+
+The likelihood of success can also be constrained by behavior attributes. An example of this could be with channel reliability, or the repeatability and predictability of the channel.
+
+Let's say SurveyMonkey was trying to engage HR leaders, and wanted to do so by sponsoring an HR industry conference and having a few events there. It's hard to repeat success from one event to the next, and it's hard to predict how channels like this will perform. So in this example, reliability constrains the likelihood of success for sponsorships and events.
+
+We've now assessed how constraints can limit the opportunities afforded by a given channel. In the next lesson, we're going to get more specific about how to mitigate constraints with offsets.
