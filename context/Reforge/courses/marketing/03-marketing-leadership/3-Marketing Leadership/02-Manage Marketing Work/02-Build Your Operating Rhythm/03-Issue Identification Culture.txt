@@ -1,0 +1,39 @@
+In the last lesson, we discussed our Operating Rhythm Guide, which lays out the purposes, attendees, and frequency of the touchpoints you should set up on your team.
+
+This guide captures the rhythm that your team follows on those “sun is shining, weather is sweet” business-as-usual kind of days. But as we all know too well, marketing teams don’t always have the luxury of operating under “good weather.” Blockers, challenges, and even crises can emerge at any time, regardless of when we plan on meeting with our team and cross-functional partners. The key is getting ahead of those rainy days by creating space in our operating rhythm to proactively identify emerging issues with stakeholders.
+
+In this lesson, we’ll talk through a set of best practices that you can use to create this space, identify issues early, and get ahead of resolving them. We may not be able to avoid the rainy days altogether, but we can check the forecast and dodge the major storms.
+
+To put it plainly, the bulk of your team’s live meeting time should be spent on issue resolution.
+
+Kiran vouches, “Value from live meetings typically comes from decision-making, ideation, and problem-solving, not from data readouts, status updates, and performative sharing.” And yet, so often the agenda for key touchpoints are set up so that teams miss that opportunity. Lock in the value of live meetings by setting an agenda that starts with discussion around key or potential issues, not business-as-usual updates.
+
+Kiran witnessed the power of shifting meeting focus first hand. Zulily had monthly cross-functional business reviews set in place for all of its department leaders to join. The agenda looked something like this: North Stars and OKRs check-in, Roadmap and Progress updates, Experiments and Insights updates, and finally Open Discussion Time.
+
+He quickly found these meetings to be an inefficient use of time for two reasons. For one, the bulk of the meeting was simply rehashing metric and roadmap information that was already shared in other communication channels. Secondly, the open discussion time slot was where new, sometimes unanticipated topics surfaced, and key leaders from across the org had the chance to chime in on them. But with the inevitable race against the clock, those meaty discussions were always cut short.
+
+Kiran proposed flipping the agenda on its head with some added spice to formulate this agenda: Hotly Debated Topics became the starter. It helped open the floor for key collaborators to discuss major disagreements and find solutions to tricky issues and difficult decisions much faster. Experiments and Insights came next. This allowed cross-functional teams to share key learnings that improved work moving forward. These topics also encouraged engagement and collaboration within the group, which boosted morale. Then with time permitting at the end, they talked about North Stars and OKRs, and Roadmap and Progress Updates.
+
+The positive impact of this shift was almost immediate, and the discussion-focus of the meeting brought a critical problem to the forefront. At the beginning of the meeting, the marketing team alerted department leads to significant customer drop off after customers clicked on a specific ad and landed on the Zulily landing page. This was worrisome because this friction on the landing page could potentially block marketing and other teams from achieving their OKRs. The issue was quickly escalated and both the marketing and product teams were encouraged to share data and information that explained the situation from their perspective to inform a go-forward decision. With the space and time to cover this in depth with the CTO and other product leaders, company leadership was able to align on a path forward quickly.
+
+They landed on setting up a new workstream dedicated to modal efficiency and assigning marketing leads to support that workstream. Without the new agenda, the topic may never have received enough attention to be effectively solved in that forum.
+
+Once you’ve created the space to identify issues, it’s now time to get your team to use it. As a leader, you want to empower your team to use their voice when they spot a potential issue, even when they don’t have a solution right away. And you do that by making the open floor a safe place that welcomes healthy skepticism, respectful debate, and a culture of problem solving as a team. The truth is, your teams are the ones closest to the day-to-day work, so they’re the best suited for seeing the red flags way before you do. We need to be able to rely on them to confidently say something the moment they see an iceberg ahead.
+
+Kiran says, “Encourage a mindset shift in your teams. Motivate them to habitually audit and question the data, and trust in their ability to see things through a critical lens.”
+
+There are a few norms we can implement to foster this dynamic: The first is lead by example to encourage escalation and mitigation. If you want your team to sound the alarm when there’s a difficult issue on the horizon with no immediate solution in sight, you need to show them how it’s done.
+
+Kiran recalls being at Zulily when the 2021 iOS 14 update was announced. The update reeked of negative implications for their Facebook advertising performance. He didn’t have a clear method for offsetting the negative impact, but he flagged his concerns to the executive team anyway, involving them in offset planning so that they could be prepared for the uncertainty. Kiran was also transparent with his marketing team, that he didn’t have all the answers, but that as a team they could pressure test hypotheses and brainstorm other ideas until they reached a solid solution.
+
+By walking the walk, and demonstrating what it looks like to confidently escalate without answers, the team followed his lead and became more comfortable surfacing surprises or concerns during those working sessions on a regular basis.
+
+The second norm is building escalation directly into your deliverables and rhythms.You(opens in a new tab) can do this by asking this question live in meetings, and adding it to written agendas and status reports: What are the top two or three concerns that are top of mind for you?
+
+And the third norm is don’t leave the room until you identify audit needs.
+
+Whether you’re looking over performance data, considering a new strategic initiative, or creating a roadmap for a new martech upgrade, applying a critical lens will help you avoid issues or errors. Build this into regular cadences as an agenda item or next step that you and your teams regularly evaluate so that nothing slips through the cracks and your team doesn’t become complacent in smooth sailing. Stephanie adds, “As a marketing leader, you need to help your team feel secure. If there isn’t a clear answer to a problem, it’s because it’s a challenging one and they will benefit from looping you in.”
+
+Prioritize issue identification by implementing these best practices and encouraging a healthy culture of healthy skepticism, confident escalation, and team problem solving. This will adequately prepare you and your team to effectively deliver your strategy on both sunny and rainy days.
+
+In the next lesson, we’ll discuss best practices for evolving your operating rhythm to effectively meet your team’s needs over time.

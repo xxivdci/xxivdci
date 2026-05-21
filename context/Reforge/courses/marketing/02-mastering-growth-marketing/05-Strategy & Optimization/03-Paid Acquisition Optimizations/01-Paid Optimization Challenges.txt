@@ -1,0 +1,33 @@
+Paid Optimization Challenges
+----------------------------
+.In this module, we’ve shifted our attention away from portfolio-level solutions to go deep on two particularly challenging areas: lifecycle strategies and paid acquisition optimizations.
+
+In this section, we’ll focus on the latter. We’re doing so because it’s a particularly tricky activity, one that’s often heavily scrutinized by marketing leadership and cross-functional partners alike.
+
+Before we begin, we want to note that paid media should not be the only lever in your acquisition strategy. Though paid media can be effective, it’s also very easy for competitors to replicate; as such, it can become heavily dependent on a large monetary investment. Many of the fastest-growing tech companies lean on other acquisition strategies, like SEO, referrals, and outbound sales representatives. While these are all important acquisition strategies, they won’t be covered in this section. Instead, we’ll hone in on paid investments.
+
+We’ve discussed the fact that marketing is often one of the largest expenses for growing tech companies. Existential questions growth marketers face include: how much should I spend? Where should I spend it? To answer these questions, great marketers are constantly and dynamically adjusting their paid marketing investments based on a few variables. These include the returns they're seeing, the shifting objectives of the business, any evolution in the channel landscape, or notable changes in audience behavior.
+
+However, It’s common for growth marketers to take the wrong path when making paid optimization decisions. This is due, in part, to a few common challenges.
+
+- The first set of challenges is around value metrics. These are measures that inform one’s willingness to pay for results across marketing levers like channels, strategies, and campaigns. Common value metrics are things like Customer Acquisition Cost, Customer Lifetime Value, Return on Ad Spend, or Payback Period. One of the challenges regarding value metrics is that often growth marketers don’t have a shared understanding with other stakeholders across their organization about how these metrics are defined, resulting in misalignment and poor decision making. Another is that many growth marketers take a target threshold, like LTV:CAC ratio, at face value. They do this instead of evaluating what the right value metric should be, the assumptions that drive each, and how to set a meaningful target. Our program partner Brittany Bingham says, “Many assume their target should be a 3:1 ratio just because it’s common. But in reality, that doesn’t serve all growth models.”
+
+Consider the example of a company like Casper, which sells mattresses and other sleep products online. If all of Casper’s competitors are using a 7-year payback window, and they’re targeting 3, they’ll be outbid in critical moments.
+
+Another example could be with marketplace and network effect businesses, such as Airbnb and Uber. Early on, their most important priority is demonstrating growth. This is because their success depends on getting scale and traction in specific geographic markets to kick-start their network effects. The success of their growth model is heavily influenced by the first mover’s advantage.
+
+We can see now that value metrics are critical to optimizing a paid media strategy. The second challenge marketers commonly face with paid optimizations comes when they make decisions with sub-optimal information.
+
+We’ve discussed how averages are misleading, and how growth marketers should instead measure incremental and marginal performance.
+
+However, even doing so doesn’t entirely solve this issue, as it is often unclear how to best use those concepts to make tactical decisions about paid optimization. As a result, it’s common to make reallocation decisions based on averages and high-level percentages. It’s simply easier. This approach not only leads to poor decision making, it also reinforces the point-of-view of marketing as a cost center, rather than a growth driver.
+
+In this section, we’ll introduce strategies to mitigate each of these challenges. First, we’ll dive into value metrics. We’ll talk about different approaches for defining critical value metric assumptions for CAC and LTV. We’ll also discuss how to set a meaningful LTV:CAC threshold to improve the ability to drive paid performance. Along the way, you can build out your value metric assumptions in the “Value Metrics” tab of the Strategy and Optimizations template.
+
+The second thing we’ll do is discuss how to structure analysis by tactically using incrementality and marginal returns to inform strong paid optimization decisions. We’ll call this opportunity analysis. Opportunity Analysis helps forecast if the lever will perform better, worse, or stay the same with a reallocation.
+
+To structure opportunity analysis, we’ll look at the incremental and marginal performance of our channels, strategies, and campaigns. And we’ll use the output from this analysis to decide if we should adjust how much we spend and where.
+
+You can follow along and apply these concepts to your own product using the Strategy and Optimization template(opens in a new tab).
+
+In this section, we’ll be working with the “Value Metrics” and “Paid Opportunity Analysis” tabs in this template. At the end of this section, you’ll be able to use opportunity analysis to make smarter decisions about paid channel investments and drive more meaningful outcomes in the growth model.

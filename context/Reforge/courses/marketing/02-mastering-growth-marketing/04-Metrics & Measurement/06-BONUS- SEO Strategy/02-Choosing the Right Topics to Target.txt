@@ -1,0 +1,39 @@
+Choosing the Right Topics to Target
+-----------------------------------
+.In the last lesson, we introduced a four-step process.
+
+We’ll use this process to build an SEO strategy based on topics rather than high-volume keywords. Now, let’s dive into the first step and identify the topics that matter to your addressable market. Our goal is to develop a list of topics that serve as a starting point for what our growth content should focus on.
+
+When we say growth content, we mean web pages that are designed to acquire and retain users. Growth content is different from brand content, which is designed to drive awareness and consideration of a brand. With the distinction between growth content and brand content clear, let’s continue toward our goal of identifying the topics that our growth content should be built upon.
+
+Start by brainstorming themes that your addressable market is interested in. Themes are very broad categories that many topics could fit within. While themes are important for this exercise, they will not be a great factor in your overall SEO strategy.
+
+Take the Field Company for example. The Field Company is a direct-to-consumer business whose core product offering is cast iron cooking equipment. If we brainstorm themes that The Field Company’s addressable market is interested in, we might generate a list including cookware, cooking, hobbies, recipes, ingredients, food, and farming. Don’t worry if some of the themes you come up with aren’t directly related to your business’s core product offering. Brainstorming at this stage is meant to be generative. However, once you’re done brainstorming, you should analyze each theme and determine if there's a clear connection back to your business.
+
+Returning to The Field Company, the themes “hobbies” and “farming” aren’t clearly aligned with their business. Most people would not expect results on cast iron cookware when searching within those themes.
+
+- In contrast, the themes “cookware” and “cooking” do feel closely aligned with what the Field Company’s addressable market may be searching for. In fact, search queries that we could expect related to those themes could be “cookware designed to withstand high temperatures,” or “how to cook using a skillet?” These queries, and the people searching for them, wouldn't have been identified if the Field Company narrowly focused on keywords and searchers looking specifically for "cast iron cooking equipment."
+
+We’ve now demonstrated how to go about brainstorming themes that an addressable market cares about for The Field Company. For your own situation, you can use the first tab of the Topic Prioritization Template to brainstorm broader themes.
+
+With brainstorming themes complete, let’s move on to our next step, identifying the topics that matter to the addressable market. Here we need to research the competitors that attract the market’s attention.
+
+To construct a “winning” SEO strategy, you need to know who your business is competing against for traffic. In the world of SEO, a company’s direct competitors are not their only competitors.
+
+SEO competition includes every business that competes with you for traffic and ranks for topics that people in your addressable market search for.
+
+To understand this better, let’s return to The Field Company. A search for the keyword “cast iron cooking equipment,” which nests under the theme “cookware,” gives us insight into The Field Company’s SEO competitors. Lodge Cast Iron emerges as a clear direct competitor. This American brand known for cookware and accessories offers products, including a popular cast iron skillet, that resemble The Field Company’s core offering. However, our assessment of SEO competitors doesn’t stop there. Even if a company is not a direct product competitor, it can still be an SEO competitor. For The Field Company, stores that offer a variety of brands or products under a single roof, such as Agri Supply and KaTom, are also SEO competitors.
+
+We can see that who a business competes with for SEO traffic is generally broader than who sells a variation of their core product offering. To build on this insight, searching for “cookware” and “cooking” reveals even more SEO competitors for the Field Company, including Calphalon, Bed Bath & Beyond, and All Recipes, to name a few.
+
+At this stage, you can research who your business competes with for traffic in the topic prioritization template. To do this, Google the themes you brainstormed earlier in this lesson and record the companies that occupy the top SERP [SURP] positions. SERP position represents the ordered rank of URLs on a Google Search Engine Results Page. The lower the number of the position, the better the position, with one being the best. Document their total web traffic, domain authority, and topics. Since there is generally one topic per URL, you can identify these topics by looking at the top URLs by SEO traffic per competitor.
+
+To conduct this research, you can use a URL traffic service tool like Ahrefs.com(opens in a new tab).
+
+Finally, now that you know who you're competing against for SEO traffic, you can analyze the market to determine which topics your growth content should target. You can also do this with a tool like Ahrefs.com(opens in a new tab).
+
+Start by entering a competitor's homepage URL into the tool to discover all the keywords that drive their traffic. Look through these keywords to see which ones are driving your addressable market to your competitors’ web pages. Then, separate out branded and non-branded traffic. Branded traffic comes from searches that contain a business or brand name. If traffic is tied directly to a brand name, it is not worth competing for. To complete your analysis, repeat this action for each SEO competitor that you identified earlier in this lesson, as well as for your own business’s homepage URL. Once you’ve isolated the topics that generate significant portions of their SEO traffic from non-branded search queries, you’ll be able to see which topics are “up for grabs.” If you effectively target these topics, your business can win SEO traffic from competitors and increase its number of acquired users.
+
+Let’s see how Field Company would complete this final step, looking at their SEO competitor Lodge Cast Iron as an example. The topics that drive the most traffic to Lodge Cast Iron are “Cookware,” “Dutch Oven,” and “Skillet.” These are examples of topics that the Field Company could target since they currently drive traffic to a competitor, and searchers are not locked in on a particular brand. The Field Company can “win” traffic that currently goes to Lodge Cast Iron by creating effective growth content on these topics.
+
+In our next lesson, we’ll focus on step two of our four-step process: determining where your business has topical authority.

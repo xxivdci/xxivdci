@@ -1,0 +1,135 @@
+So far, we’ve provided an overview of monetization strategy. We’ve also determined how to approach packaging for a new product launch.
+
+However, it is also common for PMMs to run a launch for a new, highly-requested feature or a cutting-edge software update for an already-existing product.
+
+Every new addition serves as an opportunity for greater user adoption. Still, it can be difficult to know how to best monetize a new feature. There are a few options. The first is to add it to all tiers. The second is to only add it to select tiers--typically those with a higher price point. The third is to charge for it independently of the tiers as an add-on. Lastly, the addition or update can be used to create a brand new tier.
+
+Unlike macro changes to monetization, moving a feature from one tier to another can be slightly more challenging.
+
+One example of this complication would be if a feature was once offered on all tiers, but an updated version is only available on premium. This may create more nuanced pricing, but risks losing customers who have formed habits around that specific offering.
+
+Conversely, adding premium features to a lower tier has its own set of challenges. When something that was once exclusive becomes readily available, a new premium feature must take its place in order to help users understand why they’re paying more for a similar offering.
+
+When introducing a new feature to a mature product, we ideally want to aim to get it right from the start. While post-launch changes aren’t impossible, they become increasingly more complex after they’ve gone to market.
+
+Ultimately, this decision is complex and highly context-specific. However, we can use the monetization triad to break down this complexity into manageable parts, and identify the considerations PMMs should take into account.
+
+We’ll walk through this, and then we’ll demonstrate how to use these considerations to navigate a decision tree(opens in a new tab), which will empower you to make the best choice for the new feature.
+
+We’ll begin with growth loops. Here, we need to understand how the feature impacts both acquisition loops and retention and engagement loops. We’ll consider these separately, starting with acquisition.
+
+Since our ultimate goal is to understand whether the new feature will drive acquisition for some or all of our segments, we should ask two questions: How does the feature impact acquisition loops? And does this impact vary across segments?
+
+For the first question, features can impact acquisition loops in two ways. They can either change an existing loop by increasing or decreasing friction, or they can present an opportunity for a new loop.
+
+For example, before referral codes or the split fare feature, Uber had friction in its loop that limited its viral growth. When riders used the product for transportation, the primary loop was a retention one, since the hope was that after each successful ride, the user would return for another trip.
+
+However, when the company introduced the ability for customers to generate their own referral codes or to split a fare with another person, they unlocked acquisition channels that were not possible before. This created a new viral loop. Because of this new loop, everytime a rider used Uber with a friend, there were two opportunities to convert that friend to a user themselves.
+
+We also need to consider the impact on acquisition loops across segments. This helps us understand whether or not the feature should be rolled out to everyone.
+
+Returning to Uber, the “split fare” feature is beneficial to growth loops across segments, such as UberBlack and UberX. As a result, it wouldn’t make sense to offer the feature to only one segment.
+
+As an alternative, we can look to the Notion feature for inviting collaborators to a workspace. This is likely to drive more impact on growth loops for business customers using Notion for project management than it would for individual customers using it for personal journaling and to-do lists. In this case, it may make sense to allow business accounts to add unlimited guests, and to cap the number of collaborators on a personal free account.
+
+In addition to acquisition, we also need to consider retention growth loops. Specifically, we need to look at habit formation, since features that help users create habits around the product drive retention and prevent churn. Therefore, when considering how to package a new feature, we need to ask ourselves the following questions: Does the new feature power existing habit loops? Does it help create new habit loops? And does the impact of the feature vary across segments?
+
+The first question is relatively straightforward and involves examining the existing habit loops to ask whether the new feature contributes to them.
+
+Let’s illustrate this with an example, using the integration Zoom has with Google Calendar. Existing Zoom users already have a habit of using Zoom for meetings. Adding a feature that generates links directly from Google Calendar powers this habit by making it easier to schedule Zoom meetings.
+
+Next, let’s look at whether the feature creates new habit loops. This can occur if a new feature solves a problem or fills a need that's currently unmet.
+
+For example, the “stories” feature on Instagram retains users by allowing them to share content that disappears after 24 hours. The purpose of this feature was to address content creator’s desire to post content that would not live permanently on the page, but in doing so, Instagram created a new habit loop for content consumers on the platform. Because stories expire, they keep users coming back to the app daily to check for new content so they don't miss it, contributing to the habit.
+
+Jasper’s templates, meanwhile, were initially prescribed as the core use case. However, they didn't lead to retaining customers, as they didn't form habits around them. Instead, the long-form document creator, which was once considered a nice-to-have, was actually their core habit-creating feature.
+
+As with acquisition, we also need to consider how the impact on retention loops varies across segments.
+
+For example, Jasper launched the ability to create AI-driven visual art. For a digital marketer, this might become core to their habit formation, but for someone who runs email campaigns or a blog, and doesn't need visual art, this might not.
+
+Now that we know what to look for, let’s discuss how to go about measuring the impact of a new feature on acquisition and retention growth loops. There are two options. The first is to roll out the feature as a limited beta. This allows you to explore whether users who access the feature drive acquisition by introducing the product to new users, or drive retention by forming a habit. Again, it’s important to understand how this varies across segments.
+
+The second option is to conduct qualitative usability tests. This involves allowing users to adopt the feature, and then analyzing how they talk about it. Does it unlock a new piece of functionality that drives greater frequency of use? Is it a feature they are excited to use to introduce friends or co-workers to the product? Or is it a shiny object that looks really cool and may be used occasionally, but isn’t core to their product usage?
+
+Moving on, let’s consider the consumer view in order to gather the following data points: Do customers value the new feature? Are customers willing to pay for the new feature? And is there variance within existing segmentation or potential new segmentation?
+
+Remember that we referenced two research options for gathering this data: qualitative analysis, like focus groups and user interviews, or quantitative surveys. We’ve already discussed some best practices for conducting qualitative research, so we’ll focus here on two quantitative surveys: MaxDiff and The Van Westendorp. Again, you can find step-by-step guidance on how to build and administer these surveys in the bonus section of our Monetization + Pricing program on monetization surveys(opens in a new tab).
+
+Let’s begin with MaxDiff. This survey will help us understand the relative value of the new feature compared with existing features, as well as the relative WTP for the new feature.
+
+Revisiting our MaxDiff from AdRoll, let's say there’s a new feature to have a social media manager handle social posts for clients. We might see an overall MaxDiff that shows customers think this feature doesn't carry a lot of value.
+
+However, as we start to segment by different customer types, we see that this new feature holds a ton of value for small businesses—and that they’re willing to pay significantly more for it.
+
+On the other hand, we might not see a ton of value for the new feature within larger businesses, some of whom have their own social media teams.
+
+Furthermore, it’s also possible that within each segment, different sub-segments have variable WTP for the feature in question. We can use the Van Westendorp survey to surface these nuances. This will inform whether we introduce a new tier, make an add-on, or even raise the prices of the current offering.
+
+Returning to our example around the social media manager feature, Adroll might segment large businesses further based on business model and run a Van Westendorp survey to find additional nuances of WTP. They may discover that B2C companies have a lower WTP because they already have a well-established social team.
+
+On the other hand, a B2B company, like Expensify, that acquires customers through sales or self-serve marketing, might benefit more from social marketing, and have a higher WTP.
+
+Using these data points, AdRoll might decide to introduce social media management as an add-on, or even create a new tier altogether to serve this segment of sales-led B2B companies.
+
+Finally, we need to consider cost of revenue by determining if there is a significant incremental cost to the business associated with this new feature, and identifying how margins are affected.
+
+The feature’s incremental cost to revenue is likely a value you’ll get from your finance team, but it’s worth walking through here to determine if the cost scales via some variable, such as usage or number of seats.
+
+For example, some features may just be negligible server costs to house code, like a custom logo option on a digital SaaS tool. Other features, however, will be variable costs based on how many people use them, like a live customer service 24/7 hotline. Additionally, some features will scale based on individual usage. For example, Jasper incurs a cost for every word it writes. Similarly, Zoom incurs a cost for every minute of video conferencing time.
+
+Now, we need to consider how this cost affects margins. If cost is nominal, it opens our decision making up significantly. However, if it’s a high incremental cost with low WTP from customers, or has a negative contribution to growth loops, then it might not make sense to introduce the new feature.
+
+Say, for example, that the AdRoll social media management feature costs an additional $2,500 per month in incremental variable costs. For small businesses with this WTP, the profit margin is zero. As such, a decision to offer the feature to this group as an add-on, or by raising the price of the entry tier, would need to be justified by other means, like if it would increase retention by adding value and stickiness.
+
+On the other hand, for large companies, who largely deprioritize social as a channel and indicated that their WTP was $5,000 per month, this new feature could actually provide a significant contribution.
+
+Now that we've considered all three factors, we can start to make a decision on whether to introduce the new feature, how to price it, and what sort of packaging makes the most sense. There are four main options we have when adding a feature within an existing pricing format. We could add it to all existing tiers with or without a price change. We could add it to only select \*\*tiers, again, with or without a price change. We could use it to create a new tier at a new price point. Or, we could offer it as a separate add-on, which could either be available to all tiers or only to select ones.
+
+Let’s take a look at a quick example for each of these options to help illustrate the nuances. First, if we’re adding something to the existing tiers, it means the system doesn’t change; we’re just adding a feature. This is true for both options one and two.
+
+For example, Jasper didn’t always offer a Chrome plug-in feature. Here, we can see their pricing tiers before and after. In this case, they chose to add the Chrome plug-in to all tiers with no price increase. As a result, the customer has no new choice to make.
+
+The next option is to create a new tier.
+
+This is what Uber did when they launched Comfort. Customers then had a choice between tiers, but not both at the same time.
+
+The last option is to offer the feature as an add-on. Here, customers have a choice to add something extra to their primary purchase.
+
+An example of this is the ability to add parking to any concert ticket purchase, regardless of what ticket pricing tier a customer purchases from.
+
+In our template(opens in a new tab), we've provided a full decision tree where you can use all of the inputs across growth loops, consumer view, and cost of revenue to help guide your decision. There are many different possible options and outcomes. Since we can’t possibly cover all of them live, we’ll look at a few common examples. Let’s start with the easy ones.
+
+First, if the feature is beneficial to growth loops—whether by improving acquisition or retention—and the cost of revenue is negligible, you would want to add it to every tier.
+
+Likewise, if the growth loop impact and consumer value is felt by all segments, we would add this feature to every tier.
+
+If, however, the growth loop impact or consumer value were only felt by certain segments, we would only add it to the tiers where customers care about it.
+
+For example, HubSpot chose to add their chat feature, Conversations, to all tiers without a price change because any customer who clicks sees that chat is powered by the product. Therefore, it impacts growth loops and provides consumer value at all tiers.
+
+If the feature is not beneficial to growth loops, the consumer value is aligned to current segmentation, and cost to revenue is negligible, you would add it to the tier where consumer value is high. If that's true for multiple tiers, you would add it to lower tiers if you’re having trouble retaining those tiers, or to higher tiers if you're having trouble moving users up.
+
+For example, custom objects for HubSpot does nothing to aid acquisition or improve retention, but doesn’t cost the company anything. It also makes their premium tiers extremely happy. As a result, HubSpot doesn’t directly monetize the feature, but instead includes it in all premium packages as an added incentive.
+
+If cost of revenue is high, our decision matrix becomes significantly more complex.
+
+If the willingness to pay exceeds cost to revenue for all customers, you can add it to all tiers and raise the price. Unfortunately, this is a pretty rare instance.
+
+Typically, willingness to pay will only exceed cost to revenue for some customers. If it is random across segments, this is the perfect use for a horizontal expansion, in which you add the new feature as an add-on any customer can add to their package.
+
+A great example of this is streaming services, where you can add additional content packages or live television. At Hulu, regardless of whether you have their lowest plan with ads, or their premium plan without ads, you can choose from a menu of add-ons.
+
+If WTP exceeds cost of revenue only for a portion of an existing tier, then you can introduce a new tier to upsell the customers.
+
+A classic example here is dedicated account management. Account managers are quite expensive for companies to provide, and only a certain tier of clients will want them. When businesses begin introducing this feature, they do so as a means to move even their most premium customers to a higher tier.
+
+For example, Marriott’s Ambassador service provides exclusive features, but only to guests who stay for more than 100 nights and spend more than $20,000 during the year.
+
+If willingness to pay exceeds cost to revenue by varying degrees in your analysis, it’s helpful to consider whether the feature impacts growth loops. If it does, you might want to be more liberal with the number of customers you offer the feature to. If it doesn't, you'll want to be more conservative. We need to make sure our unit economics remain positive as we add more features.
+
+For example, offering customers a private, tailored onboarding and training session is a great practice for creating healthy, sustained growth loops and helps ensure that customers quickly establish habits. Unfortunately, these types of sessions are incredibly expensive to provide, so they should only be provided for customers who have a high enough WTP to exceed the upfront cost.
+
+These are just a few illustrative examples. You can utilize the template(opens in a new tab) to answer these key questions for your own feature and product, then follow the decision tree to help inform the optimal path forward.
+
+We now have all of our inputs for a GTM plan. You now have the option to take a closer look at monetization surveys(opens in a new tab), which help execute a number of the strategies we discussed during this module.

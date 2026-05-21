@@ -1,0 +1,105 @@
+At the beginning of this section, we introduced three common scenarios where it can be exceptionally difficult to justify financial investment; these are upper-funnel investments, martech upgrades, and promotions.
+
+In the next two lessons, we’ll be walking through how to make a compelling case to finance for martech upgrades.
+
+When you’re going from nothing to something, winning signoff on a martech investment is relatively straightforward, because the value of that new piece of technology is obvious. The team will be able to perform something they couldn’t do before—or could, but inefficiently.
+
+For example, without an email service provider, or ESP, it’s difficult to automate outbound marketing, gather data on key customer behavior, and run A/B tests across audiences. Most finance leaders can quickly understand the importance of investing in this to unlock growth.
+
+It’s upgrading or requesting additional capabilities that tends to be trickier. Let’s say your team already has an ESP, but need to invest in a better one. This usually happens when the business has grown to a point where the scale challenges of using internal tools are no longer easy to see, making ROI harder to quantify. Lifts become marginal rather than step-function.
+
+To make a case for these upgrades, we need to hammer home two key messages. First, that this investment will drive cost and time efficiencies for the marketing team, and the broader organization. And second, that this investment may also drive additional impact on our top-line growth. In this lesson, we’ll walk through how you can build a supporting argument for martech upgrades by justifying the first statement.
+
+We’ll also share a template to document key assumptions and create a net impact forecast that’s shareable with finance.
+
+In the next lesson, we’ll walk through the second statement.
+
+When we need to justify the cost of martech upgrades, cost efficiencies are the key estimates that we’ll need to be able to provide. Cost efficiencies can come in two forms. First, they can show the time saved across the existing team. For example, we used to spend 120 hours on this per week, and now we’ll only need 80. And the second form of cost efficiency is an actual headcount reduction, because we hire fewer people or remove positions.
+
+Realistically, at a growing startup, it’s unlikely that you’d commit to a significant headcount reduction on your team as a result of upgraded martech. So, an upgrade will not always manifest in a concrete change to the headcount cost of your team. Instead, we’ll focus on the efficiencies or saved time that the upgraded martech will create in the form of cost equivalents.
+
+It’s absolutely acceptable to count the time saved across your team as a form of savings. If it takes fewer hours for the team to do the work, those are hours they now have to do other revenue-generating work. But we need to put a dollar value on the time your team gains by upgrading the martech. Essentially, we need to translate the value of saved time into a language finance can understand. As Kiran says, “You’re turning time into a cost equivalent in order to speak finance’s success language, bringing you closer to achieving a martech upgrade.”
+
+Now’s a great time to pull out the Martech Investment template(opens in a new tab) to follow along. We’ll begin at the “Input: Run-Rate Cost Equivalent Savings” table. Estimating cost equivalent savings requires a set up of two scenarios: a “status quo” scenario in which you continue to use your existing tech, and an “upgrade” scenario. The “status quo” should include the time your team spends working on this today.
+
+Start by identifying the different activities done on your team related to this martech,
+
+and then identify who is doing the work, as well as how much time it takes.
+
+Add rows to the Martech Investment template for every activity and position level.
+
+Ultimately, we want to get to a full-time equivalent estimate, or FTE, of the time this activity takes. We can convert hours per week into an FTE by dividing the total number of hours by 40. So if an activity requires 80 hours of work per week, it requires 2 FTE.
+
+Aim to break down the hours by position level. The cost of a person’s time will vary from level to level within the org, so gathering this information will provide a more accurate dollar estimate of the time saved.
+
+Depending on how much visibility there is into headcount costs, we can then perform the additional step of multiplying those hours by the median cost of an employee at each level. This calculates the cost of doing this work in your org.
+
+If there’s only access to salary information, multiply the hours by salary to get a conservative estimate of cost that doesn’t include other compensation, like bonuses and equity. Alternatively, your finance team may be able to provide fully-loaded compensation medians by level to get to a more accurate estimate.
+
+Once you have your FTE estimate for each activity and position level in the “status quo” scenario, add it to the
+
+Martech investment template(opens in a new tab)
+
+. Then, add your best estimate of the FTE the work will require in the upcoming year, including any additional FTE hiring needed for that activity.
+
+Let’s walk through a hypothetical example using the example tab in the Martech Investment template.
+
+As a marketing leader, you want to migrate to an ESP with better testing and segmentation functionality. To start building a case using cost equivalent savings, you identify three key activities done on your team related to working with the current ESP.
+
+The first is campaign setup, which includes tasks like determining audience and key messaging, uploading assets, and coordinating the launch. This is broken down by position level, including the number of managers, associates, and coordinators—as well as the FTEs they spend on this activity per week.
+
+For example, let’s say we have six associates who spend 20 hours per week each on this campaign.
+
+If we divide that total number of hours by 40 hours, we get an FTE of 3.
+
+But we also know that we will need to hire one additional associate to support the work over the next year as the team looks to increase the number of campaigns.
+
+This brings the associate FTE from 3 to 4.
+
+We can add up the FTE count for each position level in relation to the campaign setup activity.
+
+In total, they currently have an FTE of 7.5.
+
+Segmentation is the second activity, which includes segmenting audiences for campaigns, setting up interviews, working with analytics, and updating ad hoc lists. This is also broken down by position level and FTE count.
+
+In total, it requires 4.5 FTE to complete this activity.
+
+Finally, campaign analysis is the third activity, which includes analyzing campaign performance and implementing necessary pivots performed by managers. It requires 2 FTE.
+
+Now we can create the “upgrade” scenario, which will include your best estimate of how much time you’ll need from these resources with the new martech.
+
+Include both the activities needed with the existing martech and the additional features of the new martech to determine which activities can be removed, and which can be done with fewer hours. Talk to those closest to the work to get the most accurate estimate. Add this “upgrade” FTE count into the Martech Investment template(opens in a new tab) in the column next to “status quo.”
+
+Let’s start by looking at the first activity, campaign set up. The new ESP you’re considering has the advantage of simplifying campaign setup tasks that are currently very cumbersome. However, managers are still required to determine campaign strategy.
+
+Based on the activities done by each role above, we believe we can cut down on manager hours by 50%, bringing manager FTE to 1.
+
+We also anticipate we won’t need to hire the additional associate, bringing our total associate FTE from 4 to 3.
+
+And we also believe we can cut down on existing associate hours by 50%, bringing existing FTE from 3 to 1.5.
+
+We can also cut down on coordinator hours by 33%, bringing coordinator FTE to 1.
+
+The new ESP also has advanced segmentation features that will make uploading data and creating segments for email campaigns much faster.
+
+Based on the activities done by each role above, we believe we can remove one of the additional hires we were planning on making, bringing the total FTE from 2 to 1.
+
+In addition, we can cut down on existing manager hours by 25%, bringing existing manager FTE from 1 to 0.75.
+
+We can also cut down on associate hours by 50%, bringing associate FTE to 1.25.
+
+Finally, the new ESP makes it easier to pull data for the third activity, campaign analysis.
+
+We believe we can cut down on a portion of manager FTE time, although the majority of their capacity will still be needed for analysis. We take a haircut of the current FTE, bringing it from 2 to 1.75.
+
+Let’s assume we have access to median compensation information for each of these position levels. We can multiply the hours saved by these medians to get a total of over $600k in cost equivalent savings annually—or around $50k monthly.
+
+To conceptualize this number to finance, bring this analysis to them and frame it as follows.
+
+Upgrading our ESP will result in using 6.75 fewer FTE. Two of those FTE are positions we no longer need to hire for in the upcoming year;
+
+the other 4.75 represents the time the tech frees up for our team to focus on other revenue-generating activities. The dollar value of this time savings is about $50k per month.
+
+That wraps up our walkthrough of the first key statement. By comparing the current day “status quo” scenario to the aspired “upgrade” scenario, marketing leaders can demonstrate the cost and time efficiencies they’ll gain for their team and the broader organization.
+
+In the next lesson, we’ll walk through how to make a case for a martech upgrade by proving that this investment may drive additional impact on our top-line growth.

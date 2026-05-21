@@ -1,0 +1,53 @@
+Ask any tech CEO if they want to build a world-class, differentiated brand, and 100% of them will say “yes.” Ask what that means and how they’ll get there, and you’ll most likely get a response that's fixated on achieving product-market fit and scaling at any cost.
+
+But this line of thinking overlooks the key role that brand marketing plays in unlocking business growth. That’s because simply acquiring more users isn’t how you build a brand. Rather, strong brands incite loyalty amongst their users, which drives retention.
+
+However, if you’re taking this program, you probably already know that brand marketing fortifies company strategy using a clear and coherent narrative. By telling a brand story consistently over time to a target audience, brand marketers help their organizations forge deep connections with customers and users. These connections breed affinity and advocacy, and fuel revenue.
+
+But gold-standard brand marketing work doesn’t happen in a silo. Brand marketers must partner with, and gain buy-in from, a number of cross-functional partners, like leadership, product, customer-facing teams, and the broader employee base.
+
+In tech, this is challenging because many people simply don’t understand brand marketing. They think it’s just about raising awareness, and only driving new user acquisition. They think it’s too hard to measure using performance metrics and that it’s okay to discount brand-oriented metrics. They think it’s a service center rather than a strategic center. They think brand marketing is optional, or a luxury. Altogether, these misconceptions create headwinds for brand marketers who are trying to do great brand marketing work. With founders often so focused on building, shipping, and scaling product, brand investment is put on the back burner. Seen as a last resort for driving up acquisition, many tech companies deprioritize brand marketing until the last minute. Then, they default to measuring it using performance marketing methods, only to yield seemingly lackluster results that stigmatize running additional brand marketing efforts in the future. And even at tech companies where brand marketing is given attention, if times get tough, brand marketing is often one of the first things on the chopping block.
+
+For brand marketers in tech to triumph against these headwinds, they need to show their companies that brand marketing can meaningfully drive growth. They can do this in two overarching ways: First, by executing brand strategies that support a company’s most important business goals. And second, by ensuring stakeholders are included and bought into the brand building work.
+
+Our program partner Josh Grau, former marketing leader at Yext, Wealthfront, and Twitter, shares his experience with this topic from his time at Wealthfront. Wealthfront is an automated investment service firm that was founded in 2008. In early 2022, it was acquired by UBS for $1.4 billion. Josh recalls, “I was in a meeting early in my time at Wealthfront, when our CEO interjected, ‘We don’t do brand here.’ Everyone in the room was perplexed. I had my work cut out for me to get brand marketing a seat at the table.”
+
+For context, Wealthfront’s CEO was a strong believer in the idea that products should sell themselves. The company had a proven track record of organic growth, but the environment had become more competitive, and the audience composition had changed. It was now time to invest in brand marketing. But like many, the CEO didn’t understand brand marketing.
+
+He thought it was just expensive TV advertising for raising awareness. He didn’t recognize brand marketing as a collection of different investments that would stimulate both new user acquisition, and retention within the existing user base.
+
+He wanted brand marketing to yield an immediate, measurable return, like performance marketing. Since brand initiatives require a longer time horizon for measurement and tend to drive more brand-oriented metrics, he saw them as bad investments.
+
+Back then, the CEO didn’t see a need to invest in a brand team, because he didn’t view brand marketing as strategic.
+
+And finally, the statement “we don’t do brand here” shows that brand marketing was as optional as it gets.
+
+Recognizing these headwinds, Josh knew he needed to show that brand marketing could drive business growth, and bring his CEO along for the brand building journey. By grounding his brand marketing ideas in business growth, Josh was eventually able to earn buy-in from his CEO. Several successful brand marketing executions and a year later, Wealthfront was named one of Fast Company’s Most Innovative Brands, in part because of its differentiated brand experience. Eventually, the CEO even approached Josh with a brand marketing idea that involved partnering with an NBA star as a brand ambassador. Josh says, “It didn’t happen overnight, but by changing my approach, brand marketing was able to drive growth in the way I knew it could.”
+
+What this example shows is that by being able to tie brand marketing to the business needs at that particular point in time, and then prove brand marketing’s utility, Josh was able to institutionalize brand marketing. This is an essential skill that enables brand marketers to overcome the deep-seated misconceptions about brand marketing that are prevalent in tech and do their best brand marketing work.
+
+Josh and his fellow program partners, Kira Klaas and Patrick Moran, have honed this important skill throughout their careers. They bring over two decades of experience as marketing leaders at well-known tech companies such as Netflix, Twitter, Notion, Spotify, Gusto, and Houzz. While they know brand marketing can look different across tech companies, Josh, Kira, and Patrick have focused this program on a framework that breaks brand marketing down into 4 components.
+
+This framework is called the Brand Marketing Wheel. There are four components of the wheel: strategy, identity, distribution, and governance. This framework enables brand marketers to not only communicate with clarity about brand marketing with stakeholders, but also gain buy-in for investment in this important marketing domain.
+
+In this program, we’re going to establish how each component of the brand marketing wheel comes together to act as a driver of growth for your company. The goal is to clear up the dissonance surrounding brand marketing, and to give you the tools to do brand marketing work the way we’re seeing it done by the best companies in tech. Typically, the best brand marketing work starts with brand strategy — and we'll get to that. But to open this program, we'll start by exploring brand distribution. The biggest misunderstandings around brand marketing in tech relate to brand distribution. So we want to clear that up early. Here we'll aim to understand how brand marketers bring their brand to an audience, and the impact those initiatives can drive.
+
+Brand distribution focuses on the touchpoints that present a brand's mission and product to potential or current customers. This can include anything from the company website or app, paid media, owned social media platforms, and interactions with sales, customer service teams, or AI chat bots, among others. Next, we’ll discover how companies effectively evaluate the impact of their brand initiatives. We’ll learn how to establish infrastructure and tactics over time so that brand marketing can be measured with increasing fidelity.
+
+After that, we’ll discuss developing brand strategy. Brand strategy is the art and science of identifying what your product or company stands for, who it will serve, and why it serves those users or customers uniquely well. Brand strategy should map to company strategy, and represent a long-term vision for your brand.
+
+We’ll introduce the components of a brand strategy, and which stakeholders are imperative for providing input on each component. Executing on brand strategy is a company-wide undertaking. This collaborative approach is critical because brands should not be built in a silo. Brand marketers need to make sure their colleagues are brought along for the journey in developing the brand and understand their responsibility as stewards of the brand.
+
+Then, we’ll turn our attention to brand identity and brand governance. This is where you determine how your company looks, sounds, and feels, and how that expression is done in a clear, consistent, and distinctive way. Brand identity brings brand strategy to life through emotions, visual and verbal cues, and other sensory experiences. This includes a range of elements, from logos and tone of voice to branded materials like social posts and online ads. We’ll introduce the building blocks of a comprehensive brand identity in a sequence that ensures you’re building the right components at the right time. We’ll also walk through what is required to ensure those components are disseminated effectively, using brand guidelines and brand governance. Brand governance focuses on the actions, processes, and tools you lean on to ensure brand guidelines are being abided by, and that everyone at your organization can effectively steward the brand. Taken together, these elements are a vehicle to distinguish a brand from competitors and create brand loyalty through a cohesive brand experience.
+
+Finally, we’ll talk about what to do if and when you need to shift your brand strategy. Brand strategy is not a static entity, but ever-evolving. It is a beacon for the company’s overall direction, informing how the company shows up to customers.
+
+This means brand strategy and current customer perceptions need to be in lock-step.
+
+And when they aren’t, or the macro-environment has changed, then it’s time to shift strategy. We’ll explore multiple inflection points that could signal it's time for a brand strategy evolution, and show you how strong brand marketers respond to each inflection point.
+
+Now that we’ve gotten clear on how we’ll cover brand marketing in this program, in the next lesson we’ll explore a bit deeper how brand marketing connects to the key drivers of growth.
+
+And a note on language: For the rest of this program, you may notice that we switch between the terms “user” and “customer” as our examples vary from B2B and B2C contexts, or from marketplace to subscription to transactional business models. Usually, principles will transfer, regardless of the term “user” or “customer.” But when principles don't transfer, we’ll call this out in the content.
+
+Let’s get started.

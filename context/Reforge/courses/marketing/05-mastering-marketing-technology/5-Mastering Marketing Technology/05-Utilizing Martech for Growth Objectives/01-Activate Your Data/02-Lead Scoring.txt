@@ -1,0 +1,165 @@
+As we discussed, this module is all about how to use the martech stack to deliver meaningful value to the business.
+
+One of the key ways that it does this is by helping marketing to get the right qualified leads into the conversion funnel, and then convert them to customers.
+
+When we think about qualifying leads, there are two main forms of qualification most businesses use: marketing-qualified leads, or MQLs, and sales-qualified leads, or SQLs. MQLs can be attributed to specific marketing activities, and they can exist in most business contexts. SQLs, on the other hand, typically only exist in companies with a sales-led function. These leads are created when a sales or business development rep speaks with an MQL and determines that they have high potential to convert.
+
+Unfortunately, MQLs tend to be rather weak as a filter, considering that your marketing dollars will naturally attract a mix of both highly qualified and highly unqualified leads. In fact, a core martech activity is improving the percentage of MQLs that are actually qualified. So using MQLs as a filter doesn’t eliminate any people who have low intent to buy.
+
+In businesses with only a self-serve funnel, your ad engine can easily accidentally retarget individuals who are unlikely to purchase or be a valuable customer. We’ll look at how to solve this problem in the last lesson of this module. While this isn’t ideal in terms of efficiency, it’s also not hugely problematic in a self-serve context.
+
+But for B2B or B2C2B businesses with a sales-led component, this presents a major problem, since these orgs have a limited volume of sales resources in terms of people, time, and energy. If there’s not a strong filter in place before reps speak with customers, they can easily end up talking to numerous unqualified leads before they get to a single qualified one.
+
+Focusing too much on creating MQLs can worsen this dynamic, since it incentivizes a model of trying to just get a high volume of leads, rather than measuring their quality.
+
+At the beginning of a company's lifecycle, it's common for the founder to serve as the sales rep and talk to every lead. But as the company grows and the number of leads increases, this dynamic doesn’t scale.
+
+And if the company is operating in a B2C2B context, it can easily find itself dealing with a messy stack as it tries to handle two distinct customer archetypes that require unique forms of lifecycle marketing, attention, customer flows, and so on.
+
+The solution here is to intelligently qualify leads and route them to the appropriate experience by using lead scoring, which is the process of taking information—this will often be demographic data, though there are other possible options—about a potential customer and assigning a score or a rank based on how valuable they are to your business.
+
+This critical approach can help to identify the most promising leads, which in turn will allow us to focus our marketing and sales efforts more effectively.
+
+This process should occur after basic MQL qualification, but before SQL qualification, since the goal here is to help decide who sales reps should speak with. Lead scoring helps remove the wasted effort of having these reps speak with unqualified MQLs.
+
+Once leads have been scored, we can then implement lead routing, which is the process of choosing what to do with a potential customer based on their score.
+
+We can use this to send customers down different user journeys to ensure that they have the experience that makes them most likely to convert.
+
+In B2B or B2C2B companies, we might choose to send a customer to a self-service or product-led flow or to uplift them to a sales-led flow, where they can request a demo or talk with an enterprise sales team.
+
+In many cases, this might even mean sending them to a completely different part of the stack with different capabilities or vendors.
+
+In this lesson, we’ll explore how to implement and utilize both lead scoring and lead routing to help filter leads so that only the most qualified ones end up talking to sales reps.
+
+As you might imagine, the process for adding this to your stack isn’t always the same depending on the stage of your business.
+
+At an early-stage company, this process will often be done manually. As a company grows, it’s common for the sales team to find themselves overwhelmed as they struggle with handling leads who might not be qualified.
+
+In response, these companies will implement lead scoring based on basic information, like the number of employees, the domain they came from, and how much revenue the potential customer’s business generates, which will often be manually collected and sorted in something as simple as a Google Sheet. The sales team will then go through this document and choose who they want to talk to.
+
+But as companies start to scale, manually choosing leads often isn’t viable. Companies typically respond by transitioning to a form-based approach. They’ll build a basic form with questions to help qualify leads and send it out to everyone who visits their website or submits an inquiry.
+
+Once potential customers have submitted their information around things like company size, industry, and location, the sales team can use this data to segment leads based on their responses and follow up accordingly.
+
+This removes the manual step of collecting customer information and allows the sales team to spend more of their time focusing on the leads that are most likely to convert.
+
+While forms provide scalable efficiency, they tend to fail to provide specific enough data for companies at the growth stage. These companies, which now have plenty of historical data available, implement a model that gathers data and assigns leads a score based on the types of leads that have converted in the past.
+
+We'll look more closely at this during our case studies later in this lesson, but for now, we’ll note that this data gathering can be done through either third-party tools, such as Madkudu, or through in-house modeling.
+
+Some companies choose to combine the two, by using a buy-and-build approach, in which they build customer algorithms into a third-party tool.
+
+The progression that we’ve just outlined is all but inevitable as companies grow, and the biggest pitfall around lead generation is not considering how to scale it early enough.
+
+Now that we’ve got an overview of the value of lead scoring and routing, as well as the common path teams progress through toward more robust systems, let’s take an in-depth look at how these processes play out at Ramp, a B2B company which has a sales-led flow for large clients and a self-serve flow for SMBs.
+
+At the top of Ramp’s funnel, they collect email addresses from visitors to their website. This information is sent to the CDP, which forms a user/event object, and this is then passed along to the CRM, where an initial lead is created. This is just any individual or party who’s interested in their product.
+
+While this is a common first step, it can cause some issues when it’s not approached strategically.
+
+As we’ve mentioned, companies will often collect leads via a simple form and store them in their database. Once these leads have been scored and routed, they’ll receive an outreach message at a later date.
+
+Unfortunately, this can easily result in missed opportunities, since it fails to convert those who are ready to buy right away. By the time they receive this message, their intent may have shifted, or they may have found another alternative.
+
+To avoid this, it’s important to conduct lead scoring and routing as close to real-time as possible.
+
+Even early-stage companies that have to rely on a form to collect full information about leads should create logic on their site that routes leads to self-service or sales based on how their responses align with specific criteria.
+
+Let’s see what this process looks like at Ramp.
+
+We already know that an initial lead is created when a potential customer submits their email, but two additional actions happen in parallel as part of this process.
+
+The email address is sent to a third-party data provider, Clearbit, to try to gather as much information as possible for Ramp’s lead-scoring tool, MadKudu. The email address is also sent directly to MadKudu, which also tries to pull information while it’s waiting for the information from Clearbit.
+
+Then, based on whatever information it receives from Clearbit and the information it pulls itself, MadKudu will give the user a score based on a model.
+
+The website waits for less than three seconds. This is enough time to get a response from Madkudu, which will either say that the lead has a certain score or that they can’t be scored because they’re unknown.
+
+If the lead does get a score, there’s code on Ramp’s website that will send them to the sales flow to sign up for a personalized demo if their score is above a scoring threshold and lead them to the self-serve flow to make an account if their score is below it.
+
+On the other hand, if the lead doesn’t get a score, there’s code on the website that pulls up a simple form with three different questions. As the customer responds to these questions, there is logic in the website that dictates based on their answers whether they’ll be sent to the self-serve or sales flow.
+
+The choice to only use three questions here is a strategic one. Since the focus is on finding out just enough to route these leads, it’s important not to offer too wide an array of choices.
+
+Given that Ramp provides corporate credit cards, to determine if a client is big enough to warrant time with a sales rep, all that they really need to know is how large the company is and how much money it spends annually.
+
+While these form questions can be useful as a last resort, Ramp ideally wants to find out this information from both Clearbit and MadKudu, since it can then take into account a much more robust set of factors. This also allows Ramp to assign priorities to different data inputs, such as company size or HQ location.
+
+Note that while the hierarchy and routing logic all exists on Ramp’s website, the API calls between the website and both Clearbit and MadKudu are done client-side. This is critical for speed purposes since as we mentioned, this all happens in a matter of seconds.
+
+Let’s take a quick look at how doing this client-side works. Using a CDP, when someone submits an email, they are now a user in the CDP via simple client-side event instrumentation.
+
+Then the CDP makes a server-side API request to Madkudu or Clearbit to send the user information to them for enrichment.
+
+Both of these providers would then add data to the user profile and send it back to the CDP. In the case of Madkudu, it also sends a lead score. Each of these client-side interactions can happen virtually instantaneously.
+
+If Clearbit and or Madkudu fail to garner information on the user, then the web app refreshes to show the simple survey form to collect some information. As the user fills this out, the web app makes a routing decision while, in parallel, the CDP records the user’s responses and adds them to the user profile.
+
+In contrast, if Ramp did lead scoring in-house, then the CDP would have to send the data to the warehouse for scoring, and then pull it back to the CDP. This would require two server-side data pulls. The problem with this is that it takes time. Each of these interactions server side will be high-latency, meaning this whole process could take 10-15 seconds.
+
+While this wouldn’t be a problem for some businesses—like Notion, which we’ll look at later in this lesson—it would be for Ramp, which wants to route these users immediately.
+
+This brings up an important clarification, which is that even in a situation like Ramp’s where they’re using client-side interactions, they’re also sending the data server-side as well. While this method is redundant, it adds good redundancy.
+
+By sending the data client-side and server-side, they can get to an answer faster for the customer, and this also allows them to create a system where if either the CDP or the third-party vendors were to fail, they’d still be able to route their customers.
+
+An org with fewer resources could simplify this process by only using a data enricher, like Clearbit, or a lead scorer, like Madkudu.
+
+On the other hand, it would also be possible to take a more complicated approach by sending a third of the funnel to an in-house algorithm for lead scoring in the warehouse, a third of it to Clearbit, and a third of it to Madkudu, and then seeing which portion of the funnel leads to the best conversions.
+
+Regardless of whether you choose a server-side approach or a client-side one like Ramp does, as the website is waiting for the lead-scoring data, there’s also work being done at the bottom of the funnel.
+
+Salesforce has several types of objects, including leads, contacts, accounts, and opportunities. Anyone who submits an email should be considered a lead, as this indicates their interest. Having a historical record of every lead is important.
+
+In the self-service flow, if they create an account after submitting their email, the lead is then upgraded into a contact. This upgrading process is triggered automatically by Salesforce when the account is created. Assigning contacts to an account is important too, as it helps to grow the business over time.
+
+In the sales-led flow, the lead receives a stamp indicating that they've been qualified for sales outreach. This is hopefully the first of two stamps that they’ll receive, with the second being an SQL stamp after sales speaks with the individual.
+
+Finally, the sales rep will create an opportunity, and the opportunity will manually be marked as closed/won when the deal is signed. At this point, each lead tied to the organization becomes a contact within the broader account umbrella.
+
+So as we’ve now seen, this process allows Ramp’s stack to serve their key need, which is deciding whether to keep individuals in the ToFu self-service flow or move them to the BoFu sales-led flow.
+
+Now let’s look at a second example, this time around Notion, where they also need to decide whether to consider a user as an individual or a team.
+
+Unlike Ramp, Notion is choosing to defer its lead routing until after they become a product-qualified lead, or PQL.
+
+Since Notion’s product can be used by an individual or a small business, they’ve strategically decided that they want to allow everyone to join, which serves as a PLG motion. They simply supplement this with a sales team for customers who demonstrate they need larger team accounts.
+
+One benefit here is that they don’t need to rush the process of scoring a lead. Instead, they can keep all leads top-of-funnel and take their time enriching those profiles, with not only data from Clearbit but also with actual product data.
+
+Once someone takes certain behaviors, like asking to speak with a sales rep and adding a certain number of team members to an account, while also meeting metrics such as being a part of an organization of a certain size, the profile gets stamped as product-qualified, and at that point, it’s re-routed to the sales team to begin working.
+
+This would work very similarly to the Ramp example. The big difference is the cadence of the lead routing in the process.
+
+In a B2C2B business like Notion, managing such complex systems, administration, and Salesforce itself can come with additional challenges.
+
+A B2B business typically only has around 10,000 to 20,000 customers, which means they pay relatively small amounts to manage all their customer data.
+
+However, a B2C2B business has to handle the complexity of a B2B business, while also dealing with the cost associated with storing information for each individual customer.
+
+Notion has Salesforce records for every individual consumer who has a Notion account, which can become very expensive. To manage this cost, they likely have a system or logic that dictates when a lead should be converted into a contact or account, such as when it becomes a team account or reaches a certain payment threshold.
+
+In other words, Notion could save significant amounts of money by putting the lead routing in the flow before a contact is made in Salesforce.
+
+Additionally, because Notion uses a PLG motion, it would need to create a constant flow between its CDP, which serves as the pre-CRM home of all its leads, and its lead-scoring mechanism.
+
+When a user first comes to Notion and creates an account, they’ll be recorded in the CDP.
+
+That data will then get sent to the lead-scoring mechanism, which could be either third-party or in-house via the warehouse. A customer might then receive a score that is inconclusive or not worthy of going to sales.
+
+But that user profile is still going to continually get enriched from third-party databases, and more importantly from additional events that the user performs. For example, a customer might use Notion for months before feeling a need to invite their 5 colleagues. This means that as these new data points are attached to the user profile, the user consistently needs to be rescored as information changes.
+
+Once they hit the threshold, the user would then be transferred from the CDP to the CRM at the bottom of the funnel for sales-led activation.
+
+While this may sound more complicated, the benefit is that this can all be done server-side with low latency. Speed is not important here. This is a different strategy from Ramp, which recognizes that a large-scale organization might feel lost in their product or need detailed compliance and security; this creates a situation where they could risk losing enterprise clients if they let them start as self-serve customers.
+
+As we’ve seen, different lead scoring configurations have significant tradeoffs in terms of data costs, time, customer experience, and team experience. Therefore, your company’s strategy needs to be customized to your needs.
+
+What unites the strategies we’ve discussed here is that they all involve using a combination of actions and enriched profiles to route customers in a way that maximizes the value of the sales team.
+
+Martech should be an active participant in designing the strategy, but ultimately the decision-making will likely live with product teams.
+
+With that, we’ve wrapped up our discussion of lead scoring and routing.
+
+In the next lesson, we’ll move on to our next challenge, and look at how to leverage data from the bottom of our funnel to drive results at the top.

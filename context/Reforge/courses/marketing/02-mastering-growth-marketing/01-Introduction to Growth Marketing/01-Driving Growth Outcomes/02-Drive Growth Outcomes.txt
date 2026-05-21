@@ -1,0 +1,101 @@
+Drive Growth Outcomes
+---------------------
+In the last lesson, we defined growth marketing as the use of triggers, channels, messaging, and personalization to bring new and existing customers into the product to experience its value.
+
+However, executing on this definition is no walk in the park.
+
+Most growth marketers begin their careers in roles with a narrower scope, encompassing only some of the components that make up growth marketing. This might look like owning a specific channel such as email; working toward a single objective, like acquisition; or leading strategy across a group of related platforms, like paid social.
+
+In these roles, marketers typically have a number of tools at their disposal to drive outcomes. For example, a marketer focused on email would be well versed in the campaign, messaging, and creative tactics necessary to optimize email as a channel.
+
+Meanwhile, a marketer focused on acquisition might have strong knowledge of how to leverage paid-channel data to improve the targeting and personalization that pulls users into the product.
+
+These marketers drive business impact and advance their careers by building expertise in concentrated areas. They deeply understand the dynamics of a specific channel, as well as how to achieve their goals using different messages, creatives, or destinations within the product. And they get very good at driving the performance of known metrics.
+
+- But they eventually reach an inflection point and need to think beyond a single channel or objective to instead consider how they can drive broader growth model outcomes. Brittany Bingham says, “Sometimes it's the best single-channel executors who have the most difficult time transitioning to the broader scope.”
+
+A growth marketer's strategy must add new value to the growth model while building on the existing work of the other growth functions, especially product. In order to achieve this broader mandate, growth marketers need to go beyond understanding a number of marketing principles. They need to master the full spectrum of growth-marketing levers, which includes channels, campaigns, strategies, and tactics.
+
+Many growth marketers struggle to effectively drive growth outcomes at a broader level due to four common stumbling blocks. First, they have difficulty assessing, testing, and scaling unfamiliar channels. Second, they struggle to determine what parts of the marketing portfolio to prioritize, and how much to invest. Third, they struggle to effectively identify metrics and measure success because they lack a global viewpoint of how their work affects business outcomes. And fourth, they underestimate the difficulty and importance of developing and optimizing lifecycle acquisition strategies.
+
+With these challenges in mind, let’s take a moment to preview what we’ll be covering in this program, and how it will address each of these stumbling blocks. Across the next four modules, we'll learn how to build and evolve a growth marketing strategy that drives meaningful outcomes in your growth model. Since growth marketing is the fuel that drives growth outcomes, we can think of each of the four topics we’ll cover as points on a steering wheel. And as the growth marketer, you’re the driver.
+
+Now, let's dive into each of these stumbling blocks individually, starting with what we’ll be covering in module one: the difficulty that many growth marketers have in assessing, testing, and scaling unfamiliar channels.
+
+Growth marketers need to meet their customers and users where they are, while also diversifying risk and maintaining unit economics. For many, this requires assessing unfamiliar channels that they have never directly owned or optimized. This unfamiliarity makes it difficult to quickly scale across vastly different channels like SEO, paid social, email, and offline channels, such as TV ads.
+
+This gets even more complicated with emerging and unproven channels. As fast-growing new platforms or features emerge, you will inevitably have to answer the question, "Should we invest our time and resources into this channel?" With even less data and fewer benchmarks available for these channels, growth marketers find it challenging to make an informed decision about whether they should dive in or stay out.
+
+We often see growth marketers approach this in the following ways. Many growth marketers assume all channels operate like the ones they’re familiar with, force-fitting frameworks and tools from one channel to the next. Some growth marketers try to become experts in all the channels, getting into the weeds on each new channel because that's how they figured out the channels they previously owned. And still others rely on top-down categories to make sense of the variety of channels out there, and end up missing important nuances as a result.
+
+- Brittany Bingham cautions against these pitfalls: “All channels are unique—what types of audiences you can reach there, the dynamics and how to use them, how you measure performance, the execution skills required, and more. Overlooking these differences is a sure way to set up for failure.”
+
+Growth marketers who get stuck here risk misusing existing channels, missing out on opportunities in emerging and existing channels, and misunderstanding the interplay between channels. As a result, they have an unbalanced channel portfolio and limit their ability to drive growth outcomes.
+
+In module one, we'll provide frameworks that you can use to understand unfamiliar channels, both nascent and established. These frameworks will help you select the channels that fit your product best.
+
+After that, in module two, we’ll discuss the difficulty that many growth marketers have in determining which parts of the marketing portfolio to prioritize, and how much to invest. Growth marketers need to determine what the optimal marketing portfolio looks like, and when to use the tools at their disposal based on the company's objectives and investment approach. Channels, campaigns, and strategies differ in their ability to drive growth outcomes, and each have diminishing returns. To continue to grow, most businesses take a variety of approaches to acquire and engage their users.
+
+Growth marketers expanding their scope across a broader marketing portfolio often lack a framework that helps them determine what to prioritize and how much to invest in it.
+
+While much of this depends on the company’s growth model, it’s also influenced by financial resources and budgeting culture.
+
+When growth marketers fail to see this bigger picture, they make decisions that seem strong in isolation, but fail to gain traction or find cross-functional support.
+
+For example, some channels and strategies provide more immediate results than others, though the success is often unreliable or difficult to replicate. They provide "kindling" or "activation energy" to pave the way for longer-term, more sustainable sources of growth. Others take a longer time to generate impact, but can be more scalable and repeatable long term. They are "fire" strategies that scale and set up for long-term impact. Like with growth loops, the order in which you execute can produce different outcomes, on different timelines, and with varying degrees of predictability.
+
+- Casey Winters, CPO at Eventbrite, shares this advice: “A lot of early stage companies ask me about SEO. Unless you have very clever hacks for content and authority, SEO is a fire strategy. It takes too long to work. But it might be a great fire strategy to sequence to.”
+
+Facing these unknowns, many growth marketers simply replicate what their competitors are doing, without considering their company’s unique context, or how they got to that end state.
+
+Joanna Lord, Reforge CMO, observes: “Growth marketers are often sent examples of growth from other companies, with pressure to implement those strategies—especially since growth is associated with quick returns.” As a result, they invest in some areas too early, others too late, and ultimately fail to drive outcomes in the growth model.
+
+In module two, we'll discuss a framework for prioritizing and investing across a diverse growth marketing portfolio. This approach will help you determine how important each lever is to your overall growth marketing strategy, and how much to invest in each based on your growth marketing investment thesis.
+
+Following that, in module three, we’ll address the difficulty that many growth marketers have in effectively identifying metrics and measuring success.
+
+Growth marketers are typically data-driven and know how to leverage data to optimize a single channel, strategy, or moment in the customer lifecycle. However, what defines success in those specific situations may not be what defines success for the business overall.
+
+Growth marketers are expected to tie their work to broader business outcomes—those that lack a systematic approach to doing so often fall short.
+
+- Stephanie Kwok, an EIR at Reforge, sees this as a slippery slope: "The biggest mistake I see for new growth marketers is when people are really focused on the email open and click rates but don't link it to any larger business outcomes. If you define open and click rates as your performance metric, that might lead you to send even more emails without considering the tradeoffs, like unsubscribe rates."
+
+- This outcome is even more likely when faced with unfamiliar channels, strategies, or tactics. Growth marketers may exclude these components and miss out on key indicators of success or failure in the marketing portfolio. Joanna says: "Most growth marketers are overly focused on the inbound metrics—things like traffic, emails, CVR, etc.—and find it harder to get included in, and drive impact on, the complete lifecycle."
+
+Even when success metrics are defined, measuring them accurately and consistently across the portfolio presents its own challenges.
+
+- “Growth marketing teams are extremely data-driven,” explains Andrew Sillard, “but they’re not always research-driven. They’re used to data flying at them at high speed, but often struggle when they have to go out and find it themselves.”
+
+Without the right metrics, growth marketers may optimize their portfolios incorrectly, or miss out on signals that could lead to better marketing decisions. Both of these weaken growth marketing's ability to power the growth model.
+
+In module three we'll share an approach to defining a constellation of growth marketing metrics that ladders up to your business’s desired growth outcomes. We’ll also share guidelines on how to measure incrementality and marginal returns, which are both typically value and channel agnostic metrics.
+
+Finally, in module four, we’ll shift our focus to two particularly challenging activities growth marketers face: developing lifecycle strategies and optimizing paid acquisition investments. Growth marketers need to build an experience that compels the target customer or user to go into the product and develop a habit. Accomplishing this requires a web of interconnected acquisition and retention strategies.
+
+Growth marketing is not a set-and-let-run function. As channels, target audience, and product evolve, growth marketers must be one step ahead, using data to determine how the strategy and its associated investments should change over time.
+
+We see growth marketers struggle in two key areas when developing and optimizing strategies. The first is that many growth marketers who come into the role with an acquisition background tend to underestimate how important lifecycle marketing is, and how challenging it is to get it right. This outlook can limit your ability to fully optimize for retention. Even worse, it can degrade the user experience and brand perception.
+
+- Mark Fiske advises: “I've seen a lot of people get into lifecycle and say, ‘All I need to do is send more emails.’ They lose sight of how lifecycle impacts brand perception and how frequency actually impacts response rates over time. They get themselves into a death spiral with lifecycle because they don't think holistically about the impact of these channels. Lifecycle strategies are essential to drive growth, but you have to be very careful about balancing when and how you use them"
+
+The other difficulty is in optimizing paid channel investments. Effectively managing the paid media levers in your portfolio requires knowing how much to invest in each one. Doing so effectively is not a one-and-done decision; rather, it’s an ongoing reallocation process that needs to factor in changes in the market, your marketing levers, and your audience. Without a clear way of knowing when and how to adjust investments, growth marketers miss the chance to be proactive. Instead, they get caught in a tailspin, reacting to poor performance by pivoting to other strategies in the hope that something works.
+
+- As Brittany says, “The work of a great growth marketer often breaks down into three bodies of work: always on, test and learn, and long-term investment. It's important that these are adequately balanced. Data can and should inform all of these investments, but the rate of iteration and investment will vary between these; all, however, should be proactively managed.”
+
+Facing these challenges, many growth marketers cling to what they know, react with off-the-cuff changes that don't improve performance, and fail to drive outcomes in the growth model.
+
+In module four, we'll explore strategies and optimizations for lifecycle and acquisition portfolios that will help you maximize your performance in each area.
+
+Here's a quick recap. In module one we’ll provide frameworks for understanding and evaluating unfamiliar channels. In module two we’ll present a framework for prioritizing and investing across a diverse growth marketing portfolio. In module three we’ll share an approach to identifying metrics and measuring success. And in module four, cover developing and optimizing lifecycle and acquisition strategies.
+
+Let's give a shoutout to our Program Partners, Brittany Bingham, VP of Marketing at Guru, and Mark Fiske, Operating Partner at H.I.G. Capital. They recognized a need for a deep dive into these critical challenges for growth marketers and developed this program to fill that void today. They each come with over 15 years of experience as marketing leaders at companies like Credit Karma, Momentive, RaiseMe, Ancestry, and Gap.
+
+Before we wrap up, it's important to talk through what this program is and what it isn't. There are a lot of blog posts, articles, and training out there that promise quick win strategies to immediately create value. Our program is not: growth “hacks" or quick wins; channel-specific tactics or strategies; or things you can copy and paste to your business.
+
+Our approach is different. We want to give you the frameworks and methods to help you think through problems specific to your business and situation. As such, we provide: methods of thinking from proven leaders in your field; frameworks that give you room to derive your own answer; and case studies, experts, and the Reforge community to answer questions as you apply principles to your own business. You have to do the work, and we’ll give you a methodology, perspective, and examples that help make your work more approachable and a community for support.
+
+Finally, there are a lot of marketing terms that vary from B2B and B2C contexts, or from marketplace to subscription to transactional business models. We will balance the language and examples used throughout the content. But when in doubt, know that the themes transfer across business models and customer types.
+
+For example, when we're discussing strategies to reach potential users or customers, most principles described with the term "user" can also apply to "customers," depending on the audience of focus for your strategy. When principles don't transfer, we’ll call this out in the content.
+
+We're excited to go through this program with you and share insights we've collected from some of the best minds in marketing on how to execute a successful marketing strategy and level up in your career.

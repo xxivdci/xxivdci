@@ -1,0 +1,63 @@
+In this lesson, and each subsequent one in this section, we’ll take a deeper look at each step, starting with the first, which is conducting effective research. This step is foundational to creating great positioning and gaining conviction on the four positioning components. After all, product marketing needs to build a deep understanding of the target audience, as well as the competitors in the market.
+
+Anyone who has ever done research and applied it to tactical strategies knows that there is research, and then there is effective research. The naming of this step is intentional, and we will show you why. Product teams are no stranger to research. In the early stages of development, product teams usually conduct customer and market inquiries to understand how much impact a potential product might have. While this type of research is effective in helping product teams make decisions, it’s less effective for understanding customer motivations and, eventually, for determining the strategic emphasis.
+
+This is where the product marketing team can add outsized value by conducting their own research. As the team that owns bringing the product to market successfully, product marketing can do research to build a deep understanding of customer motivations—that is, what motivates a customer to buy or switch, what their true pain points are, and whether different segments in the target audience might have different answers to these questions. Deeply understanding these customer motivations can make a big difference in the overall success of the product.
+
+We can think of this research process using the metaphor of resolution in a photograph. The research conducted by the product team can be compared to a lower resolution photo, in which the main elements are there and are visible, but the picture isn’t in sharp focus. When product marketing layers on their research and builds a deep understanding of customer motivations and the competitive landscape, the picture comes into clearer focus, or a higher resolution.
+
+Conducting one’s own research isn’t foolproof, however. As such, there are two primary factors that impact the value PMMs can generate through effective research. The first is the stage of product development that can be influenced by PMM research. The second is how well you tailor research tactics to your situation. Let’s go a bit deeper into both, starting with influence.
+
+Every company is different when it comes to embedding the product marketing team into product development. Some orgs integrate the team in the early stages, which can help determine what product gets built. Others, however, may not involve the team until the product roadmap is set.
+
+Naturally, early influence will allow product marketing to help frame the research process to ensure that both product and product marketing teams gain conviction on customer motivations. This might look like helping to identify the right groups of customers to interview in the search for the correct target audience, or calibrating research questions or interview scripts in ways that validate the product’s ability to solve the most important pain point for users. These research tactics, in turn, have cascading effects on the product’s success in these domains.
+
+To see how this can look in practice, let’s walk through an example from our program partner Mary Sheehan, who is currently Head of Product Marketing at Adobe Lightroom. Before that, she was at SocialChorus, which is now called FirstUp, a digital workplace solution that helps companies improve the employee experience.
+
+The product team, faced with limited resources and misalignment with key stakeholders on the sales team, was struggling with what to prioritize.
+
+Mary saw this gap. She designed the customer research process to gather data on motivations, which allowed the team to make informed prioritization decisions for the product roadmap, as well as to back up those decisions to get buy-in from the sales team.
+
+Clearly, situations where product marketing can influence product decisions are ideal. However, even when they aren’t embedded early in the process, they can still add significant value by validating and refining the initial research conducted by the product team to build a great positioning strategy. This value isn’t to be understated.
+
+As we’ve mentioned, the research conducted by a product team is often focused on answering different questions; PMMs add value by validating initial hypotheses and refining the research with an eye toward customers and competitors. In practice, this might look like refining product research with different users and buyers.
+
+Let's think about this using an example involving a B2B sales enablement software. Here, the product team’s research usually focuses on the user, to ensure great functionality and user experience. But since the product marketing team owns the process of bringing the product to market successfully, their research focuses on the user and the buyer.
+
+Because product marketing and team composition across orgs looks different in every company, there are a few ways to figure out when PMMs can add optimum value through research, though they all involve gathering information from stakeholders. This can look like speaking with the PM or GM about product direction; listening to sales, customer, and beta user calls; and checking in with stakeholders involved in the product development life cycle. As Mary puts it, "PMM can look completely different at companies, and it's more respected at some companies than others. The key to success is to continuously look for opportunities to add value and show how valuable PMM is at every stage of the product development."
+
+The second factor that influences the value of product marketing research is effectively tailoring research tactics. As we mentioned earlier, a PMM needs to build a deep understanding of customer needs and the competitors in the market. Getting to depth on both is key to gaining conviction of the four positioning components.
+
+This is, of course, easier said than done, depending on company context. Specifically, there are two considerations that affect how PMMs tailor their research tactics. The first is how accessible the target audience is within your customer base, and the second is the density of competitors in the market.
+
+To help you tailor your research across both considerations, we put together a list of best practices and options in this template(opens in a new tab), but let’s spend a few moments here to explain what we mean.
+
+We’ll start with accessibility. It stands to reason that, if it’s difficult to access the target audience, it will also be harder to gain an in-depth understanding of their needs and pain points.
+
+It also makes sense that, as access to the target audience increases, so will the fidelity of your understanding.
+
+Low accessibility usually occurs if a new product is being offered to solve a different pain point, which means that the existing customer base won’t be a great baseline for conducting research on the target audience for this product. As a result, research tactics should be tailored to find the appropriate customers. This might include running external opinion surveys or engaging with the target audience in forums and events.
+
+Meghan, for example, remembers building the positioning strategy for a new Operations Hub product during her time at HubSpot. At the time, the target audience of revenue operations professionals—which included business ops, sales ops, and marketing ops, among others—were a largely new audience for the org. As a result, Meghan could not rely on current customer data to understand them.
+
+Instead, her team leveraged their relationships with existing Marketing Hub customers to gain access to their revenue operations colleagues. Through these introductions, Meghan’s team was able to access the net-new audience and conduct in-depth interviews to identify their needs and motivations.
+
+On the other hand, high accessibility usually means that your target audience is composed of existing customers. In this situation, you’re likely to be able to leverage existing data to analyze usage patterns or conduct in-depth interviews with existing customers to understand their motivations and behaviors.
+
+Continuing with Meghan’s time at HubSpot, we can see this at play when the org introduced free email into the CRM in 2019. In this case, her team had high access to the target audience in their customer base. They leveraged existing data to understand how marketers used email within their paid products, what volume of sends different sized companies used, and what features were important for different marketing use cases.
+
+The second consideration for how PMMs tailor their research tactics is the density of alternatives in the market. Having a robust understanding of the competitive landscape allows PMMs and their teams to gauge differentiation, which in turn makes it easier to see how to win in the market. Similar to the accessibility of the target audience, the tactics needed to build this understanding will differ based on the density of existing alternatives.
+
+A market that has low density is understandably one that’s not yet crowded with alternatives, such as when an org is a category creator, or when there is only one dominant market leader. For PMMs, this means there is a lack of available data to utilize in setting up successful differentiated positioning. Instead, research could be focused elsewhere to gain valuable information, such as understanding the weaknesses of the market leader, or identifying alternatives in adjacent industries and drawing parallels.
+
+Conversely, when the density of alternatives is high, competition is easier to identify. The downside to that, of course, is that there is less room for differentiation. This happens when the competitive landscape is crowded with products that are already solving a specific pain point. In this case, information can be gathered by hiring an external competitive research firm, or otherwise auditing competitors’ customer review sites.
+
+Of course, the research process is iterative and unique to each company and each problem; you might use a mix of tactics to build an understanding of both the target audience and the competitive landscape. As with anything, with practice comes higher research fidelity and, as a result, higher fidelity of positioning components.
+
+In order to see how effective PMM research can contribute to a winning positioning strategy, let’s return for a moment to the Operations Hub example. This is a particularly apt illustration, as Operations Hub was a new product with a net-new target audience. Meghan’s team got involved after the product roadmap was set, which meant that they needed to build on the product team’s initial research.
+
+This initial research defined the target audience as Revenue Operations Professionals, or RevOps, and they identified that a common pain point for these roles was how much time they spent trying to stitch together different teams’ siloed systems into a centralized view for the company. To address this, the Product team built an integrated platform for RevOps that saved time and created efficiency.
+
+In the process of conducting deeper audience research and analysis, Meghan’s team surfaced a really interesting additional pain point, which was that their target audience felt underappreciated and not valued in their work. As they were often asked to deal with high-risk, high-impact projects while also responding to numerous smaller daily requests, they were crucial to business operations, but they seldom had a seat at the strategy table. This pain was so acute that it came up in almost every call. As such, Meghan’s team decided to prioritize it.
+
+They gathered the list of their alternatives that solved the pain point. Then they did a comparative analysis to compare the Operations Hub’s features and benefits against their competitors’ features and benefits. This led the PMM team to discover that no competitor was adequately solving both of the target audience's pain points. It also helped them identify Operations Hub’s true differentiator, which was that it solved the target audience’s pain points more effectively than any other product in the market.

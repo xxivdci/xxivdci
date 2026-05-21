@@ -1,0 +1,35 @@
+.Touch-based attribution has been around since digital advertising platforms emerged as an alternative to offline ads in the early 2000s. A “touch” here references the events captured by either the pixel-based or the CAPI-based integration described in the previous step.
+
+By now, three different touch-based attribution models have emerged:
+
+First-touch - attribute credit solely to the initial digital interaction
+
+Last-touch - attribute credit solely to the final digital interaction before conversion
+
+Multi-touch - attempt to measure the contribution of each digital channel
+
+First-touch and last-touch attribution models have limitations because they don't capture all touch points on the customer journey. Some vendors introduced multi-touch attribution models, which they claim provide a more holistic view of the sales funnel. In the last few years, new variations of multi-touch attribution have come to market.
+
+Time decay models are similar to regular multi-touch models but assign a weighting that decreases over time as the customer's journey progresses.
+
+U-shaped and W-shaped attribution models emphasize the first and last touchpoints, respectively, to give credit where it's due for influencing a customer's decisions.
+
+Custom attribution — some software vendors promise models to match the specific needs and objectives of customers.
+
+ML-based models — some vendors have used Markov Chains and Logistic Regression on top of these multi-touch models.
+
+There are several gaps in these attribution methods:
+
+They are structurally biased against indirect response digital channels. Channels like YouTube, Instagram, Connected TV will always be under-represented because they don’t generate a “touch” but still cause you to search for the brand on Google.
+
+They can't handle offline channels. Channels like events, out of home (billboards), and direct mail will always be missing from these models because they aren’t digital in nature in the first place.
+
+They don’t help you establish the cause and effect relationship between marketing and sales. Did the touch cause the conversion? Or, did the touch happen in the path towards conversion which started through another offline / non-direct response channel?
+
+Common Mistake
+
+There’s nothing wrong with tracking clicks, touches, or taps. The mistake is assuming a cause and effect relationship between those touches and sales. If you’re adopting MTA, remember this logical fallacy and account for it by adding other methodologies that correct for it.
+
+Tip
+
+Many teams choose to use MTA as the starting point. They, then, layer on multipliers for each channel to fix the gaps in MTA. These multipliers come from other measurement models in this guide.

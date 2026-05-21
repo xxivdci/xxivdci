@@ -1,0 +1,95 @@
+You’ve defined your purpose. You’ve built a narrative around the update you want to share. Now, you just need to come up with a plan to distribute the message.
+
+As an expert in running external marketing campaigns for customers and users, you can apply similar principles here to market internally to your company. First, by establishing a drumbeat. Second, by growing your promoters. And third, by measuring brand health and iterating.
+
+Let’s start with establishing a drumbeat. As a marketer, you know that you need to get your message in front of customers several times before it really sticks. The same is true for stakeholders in your company. Sharing a progress update or success story once isn’t enough to let your purpose and narratives take hold. Instead, you should think about the cadence of sharing outwards as a drumbeat: a set of regularly occurring touchpoints that, altogether, paint a picture of your marketing org as an effective strategic partner to the business.
+
+Marketing leaders often hesitate to think about marketing their orgs in this way because they view touchpoints as transactional. For example, they hesitate to share a positive, but largely uneventful update, thinking “There’s nothing I need help with and I don’t want to waste people’s time!” If you are only talking to execs or the org when something is delayed or wrong, then they are more likely to form a negative perception of your org’s work. If the narrative coming out of your org is consistently one that sounds like “I need help” or “this isn’t working,” stakeholders are going to think of your organization as one that’s disorganized and ineffective.  Before you even show up with your next update, people will start to wonder, “What’s blowing up in marketing this time?”
+
+There’s a ton of value in an uneventful update. Reminders of the progress your team is making or the metrics you’ve hit contribute to a drumbeat that your team is effective. Even updates that simply offer a peek into what your team does day-to-day bring your purpose statement to life in a way that makes it more real for the rest of the company.
+
+In fact, if the majority of your comms touchpoints are positive or uneventful, that builds a perception that you have things under control and that things are largely progressing as expected. This builds trust, or capital, that you can then spend when issues do come up and you need to escalate the issue or pull others in to help. Kiran says, “It’s just as important to beat the drum with regards to your progress and impact as it is to speak up when you need to address blockers.”
+
+So tactically, how do you set up a drumbeat? One way is to put a recurring time on the calendar to discuss your high-priority initiatives with executives and the broader company. Typically, there will be executive-level meetings and company-wide syncs you can plug into. But as a guardrail, if you’re not communicating your progress and impact to these audiences at least monthly, find ways to grab a slot in existing rhythms, or set up your own. Joanna says, “It’s hard to recover from going too long without communicating. You lose the chance to position yourself as forward-looking and proactive, and you end up fielding questions and feedback reactively.”
+
+You can also leverage multiple channels. Similar to how a multi-touch customer journey is more effective at driving awareness or perception than a single billboard ad, enabling these audiences to get up to speed on marketing’s progress via multiple formats is key.
+
+Different formats can serve different purposes. Some are better for long-form, in-depth explanations or proposals, while others are better for short-form headlines, and others are better for live discussion.
+
+Not only does this reinforce the messaging, it ensures that a stakeholder who may not have been as engaged in the live meeting has a chance to still gain an understanding of your work via the Slack message you post later. Again, there’s no one-size-fits-all, but here are some of the tactics our experts have used to establish a drumbeat.
+
+A marketing-updates async comms channel via Slack, Microsoft Teams, or some other internal direct messenger platform. This channel can be used by the company for members of the marketing team to share updates with requests for questions, comments, and upvotes on social media. This keeps the organization up-to-date on the latest progress across the marketing org and gives marketers a forum in which they can ask for quick input.
+
+A monthly marketing update newsletter that can be sent via email, documented on a collaboration tool like Notion, or even presented async via a video creation tool like Loom.
+
+Whatever the format, the marketing leader should summarize progress against key metrics, recent tests and learnings, highlight notable creative assets, and summarize ongoing cross-functional initiatives. These newsletters are best for a holistic view of marketing’s top priorities and impact against key metrics for execs and other stakeholders who want the broader context of everything that’s happening in the marketing org each month.
+
+An internal marketing landing page either on your internal website or on a Notion page can also be used.
+
+You can keep things like the team’s purpose statement, the marketing strategy, campaign planning, and the workspaces for marketing’s sub-functions. These are very useful for foundational context-setting for folks in the organization who need to ramp up on marketing’s role or simply for folks digging for the latest work on a specific topic within marketing.
+
+A voice-of-customer readout is also a great tactic.
+
+Skyscanner used this recurring slot in an all-hands meeting to share tweets, customer service emails, LinkedIn responses, and live event feedback. This was a tangible way to reinforce the impact of the brand marketing strategy in the customer’s own words.
+
+Creative showcases are another potential channel.
+
+At the end of each month, ClassPass’ marketing team would invite the org to a showcase where all of the creative that was designed and used that month would be put on display next to its performance results and user feedback. As folks walked around the room, the designer for each asset would highlight something unique about the creative. For example, maybe they tested darker photography here against the alternative. This touchpoint highlighted the impact that the creative and copywriting team had on key metrics the org cared about in an interactive live forum.
+
+There’s also the classic Lunch and Learn.
+
+A less formal version of the showcase, these can be recurring opportunities for anyone in the company to join and learn about an initiative or team that they’re not familiar with. For example, a brand marketing team might use this to walk through how an ad campaign is created, starting with the broader brand strategy, moving through conception, channel selection, media buying, cast selection, and filming, and finally measuring results. A touchpoint like this enables the brand marketing team to give folks in the company a peek behind the curtain to build a greater understanding and appreciation for the work the team is doing behind the scenes.
+
+To prevent information overload or repetitive questions around your work, Joanna uses this rule of thumb to determine whether a new touchpoint or resource is needed. “If a question gets asked twice, create something that answers that question that is easily accessible and digestible. This prevents your team from spending time repeating answers to the same questions.”
+
+The second external marketing principle that you can apply internally to your company is growing your promoters.
+
+The power of raving fans is not to be taken lightly. As a marketing leader, you’re well-versed in the NPS for your product or service. You know you want to do your best to minimize detractors, and you know it’s not enough to create passive customers. This also applies to how you market your org internally. Your focus should be on growing your promoters.
+
+The most efficient way to grow promoters is by creating promoters among influential people in your org.  For most companies, this means starting at the top, and ensuring the execs and department leads are aligned with your purpose and have trust in your ability to deliver on that purpose. Once you’ve accomplished this, these promoters will work for you and communicate your purpose, progress, and impact to the rest of the organization. Stephanie says, “You’ll know you’ve effectively boosted your NPS when other departments are starting to advocate for your org, even when you’re not in the room.”
+
+The level of effort dedicated to internal marketing touchpoints should be highest for senior execs, and relatively lower for the broader company as a whole. Kiran says, “At the end of the day, if the most senior people aren’t completely plugged in, they can’t beat the drum for you within their orgs on marketing’s behalf, and it’ll be much harder for you to be successful.”
+
+High-effort means taking the time to educate execs and keep influential stakeholders looped in on an ongoing basis. Joanna puts it this way: “The exec team might say that they don’t need to understand what marketing is doing and only want to know what you need. But a lack of understanding at the exec level is a silent killer for your efficacy as a marketing org”
+
+Not gaining support from those top execs also has negative trickle down effects. If they don’t understand why your work matters, the people on their teams are also less likely to understand it, and therefore be less adequately prepared to collaborate with your team on the day-to-day work.
+
+To be proactive about looping these execs into your work, check in with them individually to identify any areas within marketing where they aren’t as familiar and spend time getting them up to speed. This enables you to spend group exec time digging into strategy in-depth, instead of addressing surface-level or foundational questions in those bigger forums. Kiran says, “While it takes some up-front effort, providing context one-on-one makes those execs more likely to incorporate your vision and strategy into their daily and weekly decision-making.”
+
+This is also an opportunity for you to shore up support for proposals with your peers before bringing them to a larger exec group. Stephanie says, “Seeding ideas with key stakeholders in advance will help you avoid unanticipated blowups later on.”
+
+A “relatively lower” level of touchpoints doesn’t mean putting in zero effort when it comes to communicating to the broader company. Relaying your message through multiple channels is still critical as a means of gathering broader company feedback, ensuring the company is aware of marketing changes that may impact their work, and positioning marketing as a trusted strategic partner they can go to with marketing-related questions and concerns.
+
+There are ways to leverage these touchpoints effectively and efficiently.
+
+Recycle material. Aim to minimize the amount of net new work put into a town hall presentation. Instead, leverage or refine working docs or exec presentations.
+
+Share the microphone. You don’t have to be the sole marketing person to present in these larger forums. Often, metaphorically “sharing the mic” with other leaders on your team is a win-win. It enables you to focus your time elsewhere while giving these leaders a chance to gain recognition for their work and build their own credibility in the org.
+
+Bring the audience up to speed. Reserve time at the beginning for context-setting and education. This doesn’t mean it’s your job to teach the company everything there is to know about marketing in the first 5 minutes of an update, nor does it mean you need to create net new content every time. This is where your team’s purpose statement, and a simple slide that summarizes your key strategic priorities and metrics, can be really useful to anchor your update. You can recycle this material across your updates. Not only does this save you time, but it also reinforces the audience’s understanding of your org through repeated exposure.
+
+Set clear expectations for the presentation and discussion. In a forum with tons of people and limited time for discussion, it can be easy for the audience to get lost trying to understand every detail, when in reality there are only a couple key takeaways you want to reinforce. Focus the audience on what matters the most, and do this upfront. For example, let’s say you want to share some exciting findings from a recent paid marketing campaign test. You might start by saying, “We’re still learning more about the efficacy of this channel, but wanted to share preliminary findings to give you a sense for how this channel could drive conversions that support our growth metrics. We’ll do a final readout in a few weeks once we’ve wrapped this test and fully analyzed the results.”
+
+The third external marketing principle that you can apply internally to your company is measuring your brand health and iterating.
+
+Finding the best drumbeat for you and your org will take time. There are several signals and data sources you should leverage to determine whether or not your existing drumbeat works. One easily accessible data point is employee surveys. If your org runs a survey that captures employee attitudes about the marketing strategy or marketing org, you’ll get a strong quantitative data point to monitor over time.
+
+There are also a few qualitative indicators to look out for that may indicate whether your drumbeat is working, or if you need to iterate.
+
+When your drumbeat is working, two things happen. First, the org’s level of understanding is high. You can gauge this by evaluating the kinds of questions you get from execs and the broader company during live meetings, via Slack, or as comments in asynchronous docs. Surface-level questions indicate understanding may also be surface-level. Questions like that may look like, “When will we see the creative assets for this campaign?” or “Who are we targeting with this GTM launch?” Deeper content-related questions, on the other hand, indicate understanding is high. For example, a deeper question may resemble something like, “In your last update you shared that we were considering two new audiences to go after. Why did we decide to go with this one over the other one?”
+
+The second signal that your drumbeat is working is that the org’s excitement around marketing is high.
+
+You can see this in excited or supportive Slack messages following a presentation, or even indirectly in conversations with execs.
+
+On the other hand, when your drumbeat isn’t working, you’ll hear crickets. An unengaged audience is one that is no longer digesting the information you’re sharing.
+
+When faced with this, look for ways to make your touchpoints more interactive through things like polls or quiz-style questions. And try to make your content more relevant to that specific audience by tying the impact of the marketing work to the broader company’s goals, and how those goals impact the work that other teams are doing.
+
+The second signal that your drumbeat isn’t working is when you uncover misunderstandings. This often comes in the form of a colleague coming into your office or scheduling a Zoom that begins with, “I heard you’re making this change to your strategy, and I can’t understand why.”
+
+It’s a game of telephone gone wrong. If the disconnect happened because of a lack of foundational knowledge about marketing’s role and priorities, bake that in as a brief crash course at the beginning of your updates. If the disconnect is the result of missing context in the update itself, you can correct for this by including an FAQ, or a section that addresses key risks and mitigating factors at the end of your communications. By preparing for this in advance, you’ll avoid losing audience members who fixate on these concerns and can’t digest or buy into the broader update as a result.
+
+So, it’s okay if establishing the right drumbeat takes time—as long as you’re on the lookout for these signals and make adjustments accordingly.
+
+That brings us to the end of How to Market Your Marketing Org. The work you’re doing is super impactful, so don’t forget to share it with everyone!

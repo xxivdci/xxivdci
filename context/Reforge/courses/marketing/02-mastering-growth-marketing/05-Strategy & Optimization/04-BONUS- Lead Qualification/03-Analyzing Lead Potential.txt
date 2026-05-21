@@ -1,0 +1,95 @@
+Analyzing Lead Potential
+------------------------
+.In the last lesson, we talked about how to assess what we're looking for in leads and the outcomes we're trying to drive.
+
+These outcomes could be conversion, cross-sell, or expansion.
+
+And what we're looking for in a lead profile can come from three sources of data: demographics, marketing interactions, and product usage. In this lesson, we'll talk about how to analyze lead potential.
+
+To answer this question, we'll analyze how our data around demographics, marketing interactions, and product usage correlates with the desired outcome.
+
+Eventually, we'll use our analysis to develop a scoring system and decide what outreach we’ll use to get the lead to the desired outcome.
+
+We’re going to analyze lead potential by scoping the analysis. Later, we’ll analyze and rank the data we gather. But first, we need to choose which data to analyze.
+
+At the end of the last lesson, we hypothesized about the demographic, marketing, and product usage data that we could use to assess and qualify our leads. Now we're going to choose a few data points to analyze from our lead profile.
+
+Let's start with our Dropbox example. We developed a hypothesis about a variety of data points that could indicate potential to convert to an enterprise Dropbox account.
+
+To begin with, let's pick a few of these data points to analyze. We’ll choose the number of free accounts on a specific domain, the average storage space per user, and the months since the first Dropbox user account opened on that domain. For simplicity’s sake, we’re just going to analyze these three variables. In real life, you should validate all of your hypotheses to understand what characteristics are closely correlated with the outcome.
+
+Next, we're going to look into the past and see what actions have been predictive of our outcome. In order to do that, we need to pick a time frame to analyze and set the time horizon.
+
+When we're analyzing the time horizon, we’re trying to find the sweet spot that is “just right.” For example, if we're looking at a set of data of users who just signed up a week ago, we're not giving them enough time to actually convert on the product. We want to make sure that we're not looking at the data too soon.
+
+On the other hand, if we look at a set of data that's too old—like users who initially signed up five years ago—we end up with a different set of problems. For example, the product and user demographics may have changed too much between then and now.
+
+For Dropbox Business, we're going to look at a time frame of a year ago. So, we're going to look back at users who initially signed up at least a year ago and have been given a year to convert to Dropbox Business.
+
+Time horizon is also interesting when we're analyzing demographics or marketing interaction data for new customers, since it’s often more dependent on their consideration cycle, which we defined in the use case map.
+
+Some tiers of Slack or Figma have a relatively short consideration time, so an action someone took two months ago is probably not relevant, and the lead is cold.
+
+In contrast, a complex tooling infrastructure product, like a customer data platform or enterprise resource planning software, has a long consideration cycle, so an action within the last three months may be relevant to them.
+
+Let’s move to the second step: analyze and rank. To start this process, we first need to choose a regression type.
+
+In our template, we've set up some sample data for 100 different sample companies or user accounts. And across the columns, you see the three big hypotheses around our data: the number of user accounts on the domain; the average storage space per user; and the number of months since that first Dropbox user opened on that domain.
+
+What you see in the fourth column is a one or zero, with one indicating that, yes, they've converted to Dropbox Business, and zero indicating that, no, they haven't. We're going to use this sample data to run a regression analysis, in order to determine what the correlation is. In other words, how well do those individual variables predict the outcome of converting to Dropbox Business?
+
+There are a couple of basic regression analyses you can use: a linear regression or a logistic regression. A logistic regression is best used in a case where the data is categorical in nature, either a one or a zero, which we have in this case, because we're trying to predict a conversion to a Dropbox Business account.
+
+We’re working our way toward estimating the expected profit for a prospective lead who converts to Dropbox Business. We can get there by using the probability of converting from this regression analysis, and then multiplying it by the value of converting. In this case, we're going to use a logistic regression, but if you had a continuous data set that had more types of values, you would want to use a linear regression.
+
+Now let’s move to the second step in the analyze and rank phase of our process: determining data correlation.
+
+What you see here is that we've got our sample data for our hundred accounts, our three test variables, and that categorization of a one or a zero representing whether or not they've converted to Dropbox Business.
+
+We're also using the XLMiner Analytics ToolPak, which is available for Google Sheets and Excel, to run this logistic regression and make it super easy. It enables you to just select your sample data and your outcome data, and then run the regression very simply.
+
+What you'll end up with is a summary output that looks like this. We'll be using this output to understand and evaluate which variables we should use and which we shouldn't use, and then of course calculating our actual lead score rank.
+
+To determine which data to include in the projection, we're going to use this summary output for each one of those variables. In the summary output, you end up with a few different values, but the two most important things to look at are the p-value and the lower and upper 95% confidence interval.
+
+We discussed p-values in the Incrementality section. Since they capture the probability that an individual variable had no impact on the output, we want this value to be as low as possible.
+
+We also discussed how the standard rule of thumb is that your p-value should be less than or equal to 0.05. This means the variable has less than a 5% chance of having no impact on that outcome.
+
+We can see here that one of the variables that we've selected, the months since that first Dropbox account opened, has a P-value of 0.998. That means that there is a 99% chance that this variable has no impact on predicting that outcome of converting to Dropbox Business. And, as a result, this immediately indicates that we want to discard this variable, because it's not going to be predictive.
+
+The second check for which variables we want to discard is looking at the confidence interval. The key with the confidence interval is that we don't want the lower 95% and upper 95% to pass through 1.
+
+For example, for “months since the first Dropbox account opened,” the lower 95% is below 1, at 0.956, while the upper is above 1, at 1.046. So, this is also another indicator that this is not a good variable to use within our lead scores.
+
+As a result, we're going to discard the “months” data in understanding and calculating our lead score.
+
+This change is reflected in the Bonus Material template under the “Historical Leads Part 2” tab.
+
+It’s important to balance this quantitative analysis with a qualitative assessment that explains the patterns you’re identifying in the data. Correlation does not equal causation. If we search hard enough, we can certainly find user behaviors or variables that might correlate with the outcome that we're driving, but have no qualitative sense—or common sense—of why they might be causal. So, you want to make sure that you evaluate these factors from both a quantitative and qualitative perspective.
+
+We now need to figure out how we should project the expected value of our targeted companies.
+
+Since we’re using a logistic regression, the output of this formula is the probability that this account is going to convert based on the variables that we've kept in the model.
+
+Next, we're going to go to the data set that has information on current leads we need to analyze. This tab in the template is labeled “Current Leads Data.” We'll take a sample company from our sample data set and apply this formula to show how we get this output of the probability of converting. We're going to be looking at company number 2025.
+
+First we need to plug in the detail from the summary output into this formula. We’ll start by plugging in the values of the intercept, the coefficient for the number of user accounts, and the coefficient for the average storage value.
+
+We can then take those variables from company number 2025 on our “Current Leads Data” tab and input them into the formula. Company 2025 had five user accounts. We input that and multiply it by its coefficient. Similarly, we input their 9 GB of storage space per user and multiply by its coefficient as well. Once we do this calculation, we can see that there is an 8% probability of converting.
+
+Next, we need to apply this formula to all of our current leads data. We can apply this regression formula to each company in our sample data set to get that probability of conversion. This is demonstrated on the “Current Leads Regression” tab.
+
+Once we have that, we can start to build the expected value of pursuing each individual lead and company. The expected value would be the probability of conversion times the expected number of converting users times the revenue per converted user. We’ll go through each one of these variables individually.
+
+We've already discussed the expected probability of conversion. We can now develop the expected number of users that convert. We take the number of existing user accounts and multiply it by an expected increase because, in the case of Dropbox, we might have 10 users from a company actually using the product, but the company size might be 15. As a result, if we convert them to Dropbox Business, we can expect an increase in the number of users.
+
+The other variable we look at is the revenue per converted user. In the case of Dropbox, let's say the revenue per converted user is $180 annually, or $15 per month. Now this number might change based on if they bill monthly, plan type, and other factors, but we're going to assume this same number for each one of these sample companies. At the end of this, we get the expected value of a converted account. Once we have the expected value, we can stack rank these leads in order of highest expected value to lowest for evaluation.
+
+To visualize this ranking, you can build a chart using this data. On the y axis, you have the expected value of the conversion. And on the x axis, you have each individual sample company. In the case of the Dropbox example, we're going to assume that every sales intervention costs on average about $2000, which you see here as the dashed blue line.
+
+In this very basic example, we would take the leads that are above the red line and turn them over to a sales team. But for those that are below the red line, we need to consider other lower touch, lower cost strategies, such as in-product dialogs, direct mail gifting, paid marketing, or other channels.
+
+Now that we’ve walked through the analysis, you can track these decisions in the “Lead Qualification” tab in the Bonus Material template. First start with scoping the analysis, noting the data you’ll analyze and time horizon. Then, flesh out the analyze and rank decisions, noting which regression type you need to use for your data; which data points correlate and which do not correlate; the expected value formula that you’ll use; and, finally, the rank method: will you stack rank your leads, index performance to a value to get a score, or take another approach? We’ve once again included an example around Dropbox.
+
+This analysis can be complicated to action on its own, so most companies leverage it to inform a scoring system that they use to qualify their leads. We'll flesh this out in more detail in the next lesson.

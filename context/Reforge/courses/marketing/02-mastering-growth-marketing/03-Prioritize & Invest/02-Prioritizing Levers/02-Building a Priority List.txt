@@ -1,0 +1,191 @@
+Building a Priority List
+------------------------
+.In the previous lesson, we said that growth marketers need an approach for prioritizing, and re-prioritizing, their marketing levers over time. We also introduced the four steps of our prioritization process that we're going to walk through in this lesson: narrowing down marketing levers into a consideration set; building a priority list; categorizing your priority list; and evaluating dependencies between marketing levers.
+
+Let's jump into the first step of our prioritization process, narrowing down levers into a consideration set, by removing levers that are not a good fit and aren’t worth further prioritization. When we're at this highest level of scrutiny, we want to start by assessing whether or not a lever makes sense to evaluate further. It's important to start here, because we don't want to waste any time investigating levers that don't make sense.
+
+To do this, we're going to focus on the Channel Fit layer of our Channel Attributes pyramid, which we introduced in the previous module. While we introduced these fit attributes for channel evaluation, we can apply them across all of the marketing levers we’re considering, including touchpoints on a channel. We can also apply them to campaigns or strategies, whether they live on a single channel or multiple ones.
+
+Growth marketing levers with fit attributes that align with our strategic foundation should be included in a consideration set, while those with incompatible fit attributes should be filtered out.
+
+Let’s briefly review some of the fit attributes we’ll want to be sure to consider. First, there’s use case, which answers the question, are the people who have my target use case reachable with this lever? If the people with our target use case will not interact with the channel, strategy, campaign, or tactic, then it should be removed from consideration.
+
+Next, there’s context. Here, we want to ask, does it make sense for our business to be in this context? If the context misaligns with our objectives, or with aspects of our strategic foundation, then the lever should be removed from consideration.
+
+The third fit attribute we want to consider is intent, which answers questions like, how motivated do we expect users to be when interacting with the lever? How will users consume the content? How close is the lever to the point of conversion? Does this create high or low user intent? Not all growth marketing levers are effective for different levels of intent. Some are based on generating awareness, while others are more actively looking to drive conversion. Here, you should filter out any levers that have an intent that doesn’t align with your specific goals.
+
+Our fourth fit attribute is the growth model: What role does this lever play in our growth model? Does it provide a linear source, or create a loop? Does it provide acquisition or retention touchpoints, or both? If it's not clear how the lever fits or contributes to the growth model, then it should be removed from consideration.
+
+And finally, there are our metrics. Here we need to ask, when this lever is successful, which metrics does it move? If the lever doesn’t drive an outcome in the growth model, it should be removed from consideration.
+
+Let’s imagine Credit Karma considering an experiential acquisition touchpoint like a sponsored car wash. Very few of Credit Karma’s target users are accessible at this touchpoint, and going to get a car wash doesn’t align with a use case for Credit Karma, so we’d exclude this lever due to lack of fit.
+
+Let’s take Demandwell, an SEO platform for SaaS marketers, as another example. Let’s imagine that Demandwell’s growth marketers are considering launching a subscription renewal campaign on Instagram. Here, the context doesn't align with the behavior or motion of someone purchasing B2B software. Even if a customer is on the social platform, they're not in the right mindset to evaluate a SaaS SEO solution, so this type of campaign would be excluded.
+
+Similarly, HubSpot wouldn't create a Pinterest ad campaign, as the context doesn't fit the user mindset. Even if a business user is on that platform, they probably aren't open to thinking about enterprise SaaS platforms while using it.
+
+There are rare cases where you would ignore strategic fit. First, when there's strategic value in using that marketing lever. Second, when you believe that the marketing lever will evolve to being a better fit in the future. And third, when the marketing lever offers an opportunity to get learnings that you’ll apply to other channels, campaigns, strategies, or tactics. If a lever doesn’t align with fit, but you still have a reason to run it, consider it a testing and learning lever.
+
+So, once we filter out or set aside marketing levers that don't have strategic fit, we're left with our lever consideration set.
+
+If we think about the Credit Karma example, we would pull out the experiential marketing strategy and continue to consider the others—like TV, direct mail, and influencers.
+
+Now let’s look at another hypothetical example around FanDuel, a real-money gaming company. Considering the fast-paced, competitive nature of the online sports betting landscape, let’s assume that the growth marketer at FanDuel is focused on engagement in order to increase repeat usage in their audience.
+
+They might consider levers like direct mail, text messages, emails, OOH, paid ad retargeting, and notifications advertisements in sports stadiums. FanDuel has a lot of these levers in their portfolio already, and when they need to prioritize, they need to evaluate at the strategy level, rather than at the lever level.
+
+- So, let’s assume they’re looking at these specific strategies within their existing lever set: incentive-based offers in email, notifications, or text messages;
+
+- reminders to participate in time-sensitive bets, which they might send via email, notifications, or text messages;
+
+- branded direct mail to re-engage existing users;
+
+- branded OOH in stadiums or live sporting events to re-engage existing users;
+
+and paid ad retargeting to existing users with time-sensitive bets.
+
+In your template(opens in a new tab), you can list the marketing levers on the “Prioritization” tab for your portfolio or product, and assess for strategic fit.
+
+With this, we want to move to our next step, building a priority list. Here, we sort levers from high priority to low priority, based on the estimated payback period.
+
+Payback period is a very simple concept. Given this investment today, how long will it take before we recoup that investment in profit from the customers it impacts? For example, a customer you acquire through Google paid search for $10 might take you six months to make $10 in profit from, subtracting all marginal costs. So our payback period would be six months.
+
+Similarly, if you spend $15 to bring a user back to the product through paid ad retargeting, but they make a second purchase that generates at least $15 in profit, the payback period is two weeks.
+
+Payback period is an effective metric to initially prioritize growth marketing levers, since it takes into account many of our behavior attributes, as well as intent, while also focusing our prioritization around generating positive near-term returns. A good portfolio of levers is diversified, but the starting point should be maximizing near-term positive returns. It's easy to over-index on new, unproven levers that promise a big long-term upside, but the challenge is that often your priorities, or the marketing lever landscape, change before that upside can be realized. So you should start by thinking about how to generate near-term positive returns that can be reinvested.
+
+- When growth marketers don't have a structured system to evaluate payback period, they’re often distracted by Shiny Object Syndrome, where they are drawn towards exciting but unproven levers. Mark Fiske says, “I'm always cautious when a growth marketer says something like, ‘We need to test TikTok!' when they haven't landed a meaningful presence in other viable channels for their product and audience, like paid search or Instagram ads.”
+
+So, growth marketers should have a sense of the relative opportunity between existing opportunities and new, unproven ones.  And to mitigate the effects of biases like Shiny Object Syndrome, we’re going to focus on payback period.
+
+In the last module, we talked about the attributes you can use to deconstruct a channel from the bottom up. If you don't know the payback period for your marketing levers, you can use a combination of the attributes we introduced to build a perspective on what the payback period is.
+
+There are four attributes that influence the payback period of a marketing lever: scale, intent, effort, and impact timeline. Let’s talk about each in detail.
+
+The first attribute we can use to assess payback period is scale. We can think about scale as ranging from high to low, where levers that have high scale tend to have short payback period, such as paid search or email, while levers with low scale tend to have a longer payback period, such as events and PR. To evaluate scale, we need to ask questions like, how many target users do we expect to reach by using this lever?
+
+The second attribute is intent, which also ranges from high to low. High-intent channels have a short payback period, while low-intent channels—such as sales outreach, YouTube, and TV—have a long payback period. To evaluate intent, we need to ask, how motivated are the users that we can reach with this lever? Does it create high or low customer intent?
+
+The next attribute is effort. We can think about effort in two ways. What is the effort to start using this lever? And what is the effort required to maintain or continue using it? Levers that require low effort to start and maintain tend to have a short payback period, like paid social campaigns, while levers with high effort to start and maintain, like PR and partnerships, tend to have longer payback periods.
+
+The last attribute that affects payback period is impact timeline. This one is the most obvious: levers that tend to generate results quickly will have a short payback period. An example of this could be a lever like paid search. Levers that take longer to generate impact will have a longer payback period. The classic example here is SEO, which often takes a long time to generate results.
+
+Let's consider the Credit Karma example from our Attributes Assessment template(opens in a new tab) in the previous module. This example introduced a variety of levers, which we can rank based on payback period. We’ll start with email, which has a short payback period for Credit Karma. Email has a high amount of scale and a medium level of intent, it requires a low amount of effort, and it has a short impact timeline, when used in the way that Credit Karma leverages it to engage with members.
+
+SEM has medium scale, when you consider its performance and its offset. It’s a high-intent lever for Credit Karma products. There’s low effort overall for them to maintain, and the impact timeline is pretty quick.
+
+In contrast, TV has a long payback period. It provides a lot of scale, but it’s a low intent lever. It requires medium-high effort to maintain as a lever and it has a long impact timeline.
+
+Direct mail is closer to TV on the payback period scale. It provides a medium level of scale. With an offset that captures demand, it’s a medium intent lever, it requires a medium-to-low amount of effort, and has a short impact timeline.
+
+And then influencer-based marketing has a medium payback period. There’s a medium amount of scale and a medium level of intent, and it also requires a medium amount of effort. The impact timeline overall is relatively short for Credit Karma, as influencers typically leverage more direct CTAs for Credit Karma placements.
+
+And finally, app push notifications land somewhere between email and SEM when it comes to payback period. These provide lower scale. With their offset, they’re a medium intent lever. And they require low effort, while providing short-term impact.
+
+Since we’re doing a high-level assessment at this stage, the output of this exercise is a stack rank of marketing levers from shortest payback period to longest payback period. If we consider the Credit Karma example, we'd stack rank these levers left to right, with SEM on the left and TV on the right.
+
+Let’s also consider the FanDuel example, and look at how this applies to their engagement strategies. We’ll start with reminders to participate in time sensitive bets via email, notifications, or text messages. These are high scale, as FanDuel can reach a lot of users in these channels, because so many have opted in. This lever also has relatively high intent, since FanDuel has already seen users take action from notifications in those channels. These users also tend to take action quickly, so the impact timeline is short. And effort is low, as there’s no cost beyond resource time for these strategies to run. So, we can assume the payback period is short.
+
+The payback period for incentive-based offers in email, notifications, or text messages is likely to be similar to time-sensitive reminders. However, incentives are expensive to offer, so the effort is higher. As a result, incentive offers still have a short payback period, but we know it’s longer than time-sensitive reminders.
+
+Next, let’s think about branded direct mail. The scale here is medium. FanDuel can reach those users who have opted in with an address. However, intent is low—since users aren’t necessarily near a device when they receive mail, there’s time and other friction between receiving a direct mail piece and taking an action. We also know right away that direct mail has high effort, as it’s expensive. And the impact timeline here is unclear, since it’s unproven for FanDuel. So we can assume the payback period is long for branded direct mail as a re-engagement strategy.
+
+Next let’s think about branded OOH. The scale is high, since this can reach a large number of both potential and existing users. Though it’s worth noting that this is dependent on attendance at games. The intent is medium. Fanduel knows that some of their users engage during sporting events, but not all. It’s high effort, as these placements are very expensive. And the impact timeline is medium—some may engage right away, but not a large amount. Here, we can assume the payback period is long, though it may not be as long as branded direct mail, because of the high scale and intent.
+
+Finally, let’s think about paid ad retargeting. It has high scale, since we can use specialized targeting on digital channels to find existing users. It also has high intent, as these users will be in a context where they can click into the FanDuel experience. But it’s also high effort, since paid ads to retarget users are definitely expensive. Ultimately, paid ad retargeting will have a longer payback period than our owned channels, but a shorter one than branded OOH or direct mail.. We can plot this one to the left of the middle of the spectrum.
+
+So, the Levers for FanDuel with short payback periods include time-sensitive notifications, whether via email, text messages, or push notifications; incentive-based notifications, which we’d deliver via similar channels; and paid ads.
+
+On the other hand, levers with longer payback periods include branded OOH and branded direct mail.
+
+In your template(opens in a new tab), please note the payback period for the channels in your consideration set. If you know the payback period already, feel free to skip to the “Overall Assessment” column. And If you don’t know the payback period, you can use the attributes to deconstruct the channel behavior and build a hypothesis for what the payback period might be.
+
+Now that we have our priority list, this brings us to step three of our prioritization process, categorizing your priority list. Here, we’ll categorize our levers based on their level of risk and potential upside.
+
+At this stage, we have a stack-ranked list of marketing levers by payback period. At a high level, this helps us determine which levers we want to invest in the most.
+
+But a good marketing budget generally has three areas for investment. The first area consists of our always-on strategies, which are proven marketing levers with a track record of performance.
+
+Then we have our testing and learning levers, which are riskier levers with high potential upside.
+
+And then there are long-term investments. These are levers that are slower to produce results, but have high expected value. Let’s take our priority list and sort each marketing lever into these three categories.
+
+Ultimately, we’ll categorize our short list of levers into those three buckets by sorting the short payback period channels and long payback period channels into two categories each. We’ll assess the short payback period channels based on the potential risk they introduce. Once we’ve done this, we’ll then assess the long payback period channels based on the potential upside.
+
+To get there, we first segment the short payback levers on the left, and long payback levers on the right.
+
+Levers with a shorter payback period are generally preferable for most growth marketing teams, because they generate outcomes quickly. So, we’ll consider these channels high priority. However, levers that have a short payback period can be less valuable when they’re unreliable, unmeasurable, or lack visibility. These factors add risk. So, we want to take our short payback period, or high priority, levers and categorize them into high- and low-risk buckets, where risk is based on reliability, measurability, and incremental visibility. These elements are based on the top two layers of our channel attributes pyramid: channel behaviors and controls.
+
+Our high risk, short payback levers make excellent candidates for testing and learning, because we can run tests quickly to assess their performance, as well as to assess risk for our use case and audience. In contrast, low risk, short payback levers make excellent candidates for always-on strategies because they generate reliable, quick returns.
+
+Next, we can look at our long payback period levers. Though important, these tend to be lower priority for teams, because they take a long time to generate outcomes. For long payback period levers, we want to identify which have high long-term upside, and which have lower upside. Long-term upside is a function of scale, intent, cost scaling, and effort to maintain. These elements are also based on our channel attributes pyramid from the previous module.
+
+High upside, long payback levers make excellent candidates for long-term investments, because they have high potential payoff, but can’t generate near-term returns.  Meanwhile, low upside, long payback levers can be deprioritized. These have low potential, and they also take too long to generate results, so they’re not worth the time and effort.
+
+- So, we can now create four categories of levers out of our initial consideration set. Always-on candidates, which have a short payback period and are low risk. Test and learn candidates, which have a short payback period, but are high risk. Long-term investment candidates, which have a long payback period, but high long-term impact. And deprioritized levers, which have both a long payback period and low long-term impact
+
+Let’s look at our Credit Karma example in order of payback period to see how the different levers could be prioritized.
+
+Notifications have high reliability, measurability, and incremental visibility, so they would be considered a low-risk lever, and an always-on priority.
+
+Email would also be considered a low-risk lever, and an always-on priority based on similar reasoning. SEM is more risky, due to less reliability, but since it has high measurability and incremental visibility, it could still be an always-on priority. For Credit Karma, influencers would be good test and learn candidates, due to their high upside.
+
+With its long payback period, and low upside for a business like Credit Karma, direct mail would be deprioritized. And TV would be considered a long-term investment, due to the high upside brand awareness it offers and its long payback period.
+
+- Casey Winters, the CPO of Eventbrite, explains how marketers should think about these different categories: "Maximize efforts on reliable and quick payback activities until you hit diminishing returns. Then, think about moving excess resources into things that are reliable, but have longer payback periods. And think about how anything with short paybacks that are unreliable can become more reliable."
+
+Let’s also look at how a company like FanDuel might go through this prioritization process for the lifecycle campaigns we discussed earlier. FanDuel’s always-on levers would be time-sensitive notifications and incentive-based notifications, because they’ve run these strategies before, there’s low risk in running them again, and they have a short payback period. Paid ads might fall into test and learn, as there’s more execution risk around them, since they’re not a core component of their engagement portfolio.
+
+And FanDuel’s long-term investments could include retargeting lapsed customers via paid social, as well as in-stadium ads on digital signage and jumbotrons. While this lever has low acquisition numbers and high CPAs, it targets a high-intent demographic of sports fans, and also has the added benefit of increasing awareness when games are televised. Finally, FanDuel would deprioritize direct mail because it has both low long-term upside and a long payback period.
+
+There’s one more important step in our prioritization process before we're ready to move on to budgeting, which is that we need to evaluate dependencies between our growth marketing levers. Here, we identify where channels, campaigns, strategies, and tactics could interact with each other in a way that affects performance. Now that you’re looking at a prioritized portfolio of channels, campaigns, strategies, and tactics, rather than individual growth marketing levers, you need to understand that levers often do not operate in isolation, and that their effectiveness is often dependent on other levers.
+
+There are three common dependencies to identify: ordering dependencies, complementary dependencies, and redundant dependencies. Ordering dependencies happen when channels, campaigns, strategies, or tactics have little value in a silo, but set up future levers for larger success. The sequence from one lever to the next is important for growth.
+
+Casey Winters refers to these as kindle levers and fire levers. Kindle levers work quickly, rather than sustainably or efficiently. They may not scale effectively, and they may not have the best long-term returns, but they set the foundation for bigger bets. Fire levers, on the other hand, are sustainable, scalable, and can set up long-term profitability.
+
+- Casey says, “Pinterest used DIY meetups to sequence to influencer blog campaigns to sequence to virality, in order to to get enough content where it could scale via personalization on the retention side and SEO on the acquisition side."
+
+Identifying what kindle to fire relationships exist can help us to be more strategic in setting up long-term investments for success, as well as to be more deliberate about using quick win levers that don't scale.
+
+- A couple examples might include lower intent discovery touchpoints like Display or YouTube ads that sequence to SEM,
+
+or paid social touchpoints that sequence to a social viral loop.
+
+The next category is complementary dependencies. Complementary dependencies are two or more levers that amplify the performance of each other, enabling both to get meaningful conversions.
+
+- Some examples of this might include: thought-leadership papers that fuel search demand for the category;
+
+- strong organic social that is amplified by paid social;
+
+- PR and events whose impact is amplified by SEM and content;
+
+or email marketing that fuels content SEO and product engagement.
+
+When complementary levers are identified, they should be grouped as a single lever in your evaluation.
+
+For example, if influencer campaigns rely on organic social and brand search, then they shouldn’t be evaluated independently in our prioritization. Instead, the grouping of influencer campaigns, organic social presence, and brand search should be evaluated together.
+
+However, complementary relationships are not always equally dependent. Since brand search is inherently valuable on its own, it may not be as dependent on influencer campaigns as influencer campaigns are on brand search. Therefore you may separately evaluate “brand search” and “brand search + organic social + influencer campaigns” as two distinct levers. You can determine if one lever is equally dependent on another by running incrementality tests. We’ll discuss incrementality in the next module of this program.
+
+Finally we have redundant dependencies. A redundant marketing lever is one that gives you no incremental performance and has a high degree of overlap.
+
+This creates situations where levers can add low incremental impact to their redundant counterpart, and might possibly steal credit from it.
+
+A great example of this is display remarketing. Since this lever is targeting potential users who have already visited a landing page, it has complete overlap with this prior touchpoint. Not only does this make it likely to steal credit from an effective landing page, it adds redundancy, because if someone is willing to consent to cookies, they already have a high likelihood of converting.
+
+Redundant marketing levers aren't always bad, they just need to be evaluated based on their incremental impact and priced accordingly. We'll talk more about measuring incrementality in the next module, but at this stage, you want to flag any major redundancies between your levers, and re-evaluate lower priority levers based on their incremental, not absolute, impact.
+
+So at this point, we have our levers prioritized by payback period; categorized into candidates for always-on, test-and-learn, and long-term investment; and flagged for dependencies.
+
+Now that we’ve talked about how to prioritize, let’s discuss when.
+
+A good place for growth marketers to start is by doing a quarterly prioritization exercise, staying on the same time-frame as major budgeting decisions.
+
+However, while this is a good starting point, there are times when you’ll want to reprioritize your growth marketing portfolio more frequently—for example, when you look at the performance of your levers, and you see an undulating curve. Really, you should be revisiting channels, campaigns, strategies, and tactics to ensure that that performance scales up over time. You don’t want to experience periods of rising and falling performance that reflect when you're adding new strategies or complementary channels to the mix.
+
+Another example would be when your new levers transition from relevant to irrelevant faster than your budgeting cycles. You should revisit more holistic lever evaluation frequently enough to evaluate and prioritize new ideas while they're still relevant, but not so often that you're distracted and scattered.
+
+A third sign that you should reprioritize more frequently is if you ask people on the team what the top three priorities are, and they give you different answers.
+
+So, we’ve talked through how to prioritize levers in your portfolio, as well as the signals and cadence for when to do so. In the next section, we’ll walk through how you can build your investment thesis based on the growth marketing levers in your strategy, and how you should allocate spend based on that thesis.

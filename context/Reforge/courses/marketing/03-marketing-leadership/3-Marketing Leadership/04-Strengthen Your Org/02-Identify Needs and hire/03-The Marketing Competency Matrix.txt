@@ -1,0 +1,95 @@
+At the beginning of this section, we discussed three things marketing leaders can do to make the right hire: scope the work, identify hard competencies, and weigh soft skills appropriately. In the last lesson, we talked about how to create a work scope plan to avoid the first pitfall.
+
+In this lesson, we’ll focus on the second: how to identify hard competencies required for a role using the marketing competency matrix(opens in a new tab).
+
+The biggest mistake marketing leaders make when defining competencies is that they only consider work activities or domain knowledge. It’s a one-dimensional approach. In reality, work activities and domain knowledge intersect to form key competencies. We’ve already talked through both of these axes in the last lesson, when we created our work scope plan. Now, we’ll fill in the details at each intersection on the matrix, so that you can prioritize the right competencies when screening and evaluating candidates.
+
+This matrix serves two purposes. First, it’s a key competency starter kit for the three primary marketing domains of brand, product, and growth.
+
+The matrix delineates the four marketing work types by each of the three primary marketing domains, and defines the key competencies a new hire needs to have in order to excel at each intersection.
+
+The information you defined in your work scope plan in the previous lesson will guide you to the right intersection. You can then use those specific competencies in your interview evaluation criteria.
+
+Its second purpose is as a framework for defining hard competencies for other domains. These three domains don’t encompass the whole world of marketing. You may need to hire for a role that falls into a different domain entirely. In these cases, you should define key competencies in each work type based on your own research or input from relevant stakeholders or peers.
+
+In this lesson, we’ll cover the first purpose. And in the next lesson, we’ll discuss the second.
+
+So let’s walk through what each of these competencies looks like for each primary domain, for each type of work. We know it’s a long list, but bear with us. The detailed breakdown will help you understand the importance of specificity around job criteria.
+
+Let’s start with brand marketing and strategy. The competencies in this category include audience expertise, brand strategy and identity, and brand storytelling.
+
+Audience expertise is about building a strong understanding of who the customer is and the problems they need solved, and use that to build a strategy and identity that will resonate most effectively with them. Brand strategy and identity involves developing the long-term vision for the brand, and translating that vision into the emotional, visual, verbal, and other sensory cues that bring a brand to life.
+
+It requires the ability to synthesize and translate customer and company input into a definition of how you want your company to be perceived, and determine how you’ll disseminate that identity to your audience.
+
+Brand storytelling is about the ability to build a narrative that captures your company’s values and emotionally connects with your target customers.
+
+For brand planning, we have competencies around brand campaign development and brand guidelines development.
+
+For brand campaign development, the marketer needs to know how to translate brand identity into brand campaigns that actually reach the customer. Designing these campaigns requires knowledge around the types of channels, creative, and messaging that will work best to convey the brand’s identity and story. The next competency is development of brand guidelines. Part of conveying the brand to customers is developing a style guide that defines the emotional, visual, verbal, and experiential elements of a brand. This includes guidance on tone of voice, typography, logos, color schemes, and other elements that employees across the company should adhere to. Developing a style guide typically requires visual design experience, to ensure the guidance aligns with the brand identity and strategy. It also requires strong written communication skills to define the tone of voice clearly for the rest of the org.
+
+This brings us to our brand execution competencies. These include design and copywriting, upper-funnel integrated campaign management, and brand governance.
+
+Design and copywriting is about the ability to craft specific campaign touchpoints, using visuals and text, that convey the right message or narrative to customers and drive desired outcomes for your strategy. A marketer who excels at this competency is an expert translator. They know how to turn a strategy and guidelines into a touchpoint that resonates with the customer and drives them to the action you care about, like sign-ups or purchases. This particular competency can sit in different places depending on how your org is set up, but we’ve seen it sit with brand marketing to enable close collaboration between the people developing the brand guidelines and those writing copy and creating visuals that the customer will engage with.
+
+Another competency that sits here is upper-funnel integrated campaign management. Executing a brand campaign typically requires brand marketers to work closely with channel owners, visual designers and copywriters to set up campaigns and monitor their performance.
+
+This requires strong communication, stakeholder management, and project management skills to ensure everyone is working together effectively to launch the campaign on time.
+
+And then there’s brand governance. Brand marketing is the steward of your brand, but the entire organization is responsible for its delivery. Beyond creating the strategy, you’ll need someone to monitor how those strategic guidelines are being implemented and ensure they are being adhered to.
+
+Finally, we have brand insights. The competencies in this category include brand measurement, survey design and analysis, and conversational research.
+
+Brand measurement requires someone who is comfortable coming up with an approach to track brand health. This means defining key success metrics, gathering the data, tracking changes to performance over time, and being able to use performance changes to improve the brand strategy. Survey design and analysis is another way of measuring brand health.This skillset requires designing and launching surveys, and analyzing the results to inform brand strategy improvements. And finally we have conversational research, another common measurement approach. It requires designing and facilitating interviews and focus group conversations, and synthesizing key themes into actionable next steps to improve the brand strategy.
+
+If you’re interested in more detailed content around frameworks for being effective in these kinds of brand marketing roles, the Reforge Brand Marketing program provides even more solutions.
+
+Now let’s switch gears into product marketing competencies, starting with the strategy row. The competencies here are persona development, product positioning, product roadmap recommendations, and go-to-market strategy.
+
+Regardless of domain, marketers need to have a deep understanding of the customer. But often, the work to actually define key user personas lives within product marketing. Persona development relies on product marketers to gather and analyze data on users and potential customers to define who they are and what they need. Another competency here is product positioning. This person will know how to develop a unique value proposition that stands out against competitors and alternatives.
+
+It’s also important for someone in a product marketing strategy role to be comfortable making product and feature roadmap recommendations. Product marketers are most familiar with users and the problems they’re trying to solve, so they need to know how to use that expertise to develop recommendations for what the product team should be building and for whom. Doing this well means being an effective communicator, so that their ideas gain buy-in from product. Product marketers are responsible for defining the go-to-market strategy for new products and features. At the core of this strategy is defining which customer segments the product is for, messaging the key benefits, determining the price, and packaging products and features in a way that will effectively bring in customers.
+
+Let’s move on to product planning. Competencies at this intersection include go-to-market channel selection and go-to-market campaign measurement.
+
+Someone in this role will need to have experience in go-to-market channel selection, or determining which channels will reach the target audience. Doing this effectively requires knowledge of who’s on the channel, and the types of touchpoints that will resonate with your target audience. From there, they’ll need experience in go-to-market campaign measurement. That involves defining success metrics and setting the targets to monitor ahead of their go-to-market launch.
+
+For product execution, the primary competency is go-to-market integrated campaign management. Once the go-to-market plan is in place, there’s an entire body of work overseeing the execution of the plan. It’s a massive cross-functional undertaking to ensure that product, channel owners, visual designers, and copywriters are all aligned on the plan and are doing what they need to do in order to launch on time. Without this person’s ability to project manage and navigate cross-functional teams, customers may experience an incohesive or failed launch.
+
+And last, we have product insights competencies. These include secondary market research, product analytics and testing, and user research.
+
+Arguably, secondary market research could exist in the strategy and planning buckets because it is a critical component of building a strong product marketing strategy. Without it, you have no real hope of standing out against competitors. Product marketers in this line of work need to know how to ramp up quickly on the market by understanding TAM, or total addressable market size, as well as market growth, share, and trends. They should then be able to use this to identify opportunities for new products and features. Building this understanding typically requires leveraging industry reports, sourcing competitive intel from aggregators like Klue or Crayon, or gathering analyst insights from sources like Forrester or Gartner.
+
+Product analytics and testing is about gathering data on product usage through user testing to uncover preferences and inform future positioning or go-to-market decisions. Someone in this role needs to feel comfortable designing, launching, and gathering results from tests to inform future strategies. Similar to brand marketing, product marketers need to be equipped with user research skills: designing and facilitating focus groups, interviews, and surveys. Gathering input from users across a variety of qualitative and quantitative research methods reveals additional information on who the key personas are, what they need from the product, and what their preferences are.
+
+And finally we have competencies for growth marketing, starting with strategy.
+
+These include channel evaluation, channel or media investment and prioritization, and scaling martech. Channel evaluation is key. It requires a detailed understanding of channel landscape, characteristics, and fit for your product and audience. As an extension of channel evaluation comes channel or media investment and prioritization. Growth marketers typically sit closest to key strategic channel decisions, like which channels should be always-on, which look promising for testing, and which represent longer-term opportunities for growth. Growth marketers working on strategy need to be able to holistically look at their channel portfolio and identify payback periods, potential, and risks. They also need to be able to identify any constraints, and come up with ways to offset those constraints. Effectively managing touchpoints across your channel portfolio requires a ton of martech. At a strategic level, growth marketers need to scale their tools and technology by knowing when and where to invest in that martech.
+
+For growth planning work, we have segment development and growth campaign development.
+
+Segment development, or identifying and tagging key segments in your customer base, is at the core of great growth marketing, especially when it comes to tailoring your lifecycle marketing touchpoints. The person responsible for this work needs to understand how key segments differ and use that to inform which campaigns and touchpoints will resonate most with each segment. Growth campaign development is also a must to achieve growth outcomes, like increasing new customers or active users. Doing this well requires a strong understanding of how the product grows, and using that to build touchpoints for specific channels that lead users to the desired actions in the product.
+
+Then comes the work for executing the plan. These competencies include campaign setup and launch, channel and campaign testing, and performance measurement and reporting. The ability to set up and launch a campaign according to plan, and optimize that campaign over time, is a must for this kind of role. Growth marketers often sit closest to channel owners, or are the channel owners themselves. If they are the channel owner, they’ll need to understand the technicalities and tooling associated with running campaigns on different channels, like email or SEM.
+
+Channel and campaign testing is about experimentation to optimize channels and campaigns. This means taking a hypothesis-driven approach to designing tests and analyzing results, and using that to inform future growth marketing decisions. Familiarity with running lift tests or A/B tests to determine whether or not a new strategy or tactic is working before using it at scale is key. The third competency is performance measurement and reporting. Once campaigns are in flight, growth marketers have access to a wealth of data across channels on how touchpoints are performing. It’s up to them to set up a way of gathering, analyzing, and synthesizing that data to optimize future campaigns and touchpoints.
+
+And finally, we have growth insights work. These competencies include segmentation analysis and incrementality or attribution analysis.
+
+Segmentation analysis requires sifting through tons of user data and identifying distinct behavior patterns. This person needs to be comfortable working with large data sets and translating the data into clearly defined segments that can be tagged in the data and targeted with specific campaigns or touchpoints.
+
+Incrementality or attribution measurement and analysis is another core competency. One way growth marketers make informed channel prioritization and investment decisions is by understanding how different channels are performing relative to others, and using that understanding to assign credit to each channel.
+
+Doing so across channels requires getting creative about which data collection approach can get the most accurate results with the resources you have, and can range from setting up a media mix model, to running a lift test, to setting up a post-conversion survey. And, depending on their company’s stage or size, growth marketers may need to set up and run these data collection mechanisms themselves.
+
+Our Growth Marketing program goes into more detail on the frameworks and solutions you need to be effective in this role.
+
+That’s it for the competency matrix! We’ve defined the key hard competencies at every intersection of primary domain knowledge and work type.
+
+In our last lesson, we described an example of a marketing leader looking to hire a brand marketer. Let’s go back to that example job description to see what using this competency matrix could look like in real life.
+
+The marketing leader responsible for hiring and assessing the needs of the role should note that this role falls within the brand marketing domain, and the scope focuses on insights.
+
+Therefore the competencies that fall within this bucket should be the ones that are prioritized in screening and subsequent interviews. A candidate that doesn’t have these abilities will not be able to excel in the role. Pretty straightforward, right?
+
+In the next lesson, we’ll walk through how to use the competency matrix as a framework that goes beyond the primary marketing domains, and show you how to assess candidates for these competencies in an interview.

@@ -1,0 +1,31 @@
+In the previous lesson, we built on our knowledge of brand distribution by introducing a mental model for selecting touchpoints.
+
+We learned about the danger in jumping straight to channels and tactics, and how to instead start with an approach that seeks clarity on the business goals you need to drive. In this lesson, we’ll continue with our remaining inputs for selecting touchpoints by focusing on the audience you wish to reach.
+
+The business goals that you need to drive will naturally inform your audience.
+
+For example, if your goal is to drive retention by preventing customer churn, then naturally your audience is limited to your existing customers. Similarly, if your goal is to drive acquisition by expanding to new geographic markets, then your audience will exclude existing customers, and will target individuals who fit your customer profile and live in untapped regions.
+
+When we say audience in this context, we’re not necessarily talking about the same audience that we’ll be discussing when we talk about developing brand strategy later in this program. Sometimes there is significant overlap between the audience you reach through brand distribution, and the audience you build your brand strategy for. But often your business goal will call for you to focus on the audience at a different level.
+
+For an example, let’s return to our Notion example and think about their audience. Notion serves both B2C and B2B audiences, and they have business goals for both audiences. For their B2C audience, they wanted to increase the number of new personal accounts created. For their B2B audience, they wanted to increase the number of paid, multi-user team workspaces created.
+
+It’s a balancing act for Notion to appeal to both B2C and B2B audiences. Finding a foothold within a B2C audience tends to create a flywheel effect on their B2B audience. As a result, Notion has seen rapid growth through B2C2B motions rather than distinct marketing tactics separated by audience. According to Kira, “People commonly start using Notion in their personal lives and then introduce it at work or to their teams. Then, usage inside the company gradually expands into more significant use cases or adoption by additional teams.”
+
+Notion is also unique in the sense that there is a seamless product experience between the B2C and B2B use cases. Users can fluidly switch between their personal and team workspaces.
+
+This isn’t the case with other productivity or product management software. For example, with Jira it would be unheard of to plan personal goals, track habits, or publish project pages in the tool. Kira says, “If you love using a product in your personal life, then you’re that much more likely to want to use it at work. The product is ‘stickier.’ You’re less likely to churn if you rely on it for multiple aspects.”
+
+However, Notion has to balance messaging around both the consumer use case and business use case.
+
+Focusing too much on the consumer could mean that business decision-makers overlook Notion in favor of software that more obviously boasts the security and administrative features growing businesses needs.
+
+Similarly, appealing too much to a traditional business audience might not resonate with personal users, and get in the way of the flywheel effect.
+
+These concerns, combined with the markets that Notion intended to focus on, helped Kira and her team clarify their audience for an awareness-building campaign. The audience would include both B2C and B2B, with B2C focusing on a younger, tech-savvy demographic, and B2B catering to startups and mid-market companies. And this audience would be geographically limited to the US, Canada, the UK, Ireland, France, Japan, and Korea.
+
+Once your business goals guide you toward defining a target audience, you need to think about where your audience spends its time and how that may overlap with various touchpoints. This helps brand marketers optimize who is exposed to brand marketing, ensuring you get the most value from your impressions.
+
+If we think back to our last lesson, this helps companies avoid situations like the one Yext faced when they chose to run billboards along a San Francisco commuter route at a time when their target audience had started working from home. Targeting both B2B and B2C audiences, and knowing that commuter patterns had yet to resume for workers, Notion considered running billboards in more residential areas along with well-trafficked highways and transit hubs. Deploying digital channels like podcast ads and OTT would also allow them to target broad geographies.
+
+We’ve now seen how the audience you wish to reach can help you select touchpoints for brand distribution. In the next lesson, we’ll see how narrative can act as an input for this process.

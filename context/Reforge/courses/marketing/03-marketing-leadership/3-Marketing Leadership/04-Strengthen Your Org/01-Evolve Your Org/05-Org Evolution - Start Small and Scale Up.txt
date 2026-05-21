@@ -1,0 +1,55 @@
+In the previous lesson we covered the middle ring of your 6 marketing strategy components. Now finally, we have the outer ring of MS6, which includes our channels, geography, and cross-functional operations.
+
+Changes to these components shouldn’t immediately cause a full org evolution, or even a separate team. As you optimize your strategy, it’s common to experiment with new channels, consider expanding into new geographies, or change how you work with other relevant orgs in the company. Because these components change most frequently, making changes to your org right away could potentially be a waste of time if you change course again shortly after testing a new initiative. Small adjustments to staffing or hiring are great starting points that enable you to be flexible and adaptable without uprooting your entire organization. At the same time, some marketing leaders neglect outer ring changes, risking delivery failure altogether. All strategic initiatives require some level of resourcing to actually stand a chance of being successful.
+
+We recommend using a “start small and scale up” approach to deliver on outer ring strategic changes. Where and when you scale your structure should depend on the belief and signal you have around the initiative.
+
+Belief is how much conviction you have that the strategic initiative will be successful for your business. It’s a hypothesis based on your understanding of your product, audience, and past performance of other initiatives. Signal is the evidence you gain as you implement the initiative.
+
+It’s often the case that when marketing leaders choose to introduce a new initiative, they have a strong belief that it will perform, but weak signal to confirm this. So the goal is to replace belief with signal.
+
+To gain that signal, we recommend starting with non-structural changes, or bringing in new resources in a limited way so that you can implement the initiative and analyze its performance. Signal is captured through performance data. Tracking the initiative’s impact on key metrics, or feedback from your team on the volume of work and how the current structure is enabling or getting in the way of that work, will help you determine if and how you should adjust your org structure. If you have a strong signal that the initiative is performing well, it will likely reach a point where the existing resources can no longer support it. That’s when you should consider spinning up a team that is dedicated to this initiative in a more permanent, ongoing way. Let’s take a look at how this might work for each component of MS6 in the outer ring.
+
+When it comes to channels, your current team may have the bandwidth to take on a small dose of experimental work. But if not, another option to start small is to bring in a contractor or agency to launch a new channel. Once you start gathering signal that the channel is adding significant value to your strategy, hiring internal resources might be a next step. As you continue to see strong performance on this channel, and scale up additional channels, you might want to build a channels team focused on delivering a cohesive experience across channels. The main takeaway is to start small and scale up.
+
+Take Klaviyo, a marketing automation platform, for example. They had a blog and posted regularly, but didn’t have a content strategy in place for how to select topics or measure performance. So they hired a freelancer to run an SEO audit and build a content strategy.
+
+Over time, the net new audience they were able to acquire through blog content grew, but other channels, including partnerships, were accelerating more quickly.
+
+Marketing leaders picked up on this signal, and, instead of diving deeper into SEO, they shifted to producing content in different formats to drive social media engagement among current and prospective partners. Agata Celmerowski, former VP of Marketing at Klaviyo, shared, “If we had started by hiring an SEO specialist with a pure SEO strategy, it would have been more difficult to pivot, and that team member would have found themselves displaced as the strategy evolved in a different direction.” Moral of the story, starting small helped Klaviyo avoid wasted time, energy, and resources. They were able to effectively gain signal that while SEO contributed to growth, it did not require further investment of a more dedicated team or bigger structural change.
+
+The same logic can be applied to geographies: start small and scale up. Start with in-depth research on how audiences differ and how cultures and regulations will impact the best marketing strategy to reach them.
+
+Zulily experienced this firsthand. Their core geography was the US, but they were interested in expanding into the UK. To support marketing efforts in this new area, Zulily started out with a ring-fenced team that would focus on scoping out the new market and building a strategy to launch there. The research showed that more time and focused attention would be needed to successfully win in this market. They decided to spin up a separate UK team, and hired local talent to tailor their marketing approach.
+
+FanDuel experienced something similar when launching in new US states. Resources and teams worked across geographies until marketing leaders began to pick up on differences in market share and acquisition metrics between states. One cause of this was the fact that sports betting regulations and competitors, for example, varied significantly by location.
+
+With this newfound signal, FanDuel decided to assign specific people to become “market experts,” who dedicated their time to monitoring a specific geography and tailoring the marketing strategy accordingly.
+
+There is one major exception to the “start small and scale up” approach here. When geographic expertise is at the core of your value prop, new geographies can be elevated more quickly to their own separate structures. Uber is a great example. Succeeding in a new geography required rapidly scaling supply and demand at the same time. This required them to rapidly build a strong understanding of the local nuances behind recruiting drivers and riders, including things like language, incentives, local regulations, style of promotions, partnerships, population density, and more.
+
+Uber quickly found that having a lean, localized team with specialized marketing resources was the most effective way for them to execute on this. So they created launch teams to build campaigns tailored to local cultures and regulations. This became the gold standard for rapid geographic expansion.
+
+Expedia is another example of a company whose differentiator is its global reach and local customization. Because geographic specificity is at the core of its value proposition, they split marketing resources into localized teams and global centralized functions. Their aim was to serve 32 different regions in 18 languages with the “widest selection” of vacation packages, flights, hotels, and travel services around the world—so it was critical for them to demonstrate a strong understanding of local market and audience needs.
+
+Finally, changes in cross-functional operations across product, engineering, design, and sales may impact your marketing team’s ability to work with those teams. The tried-and-true “start small and scale up” approach works in these scenarios too. However, these cross-functional shifts often get overlooked.
+
+Kiran recalls this from his time at Porch, a home services platform. The product org was focused on engaging low-intent homeowners with data and events happening in their neighborhoods—such as home projects, home sales, or crime—so that Porch would be top of mind when they needed to find a service provider. Separately, the marketing org had an email marketing team that used a combination of brand messaging and transactional follow-ups to homeowners who had submitted lead forms.
+
+The product team and marketing team started small, working together to build trigger campaigns that updated customers with new neighborhood info. This enabled Porch to get campaigns off the ground quickly.
+
+But as depth of work increased—meaning more tests, more events, audience expansion, and optimization—the product and marketing teams’ differing objectives, metrics, and operating methods made it challenging to effectively collaborate. The signals were clear that an evolution needed to happen. However, both teams maintained their respective, full-stacked structures. Porch had stopped at “start small” and didn’t scale up.
+
+Looking back, Kiran would have suggested a separate, more permanent team of both marketing and product members dedicated to creating a cohesive customer journey for this low-intent homeowner segment. Instead, the teams were unable to both maintain their different team objectives and drive consistent consumer engagement at the same time.
+
+In the outer ring, it’s important to be flexible and adaptable without uprooting your entire organization. Jeff Bezos, Founder of Amazon, once said, “We are stubborn on vision. But we are flexible on details…if you're not flexible, you'll pound your head against the wall and you won't see a different solution to a problem you're trying to solve.”
+
+To recap, in this lesson, we identified three ways to evolve your marketing org with your marketing strategy: non-structural org changes, org structure modifications, and new resources.
+
+We used the MS6 to determine the most effective changes to make. For changes to the core, or outcomes, determine whether a structural change and a new, dedicated team is needed.
+
+For product and audience changes, explore a hybrid of shared resources and specialized teams.
+
+And for changes to channels, geography, and cross-functional operations, start small and scale up.
+
+In the next lesson, we’ll take org evolution one step further, and discuss when it might be time to combine teams to maximize efficiency.

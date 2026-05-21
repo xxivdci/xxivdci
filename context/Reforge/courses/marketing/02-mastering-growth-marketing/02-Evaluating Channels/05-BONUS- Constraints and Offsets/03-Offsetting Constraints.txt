@@ -1,0 +1,107 @@
+Offsetting Constraints
+----------------------
+.Often people run into a channel constraint and avoid the channel entirely. In reality, every channel has one or more constraints. This doesn't mean that they don’t present opportunities; rather, it simply means that you have to find ways to mitigate the constraint to best leverage the channel.
+
+This brings us to the third step in the process for working with channel constraints: leveraging offsets.
+
+So what is an offset? Offsets are ways that we can mitigate the effects of the constraint on channel opportunity.
+
+Let's picture the three pieces of channel opportunity—upside, effort, and likelihood of success—as forces that balance each other. When upside, effort, or likelihood of success is constrained, the channel opportunity is constrained.
+
+Once we know how channel opportunity is constrained, we can explore our three options. We can try to directly offset the constraint by  focusing on where the channel is constrained and trying to find some way to reduce or reverse that effect.
+
+If this doesn’t work, we can try to indirectly offset the constraint by working around its effects or improving the other pieces enough to make up for the piece that is constrained.
+
+And if we can’t do either of those things, we can adjust our approach. In practice, this can either mean adjusting how we’re using the channel or adjusting our willingness to pay for the touchpoint in the channel.
+
+For example, let's consider an example around SurveyMonkey’s use of PR, specifically national news. Though PR can be a very effective channel for generating awareness, it has limited repeatability and predictability, so reliability constrains the likelihood for success.
+
+SurveyMonkey could identify this constraint and offset it by focusing on increasing the reliability of the channel by making coverage more predictable and repeatable. In fact, they did this by creating a longitudinal study in partnership with CNBC about small business trends. The study is repeatable, since they can survey at a regular cadence, and coverage as a result is more predictable, since it covers the findings of their survey. By focusing on directly improving the reliability, these offsets are directly offsetting the constraint.
+
+If they couldn’t directly offset the constraint, then they could have explored indirect offsets next. Indirect offsets focus on the other corners of channel opportunity, like increasing the upside of the PR story. For example, Survey Monkey could have focused on an indirect offset with upside by creating amplification campaigns about data accessibility on the platform. This would increase the potential upside of the PR story to indirectly offset a low likelihood of success.
+
+They could also indirectly offset by adjusting the effort required. For example, the SurveyMonkey team could limit the effort they're investing in the channel by utilizing their existing customer base and product users to inform the study, rather than partnering with a national broadcaster.
+
+And if they can’t directly or indirectly offset the constraint, but they still need to run the channel, they could either adjust their objective or decrease their willingness to pay for the channel.
+
+So, we now see that we can identify offsets that increase channel opportunity when faced with constraints, instead of ignoring the channel all together.
+
+But how do we know whether we should evaluate constraints? First, we should do this if we have a high-degree of confidence that the channel should work for us, because it meets our fit criteria. If a channel doesn’t meet fit criteria, then it will be very challenging to directly or indirectly offset the constraint.
+
+We should also evaluate constraints when there's strategic value in being on that channel. One example of this strategic value would be if there's a channel where getting in early would allow us to influence the development of the channel. Another example could be that we want to be there before a competitor.
+
+A third situation in which we should evaluate constraints is when we believe that a channel will evolve into a better fit in the future. For example, the audience on Snap or TikTok will age up in the future, or an industry conference might grow attendance in the future.
+
+The final instance when we should evaluate constraints is if the channel offers an opportunity to get learnings that we’ll apply to other channels. For example, the creative format that we develop for Snap or TikTok might prove valuable for expanding to other social channels.
+
+Next, let's talk about fit criteria. Remember, fit attributes tell us if the channel makes sense for the business based on the foundations of our growth marketing strategy.
+
+When there's a misalignment between our foundations and the fit attributes of a channel, we can’t directly or indirectly offset that constraint. The required offsets are either too costly or out of scope for a growth marketing strategy.
+
+When direct or indirect offsets aren’t an option because of lack of fit, but we still want to run on the channel for other strategic reasons, we can adjust our objective with the channel or reduce our willingness to pay to bake the lack of performance into the price.
+
+Let's go back to our use case example with Ancestry, the Family Tree use case, and TikTok. For Ancestry, there isn't an offset that is going to make TikTok work within the scope of their growth marketing strategy, because the fit of the channel is misaligned with their strategic foundations.
+
+They can’t directly or indirectly offset this constraint to make the channel become a better fit, but they might shift their objective or adjust their willingness to pay if they still want to spend on the channel for strategic value or future learnings.
+
+So again, if we find that a channel is constrained by fit attributes, we can't offset these constraints directly. We need to either adjust our objective or reduce willingness to pay to run on the channel.
+
+In contrast, we can explore direct or indirect offsets when we've identified a behavior or control constraint. Behavior and control constraints are more amenable to offsets because we can make adjustments within the scope of our growth marketing strategy to mitigate the constraint.
+
+Let's talk about a few examples, starting with behavior constraints. One component of behavior is scale.
+
+Let's consider our brand search example for a company like Guru. Though brand search could be a high-performing channel for Guru, it can eventually face a scale constraint, because they're ultimately limited by the number of people searching for the brand. Scale is constraining the potential upside from brand search.
+
+Guru can explore offsets for this constraint. They could directly offset the constraint by investing in awareness-driving campaigns on other channels, in order to get search volumes up and increase potential upside.
+
+They could also indirectly offset the constraint by heavily optimizing brand search and investing in CRO to increase the likelihood that whoever is searching for their brand will ultimately convert.
+
+We can also look at our s-curve maturity example with the mattress companies: Casper and Purple. Reaching potential mattress buyers on Instagram is a channel strategy in the "mature" stage of the s-curve. There is a lot of competition for those users and the media costs are getting higher, so it requires more effort to reach those users. So s-curve maturity is constraining the effort required for Instagram.
+
+These companies can offset this constraint. They could directly offset the constraint by developing “light touch” conversion events to communicate with the segment in less expensive channels, like getting email sign-ups then reaching the audience via email.
+
+They could also indirectly offset the constraint by optimizing their creative and reducing friction on the landing page. This increases the likelihood of success to offset the effort required.
+
+Another example of constraints and offsets could be with TechValidate, a customer testimonial and validation platform.
+
+The company grew via an outbound, sales-led motion, but ultimately, they had to shift to an inbound, demand generation model.
+
+The marketing team started with the highest-intent acquisition channels, like brand and non-brand search, as well as optimizing for “contact us” forms on the site.
+
+However, they faced constraints on upside for these high-intent channels due to low category awareness, low brand demand, and no phrase match that concisely associated with product demand. Early on, the awareness of scaled testimonial aggregation was low. Though many businesses had the problem TechValidate could solve, few people had awareness that the category existed, few were talking about this problem, and few knew the TechValidate brand.
+
+So they offset these constraints directly by leveraging complementary channels to generate awareness of the category and position TechValidate as the solution in that category.
+
+They made investments in various complementary channels, including webinars in tandem with another large brand, content syndication, display advertising, and account-based marketing to both build the category and build the brand.
+
+This increased the potential upside and overall channel opportunity from their high-intent acquisition channels, and better positioned them for growth overall.
+
+We’ve now seen how we can explore offsets to behavior constraints that directly or indirectly offset the constraint. Next, let's consider some of the control attributes and how we can offset those constraints.
+
+Channels like podcasts are often constrained by low targetability. On most podcast platforms, your messaging is shared with whoever follows that podcast. The limited ability to target your message to the specific people who have your use case can constrain the likelihood of success.
+
+An example of this could be with an email product like Superhuman, where they have a very specific use case they're solving for, and most podcast channels have a wider audience than just that use case.
+
+They could try to take a very personalized product approach with the podcast hosts so that they can speak to the product from personal experience. If their authenticity in the product review or ad increases, this can improve their likelihood of success with the channel. And this would directly address the constraint.
+
+Superhuman could also try to indirectly offset the constraint by increasing the upside by focusing on messaging strategies that broadly apply and are interesting to the non-core audience.
+
+And if neither a direct nor indirect offset was an option, they could lower their willingness to pay for podcasts or accept that they’re using the channel for another objective: creating broader awareness.
+
+Another example of offsetting control constraints could be with PR channels and low measurability. You could consider a company like Slack working on a PR campaign. Because it's difficult to understand the business impact from different PR strategies, low measurability constrains the likelihood of success with the channel.
+
+Slack can directly offset this constraint in two ways. First, they could create proxy metrics to measure results. Slack could look at the distribution of PR efforts and assign an “earned” media value to these efforts based on the impression volume and “value” of the audience. Slack could also try to assess the impact via alternate measurement strategies, like user surveys. Both options could help Slack get more certainty around what drives success on the channel.
+
+Slack could also try to indirectly offset the constraint by incorporating the lack of measurability into their willingness to pay for the channel.
+
+So, again, we can see that we can also offset control constraints.
+
+Now that we’ve explained constraints and offsets, let’s talk about ways you can assess offsets. Just as with identifying constraints, as growth marketers we can focus on asking good questions to identify offsets. Our co-creators leverage some of the following example questions.
+
+First, “If we had unlimited time, money, and resources, what would improve the performance of this channel?” Sometimes, when we’re too close to a problem, we put our own thinking in a box. Do you understand what you haven’t yet tried, as well as why you haven’t tried it yet?
+
+The second question is: “If you were to start over with your strategy or approach on this channel, what would you do differently?” Oftentimes, the cost of switching strategy or approach is really high. But figuring out what the ideal state looks like (and why it’s probably unattainable) can help you triangulate to what a reasonable offset looks like.
+
+And then the last question we would want to ask is: “How could other teams’ work better complement your efforts on the channel?” The key here is that channels are inherently cross-functional. So the question helps highlight where a stronger collaboration could yield a higher output.
+
+So these three questions can help you assess offsets with your team members. This wraps up our section on constraints and offsets.

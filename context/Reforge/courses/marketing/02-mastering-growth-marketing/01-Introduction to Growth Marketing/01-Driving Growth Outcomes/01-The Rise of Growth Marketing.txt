@@ -1,0 +1,105 @@
+The Rise of Growth Marketing
+----------------------------
+It’s widely accepted that you need great growth marketing to win.
+
+Tech companies are rushing to hire growth marketers in the same way they scrambled to build growth teams a decade ago. Google searches for the term “growth marketing” have seen a steady increase over the past decade.
+
+And according to MarketerHire’s trend tracker, Growth Marketers accounted for over one third of all marketing hires at the end of 2021—roughly the same number as Paid Search Marketer, Content Marketer, Email Marketer, and Social Media Manager combined.
+
+There are a couple dynamics at play that have emphasized the need for specialized growth marketers. The first is that distribution is changing: channels are becoming more and more competitive, and their pace of evolution is rapidly accelerating. As a result, growth teams need more specialized approaches and skill sets on the team.
+
+The second dynamic is that growth is the new normal. The industry overall is becoming smarter about growth. Tactics and approaches that were new and innovative are becoming standard, and as a result the roles on growth teams are becoming more specialized.
+
+Companies know that growth marketing is critical to their success. It’s one of the pivotal components that powers the growth model. But as demand for Growth Marketers has accelerated, a problem has emerged: most people can’t actually tell you what great growth marketing is. They can’t find a clear way to define its scope, especially against other growth and marketing domains, like brand and product.
+
+This murkiness has led to some companies establishing growth marketing roles with an overly narrow scope, while others rely on the trendiness of "growth marketing" to recruit for the same marketing roles they've always had.
+
+- Adam Grenier, VP of Marketing at MasterClass, sees this happen all the time. He notes that “Many companies signal that they just want the paid advertising part of growth marketers. They will call a role ‘growth marketing,’ but when you read the job description and see how the roles are set up, it's almost always tied to ‘data-driven paid media’ and maybe SEO.”
+
+So, companies know that they need to hire specialized growth marketers. But with this lack of clarity around what great growth marketing looks like, growth marketers can find themselves in frustrating situations. One common issue is that expectations get misaligned. When growth marketers join a company, they might find themselves in a variety of situations, including being in charge of just paid acquisition, just owned channels, or both. They might have a very close relationship with the product team, or they might find themselves far removed from the product and its features.
+
+As a growth marketer, it can be unclear what the difference is between your role and others in the marketing or growth ecosystems. Without an industry-wide definition, it can be difficult to hire for these roles, and even more difficult for someone to do them well. This can lead to frustration if the growth marketing team believes it should own a zone that actually falls outside of its scope.
+
+A second common issue is that cross-functional collaboration becomes overly complex. A poorly defined growth marketing team can’t deliver what it should to the growth model. Companies that don’t clearly define the responsibilities of each growth-related function—like marketing, product, sales, engineering, and design—risk "losing the plot" of their growth story through holes or redundancies.
+
+When cross-functional growth teams are poorly defined, confusion can easily occur: “Is anyone doing this work?” “Are we running duplicate campaigns from two different corners of the team?” Questions like these are the inevitable result of poorly defined growth-related functions.
+
+- Our program co-creator Mark Fiske says that “Growth teams often fail by not giving growth marketers the resources and tools they need to have an impact. A growth team without a properly scoped growth marketing component will fail to be the unlock that the company wants it to be.”
+
+So what is growth marketing, and how does it differ from other growth functions and marketing domains?
+
+Growth marketing uses triggers, channels, messaging, and personalization to bring new and existing customers into the product to experience its value.
+
+Growth marketers must have a specialized set of skills to do this work: they need a strong understanding of channels, including where and how to show up; they need to view their work through a strategic lens that ties to business outcomes; they must have a data-driven mindset; and they must have the ability to cross-functionally collaborate with growth partners. Let’s take a look at each of these skills individually.
+
+First, growth marketers have a strong understanding of channels. They know when and how to show up to effectively communicate with their target audience. They also understand how decisions made in channels impact product economics, and the diminishing returns of media at a granular level.
+
+Second, growth marketers need to take a holistic view of their work and how it ties to business outcomes. Growth marketing teams should have direct accountability for key business results. These can include revenue, user growth, and ROI. Even more so than other marketing and product domains that focus on specific moments in the customer journey, growth marketers must dig deep into the nuances of their strategy while also accounting for the broader picture of the business.
+
+Third, growth marketers have a data-driven mindset. They must use a wealth of customer and user data available from channels, the product itself, research, and third parties to inform their approach.
+
+Fourth, growth marketers excel at cross-functional collaboration. With dedicated product and engineering support, growth marketers are typically the most technologically-enabled marketers within an organization. A strong ongoing partnership with product, engineering, and design is critical to their success.
+
+- According to Andrew Silard, SVP of Consumer Marketing at Grove Collaborative, “Growth marketing exists to answer the question, ‘What is the right message, for the right audience, delivered using the right channel, that connects the most users to the product in an enduring way?’”
+
+In order to understand what growth marketing looks like for your product, you need to know how your product grows. Let's walk through an example of how this applies to two well known products: Slack and Medium. Slack drives growth virally: a new user signs up, they use Slack by sending messages, and then they invite coworkers to collaborate with them, thus attracting more new users to their Slack team. This cycle is what we at Reforge call a growth loop. We’ll discuss the different types of growth loops and how you can define these for your business in the next section.
+
+Different products have different growth models, but the steps and motions are typically similar. Each growth function controls different levers within the model.
+
+Product defines the core actions that the user should take to realize the product's value. In this example, Product would have identified signing up, sending messages, and inviting team members as key moments that drive user growth, and defined features like the “add people” search tool that encourage those actions in the product.
+
+Design and Engineering create an easy-to-follow product experience. For Slack, this means developing the user interface in the Slack desktop app. In our example, Design would work on the appearance of the “add people” button, while Engineering would create the interface and bring the experience to life.
+
+And finally, Growth Marketing powers growth, bringing in new or resurrected users, and ensuring users stay engaged over time. They might do this by bringing new users into the “New User Signup” step through paid search.
+
+Let's look at another example: Medium. Medium drives growth using User Generated Content, or UGC. A new user signs up, a certain percentage of these users write or create a post, Medium packages it to be indexed by Google, people find that content, they sign up for the Medium platform, and the process repeats over and over again.
+
+Here, each growth function makes a distinct contribution to drive growth.
+
+Product defines the key actions needed by users to drive growth—namely, signing up and writing posts. They would then design features to encourage that behavior, such as a streamlined user signup form. Since Google indexing is a core component of how Medium grows, as it enables people to find the content and then sign up, Product would likely also own SEO.
+
+Meanwhile, Design and Engineering build Medium's product requirements into the actual in-product experience. For example, Design creates the visual structure and elements of the account home page layout, while Engineering builds the functionality to make this page work.
+
+And once again, Growth Marketing focuses on powering growth. For example, they might launch an email campaign to guide users on how to write a compelling first post.
+
+In the realm of growth, the relationship between Growth Marketing and Product is one that can easily lead to toe-stepping and frustration without clearly defined scopes.
+
+A good example of this is SEO. Let’s take a look at our Medium example. Since Google indexing is a core component of how Medium grows its user base, by enabling people to find the content and then sign up, Product would likely own SEO.
+
+This is different from a company like ClassPass, where the core value in the growth model comes from booking experiences. Since content and indexing is used tangentially to bring customers into the product, that work would likely be owned by Growth Marketing.
+
+The best growth marketing teams get clear on this delineation early, then build a strong partnership with product counterparts on top of that foundation.
+
+- Reforge CEO Brian Balfour views this relationship as an ecosystem. “In software, your product does a lot of the ‘growth work’ for you, so you need to understand how your marketing initiatives connect with those product levers. It's an ecosystem where if you change one thing, the rest changes.”
+
+When done well, growth marketing fuels, accelerates, and restarts the growth model.
+
+It fuels growth by bringing potential users or customers into the model. An example of this would be acquiring new users through Facebook or TV ads.
+
+It accelerates growth by moving users through the growth model with minimal friction. An example of this would be SMS reminders or push notifications that encourage users to take a desired action within an app.
+
+And finally, growth marketing restarts growth by triggering user habits. We can think about an email with an offer or call to action that directly links into the product as a restart mechanism.
+
+In addition to powering the growth model, Growth Marketing is also one of the three key marketing domains that enhances the core product offering in the eyes of the consumer. The other two domains are Brand Marketing and Product Marketing.
+
+These three domains are powerful on their own but stronger when they compound on one another, based on a clear understanding of the customer and the goals of the business. To accelerate company growth, marketing leaders need to bring together the three marketing domains into a cohesive and compounding strategy.
+
+Brand Marketing shares the brand story of why your organization exists with meaningful, emotional points of connection.
+
+Growth Marketing is how you reach customers to acquire and retain them; it uses triggers, channels, messaging, and personalization to bring new and existing customers into the product to experience its value.
+
+And Product Marketing shares what your organization is doing to deliver on its brand promise. Great product marketing clearly packages and presents products in a way that allows customers to understand the value and to see how the product differs from alternatives.
+
+Let's consider a hypothetical example of what each marketing team would do at Airbnb. The Brand Marketing team would own the vision for how Airbnb should resonate with potential customers, as well as the levers to achieve that vision. This includes visual identity, such as logo, design, and aesthetic; distribution, by which we mean the touchpoints and channels to be used for brand positioning; and governance, or the brand guidelines and management.
+
+The Growth Marketing team might put an Instagram ad in front of potential customers reminding them of an upcoming holiday weekend, and link them directly to a landing page in the product with suggested homes.
+
+And finally, let's consider Product Marketing by imagining that the Product team has recently designed a flexible-destination feature for low-intent guests within the user base, but only 10% of that target is currently aware of the feature. Product Marketing might be involved in defining the target segment, positioning the feature, and finding ways to increase target-user awareness.
+
+We talk about how each of these domains align and compound on one another in our Marketing Strategy program. But here, we’re focused on helping you define growth marketing's role for your specific company and growth model.
+
+- Our program co-creator Brittany Bingham says, “The definition of growth marketing will vary slightly from company to company, because the role that growth marketing plays will vary based on the company's growth-model drivers. However, growth marketing's core mission, and how it contributes to growth relative to other domains, should be common across businesses.”
+
+One final note: this program will shed light on the entire scope of growth marketing as a domain, across all channels and touchpoints that power growth loops in some way. As a growth marketer, you may only own certain components of the greater growth marketing mandate we’ll be covering in this program. That’s OK.  It will be just as valuable to a growth marketing lead as it will to the email and SEO marketers that sit on a Growth Marketing team.
+
+Now that we’ve gotten clear on what great growth marketing looks like, in the next lesson we’ll walk through what it takes to execute on growth marketing to drive growth outcomes.

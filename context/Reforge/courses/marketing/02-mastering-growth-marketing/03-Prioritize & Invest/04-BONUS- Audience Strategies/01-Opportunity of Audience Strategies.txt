@@ -1,0 +1,35 @@
+Opportunity of Audience Strategies
+----------------------------------
+.In this module, we’ve discussed the importance of prioritizing your marketing levers to form your strategy and guide your portfolio investments. In this bonus section, we’ll take a look at another portfolio-level capability that growth marketers must master: audience strategies.
+
+- Audience strategies leverage what you know about a user or customer to customize what you say or how you reach a unique user or segment. John Russ, former Head of Marketing at Coinbase, Zapier, and NerdWallet, says, “Audience strategies are crucial to building great growth programs. They give your team clear hypotheses to prove or disprove, and ensure the team is focused on the audiences where your product has a true right to win.”
+
+Let's consider a simple example with a company like Netflix, which might be trying to increase the number of new subscribers via paid media. They’ve identified two segments to focus on: suburban parents with kids under 5 and urban millennials who love dramas.
+
+Netflix leverages two distinct use cases to market to these segments, each with their own differentiated value proposition. The value proposition for parents focuses on “content created to foster learning.” And the value proposition for urban millennials focuses on “binge-worthy new content, right at your fingertips.” Based on the different use cases, Netflix could customize how they market to each segment. For parents, they could use creative, positioning, and messaging that highlights kids programming. And for urban millennials, they could highlight the latest exclusive movie or series now available on the platform.
+
+You can also leverage audience strategies to adjust how you reach an audience, including the “where,” or which channels you reach them on; the “when,” or at what point they see your message; and the frequency, or how often they see your message.
+
+Let's consider our Netflix example again. For suburban parents, the “where” would be tailored to channels where this demo is accessible, like Facebook. The “when” would be tailored to the time or situations where they're most accessible, so possibly evenings after bedtime. And the frequency would be tailored to what's most effective for those audiences; maybe that’s 6-10 times, as new parents have a lot of competing messages.
+
+For urban millennials the “where” would focus on different channels where they're more accessible, like Instagram. The “when” would be weekends, when they're hanging out with friends. And the frequency would be less frequent, since they might also be hearing about shows from friends.
+
+So, an audience strategy takes what you know about your segments and matches that with the right marketing levers to effectively bring that user into the product. These strategies can vary widely in specificity, depending on the amount of data you have on your users and the sophistication of your tooling and infrastructure.
+
+On the higher end of the scale, your capabilities might enable you to customize the marketing touchpoint based on an individual user or customer. This is personalization, or a one-to-one customization On the lower end, meanwhile, you’re customizing the marketing touchpoint based on similarities across a group of users or customers. This is segmentation, or a one-to-many customization.
+
+But regardless of what your audience strategies look like at the end of the day, the development process to build them out follows the same four steps. First, you want to identify the audience you’ll focus on. Then you need to determine how to target that audience. Next, customize how you will reach them. And finally, customize what you will say to them. These steps will stay the same, but how you execute them will look different depending on your goal for the strategy: acquisition, retention, or resurrection.
+
+Why is this the case?
+
+Let’s return to our definition of growth marketing. There are three ways that growth marketing engages with your growth model. It can fuel loops, bringing new users or customers into the growth model. It can accelerate loops, creating the most optimal path in the growth model for existing users. Or it can restart loops, reestablishing the habit or behavior with prior users.
+
+Depending on what growth marketing objective you are trying to accomplish, your approach to building an audience strategy will look slightly different for a couple of reasons. First, when you’re focused on fueling the growth model you're more limited in how you reach them. You need to go find them where they are, which is usually in paid channels like social networks, search engines, or TV. In contrast, when you onboard a user or customer and are focused primarily on accelerating or restarting the growth loops, other owned and earned channels such as email and push notifications become viable ways to access your users or customers, in addition to using paid channels for remarketing.
+
+The second reason your approach to building an audience strategy might vary is that when your objective is to fuel growth, you are communicating with unknown customers. You can build a strategy that targets customers that look similar to your existing user base, but you can only do so to the extent that the paid channels allow you to. The channel determines what level of targeting is available, as well as how much data they share about their users. This is especially true with the “walled gardens,” or channels that limit external access to their data, such as Facebook and Google. We also see similar “walled gardens” emerging on mobile as privacy policies evolve. You can only modify what you say to customers on these platforms based on the data the channel provides you. In contrast, when your audience strategy is focused on accelerating or restarting growth, these are known customers. You have a ton more data about them from their time in the product. This data might include things like how they've interacted with your website in the past, the information they gave you during onboarding, and how they've engaged with your product. These are just a few among various other indicators that can give you rich data to leverage in customizing and personalizing a marketing touchpoint.
+
+So, we can now see that how you customize what you say, and how you reach for different audiences, is dependent on the customer state you're focused on.
+
+In this bonus section, we’ll walk through the audience strategies development process for new audiences, existing audiences, and churned audiences.
+
+You should complete the “Audience Strategies” tab in your Bonus Material template as you go through the lessons to build out your own audience strategies.

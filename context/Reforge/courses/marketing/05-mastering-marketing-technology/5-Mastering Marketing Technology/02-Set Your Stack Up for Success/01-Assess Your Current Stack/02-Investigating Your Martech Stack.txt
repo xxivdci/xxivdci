@@ -1,0 +1,129 @@
+In the previous lesson, we introduced the concept of martech diagrams, which are visual representations of a set of vendors.
+
+We showed how an optimal martech diagram empowers you to capture data flows into an artifact that can be used to build cross-functional alignment.
+
+To deepen your understanding of diagrams, we’ll walk you through the process of auditing a martech stack.
+
+Audits involve a marketing or growth leader’s assessment of their own martech stack to ensure that it aligns with their company’s attributes, solves their company’s current problems, and can adapt to their company’s future needs.
+
+Auditing your martech stack is critical. In Austin’s view, “Audits reveal whether or not companies are getting their money’s worth and extracting value from the systems they use most. When you overlook opportunities to optimize your stack, your company is bound to underperform.”
+
+This means that when we audit our martech stack, we need to achieve a few things. We want to understand the context surrounding our martech stack, we want to investigate and unearth concerns or opportunities within the stack, and we want to develop a plan for enhancing or transforming the stack.
+
+Audits ensure that your stack is efficient, flexible, and agile. So when we don’t audit our stack, we won’t get the most leverage from our stack. This can lead to a wide range of problems, like being unable to run your team efficiently, losing key institutional knowledge, and wasting money as issues go unresolved.
+
+Austin recalls a moment from his time at a food delivery startup that exemplifies the consequence of not auditing a stack. In 2017, the Growth team at this company had set up an elegant B2C martech stack.
+
+For a while, it was running pretty efficiently, until some of the key folks who set it up, including Austin, left. Additionally, over a span of two and a half years, the startup ended up having five different Directors of Growth.
+
+In the midst of all these departures and changes, the stack was never audited. This meant that the institutional knowledge that was used to build the stack disappeared.
+
+The startup was eventually acquired by a bigger company, but the people who remained behind weren’t able to explain how their tech stack worked. Several years after he’d left, Austin ended up being re-hired to solve this problem.
+
+Reflecting on this outcome, Austin notes, “Treat your stack the way you treat your core product—as something to be proud of and taken care of over time.” Failing to do so will lead to the loss of critical knowledge, leaving you unable to manage your team, solve your problems, and build technology that can stand the test of time.
+
+Now that you’ve seen what can go wrong when audits are taken for granted, let’s explore how to conduct an effective martech audit using the Reforge Martech Audit Process. Recall the five steps:
+
+The first is to set objectives. Here, we want to understand the reason for auditing our stack and the outcomes we plan to achieve during this process.
+
+The second and third steps, which can happen in parallel, are to embark on a listening tour and to conduct tool discovery. Here, we want to learn how the system works.
+
+The fourth step is to draw a martech diagram, so here you’ll put into practice what you learned in the previous lesson.
+
+The final step is to share recommendations for the purpose of synthesizing findings and offer guidance for moving forward.
+
+By following this 5-step process, you’ll be empowered to audit your martech stack effectively, help your company extract value from its martech system, and use the right tools to reach your business goals.
+
+For the rest of this section, we’ll move through each step of the process. Along the way, we’ll see how this looks in practice using an example from Austin’s time at Ramp.
+
+We’ll refer to the Audit Template(opens in a new tab) throughout to keep track of our progress. Our template contains two tabs: one for the listening tour and one for tool discovery.
+
+In this lesson, we’ll cover the first two steps of the auditing process: setting objectives and conducting a listening tour.
+
+Let’s start with setting objectives.
+
+In almost all contexts, audits are motivated by four objectives.  Tech leaders are seeking to understand the purpose and capabilities of their tools, they’re aiming to save their organization money, they’re looking to uphold security and data privacy standards, and they want to empower teams to use tools to achieve stated company goals or OKRs.
+
+We’ll show you how Austin set the objectives for his audit process.
+
+Ramp builds financial technology that automates and streamlines corporate spending. When
+
+Austin joined Ramp, the company was over two years old, had around 400 employees, and was generating $100M in ARR.
+
+In his early days at Ramp, Austin observed a few things. First, he observed that Ramp’s martech stack at the time was overly complicated for a young company.
+
+There were many individuals working with the tools, but these operators often had little to no experience with marketing technology. As a result, the number of problems arising with Ramp’s stack outpaced what the team could diagnose and resolve.
+
+Second, he learned that because the tools were owned by multiple people, including those who lacked the right expertise, there wasn’t a clear leadership structure.
+
+This meant that they lacked a clear vision for how these tools would be used to achieve company goals.
+
+So Austin’s objectives were to help Ramp understand their increasingly complex marketing technology stack and to make hiring recommendations to the executive team. These objectives would enable the team to leverage the stack effectively and in alignment with company goals.
+
+While saving money and upholding security and privacy standards were also part of Austin’s mission, he prioritized the two objectives he’d set. Depending on your org’s contexts and needs, you may also find yourself prioritizing some objectives over others when you begin your audit.
+
+The next step in an audit is conducting a listening tour. The goal here is to gather and validate information from those who use marketing technology.
+
+A listening tour is a critical part of the auditing process, because unless you have prior knowledge as someone who set up a stack, you’re navigating an environment with limited knowledge about how the system works, why it was set up the way it was, and what important constraints or decisions were made in your absence.
+
+You’ll discover real opportunities for transforming a martech stack during a listening tour.
+
+So rather than simply surfacing complaints, growth and product leaders should seek to identify patterns in their conversations with people across their organization, strengthen rapport with those folks, ask honest questions about existing tools and the context behind those choices, and inquire about the changes that stakeholders crave.
+
+These conversations should give you a deeper understanding of the business context, ensuring that the recommendations you’ll make to optimize your stack are aligned with your business’s key goals.
+
+It’s important to include the right people in your tour. The list of possibilities can stretch far and wide, so we recommend targeting the following five groups: First, functional leadership for growth, marketing, data, and product.
+
+Second, marketers who own user acquisition, performance marketing, and lifecycle marketing, as well as ICs who work on growth.
+
+Third, engineers, specifically engineering managers and platform engineers.
+
+Fourth, data folks, including data scientists or data engineers.
+
+And finally, product folks, including product managers. If you’re unsure who to approach first, your manager should steer you in the right direction.
+
+Moreover, depending on the structure of your company, all five of these groups may not formally exist. In that case, you want to focus on who covers these responsibilities, rather than on specific titles.
+
+During his time at Ramp, Austin conducted his listening tour with individuals in a wide variety of roles, including but not limited to: Ramp’s cofounders, who were the CEO, CTO, and Head of Growth Engineering; the VP of Growth; and the Heads of Data, Product, Business Ops, and Partnerships, as well as managers and ICs within those teams.
+
+While this seems like a lot of people, Austin intentionally covered a lot of ground. A common mistake that marketing and growth leaders make is not interfacing with enough counterparts. When you don’t talk to enough people, you miss out on opportunities to optimize your stack. Austin avoided this mistake by asking each person he interviewed for leads. He notes that, “Early in my investigation, this approach usually reveals the names of new individuals. However, eventually, I start to hear the same names mentioned, at which point I know that I’m getting close to speaking with enough folks.”
+
+Another common mistake that leaders make is not speaking to the right mix of people. It may be tempting to reach out to only the administrators or business owners of tools, but this approach limits the range of perspectives covered in the listening tour.
+
+To strike the right balance, we recommend targeting three types of counterparts. The first of these is administrators and business owners. Second, the operators of tools; for example, this could be a lifecycle marketer who uses Braze to send emails, or a growth engineer who uses Segment to send data to a destination. Third, the consumers of outputs from a tool; for example, this might be a paid marketing manager who runs Facebook ads using data synced from the CDP, an attribution tool, and an rETL.
+
+Now that you know who you should talk to investigate and understand your martech stack, we’ll show you how to guide these conversations. To get you started, we’ll share five key questions that Austin always asks for a productive conversation:
+
+Austin used these five questions when he started his listening tour at Ramp.
+
+Sometimes he modified the questions to dig deeper depending on the context he was in.
+
+For example, given some of the observations he’d made regarding ownership issues in step 1, he decided to flip the first question to ask his respondents what tools or parts of the system they think they shouldn’t own.
+
+Other times, he intentionally prioritized some questions over others. For example, since he had learned during step 1 that many folks lacked a clear vision for how these tools would be used to achieve company goals, he wanted to make sure that everyone he talked to was asked the second question, “How is the tool or system used to solve your org’s problems?”
+
+This question helps uncover the value that the tool is bringing to the organization, and clues you into the problems that the tool solves. It’s an important question because it can signal early on whether the tool’s capabilities are being underutilized, or if they’re being used in a way that’s redundant. So Austin made sure that everyone got asked this question.
+
+In contexts where he knew that he needed more clarity on certain tools, Austin prioritized the third and fourth questions: “What do you like about the tool?” and “What don't you like about the tool?” These questions capture what aspects of a tool are and aren't working, and offer an early clue into system breakages.
+
+And in contexts where he needed to be more strategic about getting detailed responses from people even if they lacked the technical knowledge, Austin relied heavily on the final question: “If you could wave a magic wand, what three things would you change about the way you get your work done through the tool?”
+
+This is a valuable question because it doesn’t rely on an individual’s expertise. This question empowers someone to explain the experience that they’re seeking, even if they possess limited technical understanding.
+
+All in all, Austin emerged from his listening tour at Ramp with three key takeaways.
+
+First, there were too many cooks in the kitchen. In his conversations with the Head of Business Ops and the VP of Growth, Austin learned that it was difficult to prioritize work effectively because there were so many siloed chat conversations in Slack.
+
+Second, he learned that their system was set up inefficiently. Austin had to talk to a different person each time he wanted access to a tool, since there was no centralized owner for all the tools, and no log of who had administrative privileges.
+
+And third, he learned that they had issues with ownership. Much of the work that Business Operations was doing was actually engineering work that should have instead been owned by martech and business tech.
+
+These five questions will enable you to unearth a lot of critical information about your martech stack.
+
+But the nature of relationships to the stack will vary widely across different businesses and contexts; for instance, some people may be working with multiple tools or systems, or a tool may be shared across multiple folks. So be sure to adapt the questions to the specific context of your team and organization.
+
+At this point, you're ready to embark on a listening tour to interview key counterparts who will aid your investigation of your martech stack. You can use the Reforge Martech Audit Template(opens in a new tab) as guidance during these important conversations.
+
+We’ve walked you through the first two steps of the Reforge Martech Audit process: setting your objectives and embarking on a listening tour.
+
+In the next lesson, we’ll cover the next three steps: conducting your tool discovery, drawing diagrams, and setting recommendations.

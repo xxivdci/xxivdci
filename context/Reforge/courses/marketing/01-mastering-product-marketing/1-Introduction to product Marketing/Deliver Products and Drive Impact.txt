@@ -1,0 +1,57 @@
+Product marketing, at its core, is the work of delivering products to market in a way that brings value to the user.
+
+Even the best product in the world can’t drive user value if it doesn’t reach the target audience and convert them into customers. And without customers, the product’s business value is, of course, limited.
+
+On the other hand, when done well, this work can enable products to drive sustained, normalized growth by creating awareness among the target audience, bringing potential users into the acquisition funnel, and converting them into long-term customers.
+
+But despite the importance of this work, many organizations often misunderstand or undervalue product marketing as a function. This makes it difficult for product marketing managers, or PMMs, to build the influence that’s essential to their role.
+
+And while PMMs typically don’t own decisions around either product direction or the distribution channels that actually deliver the product to market, they’re still accountable for successful product deliveries. As a result, to deliver any sort of go-to-market success at all, they need to be able to influence the peers and leaders who do have that ownership. Without influence, PMMs are hamstrung.
+
+There are two common reasons that organizations undervalue product marketing. The first is that they often don’t understand what a product marketing function can or should do. This can manifest in a few different ways.
+
+Product marketing might have an unclear scope or mandate, or its responsibilities might be spread across additional teams, such as campaign marketing, design, or product management. When this happens, competing priorities can make it difficult for PMMs to execute their goals. It can also manifest as limited buy-in from leadership, which then results in limited resources. Without leadership’s support, it’s difficult for product marketing teams to make headway and demonstrate their value.
+
+The second reason product marketing is often undervalued is because it’s a dynamic discipline that varies by product, company, growth stage, and business model. Product marketers who attempt to simply repeat what’s worked in the past, or who fail to connect their work to the metrics the business cares about, can often see their launches fall flat, causing the organization to further question the function’s value.
+
+Unfortunately, product marketers can’t build influence overnight. Instead, they need to build it up over time, by repeatedly executing both successful launches and other go-to-market initiatives that contribute to long-term company growth. This is a critical cycle for PMMs: successful launches lead to more credibility and influence, which leads to more and more opportunities to drive value for the business.
+
+To understand how this works, we worked with two product marketing leaders who’ve done just that. Meghan Keaney Anderson is VP of Marketing at Jasper, former CMO at The Wanderlust Group, and former VP of Marketing at HubSpot, and Mary Sheehan is Head of Product Marketing for Adobe Lightroom, as well as a former product marketing leader at Adobe AdCloud, AdRoll, FirstUp, and Google.
+
+Across their careers, Meghan and Mary have repeatedly driven business impact through successful product launches, allowing them to build credibility and influence for their team, which they've then leveraged for bigger and better opportunities to drive business impact. As Mary puts it, “Once you hit your targets, you’re able to show executive stakeholders what you were able to achieve and ask for more resources: ‘I’ve done X, now give me Y.’ I’ve done this throughout most of my career. I used my success to drive more success.”
+
+Therefore, this program focuses on how PMMs can build influence and demonstrate their value by delivering products to market successfully through product launches. Along with Meghan and Mary, we’ve identified several key elements that PMMs need to get right in order to do this.
+
+The first is a strong positioning strategy. Positioning is a company’s internal strategy for defining where the product fits in the market, and how it’s differentiated from competitors. A successful positioning strategy serves as the foundation for all go-to-market decisions and defines how the product will strike and win the market.
+
+While most product marketers know that this strategy should include the target audience, their pain points, alternatives in the market, and the product’s differentiation, many stop short of grounding this strategy in data. In the first section, we’ll discuss how to avoid this pitfall, and create a research-backed positioning strategy using a tool called the positioning map.
+
+We’ll then take our positioning strategy from good to great by identifying a strategic emphasis, which is a positioning component that we can use to identify and lean into the product’s differentiation.
+
+Here, we’ll also discuss the four strategic emphasis archetypes, which we’ll use to guide later go-to-market decisions.
+
+Our second key element is effective messaging. This is what brings the positioning strategy to life through customer-facing product communications, and it’s a key input to the go-to-market strategy. In order to deliver effective messaging, product marketing teams must serve as the bridge between the positioning strategy and the cross-functional creative teams that actually build the consumer-facing communications. This requires striking the delicate balance of providing enough guidance to ensure the creative assets amplify the positioning strategy without stifling the creativity of the teams who build those assets.
+
+To this end, we’ll discuss how to build a compelling creative brief that builds upon the strategic emphasis to deliver clear guardrails. We’ll also look at how to boil down the positioning strategy into one key takeaway, which, when used alongside key proof points, will allow creative teams to generate consistent, compelling messaging.
+
+Of course, even the best positioning and messaging can’t succeed without funding. The third element, therefore, is successful budgeting. This process can be uniquely difficult for product marketers, since unlike other marketing functions, a product marketing budget is highly variable year-to-year, as it depends almost entirely on the number and size of product launches for that year.
+
+On top of this, the nuances of each launch mean that no launch budget is created equal. These factors combine to make it exceedingly difficult to accurately predict the funding needed for that year, or to know how to effectively allocate the budget that is received.
+
+To overcome these challenges, we’ll demonstrate how to build a defensible, data-backed budget request, and then look at how to systematically allocate that budget amongst the year’s launches and go-to-market initiatives. We’ll also return to the strategic emphasis to guide the budgeting decisions for  each launch across research, creative, awareness, and acquisition activities, and suggest how to time launch spend to maximize acquisition and growth.
+
+The next element that we’ll consider is pricing and packaging. These are two key parts of monetization, or how your product generates revenue. Even though product marketers don’t always own these decisions, they’re still uniquely placed to enable those who do to make these decisions in a way that sets the product up for both a successful launch and long-term growth.
+
+In this section of our program, we’ll tackle two of the most common pricing and packaging decisions that product marketers face. First, we’ll look at defining packaging for a new product launch, and then we’ll do the same around the launch of a new feature for an existing product.
+
+To do this, we’ll use a tool called the Monetization Triad, which defines three components that are critical to monetization success: how consumers view the value they get from the product; the growth loops that power product growth; and the cost to acquire, service, and retain customers.
+
+All the elements we’ve introduced so far ultimately lead up to a strong go-to-market strategy. In order to prove product marketing’s value, an effective go-to-market strategy must extend beyond individual launch plans. Instead, it needs to bring together the positioning, messaging, budgeting, and pricing and packaging elements into a cohesive strategy, and define the metrics needed to tie launch activities to business impact.
+
+To do this, we’ll break down the go-to-market strategy into three elements: a go-to-market roadmap, individual launch plans, and measurement plans.
+
+The final element that we’ll look at is post-launch measurement. A launch isn’t something you can set and forget. Delivering great products to market successfully requires analyzing the results of the launch to ensure that the product is trending toward normalized, on-target growth—this is no small feat. Even with a measurement plan, analyzing launch performance and figuring out what to do when things go wrong is complicated.
+
+To set us up for success here, we’ll first break down the post-launch measurement process to analyze whether launch results have reached steady-state growth on target. Then, we’ll discuss how to diagnose whether a problem is being caused by issues around reach, conversion, or engagement, along with tactics to address each potential issue.
+
+Together, these tools and frameworks will allow you to harness a virtuous cycle of delivering products to market successfully, which will in turn allow you to build influence and reliably demonstrate impact.

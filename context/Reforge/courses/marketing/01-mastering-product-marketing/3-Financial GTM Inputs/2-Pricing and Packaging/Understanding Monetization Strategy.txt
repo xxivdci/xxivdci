@@ -1,0 +1,65 @@
+In order to determine pricing and packaging for a specific product, you need to understand your company’s monetization strategy.
+
+In this lesson, we’ll walk through the fundamentals of this strategy, since we need a firm grasp of these concepts before we can think about launching new products and features. It’s worth noting that what we’ll cover in this lesson and the next is a brief overview of the material that we explore in depth across our Monetization + Pricing program(opens in a new tab).
+
+To get started, let’s look at the two foundational components of a monetization strategy: use cases and the monetization model. In order to gain an understanding of these concepts, we suggest you apply these lessons to your existing product lines. Understanding your current businesses monetization strategy will be helpful in guiding future pricing and packaging decisions.
+
+To help you document this starting point, we’ve created a Monetization Value Map template(opens in a new tab).
+
+We’ll begin with use cases. The primary goal of any product is to solve a problem for its user. As a result, our monetization model stems from the problems we choose to solve, who we solve them for, and how we approach solving them.
+
+For a given use case, there are five questions we need to answer, which are detailed in the Monetization Value Map. The first question is what is the problem? Second, we need to ask who we are solving the problem for. Third, what alternatives does our audience currently use to solve this problem? Fourth, why would they choose our product over those alternatives? And lastly, how often does the audience have this problem?
+
+Let’s see how this plays out in practice by asking these questions around HubSpot’s Operations Hub.
+
+By now, you know that the Ops Hub’s core use case is reducing maintenance load and data inconsistencies from disconnected operations systems. That answers our first question. For our second question, we know they’re solving the problem for operations professionals at mature or high-growth companies. Moving on, the alternatives here include integration and workflow tools, such as Monday.com(opens in a new tab), and data syncing tools, such as FiveTran. When it comes to thinking about the “why,” operations professionals choose Ops Hub because it’s an all-in-one system that streamlines, processes, and minimizes disruptions, which competitors don’t always do. And finally, ops professionals experience the impact of dirty data and disconnective systems on a daily basis in their workweek.
+
+Now that we’ve seen use cases in action, let’s dive into monetization models, which encompass much more than just the price of the product. Rather, they’re defined by four elements.
+
+To begin, we want to understand how price scales in a way that is valuable for our users. The next element is defined by what features or attributes users receive for the amount they’re paying. Factoring in these features leads to the next element, which is the amount we charge for the product. The final element is when and at what frequency we charge for it. Together, you can think of these elements as the levers that can be pulled to change the monetization model.
+
+Let’s go a bit deeper, starting with scale. As we mentioned, it’s important for customers to feel that the value they receive scales alongside the price. We’ll refer to this as the value metric.
+
+These can be used in a few different ways. The choices that companies can make here include the type of metric, whether it should be continuous or banded, and if there should be multiple metrics. Let’s briefly look at each of these decisions.
+
+In terms of type, there are three that we commonly see. A feature differentiated value metric is determined by which unique elements the user chooses. Most B2C products, for example, fall into this category, allowing companies to scale value based on different price points. The feature differentiated model can broaden the customer base through a wider range of use cases. An example would be upgrading your iPhone. When you do so, you’ll get things like a better camera, different functionality, and a more reliable battery.
+
+The second common type is a usage value metric. As the name suggests, this is determined by adoption: the more a customer uses a product, the more they’re charged. We see this demonstrated with Jasper, which features package levels that come with a set number of word credits per time period.
+
+Finally, an outcome value metric refers to pricing which scales as a result of outcomes. This can look like a "pay for what you get" model that’s relatively transparent to the user. For example, HubSpot charges based on the number of “marketable contacts.” Here, the price of the platform increases with the number of leads generated.
+
+All of these metrics determine the effectiveness of a monetization model: the more closely the price aligns with the value received by users, the more effective the model is at generating revenue.
+
+So now that we’ve covered some common types of metrics, let’s look at how companies can further define their value metrics based on whether the price scales continuously or if it’s banded.
+
+Continuous value metrics mean that the price increases every time the metric does. We see this with Tesla users, who pay per kilowatt of energy consumed. Banded value metrics, meanwhile, **define discrete tiers, from X to Y. Price is consistent within each band and increases as customers move between them. HubSpot Sales, for example, leverages a version of this model based on bands of individual users. The starter plan allows for one user, the professional plan permits two to five, and the enterprise plan grants six to ten.
+
+Finally, we’ll wrap up our discussion of how companies can use value metrics by considering instances when they might choose to have multiple value metrics for a single use case. In these situations, price scales based on a combination of features, usage, and outcomes. For example, a model might carry both a usage-based and a feature-differentiated value metric.
+
+Let’s examine Jasper’s tiers to understand this. They offer three tiers, two of which have a free trial period.
+
+These tiers are differentiated based on features, but within each tier there’s a secondary pricing scale, which is based on the number of words one expects to generate through AI-assistance. In other words, they have a topline feature-based value metric that separates into Starter, Boss Mode, and Business.
+
+Then, within each tier, there’s a banded usage-value-based metric that further differentiates based on the number of words.
+
+Now that we’ve covered scale, let’s look at the question of what **features or attributes customers get for each use case.
+
+When it comes to pricing and packaging, the product **is often an overlooked input. Some companies decide these tiers first, and then work backward to divide the product features into them.
+
+But creating multiple tiers without a clear differentiation in value can easily lead to unaffordable premium tiers that simply add on a lot of nice-to-have features. Multiple tiers can also add a layer of cognitive friction and product complexity, without delivering a meaningful increase in revenue.
+
+As such, we recommend starting with the product first, and developing an understanding of its features. This includes both functional capabilities and supporting prospects, such as customer service, ease of use, and quality. All of these factors play a role in how much customers are willing to pay.
+
+The next element of our monetization model is the amount. That is, how much should be charged for the product? Remember, we aren’t focused in this section on the exact dollar amount, which requires quantitative survey techniques, and is often led by finance. If you’re interested in this, you can check out the bonus section on monetization surveys to get a deeper understanding of how to determine the right price point for your product.
+
+To better standardize across products and use cases, it’s helpful to think about amount as the average annual revenue per customer per use case. The key here is to focus on the amount per customer rather than per user, as these can be two different things depending on your monetization model.
+
+Amount can be considered on a spectrum. On one end we have $0, or free products, such as Pinterest and Facebook. As we move across the spectrum, there are products that fall around $100 per year, such as Dropbox’s consumer offering, Netflix, or the meditation app Calm. On the next tier are products that charge around $1000 per year, such as a small-business Mailchimp account, Dropbox Business, or ClassPass. Then there are products that are around $10,000 per year per customer, such as HubSpot or Gainsight. And on the far end of the spectrum, we find enterprise products that fall into the six-figure range, such as Workday or Palantir.
+
+This brings us to the final element of the monetization model, which is when to charge customers and at what frequency. Different approaches will lead to different psychological experiences. For example, a customer might respond better to paying $10 a month for a year rather than paying a one-time charge of $120.
+
+You can visualize charging frequency on a spectrum from never to every two years. On one end of the spectrum, the product is free. Examples are Pinterest or Credit Karma’s free credit monitoring. Companies might also charge per transaction, as is the case with Uber Eats, Eventbrite, or an ecommerce product like Allbirds. Customers could also be charged on a monthly basis. This recurring model is used by companies like Netflix and ClassPass. Moving along the spectrum, we find products that are charged on a yearly recurring basis, such as Calm, or the hiking app, AllTrails. Finally, there are products that charge on a bi-annual basis. For example, the financial platform, Workday, and the marketing software, Marketo, typically require a multi-year commitment.
+
+So now we’ve covered the four areas that collectively make up your monetization model. As we said, the use cases and monetization model for your existing product lines should serve as the starting point for all pricing and packaging decisions. You’re now ready to use the Monetization Value Map to document this starting point.
+
+In the next lesson, we’ll examine the monetization triad in order to better understand how to make decisions about this model by using three lenses: consumer view, growth loops, and cost of revenue.

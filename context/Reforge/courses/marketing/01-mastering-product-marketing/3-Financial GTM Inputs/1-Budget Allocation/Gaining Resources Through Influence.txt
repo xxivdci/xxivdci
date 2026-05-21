@@ -1,0 +1,51 @@
+So far, we’ve discussed how to secure and allocate funding, but we haven’t discussed what happens if you end up needing more spend.
+
+Let’s say the budget you were approved for was not sufficient for your launch plans, or that something went wrong and you need emergency funds. In these situations, knowing how to negotiate with other functions in order to ensure initiatives are funded is vital.
+
+In this last lesson, we’ll discuss two topics to set you up for successful cross-functional influence: building goodwill and making effective requests.
+
+Let’s start with goodwill. At the end of the day, launches are experimental and add an element of risk for cross-functional partners. Furthermore, they don’t have a clear guarantee of value. As such, establishing goodwill is an essential part of budgetary favors, particularly when your goals don’t naturally align with those of your partners.
+
+The best way for PMMs to build goodwill with partners is to first identify key strategic partners and their pain points, and then offer solutions for those pain points. To identify partners, think through which groups you encounter during the course of a launch. These partners might include campaign management, digital marketing, sales, customer success, web strategy, creatives, and executive leadership, including the CEO and the CMO.
+
+From there, identify their pain points, or the part of their job they might want to improve or change, relative to product marketing.
+
+For example, let’s say a campaign management team needs to coordinate with a number of cross functions to ensure campaigns are executed properly. Their pain point would be coordination and visibility.
+
+Alternatively, a web strategy team is tasked with website maintenance and ensuring that updates are made in a timely fashion. Their pain point might be the volume and frequency of update requests.
+
+Once you’ve built an understanding of these pain points, you can look for opportunities to lessen them. This will look different based on your context, but to help you get started, we’ve built a cheat sheet with the most common pain points for PMM partners.
+
+We’ve also included suggestions on how to add value. For example, you might invite a design team that lacks resources to participate in your team’s persona research. For a sales org that is struggling with subject matter expertise on the product, you might offer to join demo calls to boost conversion.
+
+Let’s look at a real-world situation to see these concepts in action. While at AdCloud during COVID, Mary noticed the sales team was having a hard time initiating conversations with clients. Budgets were frozen, which put a pause on most, or all, sales conversations.
+
+Mary seized on this opportunity by writing a white paper about creative ways to keep marketing—and the business—alive during the downturn. She provided this document, along with other useful collateral, to the sales team, hoping that it would open doors for them.
+
+Not only did this document help her build trust with sales, its material also became a central component of their email campaigns and sales decks.
+
+Meghan also made writing a white paper a regular practice during her time at HubSpot. She shares: “At HubSpot, because our job was launching new products, we often asked our peers in acquisition or performance marketing to sacrifice dollars that would help them reach lead gen goals, for the sake of promoting an untested product.
+
+In those cases we learned to help where we could; sometimes, we offered to create content offers for high-converting topics or supplemented their spend with our own budget.”
+
+So, now we know that these relationships are important. Now let’s discuss how to effectively make these requests.
+
+This comes down to one main question: does your partner view the request as additive or dilutive to their goals? To answer this, you need to understand the cross-functional team’s goals.
+
+It can be easy to assume that everyone shares the same goals, especially if you work on the same marketing team. This is a risky assumption, however, and blindly asking for a budget favor when goals aren’t aligned is likely to result in an automatic “no.” As Meghan says, “PMMs often don’t consider the tough situation they’re putting colleagues in when they ask for additional capital. If your request won’t advance your partner’s goals directly, you need to help them understand the benefit of redirecting that spend.”
+
+Once you’re aware of another team’s priorities, determine if your request is additive to your partner’s goals. If it is, it’s up to you to ensure this benefit is clearly communicated in order to get to a “yes.” This means doing three things. First, show that the product launch will positively impact the partner’s key metrics. Quantifying this impact where possible will make clear why they stand to benefit from a successful launch. You’ll also want to clearly demonstrate the need for the additional budget, and how it will help you achieve the expected result. Third, highlight any successful track record you’ve had with previous launches. This will give the partner confidence that their budget will be spent effectively, rather than squandered.
+
+When HubSpot’s main offering was a free CRM product, Meghan was tasked with also launching free email. She realized that this new feature added fuel to the digital marketing team’s fire: if they could suddenly refresh their ad campaigns to talk about email, they would likely increase their click-through-rates.
+
+She tested this hypothesis in a small market, received positive results, and showed the outcome to the digital marketing team. Realizing the benefit of free email messaging, they agreed to support Meghan’s launch because her request demonstrated how it would help them hit their goals for the quarter.
+
+If your budget request is dilutive, your best bet is to find an alternative path forward. This can involve identifying a different team for the budget request, or considering whether you can reallocate funding from other initiatives.
+
+Let’s look at an example of a dilutive request, also from Meghan’s time at HubSpot. One of the performance marketing team’s primary goals was to maintain an attractive return on ad spend, or ROAS. While HubSpot was primarily focused on the marketing audience, the performance marketing team had a fantastic ROAS thanks to existing demand.
+
+However, when Meghan had to launch to a new audience, misalignment in goals made it difficult to collaborate with performance marketing. She shares: “They wouldn’t touch my campaigns with a ten-foot pole.”
+
+Regardless of your current budget situation, it is always wise to look for opportunities to build trust and goodwill with your partners. You never know when you might need their help.
+
+That wraps up our section on budgeting. Next, we’ll explore another important input to your GTM strategy: pricing and packaging.

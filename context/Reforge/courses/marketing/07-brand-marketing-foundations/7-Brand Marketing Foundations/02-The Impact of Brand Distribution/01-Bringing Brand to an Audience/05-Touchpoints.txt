@@ -1,0 +1,39 @@
+In the last few lessons, we looked at how to gather insights about your business goals, audience, and narrative.
+
+In this lesson, we’ll cover how those inputs inform selecting touchpoints. However, selecting touchpoints isn’t a simple input-output model. Even with business goals, audience, and narrative as inputs, you’ll need to apply a bit of deduction on your end to derive the correct touchpoints. So the best way to show how these inputs come together is through an example.
+
+Let’s return to the Notion brand campaign, and look at how Kira used a goal-first approach to select the right touch points. Then, we’ll look at what might have happened if they had taken a channel-first approach instead.
+
+As you’ll recall, Kira and her team defined their inputs before selecting touchpoints. The business goal was to drive acquisition.
+
+A recent brand health study steered the team toward raising awareness, while the competitive landscape and employee footprint plans focused their efforts in the US, Canada, the UK, Ireland, France, Japan, and Korea.
+
+The target audience included both B2C and B2B in these geographic markets. The B2C audience was a younger, tech-savvy demographic that likely sought information and entertainment from digital media, and spent less time watching traditional TV or listening to the radio. The B2B audience included startups and mid-market companies.
+
+The narrative focused on managing both work and life in one tool. These were Notion’s core inputs for selecting touchpoints.
+
+Kira also considered a few other factors when selecting touchpoints for Notion’s first international, integrated brand campaign. One of those key factors was budget constraints. How much headcount and internal resources could they devote to managing this campaign? Given Notion's growth stage, they needed to be efficient with marketing dollars and prioritize touchpoints most likely to drive business outcomes.
+
+Another factor considered was the team’s capabilities. Did they already have knowledge and expertise to execute on a given touchpoint? To mitigate risk, the team had to select the touchpoints they knew they could deliver on effectively. They also considered channel mix. What’s the right balance of experimenting with new channels vs. building on channels that have been previously validated? The team had to consider the creative resources required to develop assets for every channel included in the mix.
+
+Altogether, this resulted in Notion making the following touchpoints selections: Traditional media, specifically OOH and linear TV. Digital media, specifically YouTube and CTV, OTT, podcasts, display ads, with one set focused on awareness goals, and another set focused on conversion goals. And teamwork, like paid influencers.
+
+This mix of touchpoints focused mainly on the top to middle of the funnel. The touchpoints were layered together so audiences would have multiple opportunities to be exposed to the Notion brand, creating frequency while maintaining brand consistency across multiple surfaces.
+
+Since each market where the campaign would run had different awareness levels, the team allocated their budget according to the current awareness gap, while also considering the size and complexity of the market.
+
+By defining their business goals, using those goals to focus their audience and narrative, and then selecting touchpoints, Notion increased awareness for B2C and B2B audiences in the 7 key markets they had prioritized. This awareness laid the groundwork for more efficient acquisition on performance channels like display and paid social ads.
+
+Now let’s compare this goal-first approach to a hypothetical scenario where Notion took a channel-first approach without considering the audience they were trying to reach, or the narrative they wanted to convey to their audience.
+
+This might have led to a very different outcome. Notion might have achieved certain success metrics, but they might not have been in line with other goals, or have helped audiences move from one funnel stage to another.
+
+For example, if Notion had run local radio or print ads with the Small Business Administration (or SBA), they may have reached a business audience, but they may have reached mostly small businesses unlikely to grow into mid-market or enterprise audiences over time.
+
+They might have also built a perception among larger businesses that their product isn’t suited for fast-scaling, modern enterprises — a perception that could slow Notion’s growth over time.
+
+In another example, Notion may have seen success with digital performance channels like YouTube ads, and continued that approach without changing it to match the larger narrative that aligned with its long-term growth goals. While the channel may have still performed in the short-term, it could create inconsistency and confusion around what the brand stands for, if other channels are sending a totally different message or value prop.
+
+We’ve now shared the thought process great brand marketers engage with to make decisions about touchpoints. The specific details of your own situation will vary, given a variety of factors like your product, company stage, and available budget. But you’re well prepared to bring business goals, audience, and narrative together to inform your touchpoint selection needs.
+
+In the next lesson, we’ll talk about how to get buy-in for your brand marketing initiatives across these touchpoints. We’ll also see the approach that Kira took to get buy-in for this campaign.

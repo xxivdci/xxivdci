@@ -1,0 +1,625 @@
+4-Mastering Marketing Attribution
+    Measuring What Matters
+        Pick the right marketing measurement methodology
+            Overview
+                . Marketers often suffer from distrust in marketing data and constant second-guessing from executive and cross-functional partners. Marketing measurement has either been inaccurate, unaffordable, or too much of a black box. This guide will help you understand your options and make the right choice to set you up for sustainable growth.
+
+                Learn the vocabulary - attribution, incrementality, modeling.
+
+                How does in-platform attribution work?
+
+                What is multi-touch attribution?
+
+                What is self-reported attribution?
+
+                What is marketing mix modeling?
+
+                What is incrementality testing?
+
+                Summary of pros and cons of each
+            Learn the vocabulary
+                .Start by deeply understanding the job of marketing measurement. Your CEO and CFO probably want to understand the answers to the following questions. Align with your CMO, CFO, CEO, and any other stakeholder on whether these are truly the questions that you need to answer with regards to marketing measurement.
+
+                How much of marketing’s contribution is truly incremental?
+
+                What's the return on marketing investment?
+
+                Where do we invest the next marketing dollar to get net new sales?
+
+                How confident are we about hitting our marketing goals?
+
+                How do we adjust investments in real time?
+
+                How do we balance investments in the short and the long term?
+
+                Then, align your team on key definitions. While this might seem unnecessary to you in the beginning, it will help you prevent confusion as you go on this journey.
+
+                Attribution
+
+                The word attribution has a clear meaning — the action of regarding something as being caused by a person or thing. Note the emphasis on the word “caused” in this definition. Attribution without causality isn’t attribution at all. Remember this as you go through the rest of this guide and course when you evaluate various measurement methodologies.
+
+                Incrementality
+
+                The unfortunate truth is that the word incrementality isn’t a real english word but it has become popular in the field and it’s meaning is critical. It refers to the incremental contribution of marketing towards sales. So, if prospects buy regardless of a marketing campaign, that marketing isn’t incremental. Vice versa, if prospects wouldn’t have bought without the presence of a marketing campaign, then that marketing campaign is bringing incremental sales.
+
+                Modeling
+
+                Please remember that marketing measurement isn’t actually measurement. It’s modeling. The distinction is very important. Measuring marketing’s impact precisely is not possible because the subject of measurement is not a physical thing — it’s a mental association. Did a marketing campaign(s) cause the prospect to develop a preference for your product or service which then led them to buy when they entered the market. What any “measurement” methodology is doing is modeling the impact based on the available data.
+
+                Common Mistake
+
+                    It’s common for many to rush to implementation in the pursuit of answering these mission critical questions without proper alignment across all stakeholders. This is a prime example of when it’s important to go slow at first to eventually go faster.
+
+                    It’s common for many to assume that these topics are basic or well understood by stakeholders when in reality this may be far from the truth. Please spend ample time in education and re-confirming before committing to action.
+
+                Tip
+
+                    One best practice is to survey your stakeholders with one question. How confident are you in our ability to measure marketing’s impact on the business? This is a good way to gauge the baseline confidence within your organization on this topic, whether or not it’s warranted.
+            How does in-platform attribution work?
+                .There are three type of platforms — paid, owned, and earned. The majority of this section will focus on paid platforms. Some of these concepts apply to owned platforms too. Earned platforms (e.g. press) don’t have a way to measure or model conversions because there’s no direct linkage between earned platforms and your first party data. Paid and owned platforms usually have two methods of measuring (or modeling) conversions.
+
+                Pixels / tags. If you’ve worked in marketing, you’ve likely heard of the Facebook Pixel, the Google tag, and equivalent browser-side tracking methods.
+
+                These methods rely on a piece of code that you install on your website or app. When a prospect clicks through from a platform, this piece of code
+
+                established an identity for that prospect that carries over from the platform
+
+                listens to the “conversion events” that happen on your website or app, and
+
+                sends back information to the platform to about whether the prospect converted or not
+
+                This method of tracking has suffered from several gaps:
+
+                Ad blockers prevent this browser-side code from running
+
+                If the prospect visits on one device but converts on another device, the code has no way of tying those two events together
+
+                If the prospect ONLY allows strictly necessary cookies, these pixels don’t work
+
+                Conversion API. This is a relatively new evolution in tracking. Because of the gaps in pixel- or tag-based tracking, major ad platforms have launched new server side tracking APIs called Conversion APIs or CAPI in short. This is a piece of code you install on your server (as opposed to on your website) to send data back to the ad platform without relying on what’s happening on your website. When you send data back using CAPI, you have to send some identifier (e.g. email, phone) in a hashed (anonymous) way. Then, the ad platform attempts to match that identity to their database. Meta, Twitter, LinkedIn, Pinterest, TikTok, and Spotify — all support CAPI.
+
+                CAPI has some gaps too:
+
+                While CAPI allows matching your first party conversions with the ad platform’s database, it’s possible those conversions came from another ad platform or organically.
+
+                Your privacy policy and your industry regulations might prevent you from sharing any and all data you want using CAPI.
+
+                As of 2024, the platforms that support both types of tracking will often model on top of both sources to attribute conversions to specific campaigns. This is usually a black box.
+
+                Common Mistake
+
+                Some marketers believe the native attribution / conversion reporting at face value. While there’s no nefarious intent from ad platforms, it’s important to recognize that there’s no cause and effect established in these tracking methods. These are behavioral analytics tools.
+
+                Tip
+
+                CAPI has advantages beyond measurement/tracking. It also helps the ad platform find more prospects who are similar to your converted customers. Wherever possible, please use CAPI or other server-side tracking for that reason alone.
+            What is multi touch attribution (MTA)?
+                .Touch-based attribution has been around since digital advertising platforms emerged as an alternative to offline ads in the early 2000s. A “touch” here references the events captured by either the pixel-based or the CAPI-based integration described in the previous step.
+
+                By now, three different touch-based attribution models have emerged:
+
+                First-touch - attribute credit solely to the initial digital interaction
+
+                Last-touch - attribute credit solely to the final digital interaction before conversion
+
+                Multi-touch - attempt to measure the contribution of each digital channel
+
+                First-touch and last-touch attribution models have limitations because they don't capture all touch points on the customer journey. Some vendors introduced multi-touch attribution models, which they claim provide a more holistic view of the sales funnel. In the last few years, new variations of multi-touch attribution have come to market.
+
+                Time decay models are similar to regular multi-touch models but assign a weighting that decreases over time as the customer's journey progresses.
+
+                U-shaped and W-shaped attribution models emphasize the first and last touchpoints, respectively, to give credit where it's due for influencing a customer's decisions.
+
+                Custom attribution — some software vendors promise models to match the specific needs and objectives of customers.
+
+                ML-based models — some vendors have used Markov Chains and Logistic Regression on top of these multi-touch models.
+
+                There are several gaps in these attribution methods:
+
+                They are structurally biased against indirect response digital channels. Channels like YouTube, Instagram, Connected TV will always be under-represented because they don’t generate a “touch” but still cause you to search for the brand on Google.
+
+                They can't handle offline channels. Channels like events, out of home (billboards), and direct mail will always be missing from these models because they aren’t digital in nature in the first place.
+
+                They don’t help you establish the cause and effect relationship between marketing and sales. Did the touch cause the conversion? Or, did the touch happen in the path towards conversion which started through another offline / non-direct response channel?
+
+                Common Mistake
+
+                There’s nothing wrong with tracking clicks, touches, or taps. The mistake is assuming a cause and effect relationship between those touches and sales. If you’re adopting MTA, remember this logical fallacy and account for it by adding other methodologies that correct for it.
+
+                Tip
+
+                Many teams choose to use MTA as the starting point. They, then, layer on multipliers for each channel to fix the gaps in MTA. These multipliers come from other measurement models in this guide.
+            What is self-reported attribution?
+                There are multiple names for this method. Self-reported attribution. Post purchase survey. How did you hear about us (HDYHAU) surveys. All of these describe the same thing — asking prospects how they heard about your product/service.
+
+                Depending on the length of the sales cycle and steps in buyer journey, you can choose to ask a single or a set of questions to that prospect. For example,
+
+                On an ecommerce website, it’s common to see these at the end of the purchase flow.
+
+                On business SaaS websites, it’s common to see these on the “book a demo” form.
+
+                Because this method doesn’t rely on tracking clicks, touches, or taps, it’s free from a lot of the challenges that touch based attribution faces. However, it has its own set of problems.
+
+                Recency bias. This is a cognitive bias that favors recent events over historic ones; a memory bias. Recency bias gives "greater importance to the most recent event", such as the final lawyer's closing argument a jury hears before being dismissed to deliberate.
+
+                Lack of causal link. Just like touch based attribution, there’s no inherent causal relationship between this method and eventual sales. It’s entirely possible that someone would have converted even if they didn’t hear about your product/service from the channel they mentioned.
+
+                Common Mistake
+
+                You’ve likely come across a survey like this online. They are prone to the same issues as other surveys. For example — not randomizing the choices, pre-determining the choices rather than open text entries, asking for it too early in the journey making it less predictive of eventual sales.
+            What is marketing mix modeling?
+                Marketing Mix Modeling (MMM) is a type of statistical analysis that provides insights into the effects of marketing activities on sales performance. MMM tackles all types of marketing channels — indirect marketing channels (e.g., paid social, video) and offline channels (e.g. TV) in addition to digital direct response (e.g. search engine advertising).
+
+                MMM starts by interpreting several years of historical marketing and sales data to find a statistical correlation between each marketing channel and your chosen target metric (e.g. sales). It then splits your target metric into the baseline (sales without any marketing investments) and the estimated incremental impact from marketing. It does so at both the overall level and at the channel/strategy/campaign level depending on the granularity of the source data. Finally, it creates a statistical model that enables both historical exploration and predictive forecasting.
+
+                The inputs for MMM include impressions or proxies of impressions for each channel (or campaign). Gathering impressions for digital channels is straight forward. For others, you’ll have to get creative. For example, for events, you might want to pick event registrations over time. For out of home, you’ll have to work with your agency to collect estimated foot traffic, and so on.
+
+                Some practitioners use cost as the input rather than impressions because cost data is often easier to access, normalize, and validate. This naturally biases against channels that may not have variable cost (e.g. lifecycle or earned media) which may or may not be relevant for your business.
+
+                MMMs have limitations too:
+
+                    While they can be great for top down and broader analyses, they aren’t ideal for day-to-day real-time monitoring and tweaking. It’s a separate
+
+                Common Mistake
+
+                Remember that correlation is not causation. MMM is a correlational analysis and shouldn’t be used to make causal statements.
+
+                Tip
+
+                MMMs are specialized and deep domain. They require significant investment and commitment to build and maintain. Make sure your data science team has the right skills and capacity to lead the execution along with your marketing analytics and marketing leaders.
+            What is incrementality testing?
+                Controlled experiments are the most scientific way to establish causality. A controlled experiment is a scientific test done under controlled conditions, meaning that only certain elements are changed, while all others are kept constant. This is done to reduce the potential for bias or error in the results. It also helps to ensure that any changes in the results are due only to the elements that were changed.
+
+                In marketing we use controlled experiments to test the effectiveness or efficiency of a channel or a campaign. While experimentation has become a standard practice in product and growth teams, the same can't be said about marketing experiments. We think this is a missed opportunity.
+
+                Incrementality testing is a marketing specific term for controlled experiments.
+
+                Generally, we see five common types of hypotheses in marketing experimentation:
+
+                    Increasing or decreasing spend on a specific channel
+
+                    Investing in a completely new channel
+
+                    Testing a new campaign (creative, audience)
+
+                    Testing a new bidding strategy
+
+                    Testing a new price/offer
+
+                It’s important to remember that incrementality testing is not truly controlled experimentation. Here’s why. In marketing, it’s nearly impossible to split your audience into comparable control and test buckets like in controlled experimentation because you don’t own the surface you’re experimenting on (e.g. LinkedIn or Snapchat). This is where data science comes in to create somewhat comparable buckets (e.g. using Geographical regions) and apply statistical methods to compare the differences in those buckets over time.
+
+                It’s important to remember that incrementality testing provides point in time results which means it’s only valid for the time period you ran it for. This increases the burden on your team if this is the sole methodology you’re following.
+
+                Common Mistake
+
+                Incrementality testing requires lots of preparation to develop the hypothesis, find practical but correct ways to split your audience, and aiming for a high enough effect to be valid. Just getting started without sufficient prep leads to wasted money and time.
+            Summary of pros and cons of each
+                The following table summarizes the comparison of the various methodologies. While there are limitations in nearly all of them, some check more boxes than others. More than anything else, it’s important to know about these attributes as you decide which methodology to follow.
+            Recap
+                As you embark on the journey to improve marketing measurement at your company, remember to start with aligning your stakeholders on the questions you want to answer, think about the different methodologies available to you based on the skillset and capacity of your team, and only then commit to a path.
+
+                It’s essential to find something that’s practical but also helps you understand causality. Without that, you might as well not do measurement.
+        Identifying the right metric for marketing measurement
+            Overview
+                Your executive leaders want to know how marketing contributes to sales growth. Most marketing leaders use a simple The most Marketers often suffer from distrust in marketing data and constant second-guessing from executive and cross-functional partners. Marketing measurement has either been inaccurate, unaffordable, or too much of a black box. This guide will help you understand your options and make the right choice to set you up for sustainable growth.
+
+                Model your business
+
+                Decide the right target metric(s)
+
+                Choose the right secondary metrics
+
+                Recap
+            Model your business
+                Creating a visual graph of the buying journey is a crucial first step in understanding and optimizing the path from marketing efforts to revenue generation. This graph serves as a comprehensive map, illustrating the flow of interactions and transactions from initial engagement to final conversion. Here's how you can expand on each component to ensure clarity and alignment across teams:
+
+                All Marketing Channels: Identify and map out every touchpoint where potential customers interact with your brand. This includes digital channels such as social media, email marketing, search engine optimization (SEO), pay-per-click (PPC) advertising, as well as offline channels like events, print media, and word-of-mouth referrals.
+
+                All Steps or Actions for Engagement: Outline the various stages a prospect moves through as they progress along the buying journey. This may encompass awareness, consideration, decision-making, and post-purchase stages. Include specific actions or touchpoints such as visiting the website, downloading content, requesting a demo, making a purchase, and providing feedback.
+
+                Different Types of Prospects or Customers: Segment prospects and customers based on characteristics such as new or repeat buyers, demographic attributes, purchase history, and engagement level. Understanding these segments helps tailor marketing efforts and communication strategies to specific audience needs and preferences.
+
+                Interactions Between Marketing, Sales, and Partners: Highlight the intersections and handoffs between marketing, sales, and partner channels throughout the customer journey. This could involve lead generation by marketing, lead qualification and nurturing by sales, and collaboration with external partners or affiliates. Visualizing these interactions ensures seamless coordination and alignment across teams.
+
+                Other Large Factors Impacting Revenue: Consider external factors or variables that influence the revenue generation process. This might include market trends, competitive landscape, economic conditions, product innovation, pricing strategies, and customer feedback. Incorporating these factors provides context and helps anticipate potential challenges or opportunities along the buying journey.
+
+                As you develop the visual graph, involve key stakeholders from operations, analytics, strategy, and sales teams to ensure a holistic understanding of the business model. Collaboratively review and refine the graph to reflect each team's perspective and insights. This alignment fosters a unified approach to optimizing the buying journey and maximizes the effectiveness of marketing efforts in driving revenue growth.
+
+                Common Mistake
+
+                It’s common for marketers to jump to pick a metric without really thinking deeply about the entire business model and understanding the inputs and outputs.
+
+                It’s also common for many businesses to not have a well documented business model graph that everyone has aligned on.
+
+                Tip
+
+                A best practice is to pretend to be a prospect (or engage a mystery shopper/buyer) and go through the entire purchase journey to document the process. This can also be aided by a qualitative research study.                      
+            Decide the right output metric(s)
+                A target metric that measures your marketing department’s impact on the business must meet two requirements: it should primarily be affected by your marketing activities—not other factors—and it must not lag your marketing activities by a long time-frame.
+
+                Beyond these criteria, your target metric must also be a KPI your executive leaders understand and value. Otherwise, it will be tough to create persuasive reporting and secure budget increases down the road.
+
+                It’s directly informed by your marketing activities
+
+                Remember learning about controlled science experiments back in school? You only change one factor when testing so you know what’s responsible for the results.
+
+                By the same logic, your target metric isn’t helpful if factors outside of marketing are influencing it. You want a KPI that’s primarily affected by your marketing activities.
+
+                Say you choose “meetings booked” as a target metric, but the process by which leads set up meetings is outside marketing’s control. Your team creates campaigns that guide potential customers to a demo form page. However, a sales rep must manually email them after that point to ask about their availability. The speed of the rep’s reply and their message’s tone all impact whether the potential customer will set up a meeting.
+
+                Now imagine the same scenario but with a self-serve meeting booking process. In this case, the number of meetings booked is a valid target metric because it entirely depends on your marketing team’s efforts—specifically, whether you’re directing them to the demo form page and whether the campaign and page encourage demo sign-ups.
+
+                It responds quickly to your marketing activities
+
+                When you run a marketing campaign, you’re in trouble if you have to wait six months for your target metric to respond. You’re spending money every day on that campaign, so you want a measurement that shows relatively quickly what you need to adjust.
+
+                Ideally, the target metric offers insights about your marketing in 30 days or less. Let’s consider a high-consideration Enterprise SaaS product. “Qualified website traffic” or “Number of leads” could both serve as your target metric since they’re likely to be impacted within the first few weeks of any marketing activity. In contrast, those visitors and leads might take months to convert to pipeline or closed sales—making them unreasonable target metrics.
+
+                That isn’t to say you don’t need to measure the down-funnel conversion rates from your marketing activities. For example, it’s critical to monitor the conversion of leads to revenue, while remembering there are several factors that may be outside of your marketing team’s control.
+
+                It aligns with your executive leadership’s goals
+
+                All too often, marketing leaders pick target metrics that only resonate with their department. A CMO is excited because their click-through rate is increasing month over month, but their CEO doesn’t understand how that change helps the business.
+
+                Don’t waste your energy on misaligned marketing. If you pick a target metric that executive leadership doesn’t care about, you’re going to have a hard time carrying influence and increasing your budget.
+
+                However, getting buy-in doesn’t mean choosing the first target metric your CEO wants. They may suggest tracking sales because that’s what they want to increase, but as discussed blunt metrics like this don’t accurately reflect your marketing results.
+
+                Instead, monitor the conversion rate alongside your target metric to show your CEO and board how it positively impacts the business. Say you want to focus on generating qualified traffic, but your executive leaders don’t see how that metric contributes to sales. Get aligned by tracking the percentage of qualified traffic that leads to a sale.
+
+                As a marketing leader, one of your key responsibilities is to educate your executive peers on how marketing really works and how you can measure its impact on the business.
+
+                It fits your sales cycle length
+
+                Your business’ sales cycle directly influences your marketing team’s responsibilities and, in turn, target metrics. If your sales cycle is short—less than a month—your team will play a critical role in converting prospects. Focus on a bottom-funnel target metric like “free trial sign-ups” to focus your marketing initiatives.
+
+                On the flip side, your team will be responsible for generating awareness and leads if your company’s sales cycle exceeds a month. Prioritize top-of-funnel metrics—like increasing traffic—to show how you’re laying the foundation for eventual conversions.
+
+                Common Mistake
+
+                It’s common for marketers to succumb to pressure and just pick a metric like sales. Doing this if/when you don’t have full control over the factors that might impact that metric is dangerous.
+
+                Another common mistake is to pick way too many metrics. This leads to confusion and a feeling of overwhelmingness in the team where folks don’t know which metric to really focus on.
+
+                Tip
+
+                A best practice is to lay out the pros and cons of the various metrics in clear objective terms. Align with your marketing and executive leadership before settling on a metric.          
+            Choose the right secondary metrics
+                In addition to selecting a primary target metric, it's imperative to incorporate secondary metrics that act as quality indicators, ensuring optimization towards eventual sales or revenue.
+
+                Consider an ecommerce scenario: solely focusing on the quantity of new units sold might mask underlying issues if the average value per unit isn't increasing proportionally. In other words, while your marketing efforts may be boosting sales volume, they could be driving lower-value transactions, potentially impacting overall revenue growth. Therefore, supplementing new units sold with metrics like average order value or customer lifetime value provides a more comprehensive understanding of your marketing effectiveness and its impact on revenue generation.
+
+                Similarly, in the context of a consumer SaaS subscription model, concentrating solely on new customer acquisition metrics might overlook critical aspects of business sustainability. It's crucial to complement acquisition metrics with measures such as retention rates and factors like payment fees to accurately gauge the lifetime value of new users. By considering these additional metrics, you gain insights into customer loyalty, revenue stability, and the overall health of your subscription-based business model.
+            Recap
+                Identifying the right target metric is one of the most important things you’ll do. Start by creating a map of the buying journey and collaborate with your cross-functional teams for alignment. Once you have a good map, choose target metrics aligned with marketing activities, executive goals, and sales cycle length. Finally choose and monitor secondary metrics like retention rates and customer life-time value to make sure you’re not missing anything.
+    Finding Incrementality 
+        Set up a marketing mix model (MMM) for your business
+            Overview
+                We'll explore the ins and outs of MMM, from what it is, how it works, what data is required, and how it can be used to optimize your marketing investments. By the end of this guide, you’ll go beyond the basics and be in a great position to lead the adoption of this methodology at your business, eventually helping you make better decisions about your marketing investments.
+
+                Why is MMM preferred over MTA?
+
+                Collecting the right data
+
+                Building and interpreting the results of an MMM
+
+                Actions MMM can drive for your business
+
+                Recap
+            Why is MMM preferred over MTA?
+                Many marketers rely on touch-based attribution to answer these questions. However, as we discussed in Pick the right marketing measurement methodology(opens in a new tab) guide, this approach is highly limited and unreliable.
+
+                This is where MMM comes in. It's one of the only marketing measurement methodologies that are based on proven statistics. Through MMM, we can gain insight into which channels drive the highest ROI, and forecast future performance of campaigns and initiatives.
+
+                There are three reasons it's better than touch-based attribution to answer these questions:
+
+                Universal. MMM can tackle indirect marketing channels (e.g., paid social, video) and offline channels (e.g. TV) in addition to digital direct response (e.g. search engine advertising).
+
+                Future proof. Unlike touch-based attribution, MMM doesn't suffer from the impact of privacy changes.
+
+                Unbiased. MMM is free of bias towards any specific marketing channel, instead of touch-based attribution, which favors channels that generate digital touches.
+            How does MMM work?
+                At its core, MMM is an advanced statistical analysis. In recent years, machine learning techniques have further improved their strength and accuracy.
+
+                MMM starts by interpreting one to two years of historical data to find a statistical correlation between each marketing channel and your chosen target metric (e.g. sales). Depending on whether you have data on other variables (e.g., price, competition, or macro-economic data), it can also find the correlation between those variables and your target metric.
+
+                It then splits your target metric into the baseline (sales without any marketing investments) and the estimated incremental impact from marketing. It does so at both the overall level and at the channel/strategy/campaign level depending on the granularity of the source data. Finally, it creates a statistical model that enables both historical exploration and predictive forecasting.
+
+                What is correlation? Imagine you have two friends, let's call them Alice and Bob. Now, let's say whenever Alice is happy, Bob tends to be happy too. And when Alice is feeling down, Bob's mood also tends to dip. In this scenario, we could say there's a correlation between Alice's and Bob's moods.
+
+                Correlation is like a measure of how two things relate to each other. In statistics, it's often used to see if there's a connection between two sets of data. If one thing tends to go up when the other goes up, or down when the other goes down, they're said to be positively correlated. If one thing tends to go up when the other goes down, or vice versa, they're negatively correlated. And if there's no clear pattern, then they're said to have little or no correlation.
+
+                For instance, in weather, there's often a positive correlation between temperature and ice cream sales. When it's hot, more people tend to buy ice cream. That's a simple example of positive correlation.
+
+                On the other hand, there might be a negative correlation between the amount of time someone spends exercising and their weight. Typically, the more someone exercises, the lower their weight might be.
+
+                So, correlation helps us understand how two things might change together or in opposite directions.
+
+                Common Mistake
+
+                It’s common for some to mistake MMM as causal. Correlation is not causation. At the end of the day, MMM or any other model is simply an estimate of what’s happening in the real world. It’s best to use the insights from MMM to inform experimentation rather than making conclusive decisions right away.
+            Collecting the right data
+                Once you've picked a target metric, you need to start collecting all the marketing and other variables that may have an impact on that target metric. The data you use for MMM will have a much bigger impact on the results you get than the model itself.
+
+                Consider all your paid, owned, and earned marketing channels. E.g., advertising (online and offline, brand and performance), events, organic social, email, content marketing, sales outreach, partners.
+
+                Start with one input metric per channel, but consider merging or splitting them as you iterate. This decision should be based on the underlying marketing strategy. For example, it's possible you have both audience building (reach focused) and conversion (activation-focused) ads on Facebook. In this case, it's useful to split those into separate input metrics.
+
+                Collect two data points for each input metric - impressions and costs. We recommend using impressions as the core input metric. Costs are used for all the return on investment calculations. In some cases, e.g., where impressions data isn't unavailable, it's possible to use cost data in the place of impressions data.
+
+                Collect at least two years of data with daily or weekly aggregation. Monthly aggregations reduce the number of data points and will necessitate a longer period (four to five years).
+
+                In addition to your marketing input variables, consider including other variables that might impact your target metric. For e.g., a financial services firm might want to include interest rates and an ecommerce firm might want to include an index of prices. Think deeply about potential relationships between those variables and your target metric before including or excluding them.
+
+                For advanced businesses with multiple geographies, products, or brands, it's worth developing multiple models to get a more fine grained understanding of marketing investments and their impact on your target metric.
+
+                In conclusion, accurate, comprehensive, and up-to-date data is vital for effective Marketing Mix Modeling. In today's environment, with a modern data stack, it's possible to automate data pipelines to ensure near-real-time data collection.
+
+                Common Mistake
+
+                Often teams add inputs representing activities that may have happened after the target metric. For example, if an email is sent out after the first order is placed on an ecommerce website, you shouldn’t include that volume of emails as an input in the model for new customers because the email can’t possibly have caused the order.
+
+                Tip
+
+                Please consider setting up automated data pipelines with your data engineering and analytics team to make this step easier. Tools like Fivetran and Funnel make this relatively easy and the automation allows you to refresh your model whenever you want.
+            Building and interpreting the results of an MMM
+                Once you've collected all the data, it's time to start building the model. Given the technical nature of this step, it's best left to a data scientist or a marketing analyst with prior experience with Marketing Mix Modeling. Having said that, with recent advances in this technology, it’s more accessible than ever before. So, feel free to try it out on your own using the steps below.
+
+                Even before the actual process of model building starts, you'll want to run a variety of checks on your source data to ensure the input data lends itself well to this exercise. For example, you want to check for multi-collinearity, which means two or more of your marketing channels are highly correlated. Multi-collinearity makes it harder to detect the differences between the channels that are correlated themselves and might require you to group those channels before modeling. Another example is conducting outlier detection and removal.
+
+                We're finally ready for the modeling. There are various data science techniques and open source libraries (Google's LightweightMMM, Meta's Robyn, Uber's Orbit, PyMC Marketing) that can be good starting points.
+
+                Assessing the performance of a marketing mix model is critical for gaining an accurate understanding of its effectiveness. We recommend using a variety of ways to interpret how well the model "fits". Fit is a way to understand how well the model predicts the target metric.
+
+                Mean absolute percentage error (MAPE) is a good yardstick for this assessment. It represents the average of the absolute percentage errors of each entry in a dataset to calculate how accurate the predicted quantities were in comparison with the actual quantities.
+
+                Another best practice is to use a holdout or “out of sample” period where you test the model’s prediction against the actually observed data. This allows you to calculate a MAPE for that holdout period and test whether your model has high or low predictive power.
+
+                The process doesn't stop there. If your MAPE is relatively high, we recommend studying the results and the raw data to find ways to improve your model.
+
+                    Review your target metric with a cross-functional team of marketing, sales, and finance teams to brainstorm other ways to explain this observation.
+
+                    Look for patterns in your residuals, which are calculated by excluding your predicted outcome metric from the actual outcome metric. — Do they spike around the holidays? — Are they higher for days where you spend more / less on a given channel?
+
+                    Come up with ideas to test — Adding extra variables that can explain the residuals might help — Merging / splitting media channels
+
+                Tip
+
+                Please consider setting up automated data pipelines with your data engineering and analytics team to make this step easier. Tools like Fivetran and Funnel make this relatively easy and the automation allows you to refresh your model whenever you want.
+            Actions MMM can drive for your business
+                At their core, MMMs help you estimate the incremental impact of your marketing investments — at an aggregate or granular level depending on how you structured your inputs. This enables you to take immediate action to grow your business:
+
+                A. Calculate the ROI by channel or campaign and consider which channels you should double down on and which channels you should pull back in.
+
+                B. Form hypotheses for experimentation which we’ll cover in more detail in other guides.
+
+                C. Develop forecasts for future periods which we’ll also cover in more detail in other guides.
+            Recap
+                Marketing Mix Modeling (MMM) is favored over touch-based attribution because it offers proven statistical methods, unlike the limited and unreliable touch-based approach. MMM provides insights into ROI across various channels, including digital, offline, and indirect ones like social media and TV. It's superior due to its universality, resilience to privacy changes, and lack of bias towards specific channels. MMM works by analyzing historical data, identifying correlations between marketing channels and target metrics, and creating models for both exploration and forecasting. Despite its power, it's crucial to remember that correlation does not imply causation, and MMM should guide experimentation rather than definitive decisions.
+        Run an incrementality test
+            Overview
+                Experimentation is the only truly causal method. No other measurement methodology finds causal links between your marketing investments and your business outcomes. When combined with with Marketing Mix Modeling, it enables you to have both always-on long term measurement and point-in-time experimental analyses.
+
+                Why run experiments?
+
+                Identify hypotheses
+
+                Types of experiment methods
+
+                Interpreting results
+
+                Recap
+            Why run experiments?
+                While experimentation has become a standard practice in product and growth teams, the same can't be said about marketing experiments. This is a missed opportunity. There are clear and strong reasons for every marketing team to invest in experimentation.
+
+                Marketing Mix Modeling is able to estimate incrementality and is a robust alternative to touch-based attribution to measure return on investment. However, it has one gap. It’s based on correlation and not causation. We all know that the two aren’t the same.
+
+                Controlled experiments are the most scientific way to establish causality. In combination with Marketing Mix Modeling, experiments provide a strong foundation to understand and communicate the incremental sales generated through marketing investments.
+
+                A controlled experiment is a scientific test done under controlled conditions, meaning that only certain elements are changed, while all others are kept constant. This is done to reduce the potential for bias or error in the results. It also helps to ensure that any changes in the results are due only to the elements that were changed.
+
+                In marketing we use controlled experiments to test the effectiveness of a channel or a technique. but they're also commonly used in other fields, such as when testing a new drug or validating a scientific hypothesis.
+
+                Experiments are a useful tool often, but there are two scenarios where they’re your only practical option:
+
+                When you have no historical data on a specific channel or strategy, making correlational analyses impossible, and
+
+                When you have a need to generate very precise and certain answers
+
+                Common Mistake
+
+                It’s common for teams to use the word experiment loosely. “We tested that and it didn’t work” or “We ran an experiment and it showed great results”. There is a scientific meaning to the word experiment and without a proper control, it wasn’t a test or experiment.
+
+                It’s also not necessary to test everything. Some times, there’s no way to construct an experiment and in those cases, trying to apply experimentation is false precision. Exercising judgment in those cases is not a bad thing.
+
+                Tip
+
+                The best teams maintain a live roadmap of experiments, just like product teams and one of their KPIs is the velocity and volume of experimentation. This ensures you’re learning at the fastest pace possible and improving growth continuously.
+            Identify hypotheses
+                The starting point for a successful marketing experiment is to have a clearly defined hypothesis. A hypothesis is an assertion based on research and data and should be specific, measurable, and testable to yield meaningful results.
+
+                Developing hypotheses starts with understanding the problem you're trying to solve or the opportunity you're trying to capture. You can use data, user research, and customer feedback to identify these. Insights from Marketing Mix Modeling are a great source of hypotheses that can be validated further with experimentation. From there, you need to prioritize based on ideas that show promise or have the most room to help you grow.
+
+                Generally, these are five common types of hypotheses in marketing experimentation:
+
+                Increasing or decreasing spend on a specific channel
+
+                Investing in a completely new channel
+
+                Testing a new campaign (creative, audience)
+
+                Testing a new bidding strategy
+
+                Testing a new price/offer
+
+                It's also important to consider the cost, time, and effort associated with running an experiment before finalizing your hypothesis. Experiments require careful planning and often involve collecting data beforehand to measure any changes accurately after implementation.
+
+                Finally, hypotheses must be easily measurable so you can draw conclusions from them when analyzing data from your experiment. This means identifying key performance indicators (KPIs) such as impressions, new customers, or sales that'll help you track progress over time and determine if your experiment was successful or not.
+
+                What are the minimum requirements for a good marketing experiment hypotheses?
+
+                Clear definition of the treatment you want to apply to the audience
+
+                E.g. Audience should receive YouTube ads.
+
+                Minimum effect you want to be able to detect
+
+                E.g. 10% lift in traffic as a result of being exposed to YouTube ads.
+
+                Analyses of past trends
+
+                E.g. our baseline traffic over the last X months is 100k uniques per week.
+
+                Target cost per visitor
+
+                E.g. we’re comfortable with a cost per visitor of $0.1 per incremental visitor.
+
+                Control vs. Test definition
+
+                E.g. we’ll only run YouTube ads for a test audience and compare against a control audience.
+
+                Common Mistake
+
+                Many marketers rush into execution without doing the necessary math to define a good and valid hypothesis. They then have trouble figuring out whether their experiment worked.
+
+                Many teams don’t do the math on the required budget or time to detect the effect they want to see. Aiming for higher percentage of effects is easier to detect using these tests.
+
+                Tip
+
+                Just like product teams have embedded analysts to help with a/b testing definitions and analyses, it’s critical for marketing teams to have embedded marketing analysts who have the skills and capacity to support experimentation.
+            Types of experiment methods
+                There are two primary methods of experimentation available, each with its own set of advantages and drawbacks.
+
+                Platform A/B Testing
+
+                On-platform testing consists of two flavors: Conversion Lift from Google and Meta, and A/B testing on each marketing platform (e.g., LinkedIn, emails, etc.). In Conversion Lift, the ad platform creates a control and test group automatically and serves your ad to the test group only. You then upload your conversion data (e.g. through Conversion API) and rely on the ad platform to compare impact for you. Platform A/B tests provide an easy way to test variations but come at the cost of handing over full control to the platform.
+
+                The primary advantage of using either of these capabilities is their ease of implementation. However, a disadvantage is the lack of transparency regarding the experiment setup. Additionally, due to the individualized methodologies of each platform, one must become familiar with N distinct approaches, thereby raising the risk of errors.
+
+                Geo Testing
+
+                Geo-based testing (aka Matched Market Tests aka Holdout Testing) helps marketers test their hypotheses in real-world environments by exposing a particular population to an experiment while keeping other populations as controls. Advanced teams can use a synthetic control approach, which uses machine learning to identify and synthesize multiple regions to form your control and test groups. This approach provides the highest accuracy and least uncertainty in the results you can observe.
+
+                The biggest advantage of using geo-based testing is that it generally works for any media channel. Another benefit is that it’s ad-platform agnostic. The biggest disadvantage of geo-based testing is that it requires you to develop the necessary statistics skillset on your team and collect geo-level data to setup the test.
+
+                For channels without geo-targeting capabilities (e.g. podcast ad reads), you have to rely on pre-post type of tests where you apply ML models to interpret the effect of your advertising on our target metrics.
+
+                There are various open source libraries for your marketing analyst. Geo Lift by Meta, Market Matching and Causal Impact by Google are two popular ones. These libraries help you design the test and also analyze the results of the test.
+
+                Common Mistake
+
+                Many marketers incorrectly assume that running an a/b test provided in platforms is sufficient. While those tests help you identify which ad (or email) variant is generating more impressions or clicks, they say nothing about the incremental impact of those variants on your target metric. Without connecting your marketing tests all the way to the target metric, your a/b testing may be misleading you.
+
+                Tip
+
+                Most marketers don’t have reliable geo-based meta data associated with their output metric. This prevents the use of geo-testing because you can’t isolate the effect of any channel or campaign by geo. Even if you’re early in your journey, set up geo data for your output metric.
+            Interpreting results
+                Whether you use native Conversion Lift (where available) or Geo Testing, interpreting results of experiments requires you to think in terms of probabilities.
+
+                Conversion Lift Example
+
+                The image below shows you the output from a Conversion Lift test on Meta. Since this is a probabilistic model, it has some level of uncertainty. So, you’ll always get a range of possible outcomes and based on your target cost/lift, you can see the level of confidence you can have in the results.
+
+                In this example, there’s only a 12 in 100 chance that your cost per incremental conversion is $150 or lower.
+
+                Geo Testing Example The image below shows you the output from a multi-channel Geo Lift experiment. It shows you the observed value of the target metric in the test region and three different “synthetic controls” which were based on an ML model of multiple control geographies. You’ll see that the test region is mostly above the control regions during the period of this test.
+
+                Common Mistake
+
+                There are lots of nuances in how to run and analyze these types of geo experiments. Teams need to make sure they leave enough time and room for iterating on the test set up and analysis.
+
+                These tests always come with some uncertainty and teams sometimes don’t know how to explain the results to their leadership. Learn to talk in probability.
+
+                Tip
+
+                It’s common for 7 out of 10 tests to fail. This number is based on the failure rate from top companies like Amazon, Booking.com(opens in a new tab), Microsoft, and Airbnb. Set expectations appropriately with your internal stakeholders and set an experimentation budget that’s evaluated different from your business as usual budget.
+
+                Results from Incrementality Tests can be fed back into MMM as a way to fine tune MMMs for more precise calculations and forecasting.
+            Recap
+                Experimentation in marketing is undervalued despite its standard practice in product and growth teams. It establishes causality scientifically and improves the precision of your marketing ROI calculations. It’s important to create well defined hypotheses and learn about all the ways in which you can run experiments. Marketers need to e well versed in statistics and probabilistic thinking to best understand and communicate results from these experiments. The best teams also set realistic expectations with their stakeholders on the success rate of experiments and align on a separate experimentation budget with their finance teams.
+    Forecasting Impact
+        Develop trustworthy marketing forecasts
+            Overview
+                In addition to all of their other responsibilities, every CEO and CFO cares deeply about forecasting their business results so they can plan ahead. While the responsibility for this usually lies on the finance team, it’s more important than ever for marketers to own and communicate the marketing forecast. It helps set expectations and builds trust with the finance team immediately.
+
+                Align with your Finance team on the need for a marketing forecast
+
+                Understand diminishing returns of marketing
+
+                Create scenario plans and forecasts
+
+                Recap
+            Align with your finance team on the need for a marketing forecast
+                Creating marketing forecasts is important for several reasons:
+
+                Resource allocation: A marketing forecast helps CMOs and CFOs allocate their resources effectively. By predicting your target metric for future periods, your marketing team can adjust your investments by channel, avoiding underutilization or overcommitment.
+
+                Budgeting and planning: Marketing forecasts assist in budgeting and financial planning. They provide insights into expected target outputs, allowing your CMO and CFO to set realistic goals and allocate marketing budgets accordingly. This helps in optimizing spending and maximizing return on investment (ROI).
+
+                Risk management: Forecasts help identify potential risks and opportunities in your plan. By analyzing trends and projecting future scenarios, businesses can proactively respond to market changes, competitive threats, and other external factors that may impact their performance.
+
+                Performance evaluation: Forecasts serve as benchmarks for evaluating marketing performance. By comparing actual results against forecasted figures, CMOs and CFOs can assess the effectiveness of their marketing strategies and tactics, identify areas for improvement, and make adjustments to their plans accordingly.
+
+                Stakeholder communication: Forecasts facilitate communication with stakeholders, including sales, product, and finance. They provide a clear picture of the marketing team’s expected performance and growth trajectory, fostering transparency and confidence among stakeholders.
+
+                Common Mistake
+
+                Many marketing teams build linear models, which implies a directly proportional change in marketing inputs and outputs. This is not how marketing works and also why a lot of marketing forecasts fail.
+
+                Tip
+
+                Your finance team will love you if and when you decide to build a marketing forecast. It will build trust and a shared view of marketing, like never before.
+            Understand diminishing returns of marketing
+                The previous two guides (Set up a Marketing Mix Model for your business and Run an Incrementality Test) provide the building blocks you’ll need for robust forecasting.
+
+                We all know that marketing doesn’t grow sales in a linear fashion. There are diminishing returns for every channel and strategy. For e.g., every dollar that you spend on Google Search brings in fewer and fewer incremental users to your website. Increasing bids and spending and expecting the same return as prior periods/spend is not wise.
+
+                So, the first step towards building a forecast is to understand the following:
+
+                What’s the incremental contribution of each channel?
+
+                In MMM, this is usually represented as the a coefficient that represents the relationship between the channel and the output metric (e.g. sales). These coefficients indicate the strength and direction of the influence each marketing element has on the outcome.
+
+                In Incrementality Testing, you see an observed value for your output metric in your test region and the relative lift in that metric over the control region.
+
+                What’s the shape of the diminishing return curve by channel and where are you on it?
+
+                In both MMM and in Incrementality Testing, you can observe the level of incremental sales as you increase or decrease spend in any given channel. This allows you to plot a curve of diminishing returns and observe where you are on that curve at any given time.
+
+                Here are some possible shapes of the diminishing return curves that you might observe.
+
+                Linear relationships indicate that advertising directly influences revenue, but such relationships are uncommon. If you observe a linear trend in a channel, it suggests insufficient data, limited testing duration, or experimentation with low investment levels that haven't reached saturation.
+
+                Convex curves typically exhibit a sharp rise initially, followed by a gradual tapering off. At the outset, advertising significantly boosts sales, but its effect diminishes over time until reaching saturation. This pattern is commonly observed in practice and serves as a reliable default assumption when constructing basic models.
+
+                A convex curve indicates that escalating investment leads to a disproportionate rise in KPIs. These curves are rare in marketing scenarios, suggesting either a considerable distance from saturation or the presence of inherent "economies of scale" within the channel, where performance improves as it approaches its peak.
+
+                Tip
+
+                These curves can be generated by analysts using the Marketing Mix Model you’ve already established. Over time, as you run several incrementality tests at different spend levels, you can also incorporate the results of those tests in these curves.
+            Create scenario plans and forecasts
+                The outputs from MMM, Incrementality Testing, and the related diminishing return curves will help you make budget allocation decisions for the upcoming months and quarters. There are three types of decisions you should consider:
+
+                Low incrementality + High costs —> Scale back + Experiment to find incrementality
+
+                Low incrementality + Low costs —> Experiment to find incrementality
+
+                High incrementality + High costs —> Experiment to lower cost
+
+                High incrementality + Low costs —> Experiment with spending higher
+
+                There should also be another truly experimental bucket of spend which is allocated towards finding new channels or strategies. For e.g., if the business has maximized existing channels and is considering expanding to Connected TV / Streaming, set side budget for running an incrementality test in that channel.
+
+                As you and your finance team settle on different scenarios, your MMM, which has been fine-tuned with experiments, can generate the related forecast to inform goals for future periods. These scenario plans can also be fed into overall financial forecasts for the business that include downstream metrics.
+
+                This is a highly repeatable and scalable process for both finance and marketing teams.
+
+                Common Mistake
+
+                One mistake is to try and forecast experimental channels when there’s no historical data on those channels by applying benchmarks from other companies or channels. This is a mistake. Instead, we recommend not forecasting anything from experimental channels and treating that as potential upside.
+
+                Tip
+
+                Instead of one scenario, consider having multiple scenarios. Marketing measurement is highly probabilistic and gives you a range of possible values. By accounting for the inherent uncertainty in these outputs, you can set better expectations. Your finance team is already attuned to setting best- and worst-case scenarios and will be supportive of this exercise.
+            Recap
+                Collaborating with your finance team to create marketing forecasts is essential for effective resource allocation and budgeting. It's important to understand diminishing returns in marketing channels, as not all spending yields equal results. By analyzing the shape of these returns, you can optimize your marketing budget efficiently. Generating scenario plans based on these insights helps in making informed decisions and setting realistic goals. Avoid the common mistake of forecasting experimental channels without sufficient data. Instead, focus on multiple scenarios to account for uncertainties. This collaborative approach between finance and marketing teams ensures a more strategic and impactful use of resources.

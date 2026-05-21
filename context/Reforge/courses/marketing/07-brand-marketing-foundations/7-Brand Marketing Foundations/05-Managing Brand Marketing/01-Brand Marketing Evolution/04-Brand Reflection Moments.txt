@@ -1,0 +1,95 @@
+In the last lesson, we discussed how to assess the scope of brand marketing changes needed.
+
+By revisiting brand strategy, we walked away able to determine if our brand marketing changes called for an update, refresh, or rebrand.
+
+These changes might be reactive, to triage growth problems, or proactive, to take advantage of a growth opportunity. In this lesson, we’ll focus on reactive signals; specifically, when brands feel threatened by external forces or feedback. We’re going to spend some extra time on this topic because it’s an area where brands commonly trip up.
+
+We often either see an overreaction, where brands rush to act and make the situation worse. Or, they attempt to de-escalate an issue that needs to be addressed head on.
+
+Brand marketers can play a critical role in influencing the appropriate response. We call these situations brand reflection moments. A brand reflection moment occurs when external criticism, customer complaints, or a company crisis threatens the longstanding viability of a brand. For example, when Kim Kardashian’s shapewear company launched as ‘Kimono’ in 2019, it was met with a barrage of negative reactions. Critics claimed the name was insensitive and cultural appropriation. Sensing a threat to the brand viability, Kim quickly relaunched the brand as ‘Skims’ and issued an apology. This response to a pivotal brand reflection moment put Skims on an incredible growth trajectory. By early 2022, a new funding round valued Skims at $3.2 billion.
+
+However, responding effectively to brand reflection moments is not an easy feat. And when the brand’s response is miscalculated, the results can be worse than doing nothing at all.
+
+For example, when the Consumer Product Safety Commission (CPSC) published a report that Peloton's treadmill was unsafe in 2021, the viability of Peloton's brand was threatened.
+
+Rather than course-correct, Peloton went on defense, issuing a statement calling the report “inaccurate and misleading.” But this was a misstep. With ample evidence of children being trapped, pinned, or pulled underneath Peloton's machines surfacing, their stock dropped about 20 percent. Peloton had to walk back their original response to this brand reflection moment. The company recalled the machines and apologized. CEO John Foley later told analysts, “We feel like we have some work to do to get back on the right side of the line with trust and safety, and let people know what we stand for." Between the initial CPSC warning and the recall, Peloton suffered sales losses valued at $165M  and lost $7.4B in market capitalization.
+
+The key to navigating these often highly-charged moments is to understand the gravity of the situation, and respond accordingly. Of course, this is easier said than done. Just ask Peloton. So, to set you up for success in these moments, we’ll identify the three types of brand reflection moments your company may face. Then, we’ll show you how to respond to these moments based on how much they threaten your brand’s viability. Let’s start with the types of moments you may face. Reflection moments come in three varieties: criticism, complaint, and crisis.
+
+During a criticism moment, your brand receives negative attention or disapproval. Many of those directing negativity towards your brand are often not even your core customers or users. Even so, the critics still hold the power to tarnish the reputation of your brand, and their external feedback may impact the purchase decisions of existing or prospective customers. Usually a brand’s response to a high-volume or widely-distributed form of criticism, like news stories, involves either a public statement or some action to highlight elements of the brand promise that discredit the criticism.
+
+For example, in the summer of 2022, The Guardian broke a news story alleging that Uber engaged in unfair lobbying practices in 2017 via the French Economy Minister at the time, Emmanuel Macron. The story quickly gained traction across news outlets and social media. However, in the face of this criticism, Uber did not waver. Instead, they released a statement doubling down on their 2018 rebrand, stating “We have not and will not make excuses for past behavior that is clearly not in line with our present values. Instead, we ask the public to judge us by what we’ve done over the last five years and what we will do in the years to come.”
+
+When companies are able to execute a well-calibrated response to criticism like Uber did, they can weather this criticism without having to make any brand marketing changes.
+
+Next, there are complaint moments. Complaint moments are more intense. They occur when a significant volume of current customers provide negative feedback around your brand or product.
+
+In many cases, the appropriate response will land closer to an update than a refresh, as brands look to demonstrate they care about their customers.
+
+When Wealthfront launched the Risk Parity product that we mentioned earlier in this program, they experienced a complaint moment. The feature was relatively pricey, and opt-out instead of opt-in. Wealthfront immediately heard from confused, unhappy customers. Josh says, “This product launch went against the three things customers valued in us: easy, conveiencent, and low cost.” As a result, Wealthfront wasn’t living up to their brand promise. In response to the customer complaints and negative press, Wealthfront made the product opt-in, and put out a press release and blog post apologizing.
+
+Finally, there are crisis moments. These moments in a brand’s life are intense. In a crisis moment, the continued existence of your brand is threatened, and negative attention is coming from many directions, including customers and the environment.
+
+Crisis moments are often most visible through huge spikes in churn. As a result, they always require a significant response.
+
+These moments will often lead to a refresh or rebrand. This is because your brand’s reputation will probably need to be repaired in their wake, and your brand strategy will need to change.
+
+As an example, consider when Uber lost users in 2017. We lightly discussed this incident earlier in the program, but now we’ll take a closer look. At this time, Uber removed surge pricing around New York’s JFK airport in response to a taxi strike. The strike was protesting a travel ban on Muslim-majority countries put in place by the US president, Donald Trump. Many saw Uber’s move as an attempt to undermine the taxi strike and capitalize on a political protest. The public reaction was swift and widespread. The hashtag #deleteuber [delete uber] quickly climbed to the top of social sites, 200,000+ riders left the platform, and a cascade of unfavorable press followed. The moment was a disaster, and was even reported as a reputational risk in Uber’s IPO filing 2 years later. Following this moment, Uber rebranded. They developed a new visual identity, including a new typeface, created a new logo, and emphasized their stance on security. They also replaced their CEO for a number of well-documented reasons in addition to this one.
+
+Given the dynamic nature of criticism, complaint, and crisis moments, defining which one you’re in should be a time-bound activity. The most important thing to remember in these scenarios is to make calculated and intentional moves. Josh says, “Calm and patience wins the day; you don't have to change for the sake of changing. You don't have to react for the sake of reacting.”
+
+So to help you determine if you’re facing criticism, complaint, or crisis, there are three variables you can consider: audience, action, and severity.
+
+Starting with audience, determine whether it’s a current set of customers or an external audience that is providing the feedback.
+
+Situations related to your current customers will either be complaints or crises, and situations related to an external audience are criticism until many current customers get involved.
+
+Next, consider the action that the audience is taking. This variable is meant to determine whether the situation has led to any measurable churn.
+
+In instances of high churn, you should consider the brand in crisis. In instances where significant churn is not observable, audience can help you determine whether you are in a complaint or criticism moment.
+
+Finally, consider severity. Severity seeks to understand the relationship between your audience’s actions and your brand’s promise, or what your brand has committed to deliver to its customers every single time.
+
+When that relationship is weak, then your audience is acting in response to something situational. It’s less about your brand failing to deliver on its promise, and more about other factors that are sparking negative feedback. However, when the relationship between your audience’s actions and brand promise is strong, then your audience is experiencing something visceral and acting in response to the fundamentals of your brand, such as the values your company is expressing or the quality of the products it’s releasing. Other times, the relationship between your audience’s actions and brand promise is moderate, and your audience is acting in response to something that falls between being situational and fundamental to the brand promise.
+
+Let’s revisit three of the examples previously mentioned in this lesson, and see how audience, action, and severity can help us identify which reflection moment these brands are experiencing.
+
+First, let’s look at the example of Uber’s unfair lobbying practices. Uber faced mostly external criticism during this moment, and they weren’t experiencing churn. Since the story broke after they had already made significant changes to their company, it was no longer related to their brand promise, so the severity was weak. Here, Uber was experiencing criticism.
+
+Next let’s look at Wealthfront’s Risk Parity example. Wealthfront was receiving negative feedback from customers, but they weren’t yet experiencing churn. While the Risk Parity feature was not in line with their brand promise, it was not tied to their core business, so the severity was moderate. In this case, Wealthfront was experiencing a complaint.
+
+Finally, let’s look at our #deleteuber example. The audience involved both customers and non-customers. Customers were abandoning the platform, and the blowback Uber received was compounded by a long trail of evidence suggesting this was not an isolated incident. This closely linked the moment to Uber’s brand promise, which meant the severity was strong. In this case, Uber was experiencing a crisis.
+
+It’s worth mentioning that brand reflection moments are not necessarily static—they can escalate if they are ignored or handled improperly. External criticism can become a complaint when the criticism resonates with current customers.
+
+Similarly, a complaint can become a crisis when customers’ complaints go unanswered, and they start to churn as a result.
+
+For example, in the summer of 2020, the online homegoods store Wayfair received significant negative publicity, stemming from a conspiracy theory that they were serving as a cover for human trafficking. The since-debunked myth was primarily spreading among non-customers and wasn’t causing customer churn. However, since it was related to Wayfair’s brand promise, the severity was strong. Wayfair was in a criticism moment, but because of the strong severity, the situation was unstable. Wayfair quickly released statements to news outlets to dispel the rumor. If they hadn’t acted decisively, the rumor could have spread to their current customers, who might have stopped shopping at Wayfair. In other words, the criticism could have quickly escalated into a complaint, and even a crisis.
+
+Once you understand whether you’re in a criticism, complaint, or crisis moment, and the risk of a moment escalating, you can determine what your action should look like. This means who in the company will participate in the response, including the role that brand marketing will play, and the likely outcome for your brand.
+
+During criticism moments, a PR or communications team will usually take the lead. As a brand marketer, your job is to make sure that elements of the brand that your team oversees, like assets and collateral, accurately reflect the public statements made by the PR or communications team.
+
+For example, Wayfair’s response to the criticism they received related to the conspiracy theory was led by a comms team. Brand marketing’s role was to update internal brand guidelines, which coached marketing channel owners on how to tailor the messages and copy that they were distributing. Specifically, marketers were instructed to QA for products with human-like names, as well as remove high-priced, industrial-grade items from B2C digital collateral.
+
+In response to criticism, you might implement an update. However, you may make no brand marketing change at all.
+
+We saw this in the earlier example about Uber and the criticism it received about past lobbying practices. In that case, no brand marketing change was required.
+
+Let’s now shift our focus to complaint moments. During these moments, PR also often leads the response with public statements. The role of brand marketing is to support relevant touchpoints so that assets and collateral are consistent.
+
+The brand marketing response will land closer to an update than a refresh as brands look to demonstrate they care about their customers. Because complaints also involve current customers, customer support and other customer-facing functions may also need to be primed on the issue and company messaging.
+
+Crisis moments typically require a heavy response, where a PR or communications team and executives lead the public-facing response. As the brand marketer, you can help by gauging the severity of the crisis and evaluating what adjustments—or more rarely, overhauls—to the brand strategy might be necessary to get the brand’s health back on track.
+
+A crisis will often lead to a refresh—or in extreme cases, a rebrand—as brands work to repair their reputation and regain the trust of their customers. But teams should never scramble to a rebrand, and should explore all other available options first. After helping the team explore viable options, brand marketers can implement quick changes to immediately manage the damage, and then outline a path forward for the longer term if the damage is more severe.
+
+Recall Uber’s 2018 brand refresh, which came on the heels of the massive outcry about strike-breaking and the #deleteuber trend. The company’s brand strategy and identity evolved to help customers understand the commitment the company had to evolving from the 2017 version of Uber.
+
+This concludes the Brand Marketing program.
+
+We began by focusing on brand distribution. We learned about how to select touchpoints and get buy-in for touchpoints, as well as how to evaluate the impact of brand marketing on driving business growth.
+
+Then, we focused on developing your brand strategy, and bringing your brand to life via identity and governance.
+
+And finally, we learned how to manage brand marketing changes and help your brand respond during difficult times. Thank you for joining us! We can’t wait to see what you do next.

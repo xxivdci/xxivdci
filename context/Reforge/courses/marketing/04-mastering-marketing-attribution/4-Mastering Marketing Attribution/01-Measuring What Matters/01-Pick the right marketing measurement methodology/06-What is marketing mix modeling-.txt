@@ -1,0 +1,19 @@
+Marketing Mix Modeling (MMM) is a type of statistical analysis that provides insights into the effects of marketing activities on sales performance. MMM tackles all types of marketing channels — indirect marketing channels (e.g., paid social, video) and offline channels (e.g. TV) in addition to digital direct response (e.g. search engine advertising).
+
+MMM starts by interpreting several years of historical marketing and sales data to find a statistical correlation between each marketing channel and your chosen target metric (e.g. sales). It then splits your target metric into the baseline (sales without any marketing investments) and the estimated incremental impact from marketing. It does so at both the overall level and at the channel/strategy/campaign level depending on the granularity of the source data. Finally, it creates a statistical model that enables both historical exploration and predictive forecasting.
+
+The inputs for MMM include impressions or proxies of impressions for each channel (or campaign). Gathering impressions for digital channels is straight forward. For others, you’ll have to get creative. For example, for events, you might want to pick event registrations over time. For out of home, you’ll have to work with your agency to collect estimated foot traffic, and so on.
+
+Some practitioners use cost as the input rather than impressions because cost data is often easier to access, normalize, and validate. This naturally biases against channels that may not have variable cost (e.g. lifecycle or earned media) which may or may not be relevant for your business.
+
+MMMs have limitations too:
+
+While they can be great for top down and broader analyses, they aren’t ideal for day-to-day real-time monitoring and tweaking. It’s a separate
+
+Common Mistake
+
+Remember that correlation is not causation. MMM is a correlational analysis and shouldn’t be used to make causal statements.
+
+Tip
+
+MMMs are specialized and deep domain. They require significant investment and commitment to build and maintain. Make sure your data science team has the right skills and capacity to lead the execution along with your marketing analytics and marketing leaders.

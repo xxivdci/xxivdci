@@ -1,0 +1,11 @@
+Many marketers rely on touch-based attribution to answer these questions. However, as we discussed in Pick the right marketing measurement methodology(opens in a new tab) guide, this approach is highly limited and unreliable.
+
+This is where MMM comes in. It's one of the only marketing measurement methodologies that are based on proven statistics. Through MMM, we can gain insight into which channels drive the highest ROI, and forecast future performance of campaigns and initiatives.
+
+There are three reasons it's better than touch-based attribution to answer these questions:
+
+Universal. MMM can tackle indirect marketing channels (e.g., paid social, video) and offline channels (e.g. TV) in addition to digital direct response (e.g. search engine advertising).
+
+Future proof. Unlike touch-based attribution, MMM doesn't suffer from the impact of privacy changes.
+
+Unbiased. MMM is free of bias towards any specific marketing channel, instead of touch-based attribution, which favors channels that generate digital touches.

@@ -1,0 +1,27 @@
+The How and When of Prioritization
+----------------------------------
+.By now, we know that growth marketers need to master the full spectrum of growth marketing levers, including unfamiliar and emerging channels, in order to effectively drive growth outcomes. Growth marketers then need to determine what the optimal marketing portfolio looks like, as well as when to use the tools at their disposal based on the company's objectives and investment approach. Channels, campaigns, and strategies differ in their ability to drive growth outcomes. On top of that, their effectiveness evolves over time, and they may be dependent on other marketing levers to drive optimal performance.
+
+- Our program collaborator Brittany Bingham approaches prioritization by taking a holistic perspective. She shares, "There is a hierarchy of specificity around how you scrutinize your growth marketing levers. At the very top of your hierarchy is making a go/no-go decision about whether different levers are still a priority or not. And at the bottom, there are the day-to-day optimization decisions. As a growth marketer, your job is to be able to pull up and make decisions at the top, while understanding how those decisions inform the work at the bottom.”
+
+So growth marketers need an approach for prioritizing, and re-prioritizing, their marketing levers over time. Doing so not only informs how they use their marketing levers to engage with users, but also how much they invest in each lever.
+
+But growth marketers often lack a framework for assessing which levers to prioritize, and how to adjust investment based on their current context and objectives.
+
+In the absence of a framework that helps growth marketers prioritize and invest in the right levers, there are three common problems that we often see. First, many growth marketers just replicate what their competitors are doing today, without considering their unique context or how they got to that end state. Second, growth marketers without a prioritization process can find themselves stuck in an endless cycle of adjusting spend across a pre-existing portfolio, instead of evaluating what the right portfolio should be from first principles and regularly re-assessing. And third, they cling to the work they know—optimizations—and spend their time micro-managing optimizations that members of their teams should lead, instead of investing time in prioritization decisions.
+
+In this section, we’ll walk through how and when to prioritize your growth marketing portfolio in order to best avoid these challenges. We’ll start with the how.
+
+Good prioritization is not formulaic. It looks at different attributes of channels, campaigns, strategies, and tactics, and identifies which are most important for your organization. Our prioritization process has four steps. The first step is to narrow levers down into a consideration set. This means removing levers that aren’t a good fit, and as such, aren’t worth further prioritization. Next, we’ll build a priority list by sorting levers from high priority to low priority, based on payback period. Then we’ll categorize our priority list by identifying which high-potential levers carry the most risk, and which low-priority levers have the potential longer-term upside. And finally we’ll evaluate dependencies between levers in order to Identify where levers could interact with each other in a way that affects performance.
+
+In the end, we’ll use this process to generate three categories of levers: always-on strategies, long-term investments, and test-and-learn strategies. These categories will inform how you use your marketing levers in your growth marketing strategy, as well as how you invest in these levers.
+
+The second part of building a portfolio of levers is understanding when to prioritize.
+
+Prioritization is not a one-and-done process. We’ll also share some guidance on when to re-prioritize your portfolio, including some common signs that it’s time to revisit your priorities. By the end of this section, you’ll have a refined understanding of how your growth marketing levers fit together in your portfolio, and what each of them contributes to your strategy. This understanding will enable you to make smarter strategic decisions about how and when to use your levers to drive optimal outcomes in the growth model.
+
+Then we’ll use the prioritized portfolio we defined in this section to inform our portfolio investments, which we’ll cover in the next section of this module.
+
+Throughout this section, you can apply the concepts to your own product in the “Prioritized Growth Marketing Levers” tab of the Prioritize and Invest template(opens in a new tab).
+
+Let’s get started.

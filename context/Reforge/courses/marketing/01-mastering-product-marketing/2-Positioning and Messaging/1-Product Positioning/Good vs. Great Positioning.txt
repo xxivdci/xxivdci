@@ -1,0 +1,45 @@
+To understand the role of a product marketing manager, or PMM, we need to first understand what product marketing is as a discipline, both in terms of its definition, as well as its place in the context of the present industry.
+
+Product marketing is the process of bringing a product or feature to market, and ensuring it is set up for growth over the long-term. To successfully deliver a product to market, PMMs first need to get product positioning right.
+
+PMMs have a myriad of high-value responsibilities, many of which we’ll touch on. However, it’s advantageous to begin with product positioning, a core component of the PMM role which delivers compounding impact. Product positioning, simply put, is a company's internal strategy for defining where their product fits in the market and what benefits it offers compared to alternatives.
+
+If we think of the market as a geographical map, product positioning is the process of figuring out the best location on the map to set your product up for success in the market.
+
+When done well, it also serves as a key alignment mechanism. For example, a great product positioning strategy creates org alignment when it explicitly connects what was built to why it was built. This connection provides the organization with a unified view of why this product drives a company’s strategy forward, serving as a rallying point. Successful product positioning also creates opportunities for alignment with brand positioning, which includes who the company will serve, what benefits are being offered to customers, and how a brand does that in a way that nobody else does.
+
+Great product positioning also creates enablement, both with how customer-facing teams, such as sales and customer support, communicate the product to an audience, as well as for product marketing’s eventual go-to-market work. This includes decisions made regarding channels, messaging, pricing, and packaging. As our program partner Meghan Keaney Anderson, VP of Marketing at Jasper, says, “Product positioning has the rare dual role of being the backbone and the heart of your product line. It demonstrates where you can win in a crowded field, and is the foundation that aligns your company and customers around a common meaningful story.”
+
+Product positioning strategies consist of four foundational components: the target audience, their pain points, alternatives in the market, and product differentiators.
+
+A good product positioning strategy helps gather and organize positioning components, a bit like a fill-in-the-blank exercise. It might read something like, “For [target audience] that needs [pain point], our product is a [market category] which provides [differentiated benefits].”
+
+A great product positioning strategy, on the other hand, goes one step further by identifying a strategic emphasis, which allows you to prioritize the elements of your positioning that are most likely to drive success in the market. If we return to our map metaphor, the strategic emphasis is what decides the precise geo-location of your product that sets it apart from the rest of the landscape. As Meghan puts it, “Often product marketers stop at just collecting the ingredients and using them to fill out the cookie cutter positioning statements. Great product marketing goes a step further, figuring out the positioning based on the specific context and focusing on where they’re going to win.” Let’s look at how this works in practice.
+
+Bookshop is an online bookstore that supports local bookstores. Let’s pretend that their fill-in-the-blank statement reads: “For North American book lovers that need a way to buy books online, bookshop.org(opens in a new tab) is an ecommerce company that makes it easy for you to find your books online.”
+
+This sentence has all the right ingredients. However, it applies the same importance to each component in the statement. In other words, it does not identify Bookshop’s unique strategic emphasis. This is problematic, since Bookshop is an online bookstore in a market dominated by Amazon; in order to be successful, they must differentiate themselves.
+
+In reality, Bookshop’s positioning does exactly that: multiple touchpoints on their website highlight what differentiates them, which is giving their customers an easy way to support local and independent bookstores online.
+
+With this unique emphasis, Bookshop’s positioning connects the “what” to the “why.” By focusing heavily on their support of local, independent bookstores, they demonstrate a deep understanding of their target audience, and the opportunity gap therein, which is that there’s an underserved segment of people who want to support local, independent bookstores, but need an easier way to do it. Leaning into this competitive advantage differentiates Bookshop from the alternatives in their GTM activities. In this way, their positioning strategy ultimately drives business impact.
+
+While product positioning may seem simple, there are still a number of pitfalls facing PMMs when building their strategy. In order to create great positioning, it’s critical that we recognize these common mistakes and understand how to avoid them. The first mistake is that PMMs often make decisions based on intuition or stakeholder opinions, rather than utilizing data.
+
+This can happen for a number of reasons. Perhaps the founder has strong opinions on how positioning should be done, and the PMM bases their strategy on what they, or other stakeholders, are excited about. Maybe product marketing defaults to the positioning components identified by the Product team, or PMMs copy positioning components from a similar, successful product’s positioning.
+
+While these mistakes are intellectually understandable, failure to anchor positioning in data can cause compounding downstream work when bringing the product to market.
+
+Let’s look at an example from Meghan’s time at HubSpot in order to understand why this is so problematic. In 2013, HubSpot launched a new content management system called the Content Optimization System, or COS. The product team was very excited about a feature within the content management system called “smart content,” which adapted a website’s content based on the person viewing it. Their enthusiasm gave Meghan’s team false conviction that “smart content” solved the most important pain point, leading them to anchor their positioning on this feature.
+
+The team only realized that their positioning was incorrect when adoption rates fell below expectations. In reality, managing a website was still the most acute pain point for their users.
+
+The second common mistake that PMMs make is compiling the components of a positioning strategy without identifying a strategic emphasis to sharpen their competitive edge. This is the fill-in-the-blank approach that we discussed earlier.
+
+Like the first mistake, there are many reasons this can occur. Perhaps the PMM doesn’t have a clear enough sense of the competitive market to understand which aspect of their positioning is most defensible. Or maybe, they get overwhelmed with the amount of research and default to the fill-in-the-blank approach. They might never even have been taught to go beyond this approach.
+
+In this section, we’ll explain how to avoid these pitfalls and build a great positioning strategy, using three key steps. The first step is to conduct effective research. This is the foundation of a great positioning strategy. Conducting research allows PMMs to gain conviction on the four positioning components we mentioned earlier. To recap, these are the target audience, pain points, alternatives in the market, and product differentiators. We’ll discuss how product marketers can maximize their time and resources to conduct the research necessary to build a great positioning strategy.
+
+The second step is to synthesize this research into high-quality definitions of the four positioning components. To do this, we’ll walk through what to look for in each positioning component, using a tool called a Positioning Map.
+
+The third and final step is to identify a strategic emphasis. We saw how effective Bookshop’s positioning statement was, and how well they utilized their strategic emphasis to meet their target audience. Like Bookshop, when PMMs know which components to lean into, they can effectively bridge the positioning strategy to the execution of the go-to-market strategy. As Meghan says, “The strategic emphasis is the tip of the spear. Stakeholders might forget the different positioning components, but they will always remember the north star of your positioning strategy.”

@@ -1,0 +1,65 @@
+At this point, you should have a list of core problems for your stack to solve, the inputs your stack needs, and a prioritized list of capabilities.
+
+Now, we’ll create a wireframe, which is a visual representation of your martech strategy to help generate alignment across teams.
+
+While martech should have a clear owner, the implementation, management, and usage of a stack remains inherently cross-functional. This is why it’s important to have organizational partners feel supported and  involved in its creation process. To get all parties on the same page, it’s common to use a wireframe diagram.
+
+Traditional diagrams can be overly complicated and difficult to follow without technical expertise, so we’ll solve for this by creating a simplified wireframe.
+
+For our wireframe, we’ll use a template that constrains all elements to one of the four key martech components. This 80/20 version will leave questions of implementation, event instrumentation, and data federation to a more detailed diagram. Instead, we’ll represent key flows between the entities, making it digestible for cross-functional partners.
+
+To set up the template, we’ll draw three large vertical columns. The left column will be data inputs, the center column will be data storage, and the right column will be data capabilities. Then, within each of these columns, we’ll put smaller symbols to represent components within that category.
+
+In this module, we won’t suggest or showcase certain vendors. However, when you’re creating your own wireframe, you’ll want to distinguish between third-party and in-house capabilities by placing vendor logos and owned designations on the component symbols.
+
+As we discussed, data federation is the movement of data between the other components. For our wireframe, we’ll show movement on the category level, instead of the component level, meaning that we’ll show federation from inputs to storage, instead of from a web app to a CPD.
+
+While visually similar, the martech diagram is more nuanced, showing each of the movements at the capability level. For example, we can illustrate whether app data flows to the CDP or the warehouse. We’ll briefly dig into this level of detail at the end of the lesson.
+
+Now, let’s build a hypothetical wireframe for Notion. As with all things data, we’ll start with our inputs. Within the component column, we’ll want to list the internal platforms where the customer interacts with the product. Notion would have three containers. The top “transaction container” helps to determine whether a user on any owned platforms is an individual or an enterprise. In other words, this container helps qualify the event data they’re getting from the remaining two containers as either pertaining to their B2C or B2B line of business. Then, there are the bottom two containers, from which they would pull event data. The middle container includes mobile and native app data, while the bottom container includes web app and mobile web app data.
+
+For each of these inputs, we would work with engineering partners to create a strategy for the events, or actions, we want to measure. This is especially useful for owned inputs.
+
+For example, when someone clicks a button, logs in, makes a purchase, or even hovers over a specific landing page for a certain period, we can record that information, but it must be done through event instrumentation. Recall that event instrumentation is the process and product of tracking users and their activities across both owned and third-party platforms. We’ll also need to record the time and date users perform actions.
+
+Additionally, under inputs, we’ll add any external data sources. This might include things like social media data, which becomes particularly useful if your app doesn’t require users to log in. In this unknown state, we’re able to pair social media data with user actions to better identify users.
+
+Now that we have our inputs, we can draw data storage, our next component column.
+
+Here, it’s important to work with your cross-functional partners to choose between a CDP-first or warehouse-first approach.
+
+Recall that warehouses, when combined with ETLs and rETLs, act similarly to a CDP. However, CDPs are still helpful for user identification systems, and often include valuable integrations with other vendors. This is why, in most cases, you’ll have both, regardless of the primary source of truth.
+
+In a wireframe, each storage facility will have its own box. We suggest putting the single source of truth at the top.
+
+For Notion, we can imagine that their warehouse would be the upper container. Notion would use a warehouse-first approach because of its need to combine both B2B and B2C data. Since Notion identifies users by both their individual identity for personal accounts, and as company representatives for corporate accounts, a CDP customization level would fall short, pushing Notion into a warehouse-first stack.
+
+Next, we’ll add data capability providers, which are defined by the problems we’re trying to solve. Most companies will include attribution, lifecycle marketing, and data analytics vendors. These capabilities should be the highest priority capabilities identified in your problem template.
+
+In the case of Notion, we can expect they would want to add traditional B2C capabilities, such as attribution, lifecycle marketing, data analytics, and web sales engagement, but also a few core B2B capabilities, including lead generation, customer email marketing, and a CRM.
+
+Within data capabilities, we suggest two further designations. For companies that operate as both B2C and B2B, it’s helpful to indicate which capability serves which part of the business. You can see that here with the Notion wireframe, where capabilities such as attribution and livecycle marketing primarily support their B2C efforts, capabilities such as CRM primarily support their enterprise efforts in B2B, and their data analytics capability helps bring the two aspects of their business together.
+
+Another designation is for enrichment, meaning that the capability adds new data. You can see that nuance added to the Notion example as well. Attribution vendors, by nature, enrich data, necessitating a send back to storage. Meanwhile, visualization vendors work purely with existing data. It’s helpful to have a visual indicator of which capabilities are end-states and which are enrichers, so that your engineers know which to loop back to data storage.
+
+Last, but not least, we add federation to the wireframe. Let’s recap the basics: inputs send data to storage and storage sends data to capabilities, some of which send new data back to storage. For a wireframe, this level of detail is sufficient and will be enough for cross-functional partners to understand the mechanics of the stack. It’s reasonable to stop here and leave the component-level federation to your technical counterparts.
+
+We’ll go one half-step further though, to aid in your understanding and to distinguish the movement of data between individual components in our Notion example. This turns our wireframe into a diagram.
+
+Since Notion took a warehouse-first approach, the warehouse is the source of truth. The reason they chose a warehouse-first approach is because they essentially have two martech stacks in one—a B2B stack and a B2C stack. CDPs were originally designed with B2C in mind, so it can be helpful to have the flexibility that a warehouse provides. That said, just because they’re warehouse-first, doesn’t mean everything flows through the warehouse.
+
+The CDP is still an incredibly helpful federation tool, and is critical in the process of event instrumentation for owned data. Therefore, Notion’s owned inputs would send data to the CDP. However, instead of the CDP communicating back and forth with the capabilities, it would send the data to the warehouse.
+
+Then, Notion uses an rETL to send data from the warehouse to the various capabilities and an ETL to pull enriched data from the capabilities back to the warehouse.
+
+Because the CDP is active anyway, we can see that Notion still uses their CDP to send data to their B2C-focused capabilities, which are attribution and customer email marketing. Then, both of these vendors send their enriched data back to the CDP. This creates complexity, but it’s important not to shy away from the fact that these stacks can quickly become complicated.
+
+Now that we’ve finished our more complex stack, let’s take a step back and quickly summarize with a simplified B2C stack, using Postmates as an example. Postmates would have two inputs: one for their website data, which would include mobile web, and one for their app data.
+
+As a traditional B2C company, Postmates has opted for a CDP-first approach, so while they have a warehouse, most data will flow between components through the CDP. In this case, the warehouse will primarily be used for its original purpose, which is storage.
+
+For their capabilities, they have a traditional B2C set: attribution, deeplinking, cost and spend data, customer ticketing, lifecycle marketing, in-app reviews, and data visualization.
+
+Continuing on with this example, let’s add some additional federation. In the Postmates diagram, inputs flow to the CDP and are stored on a long-term basis in the warehouse. Since Postmates takes a CPD-first approach, data moves from the CPD to the seven capabilities. Only five of Postmates’ capabilities enrich data, after which that new data gets sent back to the CDP and, ultimately, to the warehouse. You’ll notice that the only connection to the warehouse is data flowing between it and the CDP. This is because the warehouse is used purely for storage. With the federation arrows drawn, we have a diagram that visualizes our martech stack and maps the flow of data between components, acting as an alignment tool for internal stakeholders.
+
+Next, we’ll move to the vendor selection process, so we can finalize our wireframe.

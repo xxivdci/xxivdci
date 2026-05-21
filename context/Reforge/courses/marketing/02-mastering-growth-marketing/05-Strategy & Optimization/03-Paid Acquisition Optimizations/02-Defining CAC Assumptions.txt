@@ -1,0 +1,73 @@
+Defining CAC Assumptions
+------------------------
+.In the last lesson, we began discussing value metrics. To recap, value metrics are measures that inform our willingness to pay for results across our levers. Common value metrics are things like customer acquisition cost, customer lifetime value, return on ad spend, or payback period. We also talked about two common challenges growth marketers face with value metrics. First, many don’t have a shared understanding with others in the org on how these metrics are defined, resulting in misalignment and poor decision making. Second, too many take a target threshold like CAC:LTV ratio at face value, instead of evaluating what the right value metric should be, the assumptions that drive each, and how to set a meaningful target.
+
+In this section we’re going to focus on defining two common value metrics that guide paid optimization decisions: CAC and LTV. We’ll start with CAC, or Customer Acquisition Cost, then in the next lesson we’ll dive into LTV, or Lifetime Value. Having clarity and alignment on the assumptions that define these metrics lays the foundation for strong paid optimization decisions.
+
+Note that when we discuss value metrics, such as CAC or LTV, that are more common for B2C businesses—or for B2B businesses with self-serve motions—the same principles can also apply to B2B terminology.
+
+Though metrics like CAC, LTV, or their B2B equivalents are common, the definitions and core assumptions can vary widely at different companies. They can also differ across teams within the same company.
+
+For example, with LTV: how long is a lifetime? Is “value” based on our current monetization model, or an assumed improvement in monetization?
+
+With CAC, it’s common to find a range of different assumptions around which costs are included. You could ask: are fixed costs included in CAC? What does it cost to service these customers? And for freemium, what is the cost to service customers on free plans? These differences in understanding can be challenging to unpack.
+
+When growth marketers own a narrower piece of the growth model, this level of precision is often unnecessary; most of the work is based on the operational metrics reported in your channel, or on a given campaign.
+
+For example, a marketer who owns paid search will be focused on the volumes they’re seeing from their channel, and on how their campaigns are performing relative to the “cost per” targets given to them. They may only focus on the platform reporting to determine success, without knowing the actual impact of an investment there relative to other levers.
+
+However, growth marketing leaders who take on a broader role in the growth model need clarity to compare performance across the levers in the portfolio. Differences in definition, sources of truth, and assumptions can make it difficult to compare value metrics. However, they offer necessary context to guide team decision-making.
+
+As such, we need greater clarity in the nuances of these value metrics. Let’s start with CAC.
+
+At a generic level, CAC can be defined as the total cost it takes to acquire a given customer. In a B2B environment, CAC is also called “cost per closed-won.” There are three important assumptions that all growth marketers need to understand and align on with their cross-functional partners, including finance, when assessing CAC. These are the outcome that’s going to be measured, the costs that are included, and the duration. Let’s start by looking at the first of these in a little more detail.
+
+Many people will use the term CAC when they’re talking about costs associated with different ranges of outcomes. It specifically measures the cost to acquire a customer. However, there are two other common measures that have subtly different outcomes from CAC. The first is cost per action, or CPA, which measures the cost of getting someone to take an action. This includes people who may or may not become customers. For example, the CPA could represent the cost to get a completed registration, activated user, trial, or a lead. CPA is usually used to measure the cost of things that are leading indicators to CAC.
+
+Consider the file sharing product Dropbox, which offers a freemium version of both its Pro and Team plans. When you sign up for Dropbox, you start using their free tier. You use Dropbox free until you hit your storage space limit, at which point you might upgrade. For a lot of users that time period is months—though it’s not uncommon for it to be over a year. The story is the same with other freemium products, such as Evernote and Buffer. In this case, CAC would be used to measure the cost to acquire a paying customer. Conversely, CPA would be used for things such as the Cost Per Registration of a free user or cost per activated free user.
+
+The second subtly different measure is cost per lead, or CPL. Rather than measuring the cost of acquiring a customer, CPL is used to measure the cost of an action, such as filling out a registration or contact form. It can also measure the cost of a more qualified, potential customer, based on how far they are in the activation motion. This includes whether they’re a marketing-qualified lead, a sales-qualified lead, or a free-trial user.
+
+For example, a B2B company like HubSpot would have CAC measuring the cost to acquire a new customer on one of their Basic, Pro, or Enterprise plans. They would then use CPL as a leading indicator to CAC, while also using it for related leading indicators, like the cost per sales qualified lead, cost per trial, or other points in the marketing and sales funnel.
+
+Let’s talk about the second critical assumption: the costs that are included. In practice, there are four major ways of calculating the costs included in CAC. Each should be used in different scenarios. These are Fully Loaded CAC, Channel CAC, Marginal CAC, and Segmented CAC. Let's start with Fully Loaded CAC, which looks to assess all the total costs involved in acquiring a customer.
+
+These include variable channel costs, which are costs related to the number of users acquired. They also include fixed channel costs, which are initial setup or one-time costs independent of volume, such as measurement tools, as well as fixed organizational costs, which include the costs of overhead, marketing salaries, and marketing infrastructure.
+
+Fully Loaded CAC is usually most helpful for assessing how effective a marketing budget is at a high level. Because of this, it usually calculates all of the costs we discussed, and divides them by the total number of users acquired to reach a cost of acquired user, which is also commonly called a customer number.
+
+When Fully Loaded CAC is used at a channel level, organizational costs that are used across multiple channels have to be broken up and allocated to individual channels.
+
+The problem with Fully Loaded CAC is that it isn’t a one-size-fits-all tool; while it helps provide a high-level assessment of the overall effectiveness of spend, it isn't good for making channel selection or paid optimization decisions.
+
+For example, If you stop using one channel, you usually can't eliminate the fixed organizational costs associated with that channel—or at least not immediately. As such, fixed organizational costs aren't relevant to a decision to start or stop using said channel.
+
+To accurately calculate CAC, many growth marketers use a tool used to assess the effectiveness of an individual channel. This is called Channel CAC. It’s calculated the same way as Fully Loaded CAC, but without incorporating fixed organizational costs.
+
+This can help determine which channels are overall most effective. However, channels with high fixed costs will have drastically different Channel CAC values based on the volume of users acquired through the channel. Therefore, while it’s helpful for looking at existing channel performance, it’s usually not a good tool for making decisions about allocating spend between channels.
+
+This brings us to the third category of costs, Marginal CAC, which helps us calculate the acquisition cost for the next acquired user on a given channel.
+
+This usually means it only looks at variable channel costs. Let’s see this in action.
+
+A high marginal CAC, for example, would mean that it’s expensive to acquire one more user on the channel.
+
+On the other hand, a low marginal CAC means it’s cheap to acquire one more user, and that it doesn't save much to acquire one fewer user on that channel.
+
+While Marginal CAC is a helpful tool for allocating spend between channels, it treats all users acquired by a channel the same. This can be problematic if decision-makers want to understand how particular user segments within a channel behave differently.
+
+This brings us to our last way of calculating costs in CAC, Segmented CAC, which looks at the variable cost of acquiring users from within a specific segment, on a given channel.
+
+This can be a helpful tool for assessing how effective channels are at targeting said segment.
+
+If you have two user segments with different levels of intent, or different amounts of demand, for your product, CAC will be different for each segment. It's usually more expensive to acquire customers with low intent for your product. This is because it's harder to get people to buy things they don't already know that they need or want. If you're analyzing CAC for a channel overall, the average performance might look okay. However, this could be misleading. It might be very effective at acquiring your high-intent customers, and have low CAC for that segment, while average performance suffers with the lower-intent customers on this channel.
+
+We’ve just looked at the four very different approaches for calculating costs included in CAC.
+
+Let’s look at the last critical CAC assumption, which is the duration. Duration is the period of time between when marketing or sales money is spent, and when a customer is actually acquired.
+
+Let’s consider Dropbox as an example again. Let’s say a user signs up for free with a certain CPA, but then is nurtured with touchpoints on paid and owned channels until they upgrade. The costs incurred over time also need to be factored into the final CAC for the paid users. Without factoring these in, CAC risks being over- or underestimated. This can then lead to ill-informed operating decisions, since the information gathered may be erroneous. As a result, many teams form duration assumptions based on how much time it takes from first contact with a potential customer or user through the setup or habit moment. In short, differences in duration assumptions can wildly change the resulting metric performance.
+
+To recap, we discussed the three critical assumptions that growth marketers need to validate when using CAC to inform growth marketing decisions: the outcome that is measured, the costs that are included, and the duration. In the Value Metrics tab of our Strategy and Optimization Template, define the assumptions that go into how your company calculates CAC and align on these definitions with critical stakeholders. We included the hypothetical example of Net-a-Porter, an e-commerce retailer that specializes in luxury brands and editorial content.
+
+In the next lesson, we’ll discuss defining LTV assumptions, and how they help inform paid optimization decisions.

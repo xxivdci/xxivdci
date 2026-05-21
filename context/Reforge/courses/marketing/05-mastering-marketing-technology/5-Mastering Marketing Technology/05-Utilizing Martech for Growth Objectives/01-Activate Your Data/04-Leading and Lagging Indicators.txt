@@ -1,0 +1,113 @@
+We’ve now looked at how to overcome two of the most challenging activations that martech teams often face.
+
+We’ll close this module out by looking at how to make sure we’re getting the most leverage possible out of our data in a B2C use case.
+
+We can think of this module and the previous one as walking through a three-phase journey that describes the core activities of martech: we collect data, we enrich it, and then we utilize it. The degree to which martech professionals do this successfully is ultimately their measure of success.
+
+Earlier in this module, we looked at how Ramp uses real-time top-of-funnel data to make instant decisions.
+
+But what happens if we need to use a lagging indicator rather than a real-time one?
+
+A lagging indicator is a piece of data that it will take a long time to get, but once we have it, it can be used to predict consumer behavior today. A leading or real-time indicator, on the other hand, is a piece of data that we have right away.
+
+In subscription businesses with free trials, the leading indicator isn’t actually that useful. With a free trial, conversion rates can be quite high, and it doesn’t tell us anything about whether the user will stay, or for how long.
+
+Being able to target customers based on having a similar profile to the company’s highest LTV customers could be very useful.
+
+Unfortunately, waiting to see how long a customer stays in a subscription is not practical. Instead, we need to use a leading indicator to create a proxy synthetic event to give us a similar effect to the lagging indicator.
+
+So in this lesson, we’ll walk through how to leverage the warehouse to create proxy synthetic events that can then be used to our benefit.
+
+Before 2017 or so, this situation would have been much more complicated. To work with the data in our warehouse, we would have needed to staff a data engineering team to mine that data and create models around it, and then we would have had to set up manual webhooks to get that data back into our system of record. This could easily require teams of more than a hundred individuals, and a significant investment of capital.
+
+But today things have become relatively simple, which means that B2C teams who aren’t able to do this quickly will be left in the dust.
+
+All it takes now is a single data engineer and three things: a warehouse, like Snowflake; a modeling tool, such as DBT; and an rETL, like Hightouch.
+
+While there are many potential use cases around indicators—including the ones we talked about earlier in a B2B context, such as routing and ad targeting—in this lesson, we’ll focus on two that are critical to overcoming the challenges that marketing teams often face in a B2C context: using data to inform ad spend and using it to inform user experience.
+
+To begin, let’s look at the indicator that we’ll consider in this lesson: lifetime value, or LTV. To understand a customer’s LTV with absolute certainty, we would have to wait a lifetime. By definition, this is a lagging indicator.
+
+As we discussed earlier in the context of lead scoring, if we have strong historical data, we could predict LTV by using detailed algorithms to group customers with similar traits, but this may not be feasible for all teams from a technical standpoint, and not all companies will have enough historical data for a model like this.
+
+Furthermore, in businesses where market dynamics change rapidly, there might well be concern about using customer data from three to five years ago to inform today’s actions.
+
+With this context in place, let’s take a deep dive on a fictional streaming platform called WebFilms, and imagine how they might have a developed workaround to this challenge. While this is based on our program collaborator Tony Ralph’s experience, the details are all hypothetical.
+
+To predict LTV, Tony explored other leading indicators, such as time of day, geographic region, and device type.
+
+However, modeling this many dimensions to figure out which ones matter would be difficult given that Tony only had a lean team to work with at the time, so he chose to keep it simple.
+
+It turned out that in the line of business where he was consulting, he could tell a lot about a potential customer by the type of credit card they used. He saw in the data that people who used American Express tended to have the highest LTV, followed in order by those who used Visa, Mastercard, and Discover.
+
+The beauty of this concept was that since the business he was working with had a free trial, this was one of about 50 data points he was able to access very early on in the process, well before he knew anything about a potential customer’s true tastes and preferences or about how they would interact with the product.
+
+Tony was also in a good position here, since his work around LTV didn’t need to immediately inform the customer journey.
+
+The process itself was pretty simple. A customer would sign up for a free trial, which would require them to input their credit card information.
+
+This credit card data would be stored in a third-party payment processor, while all of the first-party data such as name, email address, location, etc., would be recorded in the CDP.
+
+The data team would then pull both first-party data from the CDP and the type of credit card used from the payment processor, and deliver all of this data into the warehouse. While they could have also pulled in third-party data from sources like Clearbit, they didn’t need it for this calculation.
+
+Once everything was in the warehouse, a simple formula would assign a coefficient, called the predicted lifetime value, or PLTV, to the user profile based on the type of credit card that had been used.
+
+Finally, using an rETL, this data would either be sent back up to the CDP to inform ad spend or sent down to the lifecycle management provider to inform user experience.
+
+One version of predicted LTV was used in a real-time bidding context. The idea was that if the ad-buying algorithms understood your LTV, they would be willing to pay more in real-time auctions via a demand-side platform to get their message in front of you—they’d even be willing to place very high bids.
+
+WebFilms could also use this information to work harder to get users to migrate from a trial to a subscriber. This could involve paid media, offering incentives, or using lookalike modeling.
+
+If they found they were getting more customers with a high PLTV from a certain channel or a certain type of ad in a specific context, they would advertise more in those areas.
+
+During ad retargeting, the data from the CDP could be used to target customers based on specific criteria. The company would upload email addresses and PLTVs for those customers to platforms like Facebook to target customers with higher predicted LTV.
+
+For example, if a customer used American Express during their free trial, they would try harder to get them to subscribe at the end of those 30 days by bidding on ads to target that customer, even if they were pricier. They knew that these customers would last for a longer number of months—or at least that's what the data suggested.
+
+This approach allowed the company to allocate more resources and budget to reach these high-value customers. Email marketing played a significant role in this strategy, with the email list segmented into users with high, medium, and low PLTV.
+
+In a similar vein, once we’ve calculated LTV, we can also choose to email customers with things like special promotions, cross-selling opportunities, or special deals to improve their retention.
+
+In our fictitious WebFilm example, this could be done for users at the end of the 30 days, especially if they noticed that these users had been viewing a lot or viewing very little.
+
+They might have sent messages like, "We noticed you haven't had much time to log in and view any material. We'd like to suggest these series for you to try. If you're interested in viewing one of these series and would like to extend your free trial by a couple of weeks, simply click here and log in. We'll give you a little bit more time because it seems like you're busy.” These types of offers include more content and an extension of time, but would only be offered to customers with high PLTV coefficients.
+
+For this to work, they would have needed to create customer journeys in their lifecycle marketing tool that would recognize that a customer was still in a trial period, hadn’t consumed more than a few episodes of content, and had a high PLTV coefficient. If a user checked all these boxes, WebFilms would know to send this activation email.
+
+Now let’s imagine it’s time for WebFilms to go global. Tony discovered that users who signed up through mobile advertisements on iPhones had a much higher PLTV compared to Android users. Additionally, video ads had a higher PLTV than static display advertisements.
+
+Therefore, in regions like Southeast Asia, Japan, Korea, and others, WebFilms might primarily focus their targeted ad purchases on video ads for iPhones.
+
+Now that we’ve seen how WebFilms leveraged leading and lagging indicators, let’s take a deeper look at the general mechanics here.
+
+We’ll have every customer's email address, a customer ID, and a ton of attribution data, and we’ll also be able to pull in enriched data from companies like Clearbit to round out their profile. All this information resides in the warehouse.
+
+Over time, we’ll be able to add real LTVs to our legacy customers.
+
+The next step is to use this data to construct a model.
+
+In this case, we would work with our data team to make that model something that can be broadcast or made accessible to our front-end website.
+
+Imagine that we have all of our existing customer data in a warehouse. When a lead comes in, we can now make a request to our internal database.
+
+Based on the information provided about this user, including their email address, name, and all the Clearbit data, we can calculate a PLTV value based on our known profiles of LTV values. When a customer comes to the site and gives initial information to the server, it makes an API request to our internal database.
+
+The database and the model will take that information, quickly calculate the PLTV of the user, and respond. This entire process will happen in a fraction of a second, and the PLTV of the user will be delivered via an API response.
+
+There are various combinations of server and client-side interactions that can be used for this process. However, Austin recommends logging it from the client's side to determine if any failures occur.
+
+If we send it server-side, imagine that the email address is captured and sent to the modeling tool. The modeling tool logs it to the CDP and responds to the client.
+
+But if the information doesn't make it back to the client, we wouldn’t know which mechanism failed, because there are two different processes involved.
+
+Instead, Austin suggests keeping it single-threaded. This means that the response is logged to the model, and the model responds to the browser.
+
+The browser can then take further action with the response, and the CDP can log everything at that time and place. This ensures that the client responds to enable the front-end action while also simultaneously logging the event.
+
+We can store this information against the user profile in the CDP, which allows us to perform the two use cases discussed at WebFilms, informing ad spend or informing UX.
+
+Additionally, this will enable us to continuously compare the PLTV against the actual LTV in the future, which is crucial for diagnosing the model.
+
+With that, we’ve come to the end of our discussion of how to leverage leading and lagging indicators, the final piece of our exploration into how to activate the data that we’ve collected.
+
+In turn, this brings us to the end of our program as a whole. You should now be set up to build and refine an efficient martech stack that’s capable of helping to deliver critical results for your org’s marketing function.

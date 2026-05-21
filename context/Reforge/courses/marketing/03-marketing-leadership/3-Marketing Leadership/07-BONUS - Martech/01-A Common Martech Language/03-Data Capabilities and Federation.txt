@@ -1,0 +1,99 @@
+To recap, we’ve collected and stored a lot of data, which means it’s now time to use it.
+
+Our third component is the broad category of data capabilities. When thinking about marketing technology, most people are actually thinking about data capabilities. Data capabilities encompass the vendors that marketing and growth teams interact with, access, and leverage to accomplish business objectives.
+
+Due to the breadth of these capabilities, we’ll separate them into a few common archetypes: attribution and deeplinking, location infrastructure, lifecycle marketing, and data visualization.
+
+The first capability that we’ll cover is attribution and deeplinking. These vendors are critical for running marketing campaigns and identifying the source of campaign traffic, especially in cross-platform contexts where users may pass between web and app. This makes attribution tools particularly valuable for mobile-focused brands, whose users frequently switch between app and web use.
+
+Let’s start with some definitions. Attribution is the ability to assign credit to a specific source.
+
+In marketing, attribution assigns credit for conversion events, like acquisition, purchases, or installs, to the source that drove the user to take this action. With the ability to know precisely what campaign a user clicked on and the channel they used, we have the ability to hyper-personalize UI to remove conversion friction.
+
+Deeplinking, meanwhile, is the ability to offer a personalized journey to a website or app by routing somebody. For example, if we know someone clicked on a Levi’s advertisement showing a sweatshirt, instead of sending them to the main homepage where they’d have to search, we can send them to a specific page filled with just sweatshirts.
+
+While attribution enables you to understand your company’s acquisition loops, deeplinking lets you optimize your acquisition loop.
+
+Deeplinking on mobile is only possible thanks to attribution, as it relies on the information passed to the app to customize the user experience. For leaders, this capability is the most important to understand in order to improve campaign efficacy. Commonly used vendors in this category include Branch, Appsflyer, Adjust, Singular, and Kochava.
+
+Before we move to the next archetype, you might be wondering how attribution relates to CDPs. To simplify, a CDP pulls in various forms of data and connects them to a given user ID. For that user ID, a CDP would generate event data, such as when they first logged in or if they made a purchase. Additionally, it would recall information such as their IP address, where they live, their email address, phone number, and birthday. It won't, however, know if a selected user heard about the product from a display, social or search ad until an attribution capability is added to the martech stack.
+
+An attribution vendor looks at the consumer data in a CDP and tells you exactly what advertisement or channel originally brought the customer to the site or app. After the attribution vendor finds out the source of origin, it will then send that knowledge back to the CDP, which will add it to the data set.
+
+Now let’s move to our second category of capabilities, location infrastructure and service capabilities. Knowing a user’s location is a valuable tool for tracking marketing activation and engagement.
+
+Today, there are two approaches to tracking a user’s geographic location. One option is to ask customers to enable location-sharing on mobile apps. The second, simpler option is to use a third-party vendor to track and analyze location data.
+
+With a vendor, the benefit is automation. Vendors will track a set of selected events—entering or leaving a place, for example—and stamp the user with location data. Then they’ll communicate with a CDP, warehouse, or another vendor to trigger an automated action.
+
+To illustrate this, we can look to the fast-food market. Burger King famously sent app users coupons via push notification anytime a customer went near a McDonalds. A vendor did this by tracking users with the Burger King app and cross-referencing it with McDonalds locations.
+
+The capabilities we’ve just mentioned can be achieved through a mix of plug-and-play and semi-plug-and-play solutions. For example, Radar, Foursquare, and Pilgrim are location data vendors. Factual, Safegraph, and LiveRamp are adtech and data enrichment vendors.
+
+The triggered Burger King coupons were made possible by our third archetype, lifecycle marketing vendors, which focus on messaging and communicating to customers at the right time and place. These vendors include CRMs, customer marketing tools, and customer lifecycle management.
+
+Lifecycle marketing vendors have a wide range of capabilities to message a customer, including the ability to create custom user journeys and trigger events during that journey. They can also send push notifications via various channels, and seamlessly pull event data to initiate key actions.
+
+The final archetype we’ll cover is data analytics and visualization vendors. Visualization vendors, with relatively simple UIs, pull user and event data from your CDP or warehouse and create charts specific to your marketing KPIs, like different audience cohorts or time-based purchase history. They empower decision-making by providing a space to explore marketing data and campaign performance.
+
+Since most event instrumentation tools, like CDPs, lack data visualization, these vendors act as a check to ensure your data is being recorded correctly.
+
+Companies that don’t have or utilize these vendors effectively are likely contacting their engineering team with data requests on a regular basis. To put this in perspective, a custom engineering request could take several days, making it difficult to act in real-time, and pulling engineers away from their product work. Some vendors you might have heard of in this category include Heap, Amplitude, Mixpanel, Chart.io(opens in a new tab), Looker, and Adobe Analytics.
+
+While analytics and visualization vendors are the last data capabilities archetype we’ll cover in detail, there are still many other martech stack capabilities, so let’s briefly touch on a few. Data hygiene or schema management providers help ensure that you’re coding events properly, so that the data seen throughout the martech stack is accurate. For example, you might have two events, often with the same name, with different values for different platforms. These vendors prevent confusion around duplication and allow you to unify your data, making them one of the most important vendors to have when you go from one platform to many. Avo is a popular provider in this category.
+
+Another common vendor group is tag management providers. These vendors allow you to track user activities on different properties, like websites, by injecting bits of code, or tags. Within this space, Google is the leading provider. Additionally, there are cost and spend vendors, such as Singular, which process credit card transactions; in-app review and rating vendors, like Pendo and Apptentive, that source and analyze customer product feedback; and customer ticketing vendors that allow for live customer support, such as ZenDesk and Intercom.
+
+Taking a step back, you may have noticed that some vendors produce new data, on top of providing a capability, while some don’t. One clear example is a data visualization vendor which helps you analyze existing data without creating new data.
+
+Another example is a localization vendor, which tells you a customer’s location by creating new data. If you then want to send an email or push notification based on the customer’s location, the data from your vendor needs to merge with customer data. Then, that new combined data set needs to flow to your lifecycle marketing vendor.
+
+This process of adding new data from a data capability to your existing customer data is called enrichment. For highly technical B2C teams, enrichment is essential for ad targeting. Instead of relying on the Google Ad algorithms to suggest customer profiles, teams can send the platform rich audience-criteria data to yield better results. It’d be impossible to execute this precise targeting without a localization vendor.
+
+As we’ve mentioned, the vendors who provide these capabilities can’t exist in a vacuum, and as such, they require moving data from CDPs or warehouses to enable their actions. Further complicating this exchange, different inputs and vendors create and store data in different formats.
+
+To recap, there is an ever-expanding ecosystem of vendors that provide a robust set of capabilities for marketing teams. We’ve highlighted a few that we feel are important, but with nearly 10,000 vendors, there is likely one to match any capability you could imagine. Now that we have our inputs, storage, and capabilities, it’s time to understand how data moves between the components in the martech stack.
+
+This brings us to our final component, data federation. Data federation is the process of pushing data back and forth between the three other martech stack components—inputs, storage, and capabilities. With different data criteria for vendors, federation also involves translating data into an amenable format.
+
+Data primarily shows up in five different formats. The first is a group of characters called a string. Another format is a string of numbers, which is called a float. Then, there are true or false values, called Booleans.
+
+There is also a key and value pair, called a JSON, which can be thought of as a data dictionary. You might have a key of “Has_Purchased” and a value of “True.”
+
+Finally, you have a bracket that contains an ordered number of values, called an array. For example, you could set an array to have “Name” in the first position, “Has_Purchased” as the second position, and “City” as the third position.
+
+Each vendor has a unique data schema; recall that a data schema is a specific requirement and expectation around a data format. For example, one vendor may allow arrays for a certain field, and others might not. Another vendor might expect an object with a few different fields, but the sending vendor has them listed as plain JSON or embedded in a larger string. Because each vendor has its own format, expectations, and API, it’s necessary to reformat data to make it compatible.
+
+Now, let’s discuss a few ways that data federation can occur. On the manual end, engineers can leverage code or create in-house systems to move and format data between vendors, adding any relevant enrichment from data capabilities. This process is laborious, prone to human error, and generally discouraged.
+
+Some of the vendors we discussed have their own federation capabilities. For example, many CDPs, attribution vendors, and location services providers can take in or push out data to other platforms. CDPs are the best-known way to collect and federate data. Popular examples include vendors like mParticle, Segment, Rudderstack, and Snowplow. It’s key to use a CPD that also does event instrumentation, which not all CDPs do.
+
+Finally, there are vendors that specialize in data federation, known as ETLs and rETLs. They’re particularly helpful as a translator when your data sources use different object types or languages.
+
+ETL stands for extract, transform, load; these vendors pull data from a source, convert that data into a comprehensible format, and then deliver the transformed data to another vendor. rETL, meanwhile, stands for reverse ETL. An rETL will pull already uniformly-translated data from a storage source and re-transform it to match the data schema of your data capability vendor.
+
+To distinguish between the two: ETLs collect data from your inputs to your data storage centers, while rETLs pull and deliver data from the storage center to your data capabilities. This might sound like a similar activity, but these tools operate quite differently.
+
+ETLs and rETLs have allowed companies to move away from CDP-first models and build around their warehouses. By creating a compostable CDP, the key abilities of a CDP are broken down into a few different tools: an ETL, a warehouse, and an rETL. Without ETLs or rETLs, a warehouse-first approach would be extremely difficult; these tools help unlock this method. This, however, begs the question of when you should use a vendor’s federation tools vs. using a third-party federation tool, like an ETL or rETL. To look more closely at the difference, we’ll illustrate how data moves from a data input to your storage facility.
+
+An ETL is like a waste center. There, a giant claw picks up trash and puts it on a conveyor belt. The belt moves through contraptions that sort and compress trash, metal, and plastic, resulting in a uniform block of one material. This means that ETLs can take diversely formatted data, clean it up, and put it in your warehouse.
+
+Meanwhile, a vendor’s—or a CDP’s—federation tool can really only accept data that is already somewhat clean. In our analogy, the federation tool would be more like a recycling plant which only accepts two types of inputs: say, glass and plastic—or, in our case, users and events. By the time it gets to the plant, all waste should be removed, leaving only recyclables. This waste filter is not necessary for an ETL, as it works to clean your data. It can receive every type of material or data, completely unsorted, and do the hard job of cleaning it up.
+
+We know what you're thinking: why not just use an ETL for everything? While that’s a valid question, just because you have a very powerful tool, doesn't mean it’s worth the time, energy, and cost to use it regularly. Many of your inputs and vendors will have integrations with your CDP, which makes data federation very easy to set up. Oftentimes, companies will opt to save the powerful work of ETLs to pull in esoteric financial, product, or marketing data.
+
+Let’s illustrate this distinction with a fictional example from Notion, a note-taking and project management workspace. Notion is using their CDP to pull user and event data, while using an ETL to pull product data into their warehouse. A purist might say to send it all through the CDP, even the data from the ETL, so that it’s more user friendly to sift through. However, with a more advanced data science team, such as the one Notion has, sending data directly to the warehouse saves costs and eliminates a step of redundancy.
+
+While we’ve defined each of the four components as standalone categories, in the future, vendors will likely blur the lines between them by bundling multiple offerings, either through expansion builds or acquisitions. And within a category, the capabilities that each component offers can become decomposed over time.
+
+For example, CDPs started as three distinct features—collecting data, creating audiences, and federating data—but each feature has been cannibalized and offered by other types of vendors attempting to offer more value to marketers. Additionally, traditional warehouses are also trying to ensure that they have a partnered solution for each of the three core features of a traditional CDP.
+
+This results in vendors that can live in multiple categories—a situation which is often beneficial. Software always expands and contracts, so as a proficient martech leader, it’s important to be flexible in adapting your models as the martech ecosystem continues to shift.
+
+Now that we’ve defined each of the four components, let’s quickly examine how they interact with each other. We’ll go into more detail later in the module, but, for now, let’s look at a high-level preview.
+
+Once input data is created, it’s pushed into storage. After storage, data is pushed to capability vendors. Some vendors will have access to all data, while others will only be able to access select portions. Once the vendors have the data, they’ll perform an action which, in many cases, produces more data. In that case, data would be sent back to the storage facility, enriching the data that was already there.
+
+Using these four categories, marketing leaders can have more streamlined, cross-functional conversations about the components they need for the tasks they’d like to enable.
+
+In the next lesson, we’ll begin creating our martech stack by mapping key problems to capabilities.

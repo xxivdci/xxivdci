@@ -1,0 +1,119 @@
+Vanity Metrics and Unintended Consequences
+------------------------------------------
+.We started this section by introducing the constellation of metrics, which helps growth marketing teams build alignment and drive growth outcomes. We defined our North Star metrics around three components: unit of value, quality, and frequency. Then, we talked about building out the rest of our constellation of input metrics, and noted that you can slice these metrics by action, by use case, by channel, by product or feature, and by market or geography.
+
+In this lesson, we’re going to talk about some common pitfalls that arise when building out your constellation of metrics, as well as how you can avoid them. There are two key pitfalls to avoid when building your constellation of metrics. The first is using vanity metrics, or input metrics that don’t actually drive the North Star Metrics. And the second is optimizing one metric with unintended consequences.
+
+Let’s start by looking at how you can avoid choosing input metrics that don’t drive the North Star metrics. We call these vanity metrics. Vanity metrics are problematic because they create incentives that encourage the team to focus on initiatives that don't drive outcomes in the growth model. There are two circumstances in which an input metric is a vanity metric. One is if the metric doesn't actually move our North Star metrics. And the other is if the metric gets over-inflated without creating new value.
+
+We define the relationship between input and North Star metrics in three ways. They can have a causal relationship, which happens when the input metric directly causes the North Star metric.
+
+They can have a correlative relationship, which happens when the input metric is related to the North Star metric in that when the input metric moves, the North Star metric also tends to move.
+
+Or they can have no relationship, which happens when moving the input metric does not move the North Star metric.
+
+When we define input metrics, we want them to have either a causal or highly correlative relationship with the North Star metric it ladders up to. In an ideal world, you would determine whether the relationship between your input metrics and North Star metrics is causal, but this requires a lot of data.
+
+Let’s say the growth marketers at Gusto want to assess if their email campaign directly drove recurring revenue. They would have to test this campaign with a large number of customers and ensure that nothing else about their experience with the product had changed. While isolating this within your company is already difficult enough, there are uncontrollable factors, like seasonality or broader market trends, that could influence a customer’s decision to make the purchase. This means you’d need to collect this data in large volumes over time.
+
+The lift associated with doing all of this to establish one causal relationship, much less causal relationships for all of your growth marketing levers, usually makes it prohibitive to pursue.
+
+The next best case is a correlative relationship, which doesn’t necessarily require as much data as establishing a causal relationship. Because you’re simply looking for patterns that indicate there is some relationship between the input metric and North Star metric, the burden of proof is much lower.
+
+Let’s take another look at our Gusto example. Gusto could run a holdout test to determine the effectiveness of their email campaign on a subset of users. While they wouldn’t be able to isolate all variables, they could likely gather enough data to know whether the email’s content does or does not have an impact on user purchases. However, correlation does not necessarily mean causation. In other words, your input metric and North Star metric might move together, but that doesn’t necessarily mean that your input metric caused the North Star metric to move.
+
+The more data you can gather on the relationship, the more confident you can be that there is a highly correlative relationship—that is, that the two metrics move together and it’s more likely than not that the input causes the North Star metric.
+
+There are two ways to assess correlation between metrics. The first is a quantitative approach: correlation analysis. The second is using qualitative research to identify relationships that are likely to be correlative.
+
+Let’s start by looking in a bit more depth at correlation analysis. Correlation analysis is a statistical method which is used to discover if there is a relationship between two variables or datasets, and if so, how strong the relationship is.
+
+Running the correlation analysis itself is relatively straightforward—it’s a mathematical calculation that most analytical software, from Excel to R, can handle. There are free resources online that can take you through the basics of how to set up and run this analysis, but we’ll summarize the steps here at a high level.
+
+You simply feed the analytics software two series of data: one series for your North Star metrics over some period of time, and another one for your hypothesized input metrics over that same period of time. The software then gives you a table of correlation coefficients which tell you how strongly each input metric is related to the outcome metric.
+
+The correlation coefficient ranges from -1 to 1, with a higher absolute number, like .85 or -.85, indicating a stronger relationship.
+
+With that in mind, let’s explore some common outcomes of correlation analysis.
+
+The most straightforward outcome of correlation analysis is an affirmation that your input metric is correlated with your North Star metric. However, there are three other outcomes you could potentially face. The first outcome is that input metrics have low correlation to the North Star metric, meaning none of them are particularly impactful at moving the North Star metric. This is a helpful outcome of correlation analysis because it tells you that you need new input metrics.
+
+Let’s say you’re on the growth marketing team for DuoLingo, and you’ve been increasing push notifications to dormant users to try to bring them back into the product. However, when you run a correlation analysis, you find that increasing push frequency is not correlated with engagement for these users. This gives you license to return to the drawing board and develop new hypotheses for what could actually help you resurrect these users.
+
+Perhaps instead of push frequency, it’s the type of messaging used in each notification. Alternatively, these users may respond better to the same line of messaging when sent over email. Testing these new metrics should then lead you to a better input metric which has a higher correlation to the North Star metric.
+
+The second outcome might be that there are no standout correlative metrics. This refers to finding out that all of your input metrics have roughly similar correlation to your North Star metrics. This then makes it hard to distinguish which are truly the impactful ones—that is to say, which ones you should prioritize. In this instance, you may want to replace the North Star metric you’re correlating against with a different, closely-related North Star metric. One way to find a closely-related North Star metric is to adjust the period of time for the metric. This works particularly well with retention, where the outcome metric is usually active users in a given time period. A closely-related North Star metric would be active users by the end of a longer time period.
+
+To illustrate this, let’s look at LinkedIn Sales Navigator, which is a premium LinkedIn subscription for salespeople, built to help them find and engage with new prospects and customers. Let’s imagine that the team was initially trying to improve Weekly Active Users, or WAUs, but was finding that all input metrics had similar correlation to WAUs.
+
+To solve this, they changed their North Star metric used for their correlation analysis to day 30 retention instead.
+
+Running this correlation, LinkedIn Sales Navigator may see a much clearer difference in how impactful certain input metrics were.
+
+Finally, the third outcome you might encounter through correlation analysis is correlation without causation. This is when your correlation analysis yields results that indicate that the input metric is related to the North Star metric, when in reality, it actually doesn’t cause the North Star metric.
+
+This might happen because there is a third, underlying, hidden variable which you didn’t consider, affecting both what you thought was the input metric, as well as the North Star metric. We call these confounding variables, and they’re typically symptoms of faulty input metrics. They can occur when a growth marketer stops short of identifying the true driver of the North Star metric.
+
+To course correct a situation like this, we recommend taking the following steps. First, determine the value your North Star metric provides by asking, “Why would a user sign up for, pay for, or continue to come back to the product?” Next, identify the ways your product serves that purpose. And then test for correlation between those other variables and your North Star metric.
+
+Here’s an example of what correlation without causation could look like. Let’s say you’re a growth marketer at Strava, a social network where users can share and follow their network’s fitness activities. One of Strava’s features is Local Legend, which awards users with a badge when they have run or biked a particular route the most times out of anyone on the app in the past 90 days.
+
+You might notice that users who are Local Legends within particular geographies are more likely to convert to Strava Premium than those who are not.
+
+If you define this as your input metric, you could build a growth marketing campaign that lets users know they are close to becoming the Local Legend for a nearby route, or flag if they are close to losing the title to another athlete.
+
+However, before choosing Local Legends as an input metric, you want to understand two things. First, why would a user want Strava Premium in the first place?
+
+Strava Premium offers more data analytics tools to monitor heart rate and effort, as well as personalized training plans and challenges. While the free version of Strava offers both personal and social value to users, the premium version provides personal value to users who care more about using data to level up their performance.
+
+The second thing to understand is why Local Legends are more likely to convert to Strava Premium. People who are more invested in tracking their health analytics are probably also working out frequently, therefore making them more likely to become Local Legends. But what causes them to be likely candidates for premium isn't the fact that they strive to be Local Legends, but that they are deeply invested in understanding and tracking their health along the way.
+
+With this use case in mind, it becomes clear that there are other features that could be equally, or more, correlative with Strava Premium signups than the Local Legends feature: For example, visiting the “Progress” tab on the user profile, which provides personal mileage, elevation, and time tracking based on a user’s workouts for the week.
+
+Or tapping into the “View Analysis” page on each workout post, which breaks down elevation by mile and pace by mile. Both of these pages include additional analytics tools that can be unlocked with Strava Premium. Now you can run your correlation analysis using these two actions to see if bringing users to these pages is more closely linked to converting users to Strava Premium.
+
+A growth marketing strategy focused on one of these options as input metrics would look very different from a strategy focused on Local Legends.
+
+Emails could summarize interesting data points from the prior week’s workouts, or preview some of the advanced data analytics tools offered to Premium subscribers. Emails and push notifications might bring the user directly to the “Progress” or “View Analysis” page instead of the home page. And users who visit these pages more than others might be targeted with additional promotional material on the benefits of paying for Strava Premium.
+
+- Correlation analysis can be a useful tool for understanding correlation. But for some B2B products and some correlation questions, it may be difficult to gather the data you need to run this analysis. Brittany Bingham shares an example from her time at SurveyMonkey, when they were trying to understand if the use of a mobile app in addition to the web app was causal of higher retention rates and LTV. She notes that, “These correlation analysis tests can be extremely difficult to manufacture. In this case, it was inherently difficult to withhold mobile app exposure from the control group, while ensuring both groups were organic adopters of the web app.”
+
+In situations like this, qualitative research can be a good alternative approach. While it won’t provide enough data to run statistical analysis on the relationship, it can help you make more educated decisions about which metrics to optimize, as opposed to just guessing and checking. Your qualitative correlation research should focus on two key goals: identifying your most valuable customers and identifying patterns in how they behave, as well as what feedback they provide.
+
+Let’s take Grain as an example. Grain is a Zoom recording and captioning tool which lets you clip and share highlights with your team. As a relatively early-stage startup, Grain might not have enough data points on customers to run a correlation analysis to build their constellation of metrics.
+
+Instead, Grain can identify customers who fit their ideal customer profile. Let’s say Grain defines their target audience as researchers, which are companies or teams who host a lot of meetings, and need to revisit notes from the meetings often. They can look through their paying customer base and identify companies that match this audience.
+
+Once identified, Grain’s growth marketing team would gather input from these customers through a survey or interview focused on the touchpoints they had prior to starting a free trial, converting to a paid plan, adding team seats, or any other North Star metric the team is focused on driving.
+
+By understanding which touchpoints the customers interacted with, and which ones resonated most, Grain could start to identify themes and patterns of behavior that might signal correlation.
+
+For example, Grain might find that the vast majority of research customers saw targeted ads about the product's features, but were only convinced to sign up after seeing an ad that featured user testimonials. While not equivalent to running correlation analysis, this learning is enough for Grain to form a new hypothesis around what brings users in. Then, they can test and adjust this hypothesis over time.
+
+So far, we’ve talked about vanity metrics and identified multiple ways they can encourage initiatives that don't drive outcomes in the growth model. Now, let’s talk about how to avoid unintended consequences.
+
+Input metrics are susceptible to local optimization. This is where a single input metric is optimized, improving that specific metric, but negatively affecting other input metrics in the process. You need to be able to monitor potential over-optimization at your lowest layer of KPI in order to catch issues early, before they negatively impact the growth model. This is where counter metrics come in. Counter metrics are counterbalances to your defined North Star metrics and input metrics. They are data points that capture the externalities associated with optimizing your defined input metrics.
+
+For example, unsubscribe rate is a common counter metric for email engagement loops. If you only focus on click rate as a KPI, you might send emails with clickbait subject lines that drive clicks, but ultimately feel like spam to your users. Tracking the unsubscribe rate will reveal whether this tactic hurts your growth model in the long run.
+
+- Counter metrics like unsubscribe rate are a great way to avoid a common type of unintended consequence: trading quality for quantity. Input metrics that focus exclusively on driving volume—whether that’s clicks, opens, or new users—are particularly susceptible to optimizing for short-term volume gain, which ultimately deteriorates due to the lower quality of users and their engagement with the product. As Mark advises, “Growth marketers should be very careful not to chase the ‘quick hit’ of volume without monitoring and also optimizing for quality. In B2B, the sales and growth marketing tension is often exacerbated by an overreliance on volume over quality. Common tactics you’ll see in companies that do this include clickbait-gated whitepapers and marketing sweepstakes.”
+
+Another type of unintended consequence is optimizing for short-term gain over long-term gain. This can happen when marketing tactics rely too heavily on creating a sense of urgency, like repeated promotional emails or texts that say this is your “last chance” or that the offer is for “today only.” These strategies can be great at boosting revenue, new users, or new activity in a very temporary way, but they don’t always drive sustainable growth. In some cases, they even undermine it by training customers to wait until the next promotion to purchase, instead of buying at full price.
+
+We can also use counter metrics to guard against optimizing for short-term gain by capturing longer-term impact. For example, you may deploy an email campaign that shows a lift in the 7-day conversion rate. A good counter metric to monitor here might be the 30-day conversion rate. While the 7-day rate may increase, if the 30-day rate stays stable, you may have just pulled conversion forward. By monitoring the 30-day rate, you’ll know that this test spiked near-term gain, but that it didn’t move the needle on long-term growth.
+
+You can define counter metrics for your constellation by asking the following questions about your North Star metrics and input metrics. First, what are the potential downsides that could occur if I fully optimized this metric today?
+
+For example, let’s say one of your input metrics is the number of promotional emails sent to an existing user. The question you’d ask here is, what would the potential negative impact be if I increased the number of promotional emails from one to 10 within a given time period?
+
+Another example could be a recurring revenue North Star metric. Here, you could ask, what would the potential negative impact be if every marketing touchpoint the user encountered focused on getting them to purchase something or converting them to a paying user?
+
+Another question we should ask to define counter metrics is, if I fully optimize this metric, what would I expect to change in my North Star metrics or growth outcomes by next week? Or next month? Or in the next several months?
+
+Let’s take Mayfair, a D2C leisure apparel company, as an example. Let’s say Mayfair is optimizing for dollar-per-customer as their North Star metric. Mayfair leverages frequent promotions and exclusive early drops to encourage new and repeat purchases.
+
+- Given their heavy use of short-term tactics, Mayfair would benefit from tracking both 14-day and 28-day retention for marketing campaigns to see whether short-term incentives actually create customers who will organically return and pay full price. If the counter metrics show that the business is driven exclusively by engagement that peaks and rapidly declines in the first week after a promotion, Mayfair may look to alternative strategies that drive more sustainable growth outcomes. In addition, Mayfair could use counter metrics to monitor the costs associated with optimizing their input metrics over time
+
+For an example, what if Mayfair poured all of their marketing dollars into a single channel to drive acquisition? While that might lead to a short-term spike in new customers, it’s like that over time the channel will become saturated, meaning the same dollars will bring in fewer customers. Monitoring CAC would let Mayfair identify the amount and time at which optimizing for one channel no longer makes sense.
+
+So now we’ve defined our constellation of metrics, including North Star metrics and input metrics. In the next section, we’ll move on to the second step in our metrics and measurement process, measuring incremental performance.

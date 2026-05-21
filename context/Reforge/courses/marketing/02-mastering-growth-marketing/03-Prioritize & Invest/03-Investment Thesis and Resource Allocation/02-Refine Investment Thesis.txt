@@ -1,0 +1,91 @@
+Refine Investment Thesis
+------------------------
+.There’s a lot of high-level advice out there for structuring your marketing investment strategy.
+
+You’ve probably heard of different benchmarks that you can use to measure how much you should be spending on marketing.
+
+These benchmarks provide an interesting thought exercise for considering your costs relative to a public competitor set, or for demonstrating relative improvements to investors. But they ultimately aren’t that useful, in a practical sense, for deciding how much to spend and where.
+
+These benchmarks aren’t useful in practice because the size and structure of your marketing investment relative to other areas of the business can flex up or down based on a variety of factors. These factors might include your growth model—and the role growth marketing plays in driving growth—and your business objectives: are you aiming for aggressive growth targets that require extra fuel and acceleration for your growth loops? Or are you setting up for scalable, sustainable growth over time? A third factor is your target user or ideal customer. What competition do you face in getting touchpoints with this audience? This influences how much you’ll pay. And fourth, the cost it takes to close a deal: this includes sales reps, commission, and discounts.
+
+When growth marketers give too much weight to a high-level benchmark, they lose sight of the most important consideration: alignment with the financial objectives of the business. So instead of starting with a generic benchmark based on the size of your overall company, we’re going to focus on a different starting point. We’ll first deconstruct the investment strategy of the business and identify the factors that shift how much you spend as a growth marketing leader on resources, tooling, and paid channels. We’ll call this the investment thesis.
+
+An investment thesis is a set of guiding principles that informs your investment strategy, including the size, structure, and objectives of your strategy. Growth marketers need to be grounded in these principles to effectively build budgets and invest in their marketing levers.
+
+An obvious example of this is based on financial objectives. A company that is prioritizing growth at all costs invests differently in marketing levers than one that is prioritizing profitability.
+
+Being able to assess these tradeoffs is a critical differentiator between good and great growth marketers.
+
+- Our program co-creator Brittany Bingham describes this well. “Great growth marketers are able to evaluate investment trade-offs based on the evolving financial objectives of the business, even if the budgeting process doesn’t look that different from the outside.”
+
+- An investment thesis is made up of four components:
+
+Financial Objectives: What is the financial goal for this budget period? How quickly do we need to achieve this goal?
+
+Investment Constraints: How large is the pool of resources available for investment?
+
+Certainty: How certain are we in our continued performance over time?
+
+And risk appetite: How much risk is our organization willing and able to take on?
+
+- Each of these four attributes varies on a spectrum. Here’s what they look like from end to end:
+
+Financial objectives range from prioritizing steady profitability to prioritizing fast growth at all costs. Investment constraints range from fixed resources to flexible resources. Certainty ranges from high to low, and risk appetite ranges from low to high.
+
+These four attributes can help you deconstruct the priorities in the broader company financial strategy. The growth marketing investment strategy should align with these priorities, shifting the objectives, size, and structure of your investment approach. Depending on where a company sits on the spectrum, they often fall into one of the three investment archetypes: monolithic and mature, growth seekers, or learning and emerging.
+
+Monolithic and mature is where you’ll find companies that are more established. They’ve built confidence in their primary marketing levers, and because of their size, they have stricter processes for flexing investment or shifting priorities. They’re focused on steady improvements, rather than speedy and volatile approaches. They’ve also had the time and resources to invest in a better understanding of their growth marketing levers, so they have a very strong idea of which levers work best for their business and product.
+
+The second archetype is growth seekers. Growth seekers have their eye on a specific objective, and view growth marketing as a means to achieve that goal. Cash is not a significant constraint, and instead they're prioritizing achieving objectives quickly.
+
+Learning and emerging is where you’ll find companies that are often bootstrapped or resource constrained, maybe in earlier stages, and still exploring their growth marketing levers.
+
+These three archetypes each have different financial strategies, and thus different theses for structuring their growth marketing investment strategy. First, let's talk about monolithic and mature. Companies in this stage are at scale, more stable, and often public.
+
+For their financial objectives, monolithic and mature companies spend most of their time on the profitability end of the spectrum, spending within a defined budget to reach objectives. They also tend to have a longer timeline to reach those objectives, and need to show steady progress. For example, they may need to acquire users within a specific CAC:LTV percentage, while using a total budget of $150k, and meeting a strategic objective, such as lift in brand awareness.
+
+For their investment constraints, resources are fixed. Growth marketers in monolithic and mature companies can get more resources and budget based on how they are performing, but their budget is ultimately constrained by how much they spent last year, revenue seasonality, and overall company growth. Often, they have a “use-it or lose-it” culture, and unused spend can't  roll forward for future marketing initiatives. So monolithic and mature companies are on the "fixed" end of the spectrum.
+
+They have high certainty in their thresholds and assumptions, informed by multiple user data points and a few years of data. And they have a low appetite for risk. Monolithic and mature companies have a bias for proven marketing levers, and while they typically have the scale to stomach long-term investments, they devote a smaller share of spend to their test and learn budget. They also have a low tolerance for variance in performance. Often, what’s most important to them is hitting the forecast for public earnings expectations.
+
+Some examples for monolithic and mature are tech companies like Apple, Oracle, or Intuit. These are large, public companies that value profitability and predictability in their marketing spend. They have multiple years of data to work with to validate assumptions about LTV and other critical metrics.
+
+The monolithic and mature investment thesis is one that makes the most sense in situations where profitability means power. It’s an approach that sacrifices being the first mover or growing top-line revenue at an exponential rate for cost efficiency and building in a more sustainable way. But with great power comes great responsibility. A focus on profitability, fixed resources, and a low risk appetite means there’s less room to try out new channels, strategies, campaigns, and tactics that could drive even better growth. And as the market, customers, and product change over time, your growth marketing strategy will need to adapt as well. But you might face a resistance to change and a hesitancy to try new things that could put your stability at risk.
+
+Next, let's talk about the investment thesis for the growth seekers archetype. Here, marketing is seen as an immediate business lever. Often, these companies are in the mindset of "fast growth at all costs" to fuel network effects or to establish a dominant position in a “winner take all” category. For financial objectives, growth seekers often have an objective to hit a growth or volume target quickly, no matter what the costs. So, they'd be on the other end of the spectrum from our monolithic and mature companies. For example, their objectives may be to hit a specific growth target, like the number of active users per month, and be less focused on the profitability of that spend.
+
+For investment constraints, growth seekers are on the flexible end of the spectrum. With dynamic budgeting, there's freedom to move spend from one lever to the next to optimize that performance within a given period. More budget can be made available if you’re in the process of hitting a target. This is sometimes called "near unlimited performance budget.” And, it's normal to give back spend or roll it to future budgeting periods.
+
+For certainty, growth seekers have lower levels of certainty in the assumptions that guide investment. There are fewer data points, shorter windows to evaluate historical trends, and things like CAC and LTV are built on a stack of assumptions rather than years of data. And then growth seekers have a higher appetite for risk, meaning that they may be willing to spend more on testing new levers, investing further along in the LTV or CAC curve, and can adjust for variance.
+
+Examples of growth seekers could be companies like Uber, Postmates, and Casper in their earlier stages. They were all extremely focused on fast growth—often as a way to beat out a competitor, or to grow one side of a marketplace quickly—and they had fluid access to resources. The growth seeker thesis is a common approach when it’s highly advantageous to be a first mover. We see this often in winner-take-all categories with network effects, like in the early days of Uber or Airbnb where density in a geographic market was essential for success. They were building categories, so there was less certainty in their assumptions. And each company had a high appetite for risk and testing new levers—often as a way to get to the new lever before a competitor.
+
+The beauty of the growth seekers investment archetype is the clarity and focus on performance and speed. Additionally, the resource flexibility lets you be nimble and quick—if a new viral lever suddenly explodes, you can be one of the first to take advantage of that lever. And if in a year its popularity has dwindled, you can easily switch gears and focus on the next new way to best engage with your customers. But being a growth seeker isn’t for everyone. The growth seeker archetype assumes that you’re okay with waste. You’ll try out many channels, strategies, campaigns, and tactics that will fail. You’ll invest too much in the newest marketing lever and underinvest in the one that would have been better for your product. At the end of the day, you can use all of this data to improve your performance over time, but as you gather it, you’re likely to waste time or investment resources along the way. And for companies prioritizing profitability and strict budget management, that waste is a luxury they can’t afford.
+
+Now, let’s talk about the last investment thesis archetype: learning and emerging. This archetype spans the widest range on the spectrum, and is common with companies that are bootstrapped, at earlier stages, or are exploring new marketing levers. For learning and emerging, the financial objectives can span a wide range. Often their goal is profitability or breaking even, but over a longer timeline. Again, they’re often trying to manage their cash flow in early stages when bootstrapped or don’t have speed pressures from external investors.
+
+For investment constraints, learning and emerging are somewhere in between fixed and dynamic. They're still learning, which means they have flexibility to regularly revisit and reallocate, but often this is based more on the needs of the business rather than on performance of the marketing lever. For example, when balancing marketing spend against payroll or other expenses, hitting a performance or profitability target doesn't mean that more budget becomes available. And here, it's normal to "give back" spend or roll it to future budgeting periods.
+
+There’s a low level of certainty in value metrics and other business assumptions, because they're still learning and collecting data points. They will need to validate these in the growth marketing strategy over time. And due to limited resources, their risk appetite is in the medium range. Most of their spend is likely allocated to "proven" levers in the marketplace, and their strategy is built off of shorter LTV windows, but they are still evolving an unfamiliar product strategy.
+
+Examples of learning and emerging companies could be Jumbo Privacy—a growing startup building an app that gives users more control over their privacy—or Chorus or Gong, which are conversation intelligence platforms for sales teams. They have the resources to grow, but also some constraints. They’re still new platforms with uncertainty in their value metrics. So, for risk, they’re right in the middle.
+
+Companies that are learning and emerging typically don’t stay here forever. It’s a thesis that is naturally constrained by the importance of cash flow management on one side, and a lack of certainty in what works well on the other. An established, fully functional growth marketing capability typically needs one or the other to work well: data and experience to know what makes a great growth marketing strategy, or the investment flexibility to test and figure it out.
+
+But for companies like these that are looking to move from learning and emerging into other archetypes, growth marketing can be a critical piece of the puzzle. Growth marketers need to make calculated investment decisions and sequence their strategies, starting with the most proven ones and adjusting them over time.
+
+So, to recap, we have a spectrum of characteristics for our investment thesis. Each end of the spectrum informs a set of priorities or tradeoffs we should take into account when investing in marketing levers.
+
+Now, let’s flesh out the investment thesis for your business on the Investment Thesis tab of the Prioritize and Invest template(opens in a new tab). It includes space for you to outline your investment thesis and note the tradeoff or implications of prioritizing in this way.
+
+- To build out your investment thesis, walk through each component of the investment thesis individually, considering historical decisions and stated goals or objectives. You can use the following questions to determine where you fall on the spectrum:
+
+Financial objectives: Does the market value growth or cost efficiency for companies like yours? How quickly do you need to generate this result? Would you rather sacrifice your efficiency of spend vs your ability to hit the topline number?
+
+Investment constraints: What determines if budgets increase or decrease? If a great new opportunity came along tomorrow, would you have the flexibility to invest in it?
+
+Certainty: How much data do you have on your customers, product, growth model, and market? How confident are you that this growth marketing strategy will drive optimal outcomes in the growth model?
+
+Risk Appetite: If you wanted to test a new or unproven marketing lever, how easy would it be to get the go-ahead on the investment?
+
+This concludes the first step of building your investment strategy: defining your investment thesis. We’ll use the investment thesis in the next step to strategically allocate funds.

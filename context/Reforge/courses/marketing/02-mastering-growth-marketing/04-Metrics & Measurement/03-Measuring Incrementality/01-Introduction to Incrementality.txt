@@ -1,0 +1,69 @@
+Introduction to Incrementality
+------------------------------
+.In the previous section, we introduced the concept of a constellation of metrics. This constellation is how growth marketers can monitor and optimize their work to drive growth outcomes. Then we walked through how to build out your own constellation of metrics. We started with North Star metrics—which capture key outcomes you want to drive—at the top, and made our way down to the input metrics that you as a growth marketer will focus on driving day-to-day. We also discussed the importance of establishing correlative relationships between your input metrics and the outcomes you’re trying to drive, and walked through how to define the counter metrics for your constellation.
+
+In this section, we’ll shift our attention from metrics into measurement, starting with incremental performance.
+
+Growth marketers are data-driven by nature, because data is at the core of every great growth marketing strategy. It’s a necessary input to the hypotheses growth marketers develop, and a way to refine existing strategies to improve performance over time.
+
+In practice, this often means that growth marketers are really good at knowing how to let data guide their decisions. They are hard-wired to respond to data points in ways that will improve those data points. This rapid cycle of iteration and data monitoring is key to honing your growth marketing strategy and driving growth outcomes effectively over time. But turning data into actionable insights is only one piece of the puzzle. Defining what to measure and then going out and getting it often falls outside most growth marketers’ domain of expertise. Instead, it can be tempting to look for ways to shortcut these steps to more rapidly get to an answer.
+
+- Andrew Silard says, “Growth marketing teams are extremely data-driven, but they’re not always research-driven. They’re used to data flying at them fast, but often struggle when they have to go out and find it themselves.”
+
+Nowhere is this more clear than with attribution, the process of assigning credit to marketing levers, such as a specific channel or initiative. This process is at the core of a growth marketer’s work—it’s used to monitor the performance of different marketing levers, and is the basis for changes to strategies and investments.
+
+The best way to measure the performance of different touchpoints in a multi-touch customer journey is to measure incrementality. Incrementality captures the true impact of a marketing lever on growth outcomes at a given point in time. It answers the question: “In the absence of this lever, how much would we lose?” But measuring it can be very difficult in practice.
+
+For example, let's consider the consumer journey for a company like Everlane, an e-commerce clothing retailer. A potential customer—let’s call her Emily—sees her friend wearing Everlane jean shorts. She asks them where the jeans are from, and learns about Everlane.
+
+Then a month or so later, Emily goes on YouTube to watch a video. Before getting to the video, Emily sees an ad for Everlane.
+
+After work the next few days, Emily is scrolling social media and sees Everlane ads on Instagram. The seasons are changing and Emily is interested in some new clothes, so after seeing the Instagram ad, Emily clicks through to see the clothes selection.
+
+Then a week later, Emily gets a paycheck, Googles "Everlane" and clicks a brand search ad, and purchases a dress from Everlane.
+
+Everlane’s growth marketers will want to invest more in the growth marketing levers that were most influential in driving Emily’s purchase decision, and less in those that were less influential. But how do they know which ones had a stronger influence on the user or customer’s actions? Understanding this will directly enable Everlane to build a more effective multi-touch customer journey and have greater efficiency in their spend.
+
+It can be difficult to determine attribution accurately for a couple reasons. The first is that different touchpoints have varying levels of influence on users and customers.
+
+For example, a "Sponsored by" message at the beginning of a webinar has a different level of influence than a video call with a sales representative. And a YouTube ad rolling before a music video has a different level of influence than a programmatic display ad next to the article you're reading.
+
+Determining attribution is also difficult because users have varying levels of intent. It can be hard to definitively tell whether channels are complementing each other, or providing redundant touchpoints to users who would have converted anyways.
+
+For example, someone coming to search for “Thai food delivery” already has intent to get delivery, and may have converted even without your ad placement given your organic ranking. Whereas another channel like push notifications may touch users who weren’t already planning to order delivery that night.
+
+When faced with finding a way to determine attribution, many growth marketers pick the path of least resistance: rules-based attribution models like last click or first click. But these rules-based attribution approaches are inherently flawed, because the influence that different marketing levers have doesn’t align to these rules. Let's think about our Everlane example. How can they assess which levers truly influenced the purchase decision?
+
+With a rules-based attribution model, like the ones provided by Google Analytics, it would depend on what type of rules they’re using. For example, with a rule like “last click,” it would be the last touchpoint.
+
+For Emily, this would give brand search on Google all of the credit. This clearly undervalues the low-intent, awareness-building touchpoints that likely had some influence on Emily.
+
+On the other hand, if Everlane leveraged “first click,” they would give all of the credit to the first digital touchpoint.
+
+For Emily, this would suggest that only YouTube had an impact. This clearly undervalues the high-intent touchpoints later on in this multi-touch conversion path that likely had some influence on Emily and captured her demand, as well as the offline word of mouth touchpoint that came before the YouTube ad. This touchpoint, along with other non click-based channels like TV, would be missed in a model that focuses exclusively on clicks.
+
+There are other options like “time decay,” which allocates credit based on what order the touchpoint was relative to the purchase event, how much time passed between the touchpoint and the purchase event, and other factors. This would distribute some credit to each of these touchpoints.
+
+With our Everlane example, we know this is ultimately closer to the truth. Emily was influenced by more than one of these touchpoints, and credit should be allocated across all of them. However, these approaches can be complicated to explain, challenging to update, and again, don’t truly represent the real impact of each lever.
+
+- Chloe Stoller, Senior Lifecycle Marketing Manager at Reforge, says, “There’s so much marketing that goes into someone becoming a customer or user, and it’s incredibly hard to align attribution to what really drove the customer’s decision. One person might say, ‘I had an event and shook his hand,’ while another might say, ‘He downloaded one of my eBooks.’ You end up fighting for first or last touch attribution, while in reality, all the touchpoints impacted the decision in some way.”
+
+As we can see with our Everlane example, rules-based models provide misleading results at best, and inaccurate assessments at worst. Taking these results at face value can lead to misinterpreting lever performance. So, if rules-based attribution models are flawed, how should growth marketers measure the performance of different levers?
+
+We can measure incrementality to get a better read on performance by assessing the difference in behavior between people exposed to a growth marketing touchpoint and people who were not.
+
+For our Everlane example, we would find other potential customers that are like Emily and structure a test.
+
+If we expose Emily to a growth marketing touchpoint and don’t expose potential customers with a similar profile, we can observe the difference in behavior between the two groups. If unexposed customers did not convert, but exposed customers like Emily did, then we know the touchpoint is providing incremental lift. We want to assess the incremental performance of our growth marketing levers to figure out which touchpoints are driving customer and user behavior, and which are just adding noise.
+
+Incrementality is more precise than rules-based approaches to attribution, but it’s not perfect. Instead of striving for perfection, we want to leverage incrementality to get as close to the truth of what is driving user or customer behavior as possible, and use that information to inform our channel investments and targets.
+
+We can think about this as kind of like an asymptote approaching a line. We want to get as close to the truth as possible, knowing that we'll never touch the line, or knowing that we will never know 100% why consumers act the way they do.
+
+So, we know that incrementality can be powerful in informing your growth marketing strategy. But to use it, you first have to measure it. Growth marketers hesitate to leverage incrementality tests because of the perceived challenges associated with going out and collecting this data themselves. To overcome this barrier, in this section we’ll walk through how to build out your own incrementality measurement program to inform attribution decisions. This program will help you gather your first incrementality estimates, as well as make incrementality measurement a regular part of a strategic planning process.
+
+We’ll start by helping you evaluate the potential upside from measuring incrementality.
+
+We’ll then lay out a framework to help you choose your testing method. Then we’ll walk through how to set up your testing parameters, like sample size and test length. Last, we’ll explain how to operationalize the insights gained from measuring incrementality. As we walk through each of these steps, you can apply the concepts to your own strategy using the Incrementality tab of the Metrics and Measurement template(opens in a new tab). We’ve also included an illustrative example for you to reference as you fill yours out.
+
+At the end of this section, you’ll be able to use this information to set up your own incrementality measurement program to drive more effective outcomes in your growth model. Let’s get started!

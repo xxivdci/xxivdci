@@ -1,0 +1,47 @@
+Introduction to Metrics and Measurement
+---------------------------------------
+.Growth marketers have a ton of tools at their disposal to impact growth outcomes. We’ve walked through these in the previous modules. In Channel Strategies, we talked about understanding your channels: unfamiliar ones, emerging ones, and ones you want to scale up. In Prioritize & Invest, we discussed how you can think about all your marketing levers—channels included—as a growth marketing portfolio. We discussed how you should prioritize your levers based on your users and product, and allocate resources based on your investment thesis.
+
+In this module, we’ll shift our focus towards the superpower that enables growth marketers to use those levers in the most effective way: performance data.
+
+Data-driven decision-making is at the foundation of a strong growth marketing strategy. Growth marketers use performance data—tracked through metrics that are measured over time—to build new strategies and improve them. It takes the guesswork out of determining what’s working and what’s not, and gives growth marketers the evidence they need to get buy-in from other teams on a new or updated approach. And because it’s at the core of how growth marketers make decisions, it’s really important to get it right.
+
+- Program partner Mark Fiske says, “Driving growth outcomes requires a dynamic understanding of how the levers in your growth model perform at different levels of input and at different points in time. The backbone of that understanding is well-defined metrics and reliable data.”
+
+We can think about this data-driven decision-making process like a hiking trail. You can’t make your way to your destination without having a sense of where you’re going.
+
+If data-driven decision-making is a trail, then growth marketers are highly skilled at traversing the wilderness once they’re in it. Growth marketers often begin their careers in roles where they have to get really good at hitting their targets on metrics given to them by their managers or the business. They also become well-versed in the data that’s available and relevant to their scope, and good at putting it to use to inform those optimizations.
+
+But if making data-driven decisions at this level is like following a beginner trail through an open field, the process for growth marketers looks much more like an advanced trek through a forest. With a broader scope of strategies, channels, and campaigns to manage, you have limited visibility to see your destination through the trees. And it’s nearly impossible to make your way through that forest the same way you used to.
+
+In order to get through the forest—and effectively drive outcomes in the growth model—growth marketers need two things.
+
+First, they need a great compass. The first step to optimizing performance data is defining what outcomes you care about, and which metrics you want to optimize. Growth marketers struggle to connect the dots between the metrics they focus on driving day-to-day and the outcomes they are accountable for driving in the growth model. When metrics aren’t tied to outcomes, growth marketers spend their time optimizing the wrong things. A clear sign that this is happening is when the growth marketing team is hitting its targets, but the business overall is not.
+
+Defining the wrong metrics is like trying to find your way through a forest with a broken compass. If the compass doesn’t point north, you’re going to get lost.
+
+- Stephanie Kwok, former VP of Customer Marketing at FanDuel, says, “Growth marketers often make the mistake of looking at the metrics that singular channels provide, as opposed to tying metrics back to the outputs they care about. Many do this because it can be really hard to figure out how to tie it all back.”
+
+So, one big challenge is defining the right metrics to monitor and optimize.
+
+The second thing growth marketers need in order to follow the trail are trail markers. While clearly defined outcomes and metrics are critical, those alone won’t get growth marketers through the forest. Along the way, they need to measure success across their portfolio of marketing levers. Measuring success at the portfolio level is critical to informing many decisions, including how much “credit” each growth marketing lever should get for a newly acquired or retained customer, how we should reallocate investments across channels, and how we should prioritize campaigns.
+
+Getting accurate data to inform these decisions requires us to measure incrementality and marginal performance. But many growth marketers aren’t familiar with these concepts, the best way to measure them, or how to make use of them to inform their growth marketing strategy. Instead, they rely on more readily available data points.
+
+- For attribution, they use rules like “last click” or “first click” to assign credit to marketing levers, even though these kinds of rules underestimate how important each lever may be in a multi-touch conversion journey. Andrew Silard, SVP of Consumer Marketing at Grove Collaborative, explains this further. “Rules-based approaches assume that some channels are adding no value to your customer journey, when in reality, they are. Measuring incrementality and marginal performance isn’t as easy as applying a rule, but that’s the work you have to do to get an accurate view of what’s driving your performance.”
+
+- Similarly, growth marketers tend to use averages to get a sense for how a lever is performing. But averages don’t capture how much a lever’s performance can vary depending on how much they invest in or use it. Mark Fiske says, "Few marketers properly understand how evil averages are when it comes to measuring performance."
+
+Using these data points as a shortcut leads growth marketers to fall victim to the rule of “garbage-in, garbage-out.” When growth marketers use data that doesn’t capture important nuances in how different levers are performing, the result is a strategy that doesn’t capture those nuances either. It’s like trying to get through the forest in the absence of a trail entirely.
+
+So, when growth marketers enter the forest without their compass, or lose sight of the trail and its markers, they get lost in the middle, or end up where they didn’t want to be. Similarly, growth marketing strategies built off of faulty metrics and data won’t unlock desired outcomes in the growth model.
+
+In this module, we’re going to talk about metrics and measurement.
+
+In the first section, we’ll introduce you to the growth marketer’s compass: a concept we call the Constellation of Metrics. We’ll walk you through the process of building your own constellation, starting with the outcomes you want to drive—known as your North Star metrics—and building backwards to the input metrics you’ll need to optimize to do so. After that, we're going to focus on two trail markers that measure the performance of our growth marketing portfolio: incrementality and marginal performance.
+
+In the second section, we’ll define incrementality and show you why it’s valuable for assigning credit to your marketing levers. We’ll then show you how you can set up your own incrementality measurement program to capture and use this data in your strategy.
+
+In the third section, we’ll focus on marginal performance. We’ll discuss the importance of tracking marginal performance and show you two common use cases for acquisition and lifecycle strategies. Then, we’ll walk through how to measure and operationalize marginal performance for your product, based on your use case.
+
+At the end of this module, you’ll have the information you need to get through the data-driven decision-making forest and effectively drive outcomes in the growth model.

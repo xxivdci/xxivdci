@@ -1,0 +1,117 @@
+In the last lesson, we walked through the first part of our four-part tech fluency framework: data structure.
+
+We focused on two essential aspects of data, object orientation and data schema, in order to understand how data is structured in a given tool.
+
+In this lesson, we’re going to learn about data creation. The primary way that data is created in martech is when first-party data is recorded through event instrumentation. Knowing how to capture the right information accurately builds the foundation for a strong martech stack; even great capability vendors can’t fix a stack with poor instrumentation.
+
+First-party data is data that is collected directly from the customer or user, like emails, user behavior, purchase history, and more.
+
+In contrast, third-party data is data that is collected from external sources, like demographic data from a social media platform, competitive intelligence tools, and more. Both types of data can be used in martech to better understand customers and inform marketing decisions.
+
+We’ll dive into first-party data creation by discussing event instrumentation, which is the process of capturing the events and actions that people take on a website or platform. These include things like clicking on a button, loading a webpage, and creating an account.
+
+These events and actions are then recorded in a CDP or database, and appear as code written in a language like JavaScript or Python.
+
+Often, when people talk about event instrumentation, they’re referring to the layer of code and the process that they’ve set up in order to collect event and user data. They’ll say something like, “we’ve instrumented our website with Segment to collect event data,” or, “in the next sprint, we need to update our event instrumentation to include a track call for when this new fancy button is clicked.”
+
+The code has to align with both the object orientation and the data schema of the receiving tool.
+
+For example, a tool might define its object orientation as an event that is recorded in JSON. You would define the data schema in accordance with the attributes that need to be measured for the given events
+
+And alongside object orientation and data schema, APIs and SDKs plan an important role in event instrumentation. We’ll explore what each of these are.
+
+API stands for Application Programming Interface, and SDK stands for Software Development Kit.
+
+APIs enable computers to talk to tools; they comprise computer languages or references that tell a software, product, or application what to do.
+
+Consider Reforge, which hosts all of its materials in a database. When you navigate to a course page to watch a specific piece of content, the Reforge website makes an API call, or request, to the database to retrieve the information about the course and display it on the page.
+
+Data is then transmitted between the back-end database, where the materials are stored, to the APIs, which control how the content appears on the front-end website, which is what you see on your screen.
+
+Now that we understand APIs, let’s turn to SDKs. These are tools that help engineers access APIs in an easy way.
+
+They do this by enabling APIs to convert complicated engineering into something simpler. In doing so, SDKs make a convenient entry point for engineers to build and access a tool’s API.
+
+For example, let’s look at an API call made to Segment. In this example, we’re working with JavaScript. “Track” is an API command that tells Segment to record an event, and “Analytics” is the SDK wrapper that enables engineers to access the API with a single string.
+
+Adding the Analytics wrapper to the Track command, we get this API call: analytics.track(), which allows engineers to access Segment and tell it that we want to use their Track command to record an event. Now, while this example is specific to Segment, it’s widely applicable to many other vendors, systems, and tools.
+
+SDKs are widely used in software engineering. In martech, they’re used for things like managing attribution, tracking location services, sending emails or alerts, and collecting product data. We’ll walk you through a couple of examples to illustrate SDKs and APIs in action.
+
+The first example features Branch, which is an attribution and deep-linking vendor that generates deep-links that are trackable. Imagine that a user goes to Branch in order to get a unique, shareable link for a marketing site. The user clicks a button and a code is fired, calling the Branch API, which then returns a unique link to the user.
+
+In another example, let’s say you want to start a Zoom call. When you hit “start call,” the line of code that initiates that call looks something like, “api.Zoom.com/startcall”(opens in a new tab). Both of these examples illustrate that, when you’re engaging with a website, you're actually using an API.
+
+These days, we have SDKs to simplify our lines of code, making it easier and faster for developers to access the APIs and build onto the application. This in turn makes it easier for them to access the data that they’d use to track user events and store that data in an organized manner.
+
+Now, you might be thinking that the API link we just looked at for Zoom, api.Zoom.com/startcall(opens in a new tab), doesn’t seem too long or complex. However, this API link would be followed by an extensive library of key/value pairs.
+
+Having an SDK would simplify both the API link and library of key/value pairs by wrapping them into a single line of code, which would look something like what we see here.
+
+SDKs also simplify event tracking by wrapping all the associated metadata up into a simple line of code. In Segment, for example, the code would look like this.
+
+And in mParticle, it would look like this.
+
+APIs and SDKs make event instrumentation significantly easier. So much so that, these days, most tools for event instrumentation leverage SDKs and APIs. Knowing that SDKs are used in your martech stack is key to understanding how your first-party data is created.
+
+Now that we understand what APIs and SDKs are, let's see how they enable event instrumentation.
+
+Segment has an online, web-based SDK called Analytics.js. This library contains many different mechanisms in code that track users and events. One of them, “track,” allows a programmer to explicitly track when an event occurs.
+
+For example, let’s say that you’ve set up your event instrumentation to track button clicks by users.
+
+Here, “analytics” refers to the library, “track” refers to the method, and “Button Click” refers to the event name. When a user clicks the button, the code fires and sends their  information to the third-party tool via an API call.
+
+Note that this example is specific to Segment’s web-based SDK and its JavaScript library; for other tools, you’ll find instructions for setting up your event instrumentation in a third-party tool’s documentation.
+
+Understanding how this works is deeply empowering for martech leaders. We’ll show you what we mean with an example from Ramp.
+
+Austin recalls when Ramp implemented a new chatbot. At the time, they didn’t have any instrumentation around that chatbot that they could use to track people who were using it.
+
+If you’re in this position, you might be tempted to stop there and leave it to the engineering team to figure out what to do next.
+
+However, a martech manager who understands SDKs can leverage the right terminology to communicate this gap. They’d be able to say something like “We need to fire a Segment analytics event every time someone opens or closes the chatbot.”
+
+And with enough knowledge, a martech manager can even draft the code to do this. That’s what Austin did; he instructed his engineers to add the precise line of code. By doing so, he left no room for error in translating the marketing need into an engineering request.
+
+If you understand the commands that are used to instrument events in your stack, you’re empowered to bridge the work that your marketing and engineering teams do.
+
+With event instrumentation, it’s essential to ensure that the events are accurate and properly tracked in order to extract the most value out of the information. It’s very easy to fall into bad habits when instrumenting events. There are a few ways that this might happen.
+
+One common pitfall is that companies are constantly adding new events to manage, but they rarely take the time to remove events that aren’t needed anymore. As a result, they might still be recording a ton of data that’s no longer helpful nor accurate.
+
+Another pitfall is that you often see changes in stack ownership that are caused by turnover, new hires, and so on. This leads to inconsistent instrumentation and taxonomy, which can make the system hard to manage and data difficult to verify.
+
+To avoid these pitfalls, we suggest the following practices. First, figure out your event instrumentation early. Many teams make the mistake of instrumenting as they develop or as problems arise, which can lead to inconsistencies, outdated measurements, and bad data hygiene.
+
+For example, let’s say you’re at a mature company that’s collecting 400 events and 1000 attributes.
+
+Two years later, 40% of those events no longer work and don’t have anything in common, leading to a lot of clutter. When you decide to instrument new events, it’s important to keep in mind that any new events that you add today seem manageable, but they won’t necessarily be so in the future.
+
+You can avoid this issue by putting in a data schema provider at the start. This is a tool that helps you build a data plan that keeps track of all the data you're collecting, where they come from, and where they are stored. With a data plan in place, you’ll be able to do two things at once: remove data from your tools, and stop your tools from continuing to collect that data point.
+
+Second, be selective about what you’re measuring. Instead of tracking every single event, focus only on the events that are important and relevant to your business goals.
+
+Data should be tracked for one out of three purposes: marketing need, product need, or tooling need. If your data doesn’t fit into one of these broader purposes, it’s worth questioning whether you really need to track it.
+
+Keep in mind that it’s always easier to add data than it is to remove it from your tools. Once you send data into the system, it propagates to all the vendors you’ve connected, making deletion or abstraction very challenging.
+
+While it’s a pain to remove data from your tools, it’s good to get into the habit of removing unnecessary data whenever you want to measure new data.
+
+Third, pick a taxonomy or schema or casing type when naming your events. Capital case, underscore case, whatever format you want to use, choose it early, define it, and make sure that the taxonomy is clearly documented so that all team members, present and future, can refer to it when needed.
+
+Additionally, it’s best to use semantic naming when labeling your events. Names should be intuitive and consistent so that you can easily distinguish between them.
+
+Fourth, develop a strategy for how you implement events and how you choose to send data. Look out for potential integrations between your vendors that can replace API calls, which are manual and therefore have higher margins for error.
+
+For example, the command we see here tracks an event in Segment. If you wanted to send this data to another vendor that doesn’t have an integration with Segment, you’d have to make an API call to that vendor to instruct it to collect the data, or you’d have to make a custom API call to manually send the data from Segment to the other vendor. This process requires time and effort.
+
+You’ll inevitably run into situations that will require this type of effort; but if it’s not required, or if a new, simpler integration arises, don’t be afraid to go back and update your process based on new and improved integrations.
+
+The fifth best practice is to make use of custom dimensions or tags, such as user ID, device information, location data, and so on, to gain better insights into how users interact with your product or service.
+
+For a given user, there will be tons of different first-party and third-party data collected. Making sure that you have the tools in place to link that data in creative ways is critical to understanding a user holistically. We'll learn more about how to do this in later lessons.
+
+And finally, the sixth best practice is to test your events by running experiments or simulations with mock data sets before deploying them live into production. This will help you identify any potential issues beforehand.
+
+By following these best practices for event instrumentation, you can ensure that your tracking is reliable and leads to accurate data creation.

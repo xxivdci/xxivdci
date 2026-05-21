@@ -1,0 +1,55 @@
+In the fall of 1999, John Doerr, a successful venture capitalist, showed up at Google’s two-story office building in the heart of Silicon Valley. Co-founders Larry Page and Sergey Brin and their 30-member team gathered to hear him speak. It was the first time they were introduced to OKRs.
+
+They learned that there are two main components to OKRs: Os, or objectives that you hope to accomplish with a given set of initiatives, and KRs, or key results that are numerically-based expressions of success or progress towards an objective. That 90-minute speech has been credited with changing the course of Google forever. John Doerr observes that “OKRs are the scaffolding for Google’s signature home runs, including seven products with a billion or more users apiece: Search, Chrome, Android, Maps, YouTube, Google Play, and Gmail.” But even though that fateful day at Google has made OKRs ubiquitous across the tech industry, their use is wildly inconsistent. There is a huge difference between teams that use them well, and teams that don’t. OKRs have since become a polarizing tool whose utility is intensely debated. Our take is that any leader needs a strong goal-setting system, and OKRs are our tool of choice for marketing leaders.
+
+In this lesson, we’ll share the 5 best practices you need to get them right. First, we need to connect our OKRs to our North Star metrics. North Star Metrics are the primary outcome metrics that measure the success of our overall marketing strategy. Products almost always have multiple North Star metrics to capture the many dimensions of the business that determine its health. Our Marketing Strategy and Growth Marketing programs delve into how to define your North Star metric in more detail, but here are the basics you need to know now.
+
+Businesses will typically have North Star metrics for acquisition, retention, and monetization, and marketing teams may want to focus on all or some of those North Star metrics. Your North Star metrics will guide your cross-domain marketing work. Common examples of North Star metrics include number of new customers, weekly active users, or average revenue per user.
+
+Once you’ve defined your North Stars, it’s critical to make sure that your OKRs also tie to those outcomes. For example, let's imagine one of the North Stars your team is focused on this quarter is increasing weekly active users. An objective that ladders up to that outcome might be: "Launch email as a lifecycle marketing channel to drive increased WAUs."  When your OKRs aim to improve your company's North Star metrics, you can be confident that your team is working on the highest impact areas.
+
+There are some OKRs that look meaningful on the surface, but don’t actually drive important marketing outcomes. We call them vanity metrics. It’s easy to fall into their trap because they’re so easily measurable and show signs of major impact from your work. But not everything shiny is gold. In reality, vanity metrics incentivize teams to focus on initiatives that don’t actually impact your North Stars.
+
+For instance, let’s look at Alma, a membership-based mental health network. In the beginning, Alma’s Instagram account had less than 2,000 followers. An easy vanity metric to fall victim to would’ve been setting an OKR around growing the number of Instagram followers. This is easy to measure and track over time, and the marketing team could likely boost that following significantly if they dedicated time and resources to it. But suppose that Alma’s North Stars are to increase new members and weekly active users.
+
+In the end, simply boosting the number of Instagram followers might not be the most effective way to drive the outcomes Alma cares about most. There are other marketing channels and tactics that could drive a bigger impact on these metrics.
+
+Testing for correlation between your key results and the marketing outcomes you care about driving is an easy way to avoid vanity metrics. The basic question should be, “If we are successful in improving this key result, are we confident that we’ll improve the marketing outcome we care about as well?” You can learn more about testing for correlation between your key results and marketing outcomes in the Growth Marketing program.
+
+The second best practice is setting realistic stretch targets for the OKRs. Setting realistic targets is a delicate balancing act. We don’t want them to be too ambitious, but we don’t want them to be overly cautious either — we need them to be just right. Ambition can create excitement. But when the target seems unrealistic, excitement fades and your team will no longer strive to reach it. On the other hand, it’s no good to be overly cautious. Targets that are too low tend to incentivize “status quo” work. Teams default to doing what’s been done before, without striving for improvement or innovation. Setting reasonable stretch targets is the solution. Reasonable stretch targets encourage innovation and evolution within the constraints of reality.
+
+During annual planning, company leadership will typically forecast a base case, or the base set of numbers that the marketing org will need to reach. These forecasts are the numbers that the OKR targets should build upon.
+
+Realistic stretch goals will look different metric to metric, depending on the initiative or company stage. But the guiding principle you should keep in mind is: your base case should be 70% of your realistic stretch target. In other words, if your team ends up achieving 70% of its target, it will meet the base requirement that you need to achieve.
+
+Let’s see this in practice. Let’s imagine we're setting a goal for weekly active users in the product. The base case defined in forecasting was 2 million WAUs. A good stretch goal then would be to take that 2 million and divide it by 0.7, or 70%, to derive the realistic stretch goal of 2.86 million WAUs. Walking that backwards, if the team only achieves 70% of the 2.86 million, they get 2 million WAUs, which is the base case that they needed to hit. Kiran says, “If you aim for that stretch target, on average you’ll exceed your base.”
+
+The third best practice is mapping OKRs directly to every team within your marketing org.
+
+Each team in your marketing org should have its own set of objectives and key results. Don’t stop short when defining OKRs. Get to the level of detail where each of them is actionable for the individuals on each team. You can start by setting OKRs for the functions that sit at the top of the org, but they then need to cascade down to the sub-teams and individuals that are closest to the work. Every team in your marketing org should have their own objectives.
+
+Without that clear direction, your teams lack a clear understanding of what they’re supposed to be driving day-to-day, making it difficult for them to optimize their time or make trade-off decisions. Objectives should be defined as something that they can directly influence.
+
+In addition, every individual contributor on the team should be responsible for driving at least one key result. This key result should be one that they can directly measure.
+
+Vimeo, the video-sharing platform, presents a great hypothetical example. Let’s say one of Vimeo’s key business outcomes or North Stars is to drive X amount of money in ARR, or annual recurring revenue. The marketing org’s overall objective is to drive subscription revenue, which directly drives ARR, by promoting new player product tools.
+
+The product marketing team has its own objective that feeds into the overarching objective: Drive adoption of new player tools through player product launches. From there, individuals within the product marketing team can have specific key results they own. One might be to launch video SEO in order to drive a certain dollar amount of Basic Plan to Plus Plan migrations in the first 30 days post-launch. And another might be to launch interactive video tools that drive a certain dollar amount in sales-assisted revenue via new upsells.
+
+The fourth best practice is to complement OKRs with project milestones. Here’s a reality check: it’s not always possible to map the work your marketing org is doing to a key result. Project-based work or long-term initiatives are notorious for not having an immediate impact on performance metrics. Fareed Mosavat, Chief Development Officer at Reforge, puts it this way: “If you were to try to measure the success of an ongoing brand revamp based on the number of new signups you got this month, you’d be fired.” But “no performance metrics” doesn’t mean no metrics at all. It means you should rely on milestones that focus on delivering an action or deliverable within a specific time frame.
+
+Let’s walk through another hypothetical example, using Grain this time. The video call recording and transcription product is looking to leverage email more heavily as a marketing channel. To do that, they needed to implement a new email service provider, or ESP, to accelerate and automate parts of the email marketing strategy execution.
+
+Implementing an ESP requires significant set-up work before Grain’s marketing team would actually see strategy impact. They need to identify requirements for the technology, choose a vendor, integrate the tech, and get the team ramped up on how to use it. With this kind of work, there are no metrics or “key results,” per se.
+
+So instead of using key results to measure progress of new ESP implementation, Grain’s marketers would define key milestones for the project. For example, for the task of choosing a vendor, milestones might look like:  identifying possible vendors, completing requirement evaluations, creating implementation plans, and signing the contract by a specific date.
+
+To do this, Grain’s marketing leaders can work backwards from the “Choose a Vendor” deadline, setting deadlines for each of these milestones.
+
+They could then monitor progress against the predetermined deadlines to measure the work’s completion and success — the same, diligent way they would track and measure key results.
+
+The fifth best practice is to revisit and update your OKRs over time.
+
+Set-it-and-forget-it is not the way to approach OKRs. And yet, so often marketing leaders see defining them as additional overhead work: something that they need to move through quickly to get to the “real” work of delivering their strategy. That’s when OKRs become just an exercise, not the powerful tool they were meant to be. It’s up to you as a marketing leader to lead by example. Incorporate them into your teams’ work and check in on progress actively and consistently to endorse their importance.
+
+In the next lesson, we’ll show you how to track, assess, and modify the progress of OKRs using OKR Tracker Templates(opens in a new tab) and If, Then Scenarios.

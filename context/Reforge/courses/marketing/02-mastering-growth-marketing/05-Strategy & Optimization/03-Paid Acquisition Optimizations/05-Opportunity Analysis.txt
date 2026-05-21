@@ -1,0 +1,131 @@
+Opportunity Analysis
+--------------------
+.So far, we’ve talked about how to define the assumptions in our value metrics. This ensures we’re solving for the right things when we make paid optimization decisions.
+
+In this lesson, we’re going to build on this understanding and discuss how to analyze these value metrics to optimize paid performance.
+
+Earlier, we talked about how too many growth marketers make decisions with sub-optimal information. Even if they know how to measure incremental and marginal performance, it’s difficult to see how to use those concepts to make day-to-day optimization decisions. As a result, they make reallocation decisions based on averages and high-level percentages. This leads to poor decision-making, but it also reinforces the POV of marketing as a cost center, rather than a growth driver. This is especially true when it comes to paid optimization decisions. Mark Fiske shares: “Too often I see growth marketers make paid optimization decisions from a fixed-budget mindset. They ask for the budget amount first and try to get the maximum value they can out of it, instead of thinking through their objective and the investment they’d need to achieve that outcome.” So in this lesson, we’re going to focus on opportunity analysis, which is our process of making paid optimization decisions using the right information incrementality and marginal returns.
+
+Opportunity analysis helps us forecast if a lever will perform better, worse, or stay the same after a reallocation or change in budget. To structure our opportunity analysis, we’ll look at the incremental and marginal performance of our channels, strategies, and campaigns. The output of this analysis will help us decide if we should adjust how much we spend, and where.
+
+Along the way, we’ll walk through how to structure this in your Strategy and Optimization template(opens in a new tab) on the “Paid Opportunity Analysis” tab. We’ll walk through an example of what this looks like for Net-A-Porter, assuming that they’re conducting an opportunity analysis, using segmented CAC focused on the category.
+
+There are four steps to structure a paid optimizations opportunity analysis: First, determine what threshold you’ll use to evaluate paid optimization decisions. Second, gather the data. To assess paid opportunity, we’ll need to gather the baseline performance data, incremental percent, and marginal returns estimates. Third, analyze the opportunity. Determine how the incremental performance of a marketing lever would change with an investment increase or decrease. And fourth, adjust spend and iterate. Once you’ve decided whether to increase, decrease, or keep investment the same, observe the effects of your decision, and start the process again.
+
+Let’s start with the first step: setting the threshold. Before we begin optimizing paid performance, we need a clear target threshold for our value metrics. This will help us identify what our overall portfolio performance needs to achieve as a reference point for each marketing lever. Setting a target value metric threshold often requires collaboration with cross-functional partners like finance, product, and executive leadership.
+
+We discussed Net-A-Porter’s investment thesis in the last lesson. For simplicity, let’s assume that they use a 3:1 ratio when evaluating their paid media, since their categories have high operational costs, including product returns, shipping, and others.
+
+While you perform your own analysis in the Strategy and Optimization template(opens in a new tab), note your value metric threshold to set a clear objective before you begin. We’ll be using the Net-A-Porter example here so you can follow along.
+
+Once we have the value metric and value metric target, we'll move on to the second step, gathering the data.
+
+We need three types of data: baseline performance, incremental performance, and marginal performance.
+
+To build out the baseline performance, list your paid levers—including any paid channels, campaigns, and strategies—that are relevant for your analysis. We recommend getting to the finest granularity of detail with each lever, while still ensuring statistical significance and similarities in behavior.
+
+This lets you see the differences between levers that have a wide range of performance. For example, we broke out SEM non-brand (Cashmere) from the other non-brand strategies, and separated paid social into Facebook and YouTube. If the data allowed, Net-A-Porter could have broken this down even further based on objective, ad set, campaign, or other details.
+
+Then, we need to get the lever performance for each component of the value metric to understand the baseline. In this example, Net-A-Porter is using LTV:CAC, so we listed CAC, LTV, and the LTV:CAC ratio.
+
+Note that these are their cumulative acquisition costs on the channel, and cumulative LTV. This example could also be viewed on a per-order basis or per customer-basis by dividing these values by the volume of customers.
+
+Next, we need to gather the percent incremental multiplier for each lever to inform our opportunity analysis.
+
+As we’ve mentioned, there are a number of approaches for measuring incrementality that vary in terms of the effort required and accuracy of the results.
+
+Different businesses will get more or less value out of incrementality testing and modeling. We can look at our Splitwise and Everlane examples from the previous module. A product like Splitwise may experience less benefit based on their low number of digital touchpoints. On the other hand, a clothing company like Everlane, with a more diverse portfolio of levers, would see a greater benefit from incrementality testing and modeling.
+
+If you don’t have enough scale or see enough value from running an incrementality model, leverage the “Incrementality” table from the Metrics and Measurement template. This table provided estimates that you could apply to the platform reporting to adjust for incremental impact.
+
+The last data to gather is the marginal returns estimates for each lever.
+
+Previously, we’ve discussed these four methods for measuring marginal returns, and looked at how they vary in terms of the level of effort and accuracy they require.
+
+- It’s best to measure marginal performance for your specific product and growth marketing strategies to know where exactly you fall on the s-curve of effectiveness. But if measuring yourself isn’t an option, you can use a heuristic to inform your opportunity analysis. The heuristic is that marginal performance is often about two times the average performance. For example, if the average acquisition cost from a channel is $70, you could estimate that the marginal cost for the last 10 percent of spend is $140. We need both marginal performance and incrementality data so that we’re looking at the true impact of each lever, and not the average. Brittany shares, “When you look at average performance alone, the value generated from each lever often is overstated. It’s unclear where more investment could unlock more impact, or where your investments are redundant.”
+
+We can gather our data and estimates for the three components necessary in the “Paid Opportunity Analysis” tab in the Strategy and Optimization template.
+
+That brings us to the third step, analyzing opportunity. This is important, because the reported performance is often misleading. Let’s consider the Net-A-Porter example.
+
+When we look at the cumulative acquisition costs and lifetime value generated from these paid levers, at first glance it seems like most are overperforming relative to the value metric target of 3:1. If the Net-A-Porter team used the average CAC and LTV to make paid optimization decisions, they would increase investment across all channels except SEM non-brand (All Others). At the end of our opportunity analysis, we’ll compare the impact when we reallocate in this way to the outcome using our opportunity analysis.
+
+To start assessing opportunity, we’ll add new information in layers, first layering on incrementality adjustments, and then analyzing marginal returns.
+
+The reason we look at both metrics is because they tell us different things. The incremental will show you where the average performance of the lever will land with a bid increase or decrease. Whereas the marginal incremental will show you the profitability of the last 10% of customers and the next 10% of customers.
+
+If your investment thesis is focused on profitability and all users or customers should be acquired profitably, then you need to invest based on the marginal incremental performance. In this situation, you need to focus on the marginal incremental value metric for a 10% increase or decrease in bid.
+
+If you’re on the opposite end, and focused on growth at all costs, maybe you’re OK with acquiring a subset of users unprofitably if the average performance is within the target. In this situation, you should focus on the incremental value metric for a 10% increase or decrease in bid.
+
+Net-a-Porter is focused on profitability, so we will evaluate the marginal incremental LTV:CAC performance of each lever to inform investment decisions.
+
+Let’s start with understanding incremental opportunities. We need an understanding of how much of the reported results from the marketing lever truly represent an incremental result; furthermore, we need to see how they do so relative to other levers in the portfolio. Opportunity analyses need to consider incremental performance to know how much value would have been generated anyway—that is, without a paid investment in the lever.
+
+- To do this, we’ll use the percent incremental multiplier for each lever from our baseline data to modify the value metric. For example, if our value metric is LTV:CAC, we'd apply the incremental percentage to the LTV from users from that channel to assess "incremental LTV:CAC."
+
+Note that when we adjust LTV for incremental performance, this does not mean that there was a degradation in the quality of users or customers. Instead, we’re adjusting the attributed value from the strategy in the channel.
+
+Now we can use the incremental value metric to assess the current performance of the lever, because we know we're looking at the unique performance of that lever relative to the other levers in the portfolio.
+
+We can see that the Net-A-Porter portfolio is actually performing at 2.8 rather than at 8.8  LTV:CAC, after adjusting for incremental performance.
+
+To assess opportunity, we’ll add new information in layers, first layering on incrementality adjustments, and then analyzing marginal returns.
+
+Next, we’ll add our second layer: analyzing marginal returns. In this layer, we'll determine how the incremental performance of a lever would change with an investment increase or decrease.
+
+In our baseline data, we have the cumulative CAC and LTV based on an investment increase or decrease. We’ll use the CAC and LTV estimates for a decrease in spend, and adjust the LTV by the expected incremental impact percent.
+
+The incremental value metric is calculated in a similar way to how we calculated the baseline. For example, if our value metric is LTV:CAC, we'd apply the incremental percentage to the forecasted LTV from users from that channel to assess "incremental LTV:CAC" on a spend increase or decrease.
+
+So in our analysis row, we can add the CAC and incremental LTV when we decrease spend by 10%.
+
+We can now move on and look at the marginal incremental value metric for a spend decrease. To calculate this, we'll look at the change in LTV divided by the change in CAC when we decrease spend.
+
+When you do your marginal incremental value metric analysis, here are a couple of things to look out for to final check your analysis.
+
+First, your marginal incremental value metric for a spend increase or decrease is almost always less efficient than your incremental value metric based on the law of averages. If you see that your marginal metrics are more efficient than the average, revisit your marginal returns analysis or measurement approach.
+
+And second, your marginal incremental value metric for a spend increase should almost always be less efficient than the marginal incremental value metric for a bid decrease. All else equal, media costs should get more expensive as you increase your investment in a channel.
+
+Once we’ve validated our analysis, this brings us to the last step, adjusting spend and iterating the process.
+
+Here we’ll decide whether to increase, decrease, or keep investment flat.
+
+To assess, let’s look at the incremental marginal return on the last 10% of spend. Where the marginal incremental LTV:CAC for a 10% decrease in spend is less than three, we can decrease spend and improve performance. Where it’s greater than three, we can increase spend and still reach our target objectives.
+
+Let's consider our Net-a-Porter example, starting with SEM brand. The marginal incremental LTV:CAC ratio for the last 10% of spend is 0.7, which is way below our target value metric threshold of three. We should decrease spend if we want all of our paid investment to be spent at a 3:1 ratio. If we increased spend, then the next 10% of paid investment would likely have an even worse efficiency.
+
+We can draw a similar insight for both “Cashmere” and “all others” among our SEM non-brand levers, as well as for programmatic display. This means we need to decrease investment.
+
+In addition to decreasing investment for our SEM and programmatic display levers, we would also recommend repeating the analysis at a finer grain of detail to see if there are some strategies that can be optimized for performance, or revisiting the lever strategy, considering different targeting, value propositions, or keywords.
+
+In contrast, our paid social levers, Facebook and YouTube, are both above our target threshold, so we should increase spend. The efficiency may decrease, but we’re still above our target threshold.
+
+As a result, the new portfolio incremental LTV:CAC is 2.9, and each lever’s incremental LTV:CAC is closer to our target threshold.
+
+So, what is the impact of doing the opportunity analysis? Let’s consider Net-A-Porter’s results. We built out each scenario in the “Optimization Comparisons” tab of the Strategy and Optimization template so you can follow along.
+
+The difference between LTV-CAC in their baseline was $258k. Had they not done this analysis and optimized based on the averages, the result would have been $261k. The improvement would have been $3k. After we adjust that value based on what we know about incrementality, the incremental impact would be around $1k.
+
+Let’s consider a second situation, in which Net-A-Porter starts the opportunity analysis, but stops at adjusting for the incremental opportunity. The incremental value in the baseline portfolio is $63k. After optimizing based on incremental performance, the value is $64k, resulting in a 36% improvement from scenario one.
+
+Now, let’s consider the impact of a full opportunity analysis.The incremental value in the baseline portfolio is still $63k. After optimizing based on incremental marginal performance, the value is $65k, resulting in a 98% improvement from scenario one. In practice, you can explore segmenting this exercise to be more specific.
+
+First, there’s use case segmentation. Most companies have multiple use cases and different LTV:CAC targets based on the profitability of that use case. In those situations, you can segment this exercise to evaluate each channel by use case.
+
+There’s also marketplace segmentation. For a marketplace, you could segment this exercise based on the local market. For example, at a company like RaiseMe, new and emerging markets had different LTV:CAC targets, so they would assess marginal returns from channels differently for each market.
+
+- Ultimately, investing in your paid channels, strategies, and campaigns is an iterative process, where you are making adjustments based on current knowledge, then observing the intended effect. For this reason, when we make an assessment, we'll make them in increments, observe effects, and repeat. Mark says, “I recommend making optimizations in small increments towards your objectives, rather than in one large sweep.”
+
+There are a few edge cases when you would deviate from using an opportunity analysis approach like this. The first is non-linear channels. For non-linear channels, such as non-brand search, changes to your investment can ultimately change your position on the page and erode performance beyond what you’ve forecasted. You should have a hypothesis that informs what level of investment maintains your page position. The second is competitive opportunity cost. If decreasing investment in a lever “cedes” to a competitor, you may want to invest when the marginal performance is below target. For example, a B2B company like Guru may be willing to pay a premium for a channel like G2 to have a presence with competitors. Finally, you must have strong conviction that optimizing your strategy will improve performance, including improvements to targeting, creative, and messaging.
+
+So with these four steps, we can identify opportunities to improve optimizations and better drive outcomes with our paid investments.
+
+We can also use the results of the analysis to inform forecasting and budgeting exercises. For example, if you see the opportunity to improve performance by increasing investment in all of your levers, but you’re constrained by budget, then you can work this into future budgeting discussions for a larger investment. When you are constrained by budget, start by allocating to your highest performing levers, and then cascade down based on the marginal performance, rather than adjusting 10% at a time.
+
+Alternatively, let's say you see that you can improve performance by decreasing investment across your levers. Then you know that you may need to explore more unpaid or owned levers in your growth model and explore new strategies, such as increasing investment in scaling new channels or testing audiences or messaging strategies.
+
+Now that we’ve covered lifecycle strategies and paid acquisition optimizations, that’s all for this module on strategy and optimization. And with that, we’ve completed our exploration of the four facets of growth marketing that drive meaningful outcomes in your growth model.
+
+Congratulations! You’ve completed the Growth Marketing Program!

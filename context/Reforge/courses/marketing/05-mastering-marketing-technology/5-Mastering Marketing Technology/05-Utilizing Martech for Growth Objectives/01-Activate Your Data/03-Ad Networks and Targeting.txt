@@ -1,0 +1,169 @@
+In the last lesson, we looked at the importance of activating user data to filter participants toward the top of the funnel.
+
+In this lesson, we’ll move even further up the funnel and talk about ad optimization and targeting.
+
+We know that at the end of the day, one of the biggest measures of success for a marketing team is their ability to get enough of the right people into the funnel.
+
+As such, a large part of the collaboration between traditional martech and marketing functions, such as ad-buying, digital advertisements, and performance marketing, is ensuring that we’re doing everything we can to target the right customers.
+
+But when teams start optimizing the top of their funnel, they often start with strategies such as targeting keywords and other SEO plays.
+
+The problem is that these are solely focused on the top of the funnel. So even if we’re able to increase top-of-funnel traffic, we may not end up increasing bottom-of-funnel conversion at all, which is what ultimately matters to the business.
+
+To help avoid this common pitfall, we’ll look at how we can use martech to leverage conversion data from the bottom of our funnel to improve the performance of ad targeting at the top of it.
+
+The good news is that doing this is relatively simple in a B2C context. In this case, we’d have some type of core conversion event such as making a purchase or creating an account in the case of freemium businesses.
+
+For example, when a user creates an Airbnb account and books their first stay. From an ad-targeting perspective, there are likely only a few events that you might want to target based on. In the case of Airbnb, they might choose to target based on people signing up or making their first booking.
+
+This process is simple since these purchases are all tracked by the CDP itself, whether client-side or server-side, that users are performing. This means that there’s no new data that needs to be created or existing data that needs to be moved.
+
+Teams here should simply connect their CDP to their ad network, and instruct the network to create a lookalike audience based on the completion of a certain event.
+
+In a B2B context, the process is more complicated, given the prevalence of offline events, which occur at the bottom of the funnel.
+
+For example, when an enterprise customer closes, there’s usually a document that’s signed and executed and invoices that are created. This is then represented as closed/won in a tool like Salesforce.
+
+This all happens offline, which might mean that it happens literally offline in the physical world or that it occurs on a server that’s not connected to the user’s experience. This separation is what creates complexity here since it means that we need to optimize for something that happens in another tool offline or another system after the fact.
+
+To help connect offline and online events, we need to return to the concept of synthetic events. In this case, we need to use synthetic events because ad networks were built for B2C businesses, not B2B ones, which means that we need to deliver data to them in a way that makes it look like a consumer event, even if it wasn’t one.
+
+The key to doing this effectively is that before we can use this downstream event to improve top-of-funnel actions, we have to make sure the right information from the top of the funnel makes it downstream.
+
+First, we have to be sure that the attribution data from our attribution vendor and the user data from our CDP make it into our CRM, which can be challenging since CRMs aren’t generally built to take this kind of information.
+
+Then, when the account closes, we have to create a synthetic event in the Warehouse based on an offline event in the CRM, and send that back to the CDP to then send to the ad network, while making sure that the synthetic event includes rich attribution and marketing information so that the ad network can properly credit the event.
+
+This process is tedious and challenging, but if we get it right, our ad campaigns will be optimized toward the things that matter, which means that we’ll be spending less money on the wrong people.
+
+As we look at how to do this, we’ll separate the process into two major parts. In the first, we need to think about how we’ll get all of the raw data into the right place within our stack. In the second part, we’ll explore how we can create synthetic events in a way that lets us improve the efficiency of our ad networks.
+
+Let’s get started with the first part of this process. We’ll break it down into three steps. Along the way, we’ll look at some common pitfalls teams often run into here.
+
+Our first step is attaching attribution data to the user profile.
+
+To do this, the CDP sends an API request to the attribution vendor for the ad data.
+
+We’ll then attach this data to the user profile in both the CDP and any of our first-party cookies.
+
+Note that this ad data is different from the UTM parameters that are added to links to signify where a user came from.
+
+While there are many different parameters you might use here, for clarity, we’ll use GCLIDs, which are a Google-specific parameter, throughout our examples in this lesson. So if the source looked like the URL we see here, we would know that the GCLID is 123.
+
+In our next step, we’ll take that user profile and create a contact with all of the same data in it.
+
+When we then create an opportunity in the CRM for that contact, we’ll need to make sure that the GCLID data is carried over there as well.
+
+Our final step is to send this data—including, of course, the closed/won data—from the CRM to the warehouse via an ETL.
+
+Let’s look at each of these steps in a little more detail now, while flagging some of the common issues that can arise during each one.
+
+In the initial step, there are a couple of things that we need to make sure are correct to successfully attach attribution data to our user profiles.
+
+First, we need to be sure that our attribution vendors are automatically delivering all of the right attributes. It’s often the case that the default settings of these vendors will miss parameters and timestamps that are critical downstream.
+
+With this in mind, teams should proactively work to ensure that they’re capturing first- and last-touch UTMs, along with other marketing IDs that are important for ad network attribution.
+
+The second point we want to call out here is that teams often assume that their CDP is collecting the right information, which can lead them to neglect to also store the user data in their first-party cookies. Recall from our Technical Fluency module that it’s critical to send attribution data in particular to these cookies, since it’s often lost in client-side CDP tracking due to ad blocking.
+
+To avoid this issue, we need to be proactive in ensuring that we’re capturing all of the necessary GCLID attribution data. This is another instance of practicing good redundancy.
+
+In the CDP, we can identify users by their email address and assign properties like the GCLID, but they can also include parameters like UTM medium, UTM campaign, TikTok Click ID, and more. These parameters, which are captured in first-party cookies, should be both stamped to the user profile as user properties and logged as an event.
+
+It's important to do both, as they serve different purposes for data analysis. Having the same set of properties on the user profile and the event allows data scientists to accurately analyze both user actions and pools of people.
+
+For instance, data scientists may want to know how many leads came from a specific UTM campaign. To answer this, they would look at the user profile's UTM campaign property.
+
+On the other hand, if they wanted to analyze a funnel of users who submitted a lead form and then took the next step, they would need the event with the same properties as the user profile.
+
+Moving on to the second step, while many teams will only store user information in one system of record, it’s critical at this stage that it’s also stored in a lead database. As Austin says, “I’m a big believer that one of the most important things a marketing team can do is create their own marketing database consisting of all their leads as a safety precaution. If a product-related data stack fails, or a vendor goes down, it’s critical to have redundancy in the tracking of your leads.”
+
+Another frequently challenging task with our second step is figuring out how to cross the data gap between the CDP and the CRM.
+
+In B2B-only businesses, this tends to be pretty simple to overcome, since we can easily convert CDP users into CRM contacts or leads and vice versa through an in-house integration.
+
+However, Austin faces a complication that many others may as well, which is that Ramp uses a lifecycle marketing tool that sits at the bottom of the funnel and is different from their CRM. They also use HubSpot as an email marketing tool, and it sits in between their CDP, Segment, and their CRM, Salesforce.
+
+As a result, Austin needed to construct a gateway between these three. He set this up with a two-way integration between Salesforce and Hubspot.
+
+The process here entailed programming the tools to say that every time a user is created in Segment, a contact should be created in the leads database in the warehouse.
+
+The warehouse then uses this data to create a contact in HubSpot.
+
+When something is created in HubSpot, it’s also mirrored over to Salesforce, and as a data point in either tool changes, it will also be changed in the other.
+
+This is a common approach: Many companies will start with one CRM and then add another as they grow or pivot, which allows them to use both for different features like Ramp did to wind up with both HubSpot and Salesforce in their stack.
+
+While Ramp figured this out in a way that works for them, it does add quite a bit of complexity, as navigating the data gap between a CDP and even a single CRM is complicated, since each tool has its own nuances.
+
+For example, Hubspot doesn’t let you add values to a user profile, so every time Ramp wants to add an attribute to a contact, they have to manually declare it and then publish it so that Hubspot will begin tracking it.
+
+They have to do this with GCLID, for example. If you send a user profile that includes a GCLID from a CDP to HubSpot without explicitly programming HubSpot to collect this data, the platform will simply ignore it.
+
+This brings us to the main challenge that teams often run into during the second step of our first part, which is that as we collect data in the CDP and send user profiles to the CRM, it’s easy to overlook the fact that a number of fields are being dropped in the process.
+
+So as we wrap up our first part of this process, we now need to ensure that all of the necessary data from the CRM makes it into our warehouse.
+
+Assuming that we have an ETL in place and the data from Salesforce is clean, the actual federation of this data to the warehouse shouldn’t be difficult.
+
+However, what is incredibly difficult is merging the data in the warehouse that we’ve received from the CDP in user and event object orientation with the data that we’re now going to receive from the CRM in contact and opportunity object orientation.
+
+Imagine that a lead sees a Google ad for Ramp. When they visit Ramp’s visit via that ad, the URL parameter tells the attribution vendor where that user came from by including things like the GCLID and other relevant identifiers.
+
+This data is sent to the CDP, as well as to Clearbit and Madkudu and back, and we need to make sure that the attribution data didn’t get lost in that series of data federations so that data gets sent simultaneously to the warehouse for storage, and to the CRM when the user begins going through the flow.
+
+In the CRM, we’ll use the user data from the individual to create an opportunity and an account. The opportunity has a monetary value, a duration of the contract, and a closed date.
+
+These are all attributes tied to the opportunity object, so they would not be stored in a contacts object as well, which is what we have mapped to the user object.
+
+In our warehouse, we have users and events, the same as we do in our CDP.
+
+But as we mentioned, in our CRM, we have contacts and opportunities.
+
+This means that we need to make sure that the same GCLID exists in the user object in the warehouse and the contact object of the CRM. Doing so will ensure that when the CRM data gets to the warehouse, the user can be merged with the contact.
+
+Now we need to take this a step further, because the thing we actually care about is the amount and close date of the opportunity.
+
+While opportunity is its own object, it has a tie to multiple contact objects.
+
+The underlying issue is that a contact ties to a user, but contacts also are a part of accounts and companies, while the opportunity is tied to a company or account, which typically consists of multiple contacts.
+
+Therefore, what needs to happen from a data perspective is for each opportunity to be attached to all relevant contacts for that opportunity, this way when we move to user/event orientation a given opportunity gets tied as an event to multiple users that are a part of that opportunity.
+
+What we have to do next is transfer the marketing attribution data from each individual to an account object. So now we have a single opportunity, with attributes like contract value and close data, tied to a single account object, which has the marketing attribution data rolled up from all relevant contacts.
+
+We’ve now essentially recreated the information housed in our CRM inside of our warehouse.
+
+With that, we’ll turn our attention to the second part of our process and look at how we can create the right synthetic events and deliver them to the ad network at the top of our funnel. Once again, we’ll break this down into steps, though there are only two this time.
+
+The first step here is to create the synthetic event in the warehouse.
+
+Based on the closed/won data sent from the CRM, we now need to tell the warehouse to create an event inside the event object for a purchase being made.
+
+Once we’ve done this, our second step is to send this complete data back up to our ad networks.
+
+In some stacks, we’ll be able to send it directly from the warehouse via an rETL to the ad networks.
+
+But in other stacks, we’ll need to first send this data back to the CDP, and then send it from the CDP up to the ad networks.
+
+Again, we’ll look at these steps in a bit more detail, while calling out some of the common pitfalls around both.
+
+In the first step, we now have a single opportunity and a single account, but we still need to transition this data back to user/event object orientation using synthetic events. Let’s look at how we can bring together synthetic events, enrichment, and activation to improve the efficiency of our ad networks.
+
+In the warehouse, we can create a model that allows us to create a synthetic event. This synthetic event occurs when an opportunity's stage changes to closed/won once the account has closed.
+
+From there, we would look at the rolled-up marketing attribution data, select the oldest GCLID value we can find, and attach it as an attribute to the synthetic event.
+
+The reason we take the oldest value is that every subsequent event for the given user will still have the oldest GCLID value in its dataset.
+
+Ultimately, this would allow us to create a synthetic event called "opportunity closed/won." Although it is a fake event that has been enriched with both online and personal data, it now exists as part of our top-of-funnel user data.
+
+Finally, in our second step, we can send these synthetic events via an rETL back up to the ad network.
+
+Here, we’re telling the ad network that we have some users who closed an account, and we want it to optimize toward people who are similar to those individuals.
+
+This allows us to create a significantly stronger strategy that optimizes for people who actually became paying customers, rather than for those who ended up stuck as leads. Doing this ultimately reduces our customer acquisition cost significantly.
+
+That wraps up our exploration of how to increase the efficiency of our ad networks by leveraging bottom-of-funnel data.
+
+In the next lesson, we’ll close this module out by looking at another critical point where martech can help drive marketing success: identifying leading indicators that can help give us the certainty of lagging ones.

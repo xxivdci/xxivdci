@@ -1,0 +1,105 @@
+In the last lesson, we checked the health of our brand through the lens of the four Cs: customer, company, competition, and culture.
+
+This helped us avoid knee-jerk reactions and recognize the signals that it’s time for brand marketing to change.
+
+Now we want to spend some time thinking about how much our brand marketing should change in response to relevant signals.
+
+Consider Upwork, a marketplace that connects businesses with independent talent. In 2020, following the onset of the COVID-19 pandemic, Upwork realized that a new work era had arrived. Workers desired more agility, control, and growth potential, while companies were experiencing rapidly changing business needs and increased usage of freelancers. With discomfort around remote work fading, Upwork could tell there was an opportunity to evolve its brand in pursuit of a major growth opportunity.
+
+But just how much change was called for? Upwork recognized signals, but next needed to decide whether to update, refresh, or rebrand.
+
+You can determine the scope of brand marketing changes by assessing how much the signals emerging from your brand health check-ins affect your brand strategy. That’s because brand marketing changes should be rooted in brand strategy.
+
+In this lesson, we’ll explore the relationships between brand health signals and brand strategy. This will let us determine if an update, refresh, or rebrand is called for.
+
+To understand the relationship between brand health signals and brand strategy, let’s rely on the Brand Strategy Hub from earlier in this program. Remember, there are six components of an effective brand strategy: purpose, mission, vision, brand promise, audience, and brand positioning.
+
+Additionally, there are two more components that have a significant influence over brand strategy. The first is company strategy, or the actions that an organization plans to take in order to reach its goals and objectives. The company’s purpose, mission, and vision are informed by these goals.
+
+The second is competitive strategy, which is about understanding your direct and indirect competitors so that you have clarity on your points of differentiation. This is critical when deciding which audiences to focus on, what your brand is promising to each audience, and how to position your brand. Now that we’ve recapped the Brand Strategy Hub, let’s explore the relationships between brand health signals and specific parts of the Hub.
+
+Sometimes brand health signals will not indicate a significant shift in brand strategy.
+
+When this happens, an update to brand marketing is called for. Brand marketing updates are the most common response to brand health signals.
+
+For example, let’s look at the Mexico City-based online grocer, Jüsto. Jüsto operates without physical stores, and offers their customers grocery delivery. After raising their Series A, Jüsto began expanding into Latin America, starting with Peru and Brazil.
+
+We can imagine the Jüsto team member responsible for brand marketing conducts brand health check-ins with key stakeholders. While looking through the company and competition lenses, they would have discovered signals about this geographic expansion. This might look like the CEO discussing expansion plans, or the recruiting team announcing hiring initiatives in Peru and Brazil.
+
+These signals indicate activity across company and competitive strategy, but don’t indicate significant changes in brand strategy. Jüsto’s vision always aspired to become a leading online grocer in Latin America. Additionally, the new Peurvian and Brazilian customers likely have similar needs as the legacy Mexican segment. As a result, a company in Jüsto’s position only needs to update their brand marketing.
+
+These updates might include localizing copy and messaging to reflect Portuguese in Brazil, and cultural norms where appropriate. But we wouldn’t expect Jüsto to significantly change many elements of their brand marketing wheel.
+
+While some brand health signals don’t indicate a shift in brand strategy, other signals will.
+
+When there is a shift in brand strategy, it will be caused by one of two things: The company strategy evolving, or the company strategy fundamentally shifting. Let’s start with when company strategy is evolving. In this case, most of the company’s mission, vision, and purpose is going unchanged. At most, these components might see some small additions or sharpening of focus.
+
+Evolving company strategy will call for brand strategy to also flex. As a result, the most common type of brand marketing change is a refresh.
+
+For example, consider Duolingo in 2019. The language learning company’s mission of enabling foreign language learners had not fundamentally changed, but their growing list of products meant that they were targeting more audiences than ever before. Duolingo needed to refresh their brand to unify their identity across a growing list of products, which included language programs for schools, a universally accessible English test, and the flashcard app Tinycards.
+
+These changes included an identity that more accurately reflected the quirky brand personality, such as a bespoke typeface that distinguished it from other Silicon Valley apps, and an illustrated cast of characters.
+
+On the other hand, when company strategy is fundamentally shifting, the company is letting go of previously core parts of its strategy in exchange for something new. Here, the mission, vision, and purpose might change fundamentally. There might also be changes across the audience, positioning, and brand promise.
+
+Fundamentally shifting company strategy will call for brand strategy to fundamentally shift as well, and the most common type of brand marketing change is a rebrand.
+
+For example, in 2022 the equity management company Carta acknowledged that their product had grown into a platform. What began as a way for private companies to electronically issue equity to themselves and their employees was now a company managing $2.5 trillion in equity value for over 2 million stakeholders.
+
+This fundamental shift to Carta’s purpose, mission, and vision signaled that a rebrand was necessary to express the shift to users. As a result, Carta made sweeping brand marketing changes that included a new logo, website redesign, and almost all assets aside from their company name.
+
+We’ve now explored the relationships between brand health signals and brand strategy, and learned how to determine if signals warrant an update, refresh, or rebrand. Now, let’s take a detailed look at Patreon, and see how they reacted when brand health signals told them it was time for a change.
+
+Patreon is a platform that was founded in 2013 to connect creators and artists with their fans and supporters. Through Patreon, creators can generate income. But Patreon is a different product than when it initially launched. Patreon started as a platform for fans to donate to artists whenever they released content.
+
+But just a few years into the company’s life, the company recognized brand health signals that indicated a brand evolution was on the horizon. Let’s walk through those signals now through the lens of the 4Cs. Along the way, we’ll look at the relationships between the signals and brand strategy.
+
+The first signal pertained to the customer.
+
+Patreon has two main customers: Creators, or small, independent artists doing recurring work, such as music, podcasts, YouTube videos, and art; and patrons, or the supporters of creators. Since creators bring patrons to the platform, Patreon was focused on appealing to creators and convincing them to join the platform.
+
+In 2015 Patreon conducted a comprehensive research study called “Patrenauts.” The goal of the study was to understand why creators weren’t joining the platform. The study ultimately revealed that the perception of the Patreon platform was hampering Patreon’s ability to acquire creators. Adam Fishman, Reforge Executive in Residence and former VP of Product and Growth at Patreon, says, “Creators perceived Patreon as a crowdfunding platform, something that creators who weren’t at the top of their game would use. This alienated the legitimate, well-established but small creators we sought to attract.”
+
+Patreon knew where some of this association was coming from. Early on, the company had aligned with the crowdfunding platform Kickstarter, because it was familiar. But now Patreon needed to separate themselves from crowdfunding in order to connect with a more premium creator who had an established following and regularly posted online.
+
+Therefore, the customer signal that Patreon was seeing about platform perception indicated that the audience and brand positioning components of their brand strategy needed to shift.
+
+The next brand health signal that Patreon observed pertained to the company. Patreon had done a lot of product work to address its NPS, including numerous bug fixes. In return, NPS increased significantly and creator churn dropped precipitously. However, the company was still not growing fast enough relative to business goals. Despite the product enhancements, they were not acquiring enough of the right type of creators. This company signal around customer acquisition indicated that something beyond product improvements was needed to drive growth. This signal indicated that the brand positioning component of Patreon’s brand strategy needed to change.
+
+Another brand health signal that Patreon observed related to competition. Looking out at the competitive ecosystem, Patreon saw some of their lightweight competitors struggling or shutting down. Patreon also noticed that Kickstarter seemed to be flatlining, based on revenue data that was publicly available, since Kickstarter is a public benefit corporation.
+
+Although Kickstarter is not a direct competitor to Patreon, Patreon still found Kickstarter’s performance concerning. As a venture-funded business, Patreon needed to keep growing, and they knew if they tapped out at where Kickstarter seemed to be, then Patreon would not deliver on its mission nor last long term as a company.
+
+This signal about the struggles facing competitors indicated that the brand promise component of Patreon’s brand strategy needed to change.
+
+The last brand health signal that we want to discuss pertains to culture. Through the early 2010s, publishers reported about the rise of the online creator economy. Often finding fame on YouTube, online creators proved an ability to build strong followings as independent, personal brands. These creators also proved that they could monetize their following and influence their followers’ purchasing decisions. As a result, brands and talent agencies were not only recognizing, but throwing dollars at these creators in the form of sponsorship and representation deals. In creators’ minds, this reinforced their value. Many didn’t want to cheapen themselves by aligning with a platform that they negatively associated with e-begging, or the act of asking strangers for money via the internet. So with the evolution happening in the creative industry and creator economy, Patreon knew that they needed to appeal to the frontier and growing creator class. This culture signal indicated that the vision, brand promise, audience, and brand positioning components of Patreon’s brand strategy needed to shift.
+
+We’ve now walked through 4 brand health signals that Patreon observed, and highlighted the relationships between these signals and brand strategy.
+
+Let’s now double-click into brand strategy and look more closely at how Patreon’s brand strategy changed. We’ll start with purpose and mission. The brand health signals didn’t really spark change for Patreon’s purpose and mission.
+
+Patreon’s purpose was to normalize the notion that successful people could graduate from high school, and instead of pursuing a traditional career, make a living from fans by producing music, art, or podcasts, among other things. Similarly, Patreon’s mission was to “fund the creative class.” In other words, Patreon wanted to get as many creators paid as possible, so they could enjoy sustainable income, retain creative control over their work, and keep a direct connection to their audience. Patreon’s original purpose and mission still aligned with what they wanted to do. However, the signals told Patreon that if they stayed on their current course, they wouldn’t achieve the growth needed to actually realize their purpose and mission. Therefore, Patreon’s vision needed to move forward and aim higher, which was further supported by the culture signal.
+
+Historically, the vision had oriented around building a crowdfunding platform. But Patreon needed to think differently about the value they would provide. They needed to appeal to premium creators to drive the growth they were after. A crowdfunding platform product wouldn’t support this new way of thinking. Instead, Patreon needed to give customers a membership platform product, and articulate through their vision what a membership platform was going to be.
+
+Now let’s turn to the other half of the brand strategy hub: brand promise, audience, and brand positioning. With the major shift in Patreon’s vision, these other components of brand strategy would need to change as well.
+
+Up until this point, Patreon had promised to give creators tools, so that they could continue doing the things that they always do, while simultaneously collecting money from supporters. Adam says, “This promise, in a way, felt cheap to creators. We promised creators that if they showed up, then they could get paid. It had a ‘people will fill your coffers’ tone that dissuaded creators.” Instead, the competition and culture signals indicated to Patreon that they needed a more compelling promise. Adam continues, “Patreon committed to give creators the tools to create amazing things that their fans wanted more of. In return, creators would be rewarded handsomely.” This was a different way of thinking about the business. To be consistent, Patreon also committed to evolving its product and introducing new features.
+
+Moving on to audience, the customer and culture brand health signals indicated that there was an opportunity for Patreon to be more refined. Adam says, “Before, we just focused on creators who could make $1,000 on the platform.” But this wasn’t quite right. In order to grow, Patreon needed to focus on a different, more premium creator. They didn’t need to talk directly to the longtail creator, who was an up-and-comer without a fanbase. Instead, they needed to focus on creators with an established following, where fans hung on the creators’ every word, and creators who posted online regularly, to be aligned with the recurring membership model.
+
+So if we think about the music category, this audience focus eliminated musicians who worked on album cycles, but was a fit for the modern musician who was teasing tracks, producing mashups, and releasing behind-the-scenes content.
+
+Finally, let’s double-click on brand positioning. Through our earlier discussion, we know that Patreon had been positioning themselves as a crowdfunding platform, which didn’t appeal to the premium creator. Customer, company, and culture brand health signals indicate that Patreon’s positioning needed to move upmarket, calling for Patreon to reposition as a membership platform.
+
+Altogether, brand strategy shifted significantly, driven by fundamentally shifting company strategy and a new vision for the brand. To support these shifts, Patreon engaged in a rebrand. Adam says, “We essentially changed everything, except our name.”
+
+Some of these changes included an overhaul of the brand identity. The new brand personality that Patreon adopted was a cross between writer Dave Eggers and musician Pharrell Williams. Therefore, Patreon aimed to come across as fearless, but not heroic; witty, but not snarky; and inviting, but not “fake nice.” The voice and tone became edgier, invoking a “damn the man” style. Photography was “gritty,” showing the behind-the-scenes life of creation, including wires strewn all over a studio and creative sticky notes forming a collage against a wall. Brand assets also evolved, including the logo, word mark, color palette, font, and messaging. These changes were supported by an entirely new design system.
+
+Brand distribution was also overhauled, including a completely updated look and feel of all owned properties. Patreon re-built and re-launched their website and mobile app. They reflected the new brand identity through all of their social media ad campaigns. And they went on a press tour, trying to get articles released about their rebrand at least every few days, so that people would speak about Patreon in membership language instead of crowdfunding language.
+
+We’ve now honed our ability to assess the scope of brand marketing changes.
+
+By understanding the relationships between brand health signals and components of the brand strategy hub, we ensured that our decisions to update, refresh, or rebrand will be grounded in brand strategy.
+
+Next, we’ll discuss brand reflection moments, which occur when external criticism, customer complaints, or a company crisis threatens the longstanding viability of your brand.

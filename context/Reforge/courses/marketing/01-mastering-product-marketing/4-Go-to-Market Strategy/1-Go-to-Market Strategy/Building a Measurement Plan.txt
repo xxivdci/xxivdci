@@ -1,0 +1,83 @@
+In the previous lesson, we built conviction that the activities in our launch plan can hit product goals and, in turn, generate success for the business.
+
+In this lesson, we’ll create the final component of a great go-to-market strategy: the measurement plan. While it may sound fairly intuitive that PMMs need to measure the impact of their work, there are two common mistakes that PMMs often experience here.
+
+The first is measuring the wrong metrics. Instead of tracking metrics that can be tied to the product goals, PMMs often only track metrics that are related to the launch activities, such as media mentions, social media shares, or blog post views. This was the situation that Mary found herself in after the SXSW launch we previously discussed. The second mistake is waiting until after the launch to build the measurement plan. This may sound logical. After all, we can’t measure the performance of a launch until it occurs. But launches are unpredictable and hectic, making it difficult to get data on short notice. Without a measurement plan in place, PMMs are left scrambling to gather the necessary data to understand launch performance and address any problems that arise.
+
+To avoid these mistakes, we’ll discuss how to build a rigorous measurement plan using three components: a map of the customer journey for each launch activity, metrics associated with those actions, and clear targets for those metrics.
+
+This approach leads to two key benefits for PMMs. First, and most self-evident, it allows you to measure the impact of your go-to-market launch activities against the launch goals, and in turn, quantify the impact of the launch on business goals. And second, by breaking down the launch activities into the steps of the customer journey, you can identify which customer actions, or inactions, caused specific results during a launch. As we’ll discuss in the next section, we’ll be able to use this information post-launch to analyze performance, diagnose any problems, and adapt the approach. Now, onto the measurement plan.
+
+The first step is to map the customer journey for each launch activity across reach, conversion, and engagement.
+
+As we discussed in the last lesson, these categories represent the three things we need to do to deliver the product to the market successfully: reach the right prospects, convert them into customers, and ensure they engage with the product.
+
+For the measurement plan, it’s important to go a step further and map the customer journey across all three buckets, even though the launch goal only focuses on one.
+
+While launch goals are great for driving focus, failing to consider the entire customer journey may result in negative implications on broader company goals.
+
+For example, imagine a launch with a conversion-focused goal. If the launch drives a ton of sign-ups among the wrong users, they’ll likely end up churning, which harms broader business goals.
+
+To map the steps of the customer journey, we’ll identify the starting point of the launch activity in question, identify the endpoint, and then identify all the steps in between.
+
+The starting point is the first customer action, or the point at which a potential customer becomes aware of the subject of the launch. This usually falls into the “reach” bucket, and typically includes the top-of-funnel marketing activities that might lead a customer to the place of purchase or sign up. In most cases, this is the same first customer action defined in the launch plan. For a product launch, this could include seeing an ad, viewing a social post, or receiving an email, among others. For a new feature within a product, meanwhile, this might include the product surface area where the new feature lives, or any in-product notifications about the new feature.
+
+Next, we’ll identify the endpoint. This may differ from the last launch-related customer action because we’re mapping the entire customer journey. Instead, it’s usually the core engagement activity, which you can usually get from the product team. If engagement after conversion can’t be tracked—like, for example, with a traditional physical product—the core engagement activity will be the same as the final conversion activity.
+
+Finally, we’ll identify all the conversion steps between reach and engagement. These include all the intermediate steps from once a potential customer arrives at the place of purchase until they actually make a purchase—or sign up, in the case of a free product.
+
+For some products, conversion is just one step. For example, you can simply go to Netflix.com(opens in a new tab) and sign up with a credit card.
+
+But for other products, there may be multiple conversion steps. In a B2B company with a sales team, a prospect needs to request a product demo, and the sales team needs to deliver the demo and share pricing, before the prospect can decide to purchase.
+
+In the case of a new feature for an existing product, the conversion activity may be as simple as clicking on the feature or using it for the first time.
+
+Moving on, the second step in building our measurement plan is to assign metrics to each step of the customer journey. Beyond assigning metrics to each step, it’s important to ensure that you can measure these metrics on either a weekly or daily basis. This lays the groundwork for effective post-launch measurement, by allowing you to assess the impact of each individual tactic and compare results against your targets. Further, in the case of subpar performance, it allows you to pinpoint the stage in the customer journey causing the issue.
+
+We’ve already identified the metric for the launch goal in the launch plan(opens in a new tab). We can think of this as the core metric for the respective segment.
+
+For the remaining metrics, we need to consider each step in the customer journey separately. This can be done in any order, but it’s often easiest to first identify the endpoint engagement metric and then work backward. This is the approach we’ll take here. For the endpoint, you should again be able to rely on the product team for the best engagement metric. Some examples of engagement metrics include percentage of customers adopting a new feature or weekly active users of a new tool.
+
+For conversion, we need to identify metrics for each step. This means we need to identify a metric for the final conversion point, like number of signups or number of purchases, as well as metrics for the steps that lead up to that final conversion point. In most cases, you should be able to identify conversion metrics through your website or marketing software, or otherwise by conferring with channel owners.
+
+For reach, the plan should track relevant metrics with as much granularity as possible. The start of any successful launch is reaching qualified leads. If the launch fails to do that or has room for optimization, very detailed data is needed to identify where to focus. Reach metrics can include impressions, views, opens, or clicks, among others. It’s worth noting that some reach metrics may be “untethered,” meaning that they can’t be directly tied to launch goals. A few examples of this would include news coverage, social media mentions, blog post views, and event attendance. Even though they can’t be tied to launch goals, untethered metrics are still worth including in the measurement plan, since they’re often important in driving awareness or changing customer perception, and they’re valuable to track as indicators of customer sentiment. This can be especially helpful if public perception is an acquisition blocker or otherwise if customer advocacy is important for growth.
+
+For example, while Meghan was at HubSpot, they transitioned from a single-product marketing software to a multi-product company with a complete CRM. But public perception of this transition lagged. To address this for the free CRM launch, Meghan and her team decided to include reach activities, like analyst education on CRM functionality, customer reviews, and media outreach, even though they couldn’t be tied directly to launch goals. When a national newspaper referred to HubSpot as a CRM tool, the team gained conviction that their work had shifted customer perception, eliminated an acquisition blocker, and created business impact.
+
+Once you’ve identified customer actions and associated metrics, it’s time to move to the final component of the measurement plan: targets and measurement timeframes. Targets are crucial to post-launch analysis. It’s not enough to measure performance in a vacuum, we need to understand whether the launch will hit goals and drive meaningful business impact.
+
+Here, you can leverage the targets already identified on the launch plan. To identify targets for any remaining reach or conversion metrics, you can use the same approach we discussed in the last lesson. As a reminder, this includes identifying conversion rate baselines and then identifying a reasonable conversion target. In most cases, the product team will own engagement, so just as with the engagement metric, it’s best to rely on them for an appropriate target.
+
+Once these targets are in place, you need to specify a timeframe for measurement for each activity. This will vary according to the specific go-to-market activity, but it’s important to define since it acts as a guide to effective post-launch measurement.
+
+Here you’ll want to include both shorter-term timeframes to measure immediate launch performance, as well as the longer-term or year-one target. As we mentioned in the last lesson, understanding longer-term or year-one goals is key to conducting effective post-launch measurement and setting the product up for long-term success.
+
+Let’s demonstrate this process by returning to the HubSpot Free Email and CRM example from the previous lesson. This time, we’ll focus on the existing customer segment and the email campaign launch activity(opens in a new tab).
+
+To begin, the team maps the customer journey across reach, conversion, and engagement. In this example, the product marketing team wanted to use email to alert existing CRM customers that they now have access to the new feature. This makes the starting point or reach activity “customer receives email.”
+
+Next, they identify the endpoint. In this example, the endpoint is becoming an active multi-product user, measured by whether the user successfully sets up a workflow in the email tool. This is the engagement activity that the product team has identified as the most likely indicator of an engaged user. Recall that this engagement activity is important to include even though the launch goal for this segment is conversion-based. Mapping the entire customer journey allows the team to ensure that they don’t over-solve for the launch goal to the detriment of other important business goals.
+
+To complete the customer journey, they map the steps between the starting and end points. Here, these are “customer opens email,” “customer clicks through email,” and “customer activates the email tool.”
+
+Next, they assign metrics to each step in the customer journey. They decide to start at the endpoint and work their way back.
+
+From the product team, they learn that the metric for the endpoint “becomes a multiproduct user” is the number of customers who have created an active workflow.
+
+Prior to that, the final conversion point is “customer activates the email tool.” Here, the associated metrics is the activation rate, or the number of users who activate the tool.
+
+For the “customer clicks through email” action, the metric is ”click-through rates”
+
+For the reach activity of “customer opens email,” the metric is “email open rates.”
+
+And for the action “customer receives email,” the associated metric is “emails delivered.”
+
+The team then completes this process by assigning targets to each metric. First, they learn from the product team that the target for the engagement metric is 1500 multi-product users.
+
+Next, they leverage the research from the launch plan and identify the target numbers for emails delivered as 20,000, the email open rate as 50%, the email click-through rate as 30%, and the signup rate as 50%.
+
+Again, even though the measurement plan won’t be put to use until after the launch, it’s crucial to build pre-launch. Ignoring or postponing this step is likely to result in a mad scramble to collect data if something goes awry post-launch. Having a strong plan in place allows you to act quickly to measure performance and, if necessary, to course correct to ensure the launch successfully delivers the product to market.
+
+Now that we’ve finalized the go-to-market strategy with a detailed measurement plan, we’re set up to conduct effective post-launch analysis.
+
+In the next section, we’ll discuss how to do just that, as well as how to optimize the product for hand-off to other functions.

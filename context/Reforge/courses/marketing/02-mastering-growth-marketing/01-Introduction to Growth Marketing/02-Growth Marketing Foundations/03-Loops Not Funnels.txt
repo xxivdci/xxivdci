@@ -1,0 +1,53 @@
+Loops Not Funnels
+-----------------
+.In the previous lesson, we talked about how growth marketers need a broader, stronger growth marketing foundation to effectively drive growth outcomes.
+
+We started with the use case map, which anchors our customer understanding on the problems our product solves rather than on customer profiles.
+
+In this section, we're going to talk about the growth model, to flesh out how your business grows.
+
+Marketers often use a simplified understanding of how a company grows to inform their strategic choices—for obvious reasons, this leads to suboptimal outcomes. Earlier, we talked about how when you ask many growth marketers how the business grows, you often hear a narrow response. They might start with how they target users on paid search, then explain how some of the users convert and go to the website, explore the product, and sign up to become customers. This approach leads growth marketers to focus solely on the acquisition elements of growth instead of viewing growth marketing as a broader driver of growth outcomes.
+
+While this type of “funnel” thinking isn't necessarily incorrect, it is limited. To deliver the best results, you need a more holistic model of how your company grows.
+
+Funnels create strategic and functional silos between the teams at each of these stages; instead, you need to be thinking about the holistic system in order to effectively broaden your growth marketing  scope.  One of the most common challenges for growth marketers is understanding how other functions contribute and enable their work on the channel side. Linear models like this only add to that problem.
+
+Funnels imply a linear path, where we need to put more into the top of the funnel to get more output at the bottom. This leads to an endless search for more leads, more acquired users, and more of a linear motion for growth. Great growth marketers don't think about growth in a funnel.
+
+Instead, they're looking for opportunities that have a compounding impact, because in reality, we see that the fastest-growing companies don’t depend on funnels to generate growth. What they do is create compounding loops.
+
+Loops are a closed system where inputs, through some process, generate an output that can be directly reinvested in the inputs.
+
+There are three generic steps in any loop. The first is the input, which is a new or returning user. The second step is that this new or returning user goes through some series of actions or steps that generate an output. And in the third step, that output is directly reinvested in the input.
+
+Let’s consider the example of Zoom. The first step is that they get a new or returning user. The user invites attendees to a meeting. And then some of the attendees convert into being new hosts themselves. This creates a compounding effect. They acquire one new user, and that action leads to multiple new users. In this way, Zoom grows not only by getting new users to sign up, but by increasing their engagement with the product, creating even more new users.
+
+Loops create the compounding growth effects that we see in the fastest growing companies.
+
+Let’s take a look at a B2C financial product like Robinhood. A new user signs up for a Robinhood account. The user then buys and sells stocks for free. In addition to allowing users to buy and sell stocks without fees, Robinhood incentivizes users to invite their contacts to the platform by offering free stock shares to both existing and new users. And those friends sign up for Robinhood accounts, repeating the steps of the loop.
+
+We can also consider loops for an e-commerce product like Figs, which sells scrubs for healthcare professionals. A customer buys a set of Figs. The customer tries the clothes and finds them even more comfortable than they expected. Then the customer tells others about how comfortable the clothes are. Some of those people become new customers, repeating the steps of the loop.
+
+So again, growth marketers need a foundational understanding of how the business grows, and we need to think in terms of loops, not just linear funnels.
+
+As we discussed, growth marketing powers the growth model, often shifting between one of three roles: providing fuel, which brings potential users or customers into the model; accelerating, which enables people to move through the growth model with minimal friction; and restarting, which brings people back into the loop to build or restart a habit.
+
+To effectively build a growth model that serves each of these roles, we need to know what happens before and after the particular loop steps that we own. We need to see how all the steps connect together, and we need to recognize the impact of our work on other parts of the loop.
+
+Let's consider a hypothetical example for Miro, the online collaborative whiteboard platform.
+
+We can imagine Growth Marketing and Sales share the goal of increasing conversions. Growth Marketing might qualify leads and run an email campaign encouraging them to set up a meeting with Sales. But if the link in the email directs leads to a generic landing page in the product with no instructions for how to book the meeting, then they won't be able to pass the marketing-qualified lead onto the next step in the process. Loops like these require you to look ahead at the other steps in the loop to understand what else is needed from other teams to complete all the steps in it.
+
+Developing an understanding of the critical steps or triggers in the growth model helps to better align your priorities and efforts to drive more impact.
+
+For example, let's say the team needs to accelerate the volume of users moving through a loop. Specifically, more users need to log in to take an action in their account and continue to the next steps of the loop. If your CRM lead adds notifications and CTAs for login, but your email marketing lead is sending these users blog posts that have no CTA for login, then those marketing touchpoints are detracting from the effectiveness of the loop and the overall growth model.
+
+Or let’s say you need to improve your activation rate. Maybe instead of optimizing the creative you're showing in the media, you instead look ahead at the product onboarding flow to identify opportunities to better align the messaging at your stage of the loop.
+
+When we understand the overall growth model, we're also better at identifying the areas of opportunity. So here’s the bottom line: when we really know the growth model, we are able to build our growth marketing strategy around the outcomes we need to drive instead of just rearranging the inputs right in front of us.
+
+For example, rearranging inputs looks like adjusting spend between a preexisting set of channels, creatives, and audience segments. Whereas a strategy built around an outcome includes occasionally reconstructing your growth marketing portfolio of investments (like an overhaul of your search terms strategy) or working on things outside the traditional marketing funnel to improve cross-functional points of leverage in the growth model (such as an activation experience).
+
+There are four questions we need to answer to build a growth model: What are the habit loops that drive engagement with our product? What are the acquisition loops that generate new users and customers and get them into the habit? What are the linear sources that feed our loops? And how do we monetize our growth model?
+
+We'll flesh out our growth model by using the Growth Marketing Foundations template(opens in a new tab) over the next few lessons.

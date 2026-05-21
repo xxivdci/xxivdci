@@ -1,0 +1,87 @@
+Recall that the brief is composed of two sections, the output specifications and the messaging guidelines. We won’t dwell on output specifications, as they depend entirely on your company’s circumstances and the assets being created, but we’ve provided examples within this section’s accompanying templates(opens in a new tab).
+
+Instead, we’ll spend our time diving into messaging guidelines, which are composed of background information, guardrails, and wording restrictions.We’ll also cover a final part that includes the one key takeaway and proof point pillars.
+
+We’ll start with background information, which is a critical piece of the puzzle since it provides a foundation for our cross-functional partners’ perceptions and understandings of the product. If creative teams lack a strong understanding of how the brief was built, and more importantly, the consideration, methodology, and research that went into the messaging guidelines, it’s easy to imagine that they might dismiss our guidance, opting instead to lean on their instincts and experience. As our program partner, Meghan, says, “Creative teams need to understand the customer and their pain points to do their job well. Give them the same foundation as product marketers so their work is well-rooted.”
+
+While PMMs might recognize that background information is valuable, they don’t always deliver it effectively. Instead, they may leave it out completely, stash it at the end of their briefs, or dump all of it on creatives in an unorganized mess.
+
+PMMs can avoid these pitfalls by being selective about what they share with creative teams. In practice, this involves distilling a few key details from the positioning map and identifying noteworthy audience information that paints a picture of the market and the customer perspective.
+
+Now that we’re aware of some common pitfalls to avoid, we can begin filling out our brief by adding the product’s strategic emphasis and linking the positioning map. From here, everything that we include should be considered through the lens of our strategic emphasis.
+
+As we'll see throughout this section, the strategic emphasis archetype that we’re using has a big impact on how we’ll craft our messaging guidelines. In the template(opens in a new tab) we’ve provided, you'll find examples for each of the four archetypes. These examples cover a range of early- and late-stage companies operating across both B2B and B2C spaces. They include HubSpot and Monday.com(opens in a new tab) from the previous section, as well as two new companies: Jasper and Glass. Jasper is an artificial intelligence-powered copywriting tool. Meghan, our program partner, is now their Head of Marketing. Glass is a photo-sharing platform and photography community.
+
+Once these foundational pieces are in place, we’ll add background deep-dive sections on our key customer research findings, target persona, and a customer success story. Under customer research, we recommend adding three to five insights and statistics that capture your most salient findings. When we’re thinking about what to include, it’s important to provide an adequate amount of research to allow our partners to develop a robust understanding, but not so much that we’re overwhelming them with data points. Our focus here should be on metrics that provide perspective into the severity and prevalence of the pain points, the size of the addressable market, and the customer’s affinity for our product.
+
+Let’s list some hypothetical insights from Jasper to complete our research section. As we can see, they’re operating with a pain-point-based approach, so they would want to focus on identifying difficulties that potential customers face in their copywriting work. To give you an idea of the types of metrics that might show up here, we can see that 65% of content creators feel burnt out, uninspired, and overwhelmed by content writing needs, while only 3% of them are currently using AI as an aid in their work. The template(opens in a new tab) provides a full list of potential research findings for Jasper.
+
+Next, let’s move to the target persona section. This part of the brief should provide a snapshot of your ideal user; creatives should be able to visualize this user walking down the street. This section should include things like demographic information, job title, workplace type and size, and interests, though this is by no means an exhaustive list. It helps to tell a story, bringing collaborators into the moment, instead of just providing a series of quick bullet points. You’ll find an example for Jasper in the included template(opens in a new tab). (Additional Reforge content on user personas is available here(opens in a new tab).)
+
+In the final part of the background information section, we’ll include a customer success story. This is your opportunity to provide a real-world example from customer interviews or beta testing. If no customers have used the product, you can skip this section or create a hypothetical success story. If you’re using a customer quote, it’s important to note if partners are able to reference it as a testimonial in assets.
+
+Remember that the customer success story should be in line with your strategic emphasis arc.
+
+Here’s our example from Jasper: “Jamal from VMware was producing an average of three blog posts a day and creating content for five different social sites, working well into the evening.” Since Jasper’s strategic emphasis is pain-point-based, our story has to start with the pain Jamal is feeling.
+
+Then, we need to demonstrate how the product clearly solved Jamal’s pain. As such, the success story continues: “A month after joining Jasper, Jamal cut his production time in half, put out higher quality content, and helped the company exceed its content marketing goals. Jamal was even able to start VMware’s first podcast with his newfound capacity.”
+
+In the provided templates(opens in a new tab), you’ll also find an audience-based example for HubSpot, a differentiator-based example for Glass, and a change-based example for Monday.com(opens in a new tab).
+
+At this point in the process, we’ve provided our cross-functional partners with some necessary background reading. Now we can turn our focus to the second part of the brief: guardrails. Here, we’re looking to ensure consistency and adherence to the positioning strategy.
+
+In an unorganized brief that doesn’t clearly specify expectations, it’s very easy for different creative partners to zero in on different parts of the brief, or to take creative liberty based on their channel experience. This all leads to disparate assets, which is particularly problematic when launching new products. When a new product enters the market, it’s vital to present a unified concept.
+
+The inherent differences between channels is one key reason why this happens. Different marketing and creative teams often manage the development of creative assets for various touch points in the customer journey. Each of these respective channels has its own tone and conventions. Creative briefs that don’t set clear guardrails can easily result in dissimilar assets that cater to channel-specific nuances. For example, feature-based messaging is highly effective on a homepage of a website, but might be too dry for a tweet.
+
+To prevent inconsistency, the guardrails will provide some dos and don’ts around visual identity, use cases, audience, and tone. Identifying these elements upfront can set creatives down the right path and save everyone time on revisions. So let’s start by taking a more in-depth look at visual identity.
+
+It’s important not to conflate visual identity with brand identity, which includes the fonts, colors, and designs used by the creative team. Visual identity, in contrast, is about the look and feel of the imagery used in assets, and how the launch visuals relate within the broader brand identity.
+
+This part should include high-level guidance that helps avoid pitfalls without hindering creativity. For example, you can describe what the visuals should or shouldn’t cover. You can also provide a few visual examples that are similar to the tone you’d like to strike. We can imagine that a Jasper PMM might emphasize that visuals should include real humans, not software on screens.
+
+Additionally, if you have broad brand guidelines, you can use this section to indicate where assets should fall within this spectrum. For example, do you want this product’s visual identity to align with other product offerings, or is this product a departure for the brand, diverging from the visual identity? If your brand has a spectrum of acceptable colors, which should be primary for this launch? Should the creative teams focus the visuals on the product or on the audience?
+
+It’s also beneficial to consider how the look and feel of the imagery will reflect the strategic emphasis. If your strategic emphasis is pain-point-based, you’ll want a visual identity focused on the human pain felt when using the current alternative. If it’s audience-based, it's useful to explore what resonates with that small niche group. If it’s differentiator-based, you’ll want to set yourself apart from your top competitor. If this is your approach, make sure to include some examples of the competitor brand to give the team context. And if you’re using a change-based approach, you’ll probably want a visual identity that diverts from the status quo. Providing a few images from top competitors can give the team cues of what to avoid.
+
+Next, let’s look at the use case section of our guardrails. Here, you’ll illustrate ways that the target audience should and shouldn’t use the product. For some products this might be more obvious than others, but if you’re working with multiple use cases, it’s valuable to highlight which should be featured.
+
+For example, with Glass, the use case may seem obvious: it’s a photo sharing app. However, even in cases like this, it’s helpful to add a level of specificity to ensure that the creative output showcases your preferred use case. Does the Glass PMM want to illustrate real people taking pictures of their birthday parties or landscapes by professional photographers?
+
+Moving on, let’s examine our target audience and anti-audience. We’ll pull the target audience definition from our positioning map to make clear who we’re addressing. Then, we want to define who our audience isn’t, which we call our anti-audience, to give the creative teams guidance on who not to target.
+
+In the final section of our guardrails, we’ll talk about tone. While most companies have brand guidelines that inform their overall tone of voice, each product launch provides an opportunity to hone in on that voice, providing variation and nuance.
+
+When determining the right tone for positioning, we can use the strategic emphasis to narrow our focus; each archetype naturally leans toward certain tones. We can think about each of these using examples around some well-known consumer brands.
+
+If we’re working with pain-based positioning, we’ll find that it lends itself well to sympathy, humor, and joy. This approach says, “We understand your pain and have a fix for it.” In Subaru commercials, for example, parental fear around new teen drivers is pacified with Subaru safety features.
+
+Audience-based positioning, meanwhile, works well with sympathy, humor, and righteous indignation. All three tones communicate, “We’re talking directly to you.” For example, Match.com(opens in a new tab)’s campaign about how “adults date better” points out the humorous aspects of dating as a 22-year-old.
+
+Moving on, we’ll find that direct, rational, and confrontational tones are useful for differentiator-based positioning. Here, we’re communicating that “there’s a stale legacy product, and we have a better way forward.” An example of a direct or confrontational approach might be VRBO’s positioning against Airbnb, asserting that with VRBO you “always have the place to yourself.”
+
+Finally, idealism, inspiration, and excitement are all appropriate for change-based positioning, sending a message that “the world is going through a revolution—come with us.” Oculus’ “Old Friends, New Fun” campaign is an example of idealism and inspiration, with an outdated, animatronic band reuniting using VR.
+
+Now that we’ve walked through the four parts of our guardrails, let’s return to Jasper and look at how they would approach each of them.
+
+When thinking about visual identity, we want to highlight Jasper as a powerful AI tool, while also keeping in mind that some customers are wary of AI advancing too quickly. As a result, the visual “do” is: “Put the writers in the spotlight with Jasper in the wings.” Under visual “don’ts,” we’ll note that assets shouldn’t feature robots, use stock images, or show Jasper taking the lead. We’ll also mention that images should include real humans, instead of software on computer screens.
+
+Under use case “do’s,” we’ll include that Jasper is a writing partner that fills in blanks when you encounter writer's block, rather than a replacement for your writing. Under use case “don’ts,” we’ll say that Jasper shouldn’t be shown creating anything from scratch, or beginning a writing project.
+
+Moving on, the audience is professionals and content creators who are comfortable trying new technology. The anti-audience, on the other hand, is college students hoping to use AI on their next term paper. If these guardrails weren’t explicitly written, creative partners could easily adopt the wrong approach, and focus messaging on the advanced, super-human nature of the robot.
+
+Lastly, since Jasper is working with a pain-point-based approach, the tone should be empathetic, personal, inclusive, and collaborative. The tone should avoid sounding overly corporate and robotic.
+
+With the guardrails section complete, we can move on to word choice. Word choice is often a unique challenge, as people tend to have strong personal feelings and associations around various words. Creative partners often feel like word choice is exclusively within their purview, but CEOs, CMOs, and PMs have strong preferences as well. As a result, it can be difficult to achieve a consistent approach to creative guidance and to get alignment on which choices should be left to the discretion of collaborators.
+
+When deciding on word choice, the main factor to consider is customer research, since it’s advantageous to use the customer’s language to describe the product. Having your word choice grounded in customer research, rather than personal bias, makes it significantly more defensible when encouraging creative teams to use it.
+
+You might think there's a natural exception when creating a new category as part of change-based positioning, given that a new category has no existing customers. However, creating a market is exceptionally expensive. Even when creating a new category, it’s almost always better to initially anchor positioning to an existing product or category, and then pivot when you have brand recognition.
+
+Recall from the last section how HubSpot tried to use different language when launching their CMS product. Instead of referring to it as a content management system, they called it a content optimization system, or a COS. It wasn’t intuitive for customers to search for a COS and, as a result, the team missed a lot of organic SEO traffic. In hindsight, it would have been better to simply call it a CMS.
+
+Using language that customers use also helps to make word choice more defensible in conversations with leadership. CEOs often want to use specific words to describe products, even if those words don’t resonate with marketing. With customer research as the reasoning, PMMs are much more likely to win these arguments.
+
+We suggest providing guidance for three different components of wording: the product name, product adjectives, and the category name. We’ll look to Jasper once again as our example.
+
+In the brief, we note that the product should be referred to as “Jasper,” not “Jasper AI.” This is a great example of word choice rooted in customer research, rather than leadership opinion. The customer research indicates that people are uncomfortable with AI, as both an idea and a word. Moving on, we specify that adjectives and descriptors should center around efficiency, quality, original writing, and the idea of partnership. We should avoid saying that Jasper is doing the writing or replacing writers. And finally, we call the category “AI Writing Assistants,” instead of “AI Content Creators,” to again emphasize the collaborative approach of the product. Left to their own devices, creative partners might have instinctively referred to Jasper as an AI tool or writer, instead of a writing partner. These nuances, reflected in the research, might not be obvious to creatives, and their inclusion saves time and effort for both parties.

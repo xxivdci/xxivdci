@@ -1,0 +1,43 @@
+From One to Many
+----------------
+.In the first module, we talked about how most growth marketers begin their careers with a specialized skillset and a singular focus.
+
+We said that this might look like owning a specific channel, such as email; working toward a specific objective, such as acquisition;  or leading strategy across a group of related platforms, such as paid social.
+
+We touched on how, as growth marketers advance in their careers, they need to grow beyond this singular focus. Instead, they need to build and evolve a strategy that drives the growth model across a variety of channels, objectives, and dimensions.
+
+And we also touched on the need to develop a strong growth marketing foundation by identifying our target audience, understanding our growth model, and regularly revisiting our foundations.
+
+Now, in this module, we're going to take a deep dive into one of the key stumbling blocks that many growth marketers face as their role expands: leveraging a diverse portfolio of channels in the growth-marketing strategy.
+
+Growth marketers are expected to develop strategies across a diverse portfolio of channels for a few reasons. The first is that reaching your audience depends on channel expansion. Since competition in the most dominant channels is high, and many dominant channels today are either static or declining in use, growth marketers need to meet their audience where they are. This requires an approach to assessing unfamiliar channels.
+
+The second reason a diverse portfolio of channels is critical is that long-term growth requires sustainable strategies. Many growth models need activation energy to get going. This often means relying on channels and tactics that are necessary and effective in the short term, but unsustainable in the long term—things like promotions and large-scale awareness campaigns. To drive sustainable, repeatable impact, growth marketers need to be able to shift their strategy to new, and often more sustainable channels, like SEO.
+
+And the third reason is that diminishing returns are an unfortunate reality. Channels, campaigns, and strategies each suffer from diminishing returns.
+
+This is caused by a few factors. One is message frequency. As potential users or customers see more impressions of your product or brand on a channel, the value of each impression gets lower. Another common cause of diminishing returns is audience expansion. As you expand outside of your core audience, it becomes harder and more expensive to convert those potential users or customers. And finally, marketplace dynamics can also often lead to diminishing returns. Paid channels are often set up like marketplaces, such that inventory costs more as you try to buy more of it, and prices change depending on whoever else is looking for that audience.
+
+So, we know a diverse portfolio of channels is necessary to drive long-term growth. Yet even with these reasons clearly laid out, most growth marketers struggle to perform this channel expansion and strategy refinement.
+
+There are some common reasons why. First, many over-rely on the channels they know, either because they're more comfortable with them, or because they believe they operate the "right" way. This often leads to an imbalanced, ineffective strategy that doesn't drive the right outcomes in the growth model.
+
+- Reforge CEO Brian Balfour says, "Frequently, I see growth marketers turn their nose up at content, lifecycle, and brand, usually due to a lack of understanding of how those channels work and the best ways to use them. This leads to missed opportunities, an unbalanced portfolio, and a defective strategy."
+
+Second, growth marketers are often pushed into trendy new channels, even when they lack the necessary data to properly assess their viability.  Since these emerging channels are risky by nature, this can result in wasting resources only to wind up in a channel that’s misaligned with your product, doesn’t gain traction with your desired audience, or fails altogether.
+
+- And finally, even if growth marketers do understand the dynamics of unfamiliar channels, they often fail to set up the effective tests that are necessary to scale these channels from a completely blank starting point. As a result, their ability to drive growth outcomes is overly dependent on a handful of channels, and they fail to build a robust portfolio. As our program co-creator Brittany Bingham says, “One skillset that becomes really valuable is knowing the right questions to ask to discover and flag potential problems, even if you are not familiar with running a particular channel.”
+
+Because of this inability to effectively evaluate channels, many growth marketers are left with unbalanced portfolios and ineffective strategies which fail to drive the right outcomes in the growth model.
+
+So, how do the best growth marketers avoid this challenge?
+
+First, they develop a structured approach for assessing channels. When growth marketers have a structured approach for breaking down unfamiliar channels, they understand how to lean on different types of channels to drive growth outcomes, as well as how these various channels interact. And ultimately, this means they can build a better channel portfolio. In the first section of this module, we'll talk through a framework for understanding and assessing channel fit, behavior, and controls. We'll then use this framework to assess new channels for your portfolio.
+
+The second way growth marketers can excel at channel expansion is by modifying their approach for understanding emerging channels. With a lack of historical data and a high risk-to-reward ratio, it’s important for growth marketers to take a different approach when evaluating emerging channels vs. established channels.
+
+In section two, we’ll establish a framework for evaluating emerging channels which consists of three core actions. The first is broadening our view of what an “emerging” channel is. The second is adapting our assessment approach to account for the limited information often available. And the third is thoughtfully considering the role an emerging channel could play in our broader portfolio.
+
+The final of the three approaches we’ll look at to achieve optimal channel expansion is creating a system for testing and scaling new channels. In order to diversify and de-risk their marketing portfolio, growth marketers need a plan to test and scale new channels. That way, there’s a system in place for them to evolve and adapt when other channels become a better fit for their strategy. In section three, we’ll establish a framework so that you can set expectations and leverage the right inputs when you test and scale new channels.
+
+At the end of this module, you’ll have the tools you need to effectively evaluate channels and build a diverse, balanced channel portfolio. Let’s get started.

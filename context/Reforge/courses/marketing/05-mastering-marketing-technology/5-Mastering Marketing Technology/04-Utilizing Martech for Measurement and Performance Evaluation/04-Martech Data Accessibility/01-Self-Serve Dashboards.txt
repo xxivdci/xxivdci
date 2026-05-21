@@ -1,0 +1,75 @@
+So far in this module, we’ve looked at accuracy and measurement, which are the first two pillars in our AMA toolkit.
+
+Now that we know how to work with messy data to get the insights we need, let’s wrap things up by turning our attention to the third pillar—accessibility—and exploring how to best make these insights available to drive efficient decision-making for our marketing team. Without strong accessibility, all of our earlier efforts will be futile.
+
+At tech companies, it’s common for the data team to get regular requests for data pulls from cross-functional teams across the entire org. Of course, these data teams have a lot on their plates, which means they aren’t always able to immediately provide this information. When it comes to functions that depend on quick decision-making, like marketing, this leaves them with two options: they can turn to self-serve dashboards or they can take matters into their own hands with do-it-yourself, or DIY, data pulls. Both of these paths, unfortunately, can create as many problems as they solve.
+
+Self-serve dashboards tend to be too high level, and they’re often over-populated with too many metrics. Both of these facts make them extremely easy to misuse.
+
+DIY data pulls, meanwhile, often fail to account for a variety of issues around data fidelity, which can lead to teams making data errors without even realizing it.
+
+While we’ll return briefly to DIY data pulls at the end of this lesson, we’ll mainly focus on how to build great dashboards that clearly communicate the information your marketing team needs to succeed.
+
+When it comes to dashboards, we should note that it’s not generally martech’s responsibility to handle the technical instrumentation process. But with that said, it is our responsibility to help design and customize them so that they’re as useful as possible.
+
+To this end, we’ll walk through a six-part rubric that ensures our self-serve dashboards have all the necessary pieces in place. We’ll start by determining the scope of our dashboard. Then we’ll identify the top-line business goals it needs to reflect, as well as the team-level goals and objectives we need to account for and the relevant metrics for these goals and objectives. After this, we’ll identify the success and failure events that we need to be tracking. And finally, we’ll determine which forms of segmentation would be most useful to have available as filters. Now let’s look at each step in more depth.
+
+To start, we need to determine the scope of our dashboard. That is, we need to understand who the audience is since this will help us determine both the primary goal of the dashboard and the level of granularity it needs to achieve that goal. Our program collaborator Kiki Burton recommends creating three levels of dashboards, each of which should focus on a key goal.
+
+The first level is for ICs. These dashboards should be built at the campaign level, and they should communicate the downstream impact of a given campaign. The goal here is to tie a specific campaign to a conversion while showing each of the steps in between that qualify our leads.
+
+The next level is for the head of growth and other marketing leadership. This should be a roll-up of your org’s entire funnel, which shows how the four sources of growth—paid, organic, partnerships, and outbound—all come together. The goal here is to see the relative impact of all these different activities on ARR, regardless of whether your company calculates this using first-touch, last-touch, or a multi-touch model.
+
+The final level of dashboard that we want to have is for executive leadership. This should provide a clear picture of marketing performance against the targets for each business line or sales segment.
+
+While all three types of dashboard are important to ensuring robust data accessibility, as we move forward, we’ll mainly focus on the second type of dashboard, since these are often the most complex.
+
+Once we’ve determined the scope of the dashboard, we need to ensure that it presents our org’s top-line business goals and objectives.
+
+To determine which key results and metrics we include, we can examine things like current and historical OKRs, quarterly and yearly planning documents, and board decks. An example of a goal at this level might be something like generating $10 million in new ARR by the end of 2024.
+
+In our third step, we’ll move down a level and determine the goals and objectives that the team is responsible for that ladder up to the business goals. In this case, you’ll want to look at team-specific OKRs across time, and it’s also often helpful to speak directly with team leaders to get a sense of what they expect their goals to look like going forward. An example here might be growing acquisition by 10%.
+
+Our fourth step again flows immediately out of the one before it: we also need to determine which success metrics are tied to each of the team’s goals. Business goals, however, are often the rollup of multiple individual components, or success metrics. Sometimes goals and success metrics are one and the same. Usually, this occurs when creating a dashboard for an IC. If your goal is to increase the email list by 22%, the success metric would be the size of the email list.
+
+That said, often the business goal we’re tracking will be a combination of underlying success metrics. For example, given the team goal of growing acquisition by 10%, the related success metric might be growing our email list by 22%.
+
+Now that we’ve got all of our goals and their related metrics in place, in our fifth step, it’s time to identify the intent and failure events that we need to track around these goals and metrics. When we’re determining these, it’s important to consider everything within our product experience that might impact a user’s decision to convert, rather than just a specific screen or funnel. To make sure that we’re accounting for everything here, we can break this step down into two sub-steps.
+
+First, we need to identify the factors and supporting actions that might lead to a user performing the action we’re concerned with—as you’ll remember, these are our intent events. For example, we might want to look at how many people come to our homepage, because whenever someone comes to the homepage a pop-up asks them to join the email list.
+
+Next, we need to think through the experiences that could prevent users from reaching goals and objectives—again, you’ll remember that these are our failure events. For example, we might realize that there’s no CTA on the purchase page to join our email list. This means that in order to join our email list, the customer would have to first click on an advertisement, arrive at a purchase page, then navigate back to the homepage, and finally join the email list. A failure event would be navigating back to the home page from a purchase page. If they fail to do this, they will not have the opportunity to join our newsletter.
+
+At this point, we’ve built out both the structure and the content of our dashboard. In the last step, we’ll look at the kinds of segmentation we need in order for it to provide all the views that it needs into our users’ behavior. It’s extremely rare that a team would just look at an aggregate chart and not want to slice and dice the data to reveal further insights.
+
+We’ll almost certainly want to include at least some of the obvious forms, like segmentation, demographics, socio-economic status, attribution, and so on. But it’s also important to consider building use-case segmentation into a dashboard.
+
+For example, a delivery app might survey customers during the onboarding flow to understand whether they primarily order food for a date night, themselves, or work meetings. Exercise apps similarly might try to segment their customers based on their activity level before joining. Many teams overlook putting these in the dashboard itself, but use-case segmentation can often deliver deep and meaningful insights.
+
+Now that we’ve covered the six key aspects of building an effective dashboard, there are also a few best practices we need to keep in mind when it comes to operationalizing them.
+
+The first is to determine the role that each tool plays. Ideally, the marketing team will be looking at a dashboard in a centralized data visualization tool like Amplitude, but if they’re supposed to look at multiple different tools, we need to make it very clear which tool is the source of truth for which types of data.
+
+Then once the rule is set, we need to work to enforce it. For example, frequent travelers often have many different credit cards to maximize point value when they fly and book hotels. The smartest travelers set rules as to how and when they use each card. If they accidentally use the wrong one, it isn’t the end of the world, but it goes against their rules.
+
+Today, most tools will have dashboard capabilities to visualize your data. This is both a gift and a curse, since if we don’t follow the rules about which should be treated as the source of truth, we might glance at the wrong tool and get an answer that’s directionally the same, but slightly off from the actual number. If teams fail to maintain alignment here, they can easily find themselves constantly having to sort out what’s real and what isn’t within their data.
+
+Our second best practice is to keep in mind that while dashboards can be used for things like insights, campaign results, and directional correctness, reports to executive teams—and more importantly, investors—always need to come directly from the data team with a stamp of approval. While our goal is to create accurate dashboards that help our marketing teams find the information they need, it's important to note that we can't guarantee absolute perfection. Dashboards will always be slightly off from the real numbers in the warehouse, and it's crucial that we don't present inaccurate data to executives or investors.
+
+To help prevent any confusion at Ramp, Austin uses Amplitude to display data for marketing, while Lookr is only used by the data team. If someone is creating a presentation for executives or investors, they must use Lookr charts. Since the marketing team doesn’t have access to Lookr, this requires them to submit requests for the data team to pull the numbers. Even though the data in both places should generally be similar, in this case, it’s always worth the trouble to ensure complete accuracy.
+
+Our third best practice is that dashboards should focus on high-frequency metrics. As we were walking through our six steps above, you might have found yourself writing down a number of different metrics to track, which can easily become overwhelming. To avoid this, our experts suggest that a dashboard should only show what our marketing counterparts want to see on a weekly basis; anything that’s less frequent can be relatively easily handled by a request for a data pull.
+
+Above all, we want to create dashboards that function as alter monitoring tools: they need to be able to quickly and clearly communicate when things are changing and how directional performance is looking.
+
+Our fourth best practice is that dashboards should tell a clear narrative from the top of our funnel to the bottom. Essentially, the dashboard is designed to take the viewer on a journey through the funnel, starting with high-level metrics and moving to more specific, granular data. For example, a full-funnel dashboard might start with a reach graph, followed by an engagement graph, then a conversion graph, and so on. This approach helps to provide context and a clear understanding of how each stage of the funnel is performing.
+
+We’ve focused so far in this lesson on dashboards since they’re the primary tool that non-technical marketing and growth leads use to evaluate their efforts. However, behind any great dataset is another tool called a data plan. A strong data plan can help us avoid the issues we mentioned earlier around DIY data pulls. This plan is essentially a wiki that specifies what each event is called, where it’s stored, and what it represents, all of which makes tasks like writing SQL queries much easier.
+
+This brings us to our last best practice, which is to develop our data plan in such a way that it’s also accessible to non-technical audiences. For early-stage companies—those in archetypes 1 and 2—data plans are often housed in simple Google Sheet documents. Later-stage companies tend to use data plans built into third-party vendors, as these will update automatically with any changes to object orientation.
+
+Regardless of the tool that’s used, making data plans useful for non-technical audiences is usually straightforward. Simply make it a rule that every line needs to have a visual representation of what the event or data point represents. This can be screenshots, a Loom video, or even a GIF. By doing so, teams can better understand what a given data pull represents.
+
+With that, we’ve wrapped up our discussion of how to deliver efficient self-serve dashboards for your marketing team.
+
+You now have all the pieces of your AMA toolkit in place. In the next module, we’ll close this program out by looking at how to put everything you’ve learned so far into practice toward driving your org’s growth objectives.

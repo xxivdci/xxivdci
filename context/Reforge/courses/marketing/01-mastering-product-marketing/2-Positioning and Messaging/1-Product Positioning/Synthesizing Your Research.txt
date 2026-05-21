@@ -1,0 +1,95 @@
+However, gathering data alone isn’t sufficient; in order to build a high resolution view of the four positioning components, product marketers also need to synthesize their findings and validate the quality of their research. Analyzing research can be messy for a few reasons. Data can be overwhelming, for one, and easy to get lost inside. For those of us that haven't been trained to go beyond a fill-in-the-blank positioning statement, it can be difficult to know what to include in each component's definition.
+
+We’ll use this lesson to walk through how to build a good definition of each component by discussing what to look for in the research and the common mistakes to avoid. To help you synthesize your research in one place, we also built a Positioning Map template(opens in a new tab), which can be used to communicate your positioning strategy to the rest of the organization. We’ll explore how this looks in practice by returning to the HubSpot Operations Hub example we discussed in the previous lesson.
+
+Recall that there are four components of product positioning: the target audience, pain points, alternatives, and product differentiators.
+
+When doing this work, we’ll start with the target audience. A great target audience definition crisply communicates who is being targeted, and how to reach them in order to shape their purchase decisions.
+
+It’s important to note if there are multiple segments in the target audience with different pain points and different alternatives, in which case it will likely be necessary to create a separate positioning strategy for each segment.
+
+The attributes to include in this definition are user attributes, organizational attributes, geographical details, consumption habits, and effective audience segmentation. Let’s look at each in a little more detail.
+
+User attributes include all things psychological, such as lifestyles, interests, opinions, and attitudes, as well as price sensitivity, occupation, and income level.
+
+When the buyer is different from the user, however, as with the B2B sales enablement example we referred to in the last lesson, this definition should also include organizational attributes, such as the size of the company; resources, which would include things like team and budget; expertise in the field; and customer support preferences.
+
+Geographical details are where users are located and consuming.
+
+This dovetails nicely with consumption habits, or the activities that consumers engage in, which includes things like the specific podcasts they listen to, or whether they participate in an online community. These habits help PMMs identify how to get the product in front of the target audience.
+
+The final attribute we need to consider is effective audience segmentation, which we should note requires somewhat more work than the others. If the shipping roadmap is crowded with numerous target audience segments, it can be helpful to assign names and brief descriptions to your segments to make them more real, which helps with communication and alignment.
+
+The importance of identifying attributes for synthesis is not to be underestimated. However, as with anything, there are a few common mistakes to avoid while doing so.
+
+The first is conflating the buyer with the user. In cases where the buyer and user might be different, the Product team creates a product for the user, but there is still a need for positioning for the buyer.
+
+HubSpot, for example, had a number of releases within their Sales Hub product that were designed to be used by sales reps, but the buyer was often a sales director or VP.
+
+The product organization's research was understandably user-based, but product marketing needed to build a target audience definition with additional information, such as data about what would motivate a decision maker with the budget to make the investment on their reps’ behalf.
+
+The next common mistake to avoid is failing to validate that the target audience is reachable. Are they able to be tagged in CRM tools? Can they be advertised to? Is it possible to send them emails by segments? A crisp target audience definition is ultimately useless if you can’t reach this audience to bring the product to market.
+
+In a similar camp, PMMs can stumble into the pitfall of creating a target audience definition that is too broad or too specific.
+
+Let’s say, as a hypothetical case, that Adobe Photoshop is defining their target audience. If they define their target audience as “graphic designers,” this definition is too broad.
+
+On the other hand, if they define their target audience as “biology teachers who use Adobe in their classrooms,” they risk being too specific.
+
+Returning to the Operations Hub product, an example of a good target audience description would be: “Revenue Operations professionals, which can include Sales Ops, Marketing Ops, Biz Ops, or other similar titles at North American B2B companies with 1000-5000 employees that are rapidly scaling.” Conversely, an example of a bad target audience description would be something like “Revenue Operations professionals.” The former is specific, but not too narrow, while the latter is too broad to be useful.
+
+Now that we’ve talked about the target audience as a positioning component, the next one we’ll look at is the pain point. A pain point is something that causes friction in the target audience's day-to-day life that a product or service aims to solve. Understanding a customer’s particular needs is a core responsibility of PMMs. This allows them to ensure that the product actually solves the pain point, as well as how solving it will bring change to the customer’s life, which serves to measure how motivated a user is to purchase the product. PMMs can take this information, use it to inform the positioning strategy, and gain a deeper understanding of what will make the product successful.
+
+When it comes to defining the pain point positioning component, it’s important that the definition contains the customer’s level of awareness of the pain point, marginality, and the reasoning for prioritization. Customer awareness will impact the product’s strategic emphasis, as well as the channels and messaging used.
+
+This is particularly important for category-creators, who need to spend a fair amount of time raising awareness of the problem their product is solving in order to motivate customers to buy it. In this scenario, it isn’t that the customer is necessarily unaware of the pain point; it’s that they may see it as an unchangeable status quo.
+
+One example of this is the blockchain company Chainlink, a decentralized network of entities that connect blockchains to external systems, which enables smart contracts to interact with off-chain data. Chainlink spent more time establishing this missing link of connecting blockchains to external systems as a major inhibitor to these markets than they did talking about the company’s differentiation or audience.
+
+Marginality, on the other hand, is the identification of underserved audience segments who feel that their pain points are not solved by the current products, therefore signaling an opportunity gap in the market.
+
+For instance, ThirdLove, a company that provides bras and underwear for every type of body, targets audience segments whose pain point is feeling underrepresented by traditional bra companies.
+
+Lastly, a definition of the pain point should include the rationale behind solving this problem; or, in other words, the hypothesis for how a product will impact customers’ lives. This reasoning can include the magnitude of the pain point and the frequency with which the target audience experiences it.
+
+For example, a productivity tool such as Asana might define their target audience’s pain point as: “Every week, they waste hours checking on the status of projects, correcting miscommunications, and reverting after the wrong approval was missed.” The rationale here would be: “This misalignment has led to real business risk causing release date delays, in-fighting and employee churn, and wasted expense on software solutions that don’t work. And it’s only getting worse as teams go remote.”
+
+As with defining a target audience, there are a few common mistakes PMMs can avoid when crafting a definition for this component. The first is anchoring on outlier pain points, a common pitfall due to the fact that, as the saying goes, the squeakiest wheel gets the grease. It can be challenging to distinguish between something that is a common, universal problem among customers, versus something that is only a problem to a small but loud subset of users. Circumnavigating this pitfall means developing a clear understanding of which pain points are outliers, versus which are widespread.
+
+The second common mistake is when the pain point definition is anchored on bias or opinions—that is, when it’s anchored on what the founder or stakeholders are most excited about at the moment.
+
+This is the mistake that Meghan’s team made with the HubSpot COS example we discussed earlier. Here, the team focused their research on the “smart content” feature that adapted website content to each viewer. This led to positioning the product with the wrong pain point, and ultimately, to a failure to reach adoption goals. In order to avoid this mistake, it’s important for PMMs to ensure they have a thorough understanding of the true pain points of the customer, and that the product positioning is anchored there.
+
+To ground this in our Operations Hub example, a good description of pain points would be: “As companies scale, systems snowball. Every employee buys their favorite SaaS app. Every manager maintains their own spreadsheet. Every team builds their own processes. As time goes on, disconnection ensues. This results in mistrust, miscommunication, and inefficiency. The person charged with stitching this all together is the RevOps professional, and their job is one of the most important, ambiguous, and undervalued in the company.” Conversely, a bad description would be, “Their systems are disconnected.”
+
+After pain points, the next positioning component is the alternatives in the market, or the competitive offerings or status quo a target audience can choose instead of choosing your product. Understanding how alternatives solve the pain point helps PMMs create differentiation.
+
+A great definition of the alternatives positioning component will describe prioritization, strengths and weaknesses, status quo, and signals of market change. These may be obvious, but are still worth highlighting. They can look like a list of what is excellent, and what isn’t excellent, about alternative products. For example, is it clunky? Is the UI not intuitive?
+
+Prioritization, in this case, offers distinction between which alternatives are true competitors, meaning that they target the same audience. Identifying this prioritization helps focus positioning and downstream GTM work on the most important competitors, rather than on all of the competition equally.
+
+Status quo is also valuable to note, as it offers the opportunity to understand how customers currently solve their pain point today. They might try to solve it by using one or more of the alternatives, or they may simply “do nothing.” This was the case for a company like Pinterest, where an alternative wasn’t a digital competitor at all; rather, it was reading magazines.
+
+The last facet of a great description is including signals of market change. This is intuitive, but simply refers to market dynamics that may impact a product’s market category, such as COVID’s impact on the work environment. It’s prudent to make sure competitive research isn’t skewed towards the market leader, but rather includes alternatives the target audience is currently using.
+
+A great description for Hubspot’s Operations Hub would be: “The primary alternatives are the status quo, which involves stitching together several different platforms, and Zapier, a tool for automating workflows. There are secondary alternatives, like Tray.io(opens in a new tab), Automate.io(opens in a new tab), and Workato. Some important signals of market change are the proliferation of software, the rise of no-code platforms, and the move to centralized ops teams in the SaaS market category.”
+
+The last positioning component is the differentiators, or the characteristics that make a product stand out while also solving a pain point that moves a customer to action. Identifying these helps PMMs do several things, including validating whether a product solves a problem in a differentiated way, identifying the features of the product that help to solve it, and assessing the benefits that customers receive.
+
+A strong definition of differentiators describes what drives the differentiation; the benefits of the differentiation, including functional, emotional, and accrued benefits; the level of differentiation; and the rationale.
+
+It’s critical to know what drives differentiation; or, put differently, to know which aspects of the product drive customers to use it over alternatives. An example of this could be specific features, or how the product overall offers a distinct solution.
+
+It’s also critical to identify the benefits that drive the differentiation. These benefits usually fall into one of three buckets; they will either be functional, emotional, or accrued.
+
+Functional benefits are what the product enables users and customers to do. This might include specific features, the reliability of the product, or the price compared to alternatives. An example of functional benefits could be: “FreshDirect’s UI helps me find affordable and healthy grocery items.”
+
+Emotional benefits, on the other hand, are about what the product enables users and customers to feel, such as desires for money, knowledge, social approval, or connection. In the FreshDirect example, this could look like: “Because I can find affordable items easily, I started to cook more frequently for my family.”
+
+For product marketing, there’s a third, often overlooked type of benefit: accrued benefits. This means that the longer users get to experience or touch the product, the more value they receive. To return again to FreshDirect, this could look like: “Cooking healthy meals for my family builds connection and inevitably increases my family’s health overall.”
+
+For the sake of creating a great description, PMMs can highlight benefits across all types, or highlight the one that drives the most value or differentiation. It’s also helpful to distinguish the level of differentiation using low*,* medium, or high. If a product is a game changer for the business or the market, the level of differentiation is high. If the product offering is not differentiated, meaning that it’s catching up with the competitors, the level of differentiation will be low to medium.
+
+Lastly, a great description of the differentiators includes rationale. Because the positioning strategy helps align the company around a shared source of truth, it stands to reason that it is similarly helpful to identify the rationale behind why a feature is so differentiated. Much like the pitfalls awaiting defining target audience, PMMs would do well to create descriptions that are anchored in research, rather than biased toward stakeholder opinion.
+
+For our Operations Hub example, the differentiation driver was not any one feature; instead, it was the unification of features like historical data sync, data cleaning, and cross-system automation into a single shared platform. The primary alternative was to use point solutions that offered these features, but were disconnected and siloed within different departments. Operations Hub’s differentiation was in creating an all-in-one solution.

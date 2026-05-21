@@ -1,0 +1,65 @@
+In the previous lesson we looked at OKR best practices.
+
+Now we’ll show you how to track the progress of OKRs over time. The easiest way to track OKRs is by using a standardized, centralized template that we can return to consistently over time.
+
+We’ve created an OKR Tracker Template(opens in a new tab) that you can adapt for your context.
+
+The first step is to add in your North Stars, objectives, and key results so that they’re all in one place. It’s important to look at all of this information together. And not just at one point in time, but on an ongoing basis over a specified timeframe.
+
+Which brings us to step two, determining how frequently we’ll track progress against the OKRs. How often we track progress will vary depending on how often we expect to see certain OKRs change or progress.
+
+For example, channel performance-oriented key results may change daily, and so a daily cadence would make sense.
+
+On the other hand, a project-oriented OKR might take weeks to change as we hit interim milestones. Revisiting bi-weekly or monthly then might make the most sense.
+
+At a minimum, you’ll want to revisit them quarterly, but the key is not to force fit an extremely high frequency if it’s not going to lead to productive discussions or inform any key decisions.
+
+Once that frequency is set, add the status of your progress at each check-in using the dropdown for “on track,” “at risk,” or “off track.”
+
+If an OKR is on track, detail the level of performance and expected delivery date. If it’s at risk or off track, include detailed notes that lay out the path and the person responsible for getting it back on track.
+
+Color coding with traffic signal colors helps give a quick and clear bird’s eye view to the overall health of your strategy.
+
+We’ve added in a couple of examples in the template to show you what it should look like when filled out.
+
+It’s important to always be on the lookout for key signals of needed adjustments to the marketing strategy, targets, or OKRs themselves.
+
+While objectives at the top of your org are more foundational in your strategy, OKRs that sit lower in the org could require change more frequently based on learnings about your audience. To add more color to this concept, let’s identify some “If, Then” scenarios that can serve as signals indicating a need for adjustment — starting with those that will most likely change frequently.
+
+Scenario 1: If a key result is consistently not being achieved and there is no clear path to achieving it, then there are three options to overcoming this blocker:
+
+we can identify and address potential cross-functional barriers, define a new key result input to support the current one, or reset the target to a more realistic level.
+
+Zulily found themselves in this very predicament. The Influencer Team was working toward a key result of a specific number of activated influencers. In this case, activated influencers are defined as influencers who made a certain dollar amount in sales in their first 5 months. However, the Influencer Team was struggling to achieve this key result. So they started investigating potential blockers.
+
+They learned that many influencers were struggling to onboard, as Zulily had recently switched from a high-touchpoint onboarding experience to a low-touchpoint experience.
+
+Zulily’s marketing team thought they could still achieve the original key result — it just might take a slightly different approach.
+
+So they went with option 2: defining a new input to support the current key result.
+
+To supplement the new onboarding process, they produced onboarding content, improved engagement in the influencer community Facebook group, and hosted influencer focus groups. They then created several key results around these new initiatives to ensure the team was getting this work done.
+
+This approach succeeded in activating more influencers, allowing them to reach their original key result. It even drove an additional benefit of greater influencer engagement because they had more channels through which they could ask questions from either Zulily employees or their peer community. More engagement drove more influencer content creation, and more content creation drove higher acquisition for the business.
+
+Scenario 2: If a key result is being achieved, but the objective is not, then reassessing the relationship between the two is a must. For this scenario, let’s assume the objective is locked in, so the focus here is defining a new key result.
+
+Hypothetically speaking, suppose you’re a marketing leader at Guild Education, the B2B workplace upskilling platform. Let’s say Guild is heavily dependent on Kroger for a significant portion of its revenue. To mitigate risk, you establish the objective to diversify revenue across more customers. With this objective in mind, you then set up key results focused on driving revenue from smaller customers.
+
+The team ends up hitting their targets for smaller customers,
+
+but the one larger customer, Kroger, also continues to grow, which means your revenue portfolio is still not diversified, and the risk is still not mitigated. In short, the team is not achieving its objective.
+
+If the goal is to really commit to this objective, you will likely need to pivot your focus on different key results, like the percentage of total revenue from smaller customers.
+
+Scenario 3: If certain key results appear to be driving the objective more than others, then it may make sense to allocate more resources towards that key result. Let’s return to our Zulily influencer example.
+
+If Zulily found that influencer-curated shops were driving much more traffic and engagement than expected, the team might choose to focus more resources on driving this key result over another lower-impact one.
+
+Scenario 4: If certain key results are not driving the objective, then we can remove those key results altogether.
+
+Back to our Zulily influencer example: If Zulily found that acquiring more macro-influencers, or influencers with millions of followers, was not having a measurable impact on attributed influencer revenue, then they might reduce the team’s time spent on growing the number of macro-influencer partnerships.
+
+We now have five best practices to implement OKRs effectively, and four “If, Then” scenarios to navigate adjustment signals. These guidelines will help you prioritize and make progress on your proactive initiatives.
+
+In the next lesson, we’ll tackle how to triage reactive work.

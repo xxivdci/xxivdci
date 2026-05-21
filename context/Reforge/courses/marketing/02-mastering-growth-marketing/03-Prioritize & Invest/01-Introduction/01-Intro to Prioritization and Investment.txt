@@ -1,0 +1,39 @@
+Intro to Prioritization and Investment
+--------------------------------------
+.In the last module, we walked through strategies to assess both established and emerging channels, as well as how to scale new ones, in order to create a diverse, balanced growth marketing portfolio.
+
+In this module, we’ll focus on prioritizing and allocating investment in your growth marketing portfolio—across channels, campaigns, strategies, and tactics—which we’ll call growth marketing levers, for short.
+
+Growth marketing levers vary a lot. As we discussed in module 1, levers will vary in terms of their fit with your target audience, the characteristics of the lever itself—such as its maturity, scale, and timeline to impact—and the visibility you have into its performance. However, just choosing the right portfolio of levers isn’t enough to drive growth outcomes. You also need to determine what the optimal marketing portfolio looks like, as well as when to use the tools at your disposal based on the company's objectives and investment approach.
+
+Growth marketers expanding their scope across a broader marketing portfolio often lack a framework to help them determine what to prioritize, and how much to invest in it. While much of how you prioritize depends on the company’s growth model, it’s also influenced by the company’s financial resources and budgeting culture. When growth marketers fail to see this bigger picture, they make decisions that seem strong in isolation, but fail to gain traction or find cross functional support.
+
+For example, some channels and strategies provide more immediate results than others, though the success is often unreliable or difficult to replicate. They provide "kindling" or "activation energy" to pave the way for longer-term, more sustainable sources of growth. Others take a longer time to generate impact, but they can be more scalable and repeatable long term. These are "fire" strategies, which scale and set up for long-term impact. Like with growth loops, the order in which you execute can produce different outcomes, on different timelines, and with varying degrees of predictability.
+
+- Casey Winters, CPO at Eventbrite, shares this advice: “A lot of early-stage companies ask me about SEO. Unless you have very clever hacks for content and authority, SEO is a fire strategy. It takes too long to work. But it might be a great fire strategy to sequence to.”
+
+- Facing these unknowns, many growth marketers simply replicate what their competitors are doing, without considering their company’s unique context, or how they got to that end state. Joanna Lord, Reforge CMO, observes that, “Growth marketers are often sent examples of growth from other companies, with pressure to implement those strategies—especially since growth is associated with quick returns.”
+
+Competitors can be a source of inspiration, but copying their approach can be extremely problematic.  For all you know, your competitor is just copying another competitor. And while their approach may seem appealing, it may be failing to drive growth or failing to drive the outcomes you need in the position you’re in today.
+
+- Another common error for growth marketers is falling into a cycle of endlessly optimizing a pre-existing portfolio, resulting in small, but unsustained, improvements in growth outcomes. As one of our program co-creators, Brittany Bingham, says, "Sometimes I hear things like, 'I'm just going to keep optimizing this channel and that is going to be my big player.’ Whereas a growth marketing  strategy looks for scale, diversification, and incrementality."
+
+- And focusing on optimizations alone isn’t a high-leverage use of time, especially when you’re leading a growth marketing strategy. Mark Fiske notes that, “Growth marketers often struggle to let their teams take on the day-to-day channel optimization decisions when they don’t know how to make the bigger cross-channel decisions that now fall to them. Great growth marketers learn to give their teams the space to optimize and refocus on the larger portfolio-level decisions that they own.”
+
+As a result of all of these challenges, growth marketers without a structured approach to prioritization and investment ultimately invest in some areas too early, and others too late, which ultimately leads to a failure to drive outcomes in the growth model.
+
+So, in this module, we'll discuss a framework for prioritizing and investing across a diverse growth marketing portfolio. This approach will help you determine how to prioritize and structure your investment across the growth marketing portfolio.
+
+First, we’re going to start with prioritization. Not only does this inform when and how you use different levers to engage with potential customers and users, it also informs how you invest money and resources into them.
+
+We’ll introduce a four-step prioritization process that you can leverage to prioritize across your marketing levers, including channels, campaigns, and tactics.
+
+At the end of the process, we’ll have a prioritized list of levers grouped into four categories: always on; test and learn; long-term investments; and deprioritized levers.
+
+Once we’ve completed this process, we’ll turn our attention to focus on how to invest across these priorities.
+
+We’ll start off by building an investment thesis. An investment thesis is a set of guiding principles that informs your investment strategy—including the size, structure, and objectives of your strategy. We’ll also go over the range of priorities that are included in an investment thesis.
+
+And finally, we’ll bring those two concepts together to structure your portfolio of prioritized marketing levers and high-level investment estimates for each. Spending in a way that aligns with the broader investment thesis will enable you to align quickly on the outcomes to drive, as well as on how you’ll get there.
+
+Along the way, please reference your Prioritize and Invest template(opens in a new tab) to apply these frameworks to your growth marketing portfolio.

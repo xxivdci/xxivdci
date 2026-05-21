@@ -1,0 +1,175 @@
+Let’s get started with the first cornerstone in our four-part framework: data structure.
+
+Data structure refers to the way that data is encoded by a developer or an app.
+
+There are two key concepts that help us understand how data is structured: data schema and object orientation.
+
+We’ll turn to data schema first, which tells us how lines of data are structured within a tool.
+
+Afterwards, we’ll look at object orientation, which defines how we organize, categorize, and identify data in a data system. This will give you a broader illustration of how data is organized in a generalized way, no matter what tool you’re using.
+
+Combined, these two concepts will help you understand how data is stored and organized. Knowing how to read and pinpoint aspects of your data using the right technical language will empower you to handle your martech stack with precision and agility.
+
+Before we move forward and discuss data schema, which explains how different data types are formatted within a particular tool, let's first introduce three types of data that show up in martech contexts. We need to know what these types of data look like before we can fully understand data schema.
+
+The first data type is a string, which consists of a sequence of characters that are enclosed within apostrophes, like “Austin.”
+
+The second data type is a number, which comprises a sequence of numerals, like 8005552368. This data type is often used for phone numbers, increments, LTV values, and anything else that is represented by numerals. It is also known as a float.
+
+The third data type is a boolean, which is a True or False value. It is sometimes expressed as 1 or 0. When data is sent from one tool to another, it is expected to appear as one of these three types.
+
+Additionally, data needs to be formatted in a particular way so that a tool can accept it. There are a couple of different data formats that are relevant for our purposes; one is JSON, which formats data as key/value pairs; and the other is arrays, which formats data as an indexed list of values. We’ll quickly go over both of these formats, starting with JSON.
+
+JSON, which stands for JavaScript Object Notation, is widely used for storing and exchanging information. It’s essential to understand because most martech tools format data as JSON. With JSON, event names and associated properties are tracked and displayed as key/value pairs, which combine two related pieces of data.
+
+The key defines the data point, while the value represents the actual data point for a particular instance. Each piece of data in the pair is either a number, a string, a boolean, an array, or another object type.
+
+For example, here, “country”: “United States” is a key/value pair that tells us that the value for the “country” key, in this instance, is the United States.
+
+The last point we’ll make about Key/Value Pairs is that they’re enclosed within curly brackets, so whenever we see curly brackets in a data set, we know that we have data formatted in JSON.
+
+The other common way that data is formatted in martech tools is in arrays.
+
+In this format, multiple values are stored sequentially in an indexed list, where the order of the values is important.
+
+Here, for example, we have an array consisting of three values: the first value is a username, the second is a phone number, and the third tells us whether or not the user created an account. These values are listed in a sequential order. Unlike JSON, arrays don’t contain associated keys to indicate what each data point represents.
+
+Instead, you need to know the order of the values in order to understand them, and that information is contained in an index.
+
+In contrast to JSON, arrays enclose data within square brackets.
+
+Understanding JSON and arrays is important, because most tools have specific restrictions on the data formats they can accept. Additionally, many marketing tools don’t accept arrays, so you might have to use a tool that will convert the data from an array to JSON.
+
+Before we move on from data schema, there is one final part of data structure that we need to define: objects. An object is a category of data that contains attributes that relate to that category. Each object is a mechanism that stores, organizes, and manipulates data.
+
+Most martech tools deal with two types of objects: users and events.
+
+A user refers to a person who interacts with an application or system.
+
+User-specific data typically has attributes attached to them, such as: UserID, which is a unique identifier for a specific user that tracks their activity across sessions or devices over time; and other attributes that provide context about a user’s actions or events, like demographic information, preferences, and contact information.
+
+An event refers to an interaction with an application or system. It can either be manual, like a user-initiated action, or automated, like a server-side process.
+
+Event-specific data has attributes attached to it, including specific details about the event, environment properties, session properties, and more. Anything you collect in code alongside your event could be collected as an event attribute. And similar to user attributes, this data can provide additional insight into the event and into user behavior.
+
+Let’s apply everything that we’ve just defined to an example that will help us visualize data schema, data types, data formats, and objects clearly. Let’s say we have some data that shows a user logging in. First of all, you’ll see in the data that there are actually two objects; one object, “properties,” that’s nested within another, “Event;” this is known as a nested JSON.
+
+Each object contains data that is enclosed within curly brackets; this tells us that the data is structured in JSON.
+
+The main object, “Events,” contains the user login event; the second object, “properties,” contains the attributes for that event.
+
+The data in the tool is represented as “eventName,” “Name,” “properties,” and so on; this is the data schema.
+
+Each of these two objects contains key/value pairs. For example, “eventName” is a key whose value is “user_login,” and “userID” is a key whose value is “1234.”
+
+We’ll also point out some data types in this example; for instance, the data type for “Name” is a string, while the data type for “timestamp” is a number.
+
+The beauty of JSON as a data format is that it expresses data in a very legible way. It’s easy to locate a particular value; all you have to do is look up the key.
+
+For example, need to figure out the name of your user? Look up the “Name” key and you’ll find your desired value, “Austin,” there.
+
+Now that you know what a data object comprises, and how data is formatted within objects, we’ll move on to a broader system that helps us understand how data and objects are organized in a general way.
+
+This system is called object orientation, and it helps us think about data in a way that’s easy to understand. Knowing how object orientation works empowers you to understand and talk about your martech data in a concrete and precise way.
+
+At the heart of this system is an object. As we’ve previously defined it, an object is a category of data that contains attributes that relate to that category. A given object is a mechanism that stores, organizes, and manipulates data. Each object then has its own unique data schema; that is, its requirements for how data is formatted.
+
+Conceptually, it’s similar to a filing cabinet that contains drawers for different types of media. Imagine if, in such a filing cabinet, each drawer could only hold one type of media. There are designated drawers for books, movies, music, and so on. We can think of each drawer as an object.
+
+And each item that goes into a drawer possesses certain attributes; this is the actual data, or instances of data.
+
+For example, in a drawer for books, all the books have a title, an author, and a number of pages, among other properties; this means that each book is a collection of data attributes.
+
+The object or drawer for films will also have attributes, but these may be different attributes, with a different format. Instead of attributes like “author” or “page count,” for instance, we’d have “director” and “release date” instead.
+
+And in fact, each book or film needs to possess certain attributes or it won’t be accepted into the cabinet, just like each instance of data inside of an object must contain certain attributes.
+
+This requirement is a reference to data schema, which, as you’ll recall, defines how data is formatted into a particular tool.
+
+In general, if data is not formatted correctly, then it won’t be accepted by a tool. In our analogy, “author” needs to appear as a string, and “number of pages” needs to appear as a number for this data to be accepted.
+
+Let’s summarize our analogy. This entire filing cabinet represents object orientation; each drawer represents a category of data, which in technical terms is an object; and the organization of the items within the drawers and their identification based on their data attributes illustrates data schema.
+
+We’ll look at a quick example to put this all together to understand the value of object orientation.
+
+Let’s say that the book drawer contains the famous novel, Moby Dick, while the movie drawer contains the film adaptation directed by John Huston. Although these items are stored in two different drawers and are fundamentally different; that is, one is a book, and the other is a movie; they share a common attribute, which is the title of Moby Dick.
+
+In sum, object orientation allows us to see how different data objects are organized and related to each other.
+
+At a tech company, you wouldn’t have a filing cabinet as the tool for organizing data. Instead, you’d have a tool like Salesforce, which will manage objects like leads, contacts, opportunities, and accounts. Nonetheless, object orientation and data schema will operate much like how we saw with the filing cabinet.
+
+Each object in Salesforce contains data that is defined by a collection of data attributes, and data categorized by different objects may relate to one another.
+
+So in Salesforce, a lead is defined by attributes like name, company, and date of last contact. Leads and contacts may share an attribute, like company.
+
+Understanding object orientation and data schema makes it easier for us to find and use data that we need. This is essential because tools don’t always use the same words to describe different types of data. Additionally, some tools work with entirely different categories of data. For instance, Salesforce and Segment work with different objects.
+
+Salesforce has leads, contacts, opportunities, and accounts.
+
+Segment, on the other hand, deals with users and events.
+
+It’s worth noting that different tools use different terms to refer to attributes. Segment, for instance, refers to them as “traits."
+
+mParticle, meanwhile, refers to them as “attributes.” For the sake of consistency, we’ll use “attributes” throughout.
+
+Additionally, not all tools contain the two objects that we’ve discussed so far: users and events. Segment does, but Salesforce contains four objects: lead, contact, opportunity, and account.
+
+What we’ve done here is highlight a couple of differences: one is a difference in nomenclature or taxonomy; Segment and mParticle work with the same attributes but use different terms to refer to them. The other is a difference in object types; Segment and Salesforce work with different objects.
+
+This, in essence, is the value of object orientation: it allows us to understand how data is organized across different tools, even if those tools refer to the data by different names.
+
+The main idea to understand here is that when Salesforce refers to contacts and opportunities, for example, what they’re doing is referring to two different objects inside of their data system.
+
+We know that this is a lot of information, particularly for those of us who don’t have a technical background. What’s essential here is the ability to refer to pieces of data by their object type, object name, and their attribute. If you grasp that each object is a unique category with unique data schema and properties, you're taking a huge step forward in developing your technical fluency.
+
+Understanding object orientation is important because marketing leaders need to be able to refer to objects that are housed in various tools and databases. This language is central to the work that is done at the intersection of growth, product, and engineering. Martech operators who can knowledgeably refer to the system, object, and attributes in various contexts are well equipped to work cross-functionally.
+
+For example, let’s say you need to debug user data in Segment.
+
+To do so, you’d need to refer to the user object and its associated attributes, such as user.id(opens in a new tab), user.name(opens in a new tab), and user.email(opens in a new tab).
+
+Or, if you need to investigate event data in HubSpot, you’d refer to the event object, or to multiple event objects that were sent in a batch of data. Knowing exactly which objects and attributes to pinpoint allows you to get very precise in your explanation of the work that needs to be done.
+
+We’ll show you how this plays out in a hypothetical example. Let’s say that you’re hanging out with your friend Bill and you tell him about a Reforge program that you just took. Bill is intrigued; he’s seen ads for Reforge before but never followed through.
+
+Some time later, Bill is browsing through Meta, sees a Reforge ad, and remembers the conversation he had with you at happy hour. He decides to click on the ad and is taken to the Reforge website.
+
+Here’s a visual illustration of a batch of data that represents Bill’s actions. This batch of data features two objects: the first is an event object demonstrating that the user, Bill, went to the Reforge website. The event attributes provide information about the user, including information about his device’s properties, such as IP address, model, type, and so on; that he came from a Meta ad; and that he clicked on a particular URL at a specific time.
+
+The second object in this batch of data is a user object that possesses several attributes about Bill, including his name, “Bill Smith,” and his workplace, “Global Telesourcing.”
+
+While these two objects are stored separately, they are linked together by a user identification system that assigns a unique user ID to both the event data and to the user profile. This linkage enables us to store event data in the event object without having to house all of the user data.
+
+The benefit of this is that each user has thousands of given events, so allowing us to store the user data as one instance of data, rather than having to repeat it, saves time and storage, and makes it easier to update data because you only have to do it in one place, in the user object, not in each event.
+
+Let’s briefly summarize what we learned about object orientation. Object orientation is a programming concept that organizes and represents data as distinct objects that can be connected to or housed within other objects. It is a system of organizing data into categories and associations so that the data can be more easily understood and manipulated.
+
+Object orientation focuses on the relationships between objects, rather than the objects themselves, making it easier to store, access, and update data.
+
+We’ve covered data structure in a way that streamlines a lot of information to suit martech purposes. Now that you have a grasp on data formats, data objects, and object orientation, we want to point out one last thing: arrays and JSON can be used together in several ways to structure data in a highly efficient way.
+
+Now, user objects are typically only represented in JSON, whereas events are often represented using both JSON and arrays. So by putting an array inside of a JSON, we can still store event data in accordance with object orientation.
+
+In our previous example where we showed data for a user named Bill Smith being directed to the Reforge website from a Meta ad, both JSON and arrays are used to format the data. In the example, the Clearbit tags are an array that are housed inside a key/value pair.
+
+JSONs and arrays are commonly used together to store complex data. This allows developers to store different types of items in an array and still be able to access the values via an object-oriented approach.
+
+Consider the following JSON object that contains an array of users; here, we have a JSON object containing two objects that represent two users, both of which are located inside a single array. We’ll remind you that arrays are contained within square brackets, in contrast to the curly brackets for JSON objects.
+
+This combination allows us to pass along both the metadata about the users, as well as the actual data associated with each individual user. Metadata is essentially extra data that is passed along when an event is instrumented. In the Bill example that we showed you previously, the metadata in the code provides information about where Bill was and what type of device he was using when he clicked on the Reforge ad.
+
+In addition to data storage purposes, we can also combine arrays and JSONs to perform operations on data. This technique can be quite useful when dealing with collections of related data where you need access to all the values at once.
+
+For example, it’s possible to go over a series of arrays, a process known as looping, and extract specific values from them, or perform calculations on them, before outputting the result as a new JSON object.
+
+So you see, you don’t have to choose between using JSON and arrays; they can be used in parallel to achieve more efficient data structures throughout the martech stack.
+
+Being able to understand the differences between these data structures, and how to use them, gives you insight into how users interact with your product or service, which enables you to improve usability and design. Additionally, knowing best practices for tracking events allows you to ensure reliable and accurate tracking.
+
+Most important of all, though, is that this knowledge empowers you to talk about data with data people and engineers. When you need to refer to something in your data, it’s best practice to refer to its object type. Imagine a hypothetical scenario in which you notice a decline in users in your product, and you want to investigate a specific user property that might be related to this issue.
+
+In order to do so, it’s most precise to refer to a specific object and tool. Being able to do this ensures that you and your peers align on the correct problem to address.
+
+Your knowledge of object orientation and data schema allows you to understand how data must be structured and recorded in a given tool.
+
+Now you can move on to data creation, which primarily encompasses event instrumentation. We’ll cover this in the next couple of lessons, where we’ll explore how first-party data goes from inputs to tools.

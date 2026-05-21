@@ -1,0 +1,55 @@
+Brand distribution focuses on the touchpoints that present a brand’s mission and product to customers.
+
+Brand marketing is more than just expensive, upper-funnel channels.
+
+In fact, there are six main categories of touchpoints: paid media, owned media, earned media, teamwork, interactive, and community. These touchpoints make up what we call the POETIC Framework.
+
+With paid media, businesses buy traditional, digital, and emerging placements in order to promote their brand, product or services.
+
+With owned media, companies control their placements. Owned media includes a company’s branded website, platform, or app, lifecycle marketing touchpoints, organic social, SEO, and company-generated editorial content.
+
+With earned media, companies receive promotion from third parties without purchasing placements. Earned media includes PR and press mentions, editorial content, and review websites.
+
+Teamwork, also known as co-marketing or partnership marketing, involves two or more brands promoting each other. Teamwork includes product placement, influencer marketing, affiliates, and non-media sponsorships.
+
+Interactive is experiential brand distribution. It includes interactive content, events, conferences, and experiential activations, swag, gifts, packaging, merchandising, onboarding and customer success.
+
+Community involves customers congregating over a brand in a way that is integrated into their daily activities and habits. It includes referral programs, owned platforms, third party platforms, advisory groups.
+
+When selecting touchpoints, brand marketers should adopt a goal-first approach, which ensures brand marketing initiatives drive business growth.
+
+Touchpoint selection should also be informed by audience and narrative to ensure brand marketing lands effectively.
+
+To get stakeholder buy-in for touchpoints, set important context about the goal, audience, narrative, and competitive landscape. Then make it clear for stakeholders how you will harness the power of touchpoints, by providing education on unfamiliar touchpoints, and connecting the dots between what you have invested in currently and the expected impact of your recommended future investment.
+
+After brand marketers launch brand initiatives, they need to evaluate the impact of brand distribution on driving growth.
+
+The Brand Marketing Impact Pillars is a framework that outlines how investments across tracking, baselining, testing, and modeling enable companies to evaluate the impact of brand marketing.
+
+Tracking and baselining can be thought of as infrastructure. Without them, companies are missing their foundation for brand measurement.
+
+Testing and modeling, on the other hand, can be thought of as application. These two pillars help companies measure performance.
+
+The sophistication of each pillar reflects how advanced the capabilities within each pillar are. This varies from company to company, and influences the effectiveness of measurement.
+
+Tracking is the ability to monitor target audience activity. When sophistication is low, companies track business, marketing, and channel or media metrics in absolute terms. When sophistication is high, companies can track which campaigns, impressions, or interactions were a part of each customer’s journey.
+
+Baselining establishes performance benchmarks for businesses. When sophistication is low, baselines are only established for company-level metrics. When sophistication is high, baselines for brand-level metrics are established as well. There are 6 key brand metrics: awareness, perception, consideration, preference, loyalty, and advocacy.
+
+Testing is used to understand brand marketing performance relative to a baseline. Testing sophistication can increase from pre- and post-testing, to statistically significant A/B tests, to multivariate testing.
+
+Modeling forecasts future performance based on actual performance. Depending on sophistication, modeling can forecast brand marketing’s contribution to overall marketing performance, effect on short-term revenue, or impact on long-term financial forecasts.
+
+As a rule of thumb, your application pillars—testing and modeling—shouldn't be more sophisticated than your infrastructure pillars, tracking and baselining.
+
+Yext is a real-life example of a company that struggled to evaluate brand initiatives because they used testing approaches that were too sophisticated for their tracking and baselining to support. They didn’t track brand metrics or establish brand-level baselines, indicating their tracking and baselining pillars had low sophistication. But their testing pillar had moderate sophistication. Without brand-level baselines to support this, Yext couldn’t effectively evaluate the impact of a national brand campaign.
+
+However, Buffer was able to effectively evaluate their brand marketing. Buffer’s tracking, baselining, and testing pillars all had moderate sophistication, while their modeling pillar had low sophistication. Because their infrastructure pillars appropriately supported their application pillars, Buffer was able to gather quantifiable evidence when a brand marketing campaign drove acquisition, and directional evidence that the campaign shifted consideration.
+
+But their evaluation was limited to short-term impact that was not statistically significant. To measure brand marketing with greater fidelity, companies must increase pillar sophistication while maintaining an effective overall pillar structure.
+
+Netflix had the most sophisticated Impact Pillars of all of our examples. They leveraged their capabilities to run small-scale brand campaigns to learn about the optimal investment and media mix for large-scale, tentpole original campaigns. While their tracking, baselining, and testing pillars were all highly sophisticated and their modeling pillar was low, the overall structure of these pillars meant that they could effectively evaluate the impact of brand campaigns and increase fidelity over time.
+
+A strong brand marketing culture, which gave them enough time and resources to effectively measure their campaigns, compounded the effectiveness of their capabilities.
+
+Overall, being able to leverage a diverse range of touchpoints for distribution—and measure the impact of those brand initiatives—will enable you to maximize the efficacy of brand marketing and tie it to growth.

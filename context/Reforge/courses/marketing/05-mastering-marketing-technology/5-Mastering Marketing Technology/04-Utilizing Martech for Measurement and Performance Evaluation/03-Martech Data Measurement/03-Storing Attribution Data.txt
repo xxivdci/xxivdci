@@ -1,0 +1,101 @@
+So far in this section, we’ve covered how to measure data from both conventional and unconventional sources. While unconventional data sources are critical to measure, there are also challenging conventional data sources. In this lesson, we'll focus on measuring the impact of marketing dollars. Marketing tends to be one of the first costs to get slashed during hard times, which means that its budgets are constantly under scrutiny. Therefore, it's critical to be able to clearly demonstrate the impact of the marketing investment.
+
+To prove the worth of their campaigns, marketers rely on attribution, which is the process of tracking where visitors come from and how they interact with our websites. There are a few different common approaches to attribution and they vary in complexity.
+
+The most basic approach is last-touch attribution, which involves simply looking at what your attribution vendor tells you a sale is attributed to. This is typically a single-touch model that uses whatever the last channel source was as the input. Other common single-touch models function in similar ways—including first-touch, which we’ll look at in the next lesson—but for clarity’s sake, we’ll focus on last-touch throughout this lesson.
+
+While this is the easiest approach to implement, it tends to overemphasize the impact of performance marketing and the last channels in our customers’ journeys. The reality is that people often have multiple touchpoints with a brand before making a purchase. For instance, a given customer might have seen multiple advertisements across a range of different channels and then had conversations with our sales team before finally deciding to make a purchase.
+
+As such, it’s increasingly common for companies to want to evolve their attribution to more sophisticated models, including multi-touch attribution, or MTA, and marketing-mix modeling, or MMM. Instead of giving credit to a single attribution source, MTA recognizes that multiple touchpoints lead to a purchase and attributes the revenue across the various digital sources. Keep in mind that these don’t include physical sources, which we’ll touch on later. This approach generally requires the involvement of either third-party vendors or, at larger orgs, an in-house data team.
+
+MMM, meanwhile, is a type of attribution modeling that takes MTA models a step further by allowing for the analysis of different media channels and marketing activities to determine which are the most effective at driving conversions, sales, and other desired outcomes.
+
+Given that MMM typically requires a large investment in third-party research, our experts feel that it’s often not worth the squeeze.
+
+On the other hand, they do acknowledge that MTA is often useful enough to be worth the effort and investment. In either case, the deeper challenge is that most martech stacks aren’t set up in a way that allows them to gather all of the inputs needed for these approaches. Why is that?
+
+For one, web-based attribution relies on Urchin Tracking Modules, or UTMs, but teams often don’t set them up properly. The most common issues here are failing to capture certain parameters and failing to align around a common taxonomy. For example, some members of the email team may use UTM source "email", while others may use UTM source "=Email”. That little difference in formatting can easily create confusion within the system.
+
+The second common challenge for teams hoping to leverage a more sophisticated approach is that these models require measuring a substantial number of touchpoints, but most companies don’t start thinking about their measurement strategy until they absolutely have to, which makes the situation much more complicated.
+
+With those challenges in mind, our goal over this lesson and the next will be to establish some of the foundations that we need in order to successfully implement either an MTA or MMM approach.
+
+In this lesson, we’ll start by establishing an understanding of attribution in general, and then walk through six steps for setting up a future-proof model.
+
+While every marketing team might ideally use MTA or MMM for their attribution, we recognize that resource constraints mean that this can’t always be a reality. But it’s also the case that even more basic models can still teach us quite a bit when they’re used inventively. For example, comparing the data from first- and last-touch models can give us a much better view than either does on its own, while relatively simple incrementality studies can help us measure the success of our awareness spend without requiring a huge investment of effort and resources. As such, in the next lesson, we’ll look at how these approaches can be implemented in a way that gives us a strong overall picture of campaign performances.
+
+Taken together, the material in these two lessons will provide you with the necessary foundations to implement and utilize MTA and MMM in the future.
+
+So we already know that attribution is the process of tracking where visitors come from—whether it’s SEO, paid ads, LinkedIn, events, or some other source—and then understanding how they interact with our website.
+
+One of the primary ways to track attribution is by adding UTM parameters to the end of a URL. These parameters can track a variety of metadata from the user’s browser, including the source, medium, and channel of the traffic, as well as the campaign that the traffic is associated with.
+
+When someone clicks on a link with UTM parameters, the data is passed along to the next website they visit, allowing you to track their journey.
+
+There are some standard UTM parameters that make it easy for an attribution vendor to quickly identify that a person clicked on an advertisement from the major ad providers, including LinkedIn, Google, or Meta. That said, you can also create your own parameters. For example, you could create a URL like ramp.com/?mycoolfancyparameter123(opens in a new tab)
+
+Keep in mind that if someone clicks on a link that doesn't have UTM parameters, then it's considered organic traffic.
+
+So as you can see, UTM parameters are a powerful tool for tracking traffic sources and understanding how visitors interact with your website.
+
+Now that we’ve level set on attribution in general and UTMs in particular, let’s take an in-depth look at six key aspects of setting up attribution correctly. To begin, we need to establish a strategic system for understanding and classifying UTMs. Austin notes that nearly everywhere he’s worked, he’s had to help standardize the creation of UTMs. Since anyone can add any string after a ? in a URL, these UTMs will get stored somewhere, which can quickly cause bad data hygiene. In order to stay on top of this, you need to be able to classify four elements of UTMs.
+
+The first is the medium, which is the overarching category for a specific type of traffic. Examples here include email, social media, or display ads. Next, we have the channel, which is the specific marketing campaign or initiative where the traffic originated from, such as a paid social media campaign or a newsletter. The third is the source, which is the specific platform where the traffic originated from. For example, email, Facebook, or LinkedIn. And finally, we have the campaign, which is the specific promotion or content that the traffic is associated with. Examples of campaigns would include a specific product launch or a holiday sale.
+
+Ideally, we want to keep source, channel, and medium uniform and standardized, and then use a formula field to construct a long alphanumeric string. Doing so allows us to remove the human element from UTM creation, and ensures that we have a clear identification code for each one.
+
+Most companies choose to use a UTM generator. However, you can also create your four UTMs manually and then add them to the URL. For example, you might choose to define a standardized UTM as [Medium ID][Channel ID][Source ID][Campaign ID][Creator ID]
+
+So let’s say you have the standardization that we see here. Then a UTM created for a LinkedIn partnership as part of November’s social campaign would look like this.
+
+Regardless of the specific format that you use for your UTMs, what’s important here is maintaining a consistent approach.
+
+Beyond ensuring that you have strong data hygiene across your stack, a systematic approach to UTMs also makes it much easier to quickly calculate various metrics. For example, if you need to know the ROI on your LinkedIn spend, having all of the revenue associated with that channel attached to a single UTM allows you to easily divide that revenue by the amount spent on marketing and optimization to get your ROI.
+
+Moving on, the second key aspect of setting up attribution correctly is using our stack to clearly track all UTM data. When someone visits our website, we can track the URL they came from, along with all of the UTMs associated with it, and store this information in both cookies and their user profile in our CDP. Then, whenever they perform an event such as signing up or logging in, we can pass this data along with the event. Doing so ensures that we’ll be able to know both where they came from and any other associated attribution data that we might need.
+
+At Ramp, Austin and his team capture UTMs from every visitor to their website and store them in a large data array that they call marketing attribution. They also store this information, along with other important parameters for every lead, in their core database. Taken together, this process ensures that they have a big payload of the UTMs that drove each lead to their site.
+
+Keep in mind that in basic attribution, each user will have a single attribution source, while each event stored in the warehouse can have its own attribution source. Tying events to a single user profile allows our warehouse to be able to paint a more robust picture of attribution that takes into account all the events in a customer’s journey.
+
+Our third key aspect is knowing how to measure attribution for non-web traffic. While UTMs and other marketing parameters can be helpful indicators of attribution for both native mobile apps and other non-web traffic, these parameters aren’t always transmitted properly across the iOS and Android app install barrier. Since these apps don’t always get a URL like a web-based browser does, attribution can be lost for mobile users in many cases.
+
+To overcome these challenges around non-web traffic and accurately capture data around things like app installs and in-app purchases, we generally need to work with a third-party Mobile Measurement Provider, or MMP. Branch and AppsFlyer are two common choices here. These companies provide SDKs that can be integrated into iOS and Android apps to help marketers better understand the source of installs and opens.
+
+In older versions of iOS and Android, this was done through a process called fingerprinting. The MMP would route a user through their link and take a snapshot of the device using parameters that could be collected on the web, such as their IP address, phone and screen size, operating system, and the version of it they were using. This link would intelligently route the user to the right app store for their device. Once the user had downloaded and opened the app, the SDK would take another snapshot and match it back to the one taken on the web redirect, which allowed these MMPs to bypass the app store and not allow it to block attribution.
+
+At the time, iOS and Android both had identifiers that could be used for marketing: Apple’s was called the Identifier for Advertising, or IDFA, while Google’s was the Google Advertising ID, or GAID. MMPs would connect the matched browser-application pair to the IDFA or GAID, allowing further attribution to occur for all partner companies.
+
+Since iOS 14, Apple has taken steps to limit the use of IDFA by instituting a new framework for receiving attribution data on iOS, which is called SKAdNetwork—that stands for StoreKit Ad Network, but it’s more commonly referred to simply as SKAN. This has made it harder to capture attribution data about individual users, with the result that data on mobile tends to be viewed in the aggregate. While some providers, like Branch, have come up with clever ways to deterministically match, such as using the iOS clipboard feature, this isn’t widely practiced.
+
+As with web-based attribution, capturing and storing data from non-web traffic requires a CDP or similar tool to ensure that the data is organized and can be easily analyzed. Typically, when using an MMP and CDP on mobile, you get an attribution callback of data payload when the app initializes. Many martech teams choose to call CDP events to also capture this data client-side from the iOS or Android device, another example of good redundancy for critical marketing data streams.
+
+Another common term seen around mobile attribution is deep linking, which is the process of using attribution data to route the user to a location deeper within the app based on some piece of data. For example, if a user came from a Facebook ad for shoes, and the iOS or Android app received attribution data about this ad, they could route the user to a shoes portion of the app.
+
+One final spot where Austin often sees teams fail to account for non-web data is around BOFU events, such as creating opportunities in Salesforce.
+
+The fourth piece of ensuring that we’re setting up attribution correctly is that we need to be able to capture referrers and pixel IDs. While UTMs are critical, we also need to capture these additional data points, since they provide us with more granular insights on the sources of web traffic.
+
+Referrers tell us which website or page the user was on before coming to ours, while pixel IDs provide a unique identifier for the specific ad or campaign that the user interacted with. As the martech ecosystem has continued to evolve, a number of new parameters that perform similar functions have emerged, including TikTok Click ID (TTCLID); Google Click ID (GCLID); Facebook Browser ID (fbp) and Facebook Click ID (fbc); and many more.
+
+All of these additional data points allow for a more detailed understanding of the customer journey and can inform more effective targeting and marketing strategies.
+
+Parameters like TTCLID are useful to capture because they allow us to track the individual clicks on ads that are part of a larger campaign. Imagine that you’re running a campaign on TikTok that has multiple ads that all link to the same landing page. By capturing the TTCLID parameter for each click, you would be able to see which specific ad generated the click, even if all of the ads have the same URL. This information can help you optimize your campaign by identifying which ads are the most effective at driving clicks and conversions.
+
+While referrers and their parameters should typically be captured automatically by your CDP, Austin notes that it’s good practice to err on the side of caution and write your own code to capture these parameters, and then have them added to the event client-side. For example, if you want to track a user's interaction with a website page, you can use the analytics.track method and pass in an event name and a JSON object containing relevant data, such as utm_medium, last_utm_medium, TTCLID, and fbp.
+
+Additionally, you can use the analytics.page(opens in a new tab) method to track the user navigating to the page, specifying the page name and the same JSON object. This can help you gather valuable data that can be used for measurement and analysis.
+
+Our fifth point on the path to successful attribution is adding redundancy in capturing and storing data within our stack. Given the constant changes in privacy settings and the randomness with which some data capture and transmission can be blocked, it’s increasingly important to add good redundancy here. So while the CDP will naturally capture the data we’ve discussed so far on the client-side, we recommend that your engineering team also take the time to set up this capture server-side as well to prevent any blocking.
+
+Additionally, while these data points will typically be stored in any relevant third-party cookies, we also want to make sure we store them in first-party cookies. This prevents ad-blockers from potentially ruining our ability to measure attribution, and it also enables us to see where ad-blocking has been effective across our stack, since if we see a data point in the first-party cookie, but not in the third-party one, we can assume it was blocked.
+
+When it comes to redundancy, we also suggest setting up a domain proxy, which enables third-party vendors to act as if they are part of your domain.
+
+Our final guideline for setting up attribution correctly is to bundle data on every page and in every profile. Once we’ve created a lead and seen a core growth event occur, we need to grab all of the relevant data—things like UTMs, IDs, and page views—we need to make a lead in the warehouse, and then attach it to the appropriate user profiles.
+
+It’s important to store this data in the warehouse, rather than in the CDP or another third-party tool, because the warehouse will let you view historical data.
+
+Unfortunately, depending on your attribution model, the default settings on many attribution vendors and CDPs is to only store the latest attribution source, particularly in cases where the company is using a last-touch model. Instead, whether we plan to use a mixed model today or not, we want to capture each attribution and put it in a data payload that goes to the warehouse for storage.
+
+With that, we’ve now covered the foundations of setting up our attribution in a way that will ensure it serves us well both now and in the future. In the next lesson, we'll look at how to leverage this data in first-, last-, and multi-touch attribution models.

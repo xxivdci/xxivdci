@@ -1,0 +1,61 @@
+We’ve talked a lot about when it makes sense to separate out new teams. But it can also make sense to combine teams. Teams often move through two stages of evolution.
+
+The first is exploration, and the second is efficiency.
+
+Exploration comes first, when you dedicate resources or create a separate team. The benefit here is exploration value. Separate teams end up doing things differently—both in terms of how they think about developing and implementing a strategy, and in the processes and tools they choose along the way.
+
+With exploration comes discovery. This is how you uncover innovations and surprises, meaning new ways of effectively marketing to your audience, more efficient processes and tools, and experiments that end up being better than the status quo. The trade-off is inefficiency in the form of duplicative work and potential inconsistencies. But the value of discovery can be more important. Some might call it wandering, but oftentimes, it’s those non-linear discoveries that become real game changers. Kiran puts it this way, “Innovation requires a willingness to take moonshots and wait to see the impact. With a team that’s solely oriented around scaling and optimization, you won’t have the runway to uncover those bigger opportunities.”
+
+But there’s always a tipping point: the time when it's best to move toward efficiency by combining teams so that your org is consistent, aligned, and faster. As a marketing leader, it’s your job to be on the lookout for the indicators that it might be time to combine teams.
+
+Tipping points have a few indicators. The first is that the percent of marketing spend has increased to a point that your strategy is dependent on the success of this team’s work.
+
+When an initiative amounts to 5% of your overall spend, you have more space to try out new things and potentially make mistakes. When an initiative is 30% of your spend, a mistake can be the downfall of your strategy, leading you to miss important targets and lose credibility within the org. Initiatives that carry the weight of a bigger proportion of your spend are ones that typically need to move into efficiency mode.
+
+The second indicator is an increasing number of escalations around team collaboration. Unproductive friction can arise when teams that need to work together sit separately. They may struggle to effectively communicate, share resources, or align on how things should get done. If you see yourself becoming the referee, making more and more “tie-breaker” decisions around how these teams work together, the solution might be to combine the teams under a single lead.
+
+Another key indicator here is slower throughput. This means that it’s taking the teams who need to work together more time than expected to deliver the work, and it’s another symptom of unproductive friction.
+
+A fourth indicator is big differences in the productivity and output of related teams.
+
+If you have talent on two separate teams doing the same or similar activities, there are likely gaps in their capabilities that you could bridge by having them sit together and share learnings. Similar to talent, it’s likely that one tool may be better than another, and having one tool enables greater consistency across related activities.
+
+Expedia noticed this particular indicator first hand. They had channel analytics resources distributed across the marketing org. But Expedia’s marketing leaders started to notice significant gaps in the quality of output they were seeing across resources who all had the same goal of optimizing for incremental return on spend. Some channel resources were running robust incrementality testing, while other channel resources struggled to set up lift tests properly. Trusting the results across teams became difficult.
+
+So they resolved the issue by having channel analytics resources sit together under a single lead to upskill the talent and use better tools across channel activities.
+
+Let’s also take a look at Zulily’s exploration vs. efficiency journey. One of Zulily’s North Stars was to grow their core customer base, which included mothers with children under 12. In order to ramp up marketing efforts specifically focused on this audience, Zulily’s marketing org experimented with a separate affiliates team.
+
+Affiliates had previously been housed within the performance marketing team, which was focused on scale and efficiency via metrics like attributed demand, ROAS, and CAC. They leveraged major ad platforms like Google and Facebook to optimize those metrics.
+
+The problem was that Zulily’s marketing leaders knew that their core customer preferred to engage and connect with brands via influencers they trusted on social media. In order to build an impactful network of influencers, the team members responsible for acquiring them would need to manually cold call potential partners, assess which influencer attributes were most aligned with mothers, determine how best to onboard them, optimize commissions and incentives, and so on.
+
+Essentially, they would need to be scrappy and experimental, which was at odds with the current set-up of the performance marketing team, who scaled efficiently using streamlined processes and major ad platforms.
+
+By separating out the affiliates team, Zulily gave them space to explore without limiting them to the same efficiency constraints as the performance marketing team. As their own team, with their own leader reporting up to the CMO, they could prioritize the growth and establishment of this influencer subchannel.
+
+The change has been beneficial in getting the influencer channel up and running successfully, but Kiran has a strong hunch they’ll likely merge this team back into the performance marketing team when it reaches the efficiency tipping point.
+
+Why would they do this? First, let’s look at the scenario through the lens of our first indicator. Affiliates currently make up less than 15% of spend. But if that spend proportion increases significantly, the channel becomes less of a side project and more of a key input in the org’s performance. Kiran suspects it will, due to its channel growth and shifts in channel spend allocation.
+
+Secondly, as the influencer subchannel grows, it will have a greater draw on shared resources, including engineering, creative, and finance. Inevitably, the CMO will have to arbitrate increasing escalations to drive the best holistic decision. When that happens, having a single-threaded paid or acquisition marketing leader or VP responsible for the combined team would improve strategic and operational decision-making.
+
+The third indicator is throughput. Currently, there are still big growth opportunities emerging within the influencer subchannel, with the majority of new experiments driving growth and lift. Think things like influencer-curated shops and product-seeding, where inventory is shared with influencers so they can create content prior to a flash sale. But as the rate of these experiments and the level of lift decline, Zulily will want to replace this rapid experimentation with strategy development, as well as the systematic iteration and optimization of that strategy. This kind of work will likely be done more slowly if the affiliates team stays separate from the performance marketing team, because there will be a more frequent rate of collaboration needed with shared resources that don’t currently sit with the affiliates team.
+
+Similarly, there will be larger differences in output from the affiliates team because they are not as buttoned up around efficiency related work. Eventually, the affiliates team will need to have tighter processes for deep analysis, operational excellence, and structured frameworks. That’s when the consistency set by the performance marketing team will come in handy.
+
+Based on these indicators, Kiran sees a benefit to keeping the affiliates team separate for now in order to allow the team to continue experimenting, growing the direct influencer network, and building the necessary partnerships across the business. In the meantime, he plans to continue monitoring these indicators as he considers a shift back to the original combined team.
+
+We’ve now come full circle on how we can evolve our orgs based on what has shifted within the marketing strategy. We want to be clear that org design will vary company by company—there is no “one size fits all” solution. Deviation from the approach we’ve laid out will happen. The important thing is to consider all of the tradeoffs, and think proactively and strategically about what you’ll do to mitigate them if you choose an alternate structure.
+
+We love a good pioneer story. Agata Celmerowski, former VP of Marketing at Klaviyo, shared with us how she customized her approach when structuring the org. She invested early and more heavily in building out a community team first, instead of a performance marketing team. This was pretty unusual for a startup like Klaviyo.
+
+But Klaviyo’s marketing strategy was centered around driving viral growth loops. The community team, which handled user events, social, and content, was the core driver of those loops. By investing earlier in this team’s capabilities and capacity, instead of a broader performance marketing team, Klaviyo was able to accelerate their viral growth loops. Agata’s instinct to go against the grain paid off.
+
+Let’s look at another company who chose to bend the rules in its early stages. Porch, the home services platform, recognized the importance of building credibility via partnerships with established companies in the space to establish a marketplace of homeowners and service providers.
+
+So they prioritized building their PR team. Standing up PR and communications teams before building around North Stars like acquisition and retention was definitely an unusual and bold move. And it paid off in a big way! Lowe’s led a $28m Series A investment for Porch, and brought Porch into their 1,700 US stores as the in-store resource for home improvement services. This high-visibility fundraising and partnership positioned Porch as an authority in the space, and brought more homeowners and service providers to the platform.
+
+Kiran believes, “Your marketing org should be tailored around what gives your company or product a competitive advantage. Those points of differentiation are often where ‘breaking the rules’ makes sense when evolving your org.”
+
+You now have the tools to map your marketing strategy to your org structure, identify signals that indicate a change is needed, and customize those changes to fit your business’ long-term strategy. In the next section, we’ll dive into how to make those changes through hiring and leveraging external resources.

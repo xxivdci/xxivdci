@@ -1,0 +1,81 @@
+In the previous lesson we discussed brand distribution, which uses touchpoints to present a brand’s mission and product to potential or current customers.
+
+Using the POETIC framework, we learned about 6 categories of brand distribution, including paid media, owned media, earned media, teamwork, interactive, and community. This framework helped us chip away at the common misconception in tech that brand marketing is just awareness media or upper-funnel channels. We also gained an understanding of how impact, measurability, and cost vary for each category of brand distribution.
+
+Now, let’s think about how brand marketers should approach selecting touchpoints for brand distribution.
+
+Many tech companies make the mistake of diving straight into channels without first considering which touchpoints are right for their product or service. This can lead to a few missteps.
+
+First, companies often bias toward channels that are familiar, which can lead them to overlook touchpoints that would perform better relative to their business goals. To illustrate this, let’s look at Patrick’s early days at Netflix.
+
+Back then, the company believed that homepage takeovers on websites like YouTube and Yahoo would yield a better return on investment than traditional entertainment channels like movie theater trailers. However, Netflix eventually learned that in order to build legitimacy and be seen as more than just a utility brand for streaming, they had to drop their channel bias and invest in media inventory that their audience associate with big entertainment brands like HBO. This included cinema, out of home, and experiential.
+
+Patrick says, “Balancing these touchpoints with ongoing investments in performance marketing and social media was our competitive advantage against incumbents who had much larger media budgets.”
+
+Second, a channel-first approach to brand distribution can lead to not meeting your audience where they are. Here, we can think about a situation Josh experienced at Yext, an AI-powered enterprise search solution. During 2020, Yext began targeting tech as a new sales vertical. The CEO and sales leaders believed that running a billboard on a major highway in San Francisco would be the perfect way to drive awareness with this new segment.
+
+However, the ad launched during the height of the COVID-19 pandemic. Premium billboards were less expensive at the time, but most tech professionals were working from home, not driving to work. In the end, the results of the campaign were pretty insignificant, with Yext seeing no uptick in website traffic. Josh says, “We missed an opportunity to meet our audience where they were. When you take a channel-first approach to brand distribution, odds are you will be disappointed in the end.”
+
+Third, jumping straight to channels without properly considering your narrative can lead to investing in channels that don't align with the brand perceptions you need to build. To illustrate this, let’s consider Brex in its early days. Brex is a financial service and technology disruptor.
+
+Their narrative oriented around being seen as highly relevant — and frankly, popular — while simultaneously worthy of earning trust and credibility in the highly competitive finance industry.
+
+Brex’s narrative needed to serve dual audiences: their initial core audience, which was emerging and fast-growing tech startups, as well as a broader, upmarket audience, which tended to be larger companies. Kira says, “Back then Brex had very limited budget for brand marketing, so narrative helped us refine our focus on touchpoints that would help Brex build the brand perceptions and associations that were important.” As a result Brex leaned into traditional OOH, concentrating with extremely high frequency in the Bay Area — which was pre-pandemic and unmissable by people in tech.
+
+These touchpoints helped them reach their niche tech startup customers, as well as decision-makers at more established businesses. Importantly, their audiences viewed these touchpoints as current, relevant, trustworthy, and future-facing.
+
+The key takeaway is that many people in tech start with channels and build their brand distribution strategy around those channels. However, channels should not be thought of as an input.
+
+Instead, brand marketers need to think about business goals, audience, and narrative first, and let these inputs determine what touchpoints should be selected. Notice that we’re careful to name touchpoints as the output here rather than channels. That’s because as we saw in the last lesson, brand distribution can happen through mechanisms that extend beyond channels.
+
+Now, let’s explore the inputs for selecting touchpoints. In this lesson we’ll focus on business goals, and in the following lessons, we’ll turn to the audience and narrative. As we go, we’ll apply what we learn to a real life example involving Notion, when Kira led the company in taking on its first international, integrated brand campaign.
+
+Since many tech companies see a fuzzy connection between brand marketing and the drivers of growth, it’s vital for brand marketers to connect the dots, and anchor the touchpoints they select for brand distribution on business goals. This means getting early clarity on both the business goals brand distribution should drive, and the timeframe an initiative has to show impact. If these things aren’t laid out in advance, brand marketers are in for an uphill battle.
+
+We already know that all companies want to grow their revenue, and there are three levers for growth: A company can focus on acquisition to increase their number of new customers. A company can focus on retention to increase usage and engagement among customers. And a company can focus on monetization to increase the value of the revenue they generate from customers. Picking up from there, let’s focus on each of these paths, and consider the most common goals that brand marketing can support.
+
+Starting with acquisition, there are two common goals that brand marketing supports. One goal is acquiring new customers by increasing awareness among segments.
+
+For example, let’s look at the neo-bank Dave, a mobile-centric service with features like cash advances. The vast majority of Dave users are Gen-Z or Millennials. For the sake of this example, let’s assume older demographics also want access to more cash without suffering overdraft fees or credit penalties. These folks may only be familiar with established incumbents like Wells Fargo. Therefore, brand marketing can help companies like Dave build category awareness and trust among the older segments, which leads to increased acquisition.
+
+Another way brand marketing supports acquisition is by increasing consideration among segments. These people are already aware of potential solutions, but need to be convinced to select a product or service over alternatives. As an example, let’s look at Vrbo, a vacation rental marketplace. Many people are familiar with the online short-term rental category. So, Vrbo needs to differentiate their brand in order to give potential customers a reason to consider them over competitors like Airbnb.
+
+In 2022, Vrbo unveiled its ‘A Place For Together’ campaign during the Super Bowl, and across digital channels. The campaign promotes the narrative that when traveling, who you’re with matters just as much as where you go. In contrast, Airbnb leans into its ‘Belong Anywhere’ tagline, which emphasizes the concept of finding home anywhere around the world. You can decide which campaign is better, but the key takeaway is that Vrbo is using brand marketing to differentiate itself from Airbnb, and increase consideration.
+
+Now let’s focus on retention. Here, the common goal that brand marketing supports is to keep customers or users engaged with a product. One way of doing this is by decreasing churn.
+
+Consider Netflix, which wants to prevent subscriber churn as newer streaming networks like Disney+ pop up. Netflix still runs large brand campaigns, despite strong brand awareness, to reinforce their position as the main player in the space in consumers’ minds.
+
+They also deploy personalization via email marketing and the in-app experience to set themselves apart as a brand that helps you quickly find what you want instead of endlessly scrolling through a more generic library of content.
+
+Another way brand marketing supports retention is by helping to increase repeat purchases.
+
+Consider Wayfair, an ecommerce company that needs customers to make repeated transactions. Wayfair runs seasonal brand campaigns to motivate previous customers to refresh their home with new decor throughout the year. Brand marketing helps them continuously create a niche for themselves and fortify retention.
+
+Finally, let’s take a look at monetization. Brand marketing can help generate monetary value from customers by evolving audience perception. One way of doing this is by helping customers understand that your brand serves more needs than they may realize, and encouraging them to invest in more or upgraded capabilities.
+
+Consider Atlassian, a B2B SaaS company. Initially, Atlassian was known for its Jira product, which supports issue tracking and is often used by software development teams. Over time, Atlassian introduced additional products, like the project management tool Trello. As a result, Atlassian has needed to shift its brand perception.
+
+Brand marketing helps a company like Atlassian be within a customer’s consideration set when seeking a project management solution.
+
+Another way brand marketing supports monetization is by motivating users to adopt behaviors that increase their level of spend.
+
+For example, Wealthfront ran brand campaigns that distributed educational content to users via blog posts and email. This content aimed to modify their behavior in two ways: By either setting up recurring deposits, or increasing their existing recurring deposits. These behaviors increased assets under management for Wealthfront.
+
+Although brand marketing can support growth in countless ways, these are the most common ways we see brand marketing drive acquisition, retention, and monetization in tech.
+
+To illustrate how brand marketers anchor on business goals when selecting touchpoints, let’s turn to Notion. In early 2022, Notion leadership included increasing acquisition as part of the company’s OKRs. Acquisition would be measured by net-new site visits, number of new personal accounts created, and number of paid, multi-user team workspaces created. With this clear business goal as her north star, Kira considered important company context when strategizing how brand marketing could best support increased acquisition.
+
+First, she referenced the results of a brand health survey conducted the previous quarter. This survey indicated that Notion’s awareness lagged in core markets like the US and the UK, but was relatively strong in markets like France and Japan. Next, Kira knew, based on community activity and engagement, that Notion had organic traction in Canada and Korea. Through conversations with leadership, like the CRO and regional GMs, she knew they would continue to focus on these markets.
+
+Finally, Kira considered Notion’s employee footprint. Notion already had offices in the US, Ireland, and Japan, and planned to open a new UK office the following year. This presented an opportunity to create a halo effect around their talent brand.
+
+Based on the company goal and company context, Kira decided to activate an awareness campaign in the US, Canada, the UK, Ireland, France, Japan, and Korea. She wanted to invest in each of these markets, but allocate resources based on the awareness gap that needed to be closed, as well as the size and complexity of each market.
+
+If we think back to the common goals that brand marketing supports, in this example, Kira is using brand marketing to drive acquisition for Notion. Specifically, she wants to focus on increasing awareness in key segments.
+
+Understanding your business goals informs where you need to concentrate your efforts, and what constraints exist — like bandwidth, budget, or internal knowledge. This is critical to touchpoint selection.
+
+In most organizations, the overarching business goal comes from the top down. This means it's on the brand marketer to have conversations with their key cross-functional partners to form more specific action plans or campaign briefs that will deliver on the business goals. It's a matter of compiling guidance from leadership as well as gathering context from across the org, which should happen at quarterly or half-yearly planning cycles.
+
+So far we’ve discussed how brand marketers should think about business goals as inputs for selecting touchpoints for brand distribution. In our next lesson, we’ll turn to our next input for selecting touchpoints: audience. We’ll also see how Kira considered this input while developing the strategy for Notion’s first international, integrated brand campaign.

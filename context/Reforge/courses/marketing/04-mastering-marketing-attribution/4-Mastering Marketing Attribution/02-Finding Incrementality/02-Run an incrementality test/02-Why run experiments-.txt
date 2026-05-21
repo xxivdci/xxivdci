@@ -1,0 +1,25 @@
+While experimentation has become a standard practice in product and growth teams, the same can't be said about marketing experiments. This is a missed opportunity. There are clear and strong reasons for every marketing team to invest in experimentation.
+
+Marketing Mix Modeling is able to estimate incrementality and is a robust alternative to touch-based attribution to measure return on investment. However, it has one gap. It’s based on correlation and not causation. We all know that the two aren’t the same.
+
+Controlled experiments are the most scientific way to establish causality. In combination with Marketing Mix Modeling, experiments provide a strong foundation to understand and communicate the incremental sales generated through marketing investments.
+
+A controlled experiment is a scientific test done under controlled conditions, meaning that only certain elements are changed, while all others are kept constant. This is done to reduce the potential for bias or error in the results. It also helps to ensure that any changes in the results are due only to the elements that were changed.
+
+In marketing we use controlled experiments to test the effectiveness of a channel or a technique. but they're also commonly used in other fields, such as when testing a new drug or validating a scientific hypothesis.
+
+Experiments are a useful tool often, but there are two scenarios where they’re your only practical option:
+
+When you have no historical data on a specific channel or strategy, making correlational analyses impossible, and
+
+When you have a need to generate very precise and certain answers
+
+Common Mistake
+
+It’s common for teams to use the word experiment loosely. “We tested that and it didn’t work” or “We ran an experiment and it showed great results”. There is a scientific meaning to the word experiment and without a proper control, it wasn’t a test or experiment.
+
+It’s also not necessary to test everything. Some times, there’s no way to construct an experiment and in those cases, trying to apply experimentation is false precision. Exercising judgment in those cases is not a bad thing.
+
+Tip
+
+The best teams maintain a live roadmap of experiments, just like product teams and one of their KPIs is the velocity and volume of experimentation. This ensures you’re learning at the fastest pace possible and improving growth continuously.

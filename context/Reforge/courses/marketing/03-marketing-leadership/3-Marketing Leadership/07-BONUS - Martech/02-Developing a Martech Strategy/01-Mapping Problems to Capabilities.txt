@@ -1,0 +1,93 @@
+In the previous section, we discussed the four key components that make up any martech stack: inputs, storage, capabilities, and federation.
+
+Inputs flow to storage. Storage sends data to capabilities vendors. Some vendors send new data back to the data storage in a process which is called enrichment. And all of this back and forth “sending” is called data federation.
+
+Now that we’ve covered the basics, let’s identify your martech stack needs. You can use this approach to create a new stack or to improve on an existing stack.
+
+At the outset, it can be hard to know where to begin. There’s a natural desire to measure everything, adding more and more vendors as they reach out with solicitations. However, this can be quite costly and slow down your data systems. Additionally, a complex stack like this may not actually accomplish your day-to-day goals.
+
+Many leaders find themselves in a situation where a new marketing problem suddenly arises. Eager to resolve the problem, they find a solution and implement it, without taking time to see how the solution relates to a broader martech strategy. Neglecting to examine how all of the pieces of the stack interact with one another can result in an unfocused and short-lived stack, with bad data hygiene.
+
+Using the tools in this lesson, leveraged by a cross-functional marketing, product, engineering, IT, and legal team, enables marketing leaders to make smart, future-proof martech decisions.
+
+By anchoring the stack’s capabilities to problems, we’ll apply core principles that guide product management. But we shouldn’t go looking for problems to justify a tool; instead, we should start by asking, “what are we seeking to solve?” By using this methodology, we can solve real day-to-day business challenges and ensure that the stack is focused.
+
+To create our martech stack, we’ll determine which problems should be fixed with capabilities, breaking the process down into three steps. First, we’ll define the core problems we want our stack to solve. In our materials, we’ve provided a template for you to use for your company. In this first step, you’ll list an exhaustive set of problems. Then, you’ll identify inputs and map the problems to specific capability needs. Finally, you’ll prioritize the capabilities that will drive the most value.
+
+Before we jump into this first step, let’s define what we mean by “core martech problems.”
+
+These are universally-agreed-upon marketing problems that must be solved for the business to be successful. Typically, these center on actions that enable your day-to-day marketing activities. These core problems should ladder up to your business goals, such that you can draw a line between any problem you’ve identified and the business impact that solving it will enable. Marketing should guide this effort, but it’s valuable to ask cross-functional partners to review problems, in the event that your martech stack already includes this capability.
+
+There are lots of questions you can think about when defining problems, but we recommend focusing on the following three: Where does your customer engage with your product? What are your key channels for customer acquisition? And are there triggers that can encourage someone to try your product or make a purchase? As you answer these questions, you’ll want to write down the problems that surface in a structured format to help you compare, deduplicate, and prioritize your problems later in the process. The format here should be: “I want to collect X data, and use it to take Y action.”
+
+From this, write an exhaustive list of the problems that are valuable for your stack to address. This list does not need to be prioritized, but you should label each problem as either “nice to have” or “mission critical.”
+
+Harkening back to the Burger King scenario from the previous lesson, one problem could read: “I want to know when app users are near competitors, so I can send them a push notification.” Additional problems could include the following: “I want to create charts, graphs, and dashboards to help me monitor product funnels or marketing campaigns.” Or “I want to collect user identities and attributes to analyze their behavior across iOS, Android, and web.” In the provided template, we’ve assembled a supplemental list of problems.
+
+When categorizing your problems as “mission critical” or “nice to have,” there are several factors to consider. First, what impact does solving the problem deliver to the business? Is it high impact or low impact?
+
+After this, you should ask yourself, what is the current state of solutions? Is your solution broken, non-existent, or simply sub-optimal?
+
+Problems that are high impact with broken or nonexistent solutions would be clearly categorized as “mission critical.”
+
+Problems that are low impact with suboptimal solutions would fall under “nice to have.”
+
+Problems that are high impact but have suboptimal solutions, or problems that are low impact with nonexistent solutions, will require some collective thinking.
+
+We’ll use Notion, the project management platform we discussed in previous lessons, as an example. Notion is an interesting model. One component of their business is B2C, with individuals signing up for accounts, while another is B2B, with individuals also able to create teams. Additionally, they sell accounts to large enterprises with a traditional B2B salesforce.
+
+Let’s run through our three questions to pinpoint core problems. First: where does the customer engage with the product? For Notion, it's via mobile, desktop, web, and mobile web applications. By mobile web application, we mean browsing the Notion website via phone.
+
+Next, what are the key channels for customer acquisition? For Notion, Google SEO, search, and display ads are the channels for B2C audiences. Email messaging and sales development representative, or SDR, outreach are the channels for B2B acquisition.
+
+Finally, are there certain triggers that encourage someone to use the product or make a purchase? Googling “note-taking software” is one of the purchase triggers, while being asked to start a project is a product-use trigger.
+
+With this in mind, we can identify a few problems that Notion would want their stack to solve. We’ve also listed these problems in the second tab of our template. To start, Notion wants to target potential users who are Googling note-taking or project management software with search and display ads. They might want to know if individual users work for companies that could find value in Notion, or if they work for companies that are already B2B customers. Finally, they might want to know what channels are driving the most B2C and B2B customers.
+
+Let’s take a stab at prioritizing these problems. The first—“we want to target potential users Googling note-taking or project management software with search and display ads”—could be prioritized as mission critical. Knowing this information would open up a potential acquisition channel for Notion.
+
+The second problem—“we want to know if individual users work for companies that could find value in Notion, or if they work for companies that are already B2B customers”—would likely be prioritized as nice to have. Notion’s B2B business is secondary to their B2C business; as such, B2C problems would be ranked higher.
+
+The third problem—“we want to know what channels are driving the most B2C and B2B customers”—would also be mission critical. Allocating resources according to channel traffic is a major business consideration.
+
+Once you have your core problems defined, you’ll need to identify two things: the inputs your martech stack needs, and the capabilities required. In the previous lessons, we discussed web, app, social media, and ad network data as example inputs. We also mentioned attribution, lifecycle marketing, location infrastructure, and data analytics and visualization as capabilities inside a martech stack.
+
+Let’s return to Notion and examine the problems we identified. Using these sample questions, we can begin to see what capabilities will be required.
+
+We can define our inputs as the places where our customers engage with the product. For Notion, this would include data from their web app, mobile web app, desktop app, and mobile app. It also includes engagement data from marketing campaigns.
+
+The action steps or new information needed for each of these problems will help define the capabilities required. To understand user search activities, Notion will need to pull data from an ad network vendor or SDK, and send users ads via a lifecycle marketing vendor. To identify a user’s employer, Notion will need a user ID capability, usually available within a CDP. Then, they will need to pull data from social media SDKs, such as LinkedIn, to add to their existing dataset. Deeplinking and attribution capabilities will surface the acquisition efficacy of different channels.
+
+To dig deeper, let’s consider a problem that can’t be solved by a single capability. Suppose, we want to email our customers, track individuals who interact with ad campaigns, and look at these activities in a dashboard. Each of these actions is solved by different capabilities.
+
+A lifecycle marketing capability will help us solve our retention issues through personalized and automated email campaigns. An attribution and deeplinking capability will solve campaign tracking problems. And an analytics capability will create a dashboard to visualize data.
+
+We’ve illustrated how each problem will have a set of required capabilities. Now, let’s think about it in reverse, since each capability archetype can also solve a unique set of problems.
+
+Let’s say you want to know where users are coming from so that you can trigger a personalized experience in the app. Or you might want to encourage individuals to easily download the app from a web browser. Both of these scenarios could be resolved with attribution and deeplinking capabilities.
+
+You’ll likely want to create effective marketing campaigns by targeting audiences based on specific criteria, such as demographic data, purchase history, or lifetime value. Or you might want to simply send emails and push notifications to users. These problems would fall under lifecycle marketing capabilities.
+
+To geographically tailor an onboarding flow, send location-based messages, or understand geographic distribution of users, location infrastructure capabilities could be used.
+
+To create charts, graphs, and dashboards that help you monitor product funnels or marketing campaigns, you’ll need measurement and visualization capabilities. Measurement and visualization is also helpful to troubleshoot user and event data for debugging purposes.
+
+Of course, these are just a few of the problems you could be solving with a martech stack. In the template, we’ve listed common problems, along with the capabilities required to solve each problem.
+
+At this point, you should have a list of problems, with inputs and capabilities listed next to them. Using this list, you can create a simple pivot table to show the exhaustive list of inputs and capabilities, as well as how many problems each input or capability helps solve.
+
+In the final step, you’ll prioritize the capabilities that deliver most value for your business.
+
+To do this, you’ll use your categorized list of problems and the pivot table, referencing capabilities that solve multiple problems.
+
+We recommend the following approach. Start with the capabilities that solve multiple mission-critical problems. This might be a lifecycle marketing or location infrastructure vendor. In our Notion example, there were three mission critical problems requiring lifecycle marketing.
+
+Then, you can green light the ones that solve a mission-critical problem and a few nice-to-have problems. This is followed by capabilities that solve multiple nice-to-have problems. Finally, list any that only solve individual nice-to-have problems—for example, a data visualization vendor.
+
+Once you’ve tallied and counted the mission-critical and nice-to-have scores, take into account which of the capabilities have broken, non-existent, and subpar solutions.
+
+Capabilities with a high mission-critical score that are broken or non-existent should definitely be prioritized. Capabilities with low mission-critical scores and subpar solutions could be prioritized, but it would be beneficial to have cross-functional partners weigh in on this prioritization. With a higher number of mission-critical capabilities, nice-to-haves wouldn’t likely be prioritized. Ultimately, these decisions will depend on your organization’s budget, technical resources, and stakeholder goals. Again, inviting a cohort to participate in this exercise could provide additional insight.
+
+Finally, it’s important to note that this is not a one-time activity. Within your cross-functional group, you should develop a cadence to continuously assess and evaluate your martech stack, as well as the problems you’re solving with it. For some businesses, a monthly cadence is appropriate, while for others, it will be quarterly or annually. Regardless of the frequency, it’s vital to stay on top of everyday problems and anticipate future ones.
+
+Walking out of this exercise, you should have a prioritized list of inputs and capabilities that you’ll incorporate into your new or improved martech stack. Taking the time to go through this cross-functional prioritization prevents ad hoc or random solutions, helping you develop a focused and future-proofed martech stack.

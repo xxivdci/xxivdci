@@ -1,0 +1,73 @@
+In the last lesson, we defined our OKRs and laid out a solid path for prioritizing proactive initiatives over the next year.
+
+But even the best mapped-out road trips will be sprinkled with unexpected signs, detours, and pit stops along the way. Some signs are worth adhering to; others are just flashy signs pointing you towards a distraction or a dead end. It’s up to you to decide which unplanned detours are worth taking, and which are not.
+
+Similarly, you might map out a marketing strategy and a list of key priorities during annual planning, but it’s likely that new work opportunities will pop up along the way. This is reactive work — which can either get incorporated into your team’s plan, or declined altogether. As a marketing leader, it’s your job to protect your team’s capacity to focus on the work that matters most, staying on track towards the end-goal. The key to doing this successfully is having a structured filtering system to ensure work that isn’t worth their time and attention is removed, and the necessary new work is implemented in a way that doesn’t detract from their ability to hit their OKRs.
+
+There are three buckets that marketing leaders should use when triaging new work: The “Do” bucket, or work that your team will get done in the near-term. The “Explore” bucket, or work that you and your team need to investigate further before making a final decision. And the “Don’t Do” bucket: work that your team will not do in the near-term. All new inbound requests should fall into one of these three buckets. In this lesson, we’ll explain when to categorize work into each of them.
+
+Work that you triage into the “do” bucket should have at least one of three key characteristics:
+
+comparatively higher return on investment, a short cycle to completion, or it should complement your existing capabilities.
+
+Let’s kick it off by defining work that has a relatively higher ROI. When we place new work into the “do” bucket, we may displace some of the team’s existing work. If that’s the case, we should be confident that this new work is a better use of time than the existing work. That confidence can come from a number of places. It can come from seeing your competitors implement and benefit from a tactic that you strongly believe you can replicate. It can come from past experience that resulted in success, or strong customer data indicating it will perform well. Simply put, the positive impact is obvious.
+
+FanDuel, the online sports betting and fantasy football company, presents a great hypothetical example for this. Let’s imagine that DraftKings, a direct competitor, had recently released a new acquisition offer where customers receive a $1000 risk-free bet. Shortly after that, FanDuel investigates the initiative. They find that public performance, market share data shared by DraftKings and state regulatory bodies, and customer sentiment on social media all indicate a clear, positive impact on DraftKings' new customer acquisition. With this information, FanDuel can be confident that executing a similar initiative would also have a positive impact on their acquisition numbers. The DraftKings offer essentially acts as a test that validates the impact this could have on FanDuel’s acquisition targets. As a result, FanDuel’s marketing leaders would likely choose to pull this into the “do” bucket.
+
+Let’s look at the second characteristic, work that has a short cycle to completion. If we’re confident that the work can get done in the near term and still create medium to high impact, we can safely place it in the “do” bucket.
+
+Take this hypothetical example from Miro, the virtual whiteboard product. The member support team shares that they can reduce the number of clicks it takes for a customer to get from a promotion email into the product itself from 3 to 1, just by adding a different deep link. Miro’s marketing leaders wouldn’t hesitate to drop this in the “do” bucket — it’s straightforward to fix, and the positive impact on the acquisition North Star metric of new account sign-ups is obvious.
+
+Finally, we have the third characteristic, work that complements our existing capabilities. This means we’re confident that the work is within the scope of our team’s capabilities, and may even amplify existing work, bringing the team closer to achieving their OKRs.
+
+VP of Product Marketing at Vimeo, Zoe Black, often puts the research requests she gets from the product team into the “do” bucket. While it doesn’t drive her team’s OKRs on its own, it’s well aligned with her team’s capabilities. She says, “Product Marketing is the arm of the business that knows how to uncover these insights effectively, so it makes sense for us to take this work on.” What’s more, a better understanding of competitors and target customers will enable product marketing to develop and implement better go-to-market strategies, ultimately impacting the OKRs they do care about.
+
+The throughline for each of these characteristics is confidence — confidence that the work will drive a meaningful impact on your OKRs and the business, that the work will be straightforward or quick to complete, or that the work is something your team can do efficiently and effectively. When you feel that conviction, it’s often a signal that the work belongs in the “do” bucket.
+
+Next is the “explore” bucket. We can think of this as a temporary bucket  —anything that goes here won’t be here for long. Ultimately, the goal is to drop this work into the “do” or “don’t do” buckets.
+
+The main characteristic of work that gets placed into this bucket is that it’s high impact, low confidence. This means we have reason to believe the impact could be high, but need more information to confirm that pursuing the initiative is worth spending time and resources on. If an initiative gets poured into this bucket, you’ll want to proactively de-risk the initiative with further investigation. In other words, your team should dedicate effort to the initiative in a controlled and limited way to gather information that helps you make a final decision on whether or not you’ll fully pursue it.
+
+There are two important things to do when we’re carrying out the work to proactively de-risk the initiative. The first is gathering necessary data to heighten our confidence in the initiative's impact. This data can be benchmarks pulled from other relevant companies, or controlled experiments on a limited set of customers to gauge performance. The second is further scoping the initiative. Detail out the team resources and time needed to carry out the project in full. If you decide to move work from “Explore” to “Do”, one thing you’ll need to scope out is when you want to get the work done: the near-term, the medium-term, or the long-term. You can determine where things should fall on the timeline by asking yourself three questions:
+
+First, will this work only have a significant impact if it gets done now?
+
+For example, in retail, certain seasons or days, like Black Friday, are huge revenue drivers, so campaigns that map to those events will have a bigger impact now versus later.
+
+Second, do you have the time, resources, and expertise to do this now?
+
+For example, a brand refresh could potentially have a high impact, but you might not have the expertise in-house to get it done. And hiring a contractor, agency, or even a new employee takes time.
+
+And third, to carry out the proposed initiative, will we need to include cross-functional orgs? If so, when can that work realistically get done based on that team’s capacity?
+
+Let’s say we wanted to implement a new martech component. We’d most likely need dedicated resources from the product and engineering team. Given those team’s current workload and OKRs for that quarter, you may find that working on the martech initiative isn’t feasible until next quarter.
+
+Once you’ve completed the proactive de-risking work, you need to move it into either the “do” or “don’t” bucket.
+
+If you’ve gathered enough confidence in the potential impact, and it’s possible to do the work necessary to deliver it in a relevant timeframe, then move it into the “do” bucket.
+
+If the initiative will not drive a bigger impact on your OKRs than the existing work, then you should deprioritize it and put it into the “don’t” bucket.
+
+Imagine UrbanStems, the online flower retailer, is considering adding SMS as a new channel to highlight upcoming promotions. Although it’s commonly used within other industries, the marketing leader, Akiva, doesn’t have data readily available confirming that impact for UrbanStems’ product and audience.
+
+Standing up SMS would also take ample time and resources. Akiva’s team would need to select and integrate a vendor, as well as set up the in-product and database functionality for users to opt-in to text messages.
+
+So, Akiva has reason to believe this work could have a high impact, but he doesn’t yet have enough confidence in the ROI to put it into the “do” bucket. It’s best for Akiva to filter this initiative into the “explore” bucket to better understand the potential impact, and scope out what it would take to complete before committing to it.
+
+During the investigation, Akiva’s team validates potential high channel impact through user research. Now he can scope out what it would take to complete. Akiva considers the timeline question: Will this work only have a significant impact if it gets done now? There are no major promotions coming up, so it doesn’t need to get done immediately.
+
+That being said, it isn’t something that should sit on the backburner forever. Akiva should put it on the roadmap to be completed in the next few months, when his team and any necessary cross-functional teams are able to allocate resources to completing it. On the flipside, if the user research had shown that this actually wouldn’t be a strong channel, it should immediately be placed in the “don’t do” bucket.
+
+When we talk about the “do” and “explore” buckets, we’re talking about when it makes sense to make those unexpected detours on our road trip. If we stop at every intriguing signpost, we’ll never make it to our destination - in this case, our OKRs. So, how do we mitigate overflow in these two buckets specifically?
+
+Over the course of the year, we’ll see new work trickling in steadily. The key is maintaining a healthy balance across our buckets to make sure we’re not overwhelming our teams. This is more difficult to do when the work is dumping in vs trickling in.
+
+There will be weeks where the team only has capacity to fully dedicate their time to the “do” bucket, which includes all of the existing OKR-related work we defined in our planning cycles, along with the new work that we’ve deemed worth completing in the near-term.
+
+Other weeks they can manage “explore” initiatives on top of the “do” initiatives. Understand that there will be some variability in your team’s capacity to do this additional work, and that’s okay!
+
+That being said, it’s good to have some guardrails set up to ensure you’re maintaining that healthy balance. We recommend using the 80/20 rule: In any given week, your team should be able to spend at least 80% of their time on OKR-related and “do” work. And “Explore” work should take up no more than 20% of their capacity. If you’re seeing “Explore” work beginning to overflow, it’s time to step in and help the team deprioritize or backlog some of that work.
+
+“Don’t do” work, by definition, should take up 0% of your team’s capacity. That being said, we know in reality that you don’t always have full control over this decision, and that some may creep in. These should be viewed as exceptions to the norm. Whenever these exceptions begin to impact your team’s ability to focus on the other work, you need to document what’s being displaced and communicate the implications that will have on OKRs, both to your team and to key stakeholders.
+
+We’ll look more closely at the “Don’t do” bucket in the next lesson.

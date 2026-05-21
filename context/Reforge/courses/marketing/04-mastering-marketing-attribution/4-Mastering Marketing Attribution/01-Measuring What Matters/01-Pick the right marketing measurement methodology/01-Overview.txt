@@ -1,0 +1,15 @@
+. Marketers often suffer from distrust in marketing data and constant second-guessing from executive and cross-functional partners. Marketing measurement has either been inaccurate, unaffordable, or too much of a black box. This guide will help you understand your options and make the right choice to set you up for sustainable growth.
+
+Learn the vocabulary - attribution, incrementality, modeling.
+
+How does in-platform attribution work?
+
+What is multi-touch attribution?
+
+What is self-reported attribution?
+
+What is marketing mix modeling?
+
+What is incrementality testing?
+
+Summary of pros and cons of each

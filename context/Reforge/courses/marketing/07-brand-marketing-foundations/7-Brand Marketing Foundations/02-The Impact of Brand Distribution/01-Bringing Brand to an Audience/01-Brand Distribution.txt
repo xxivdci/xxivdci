@@ -1,0 +1,125 @@
+In our program introduction, we introduced the Brand Marketing Wheel, which provides a comprehensive view of brand marketing.
+
+Now, we’ll focus on one component of the wheel: brand distribution. You may be wondering why we’re starting with brand distribution, instead of the core of our wheel framework, brand strategy.
+
+We’re starting here because many tech professionals think brand marketing is simply a set of upper-funnel channels for raising awareness. They see a fuzzy connection between brand marketing and the drivers of growth, which are acquisition, retention, and monetization. So it’s only fitting that we start by combating this stereotype.
+
+Brand distribution focuses on the touchpoints that present a brand’s mission and product to potential or current customers. Although these touchpoints may include specific channels, they can also include anything from the company website or app to interactions with sales, customer service teams, or AI chat bots, among others. Yet many people in tech assume brand distribution is limited to upper-funnel channels, and therefore expensive by default. This leads to a number of challenges.
+
+First, companies miss out on lower-cost ways of distributing their brand.
+
+For instance, earlier stage tech companies are often cash constrained, and can’t justify investments in channels like TV and billboards over channels where they can drive acquisition at a more efficient ROI. But there are still lower-cost ways of distributing a brand, like PR or content marketing, that these companies often overlook.
+
+Second, delaying investment in brand marketing is a mistake that is more costly to correct as time passes.
+
+One reason is that companies can find themselves having to play catchup with competitors that made an early investment in brand marketing. This requires greater investment than starting brand marketing before a competitor has gained significant brand influence over a category.
+
+Similarly, companies can find themselves needing to correct unchecked brand perceptions. For example, a perception may develop that a brand is only for one type of customer, when the company actually desires broader appeal. To change a perception that’s already set in consumers' minds requires more repetition, which requires greater investment.
+
+Third, a narrow view of brand distribution can lead to weakness in your org structure.
+
+Brand distribution is a muscle that takes time to build internally, Kira explains. “It takes time to educate leadership about these touchpoints and to build a team that can execute on them efficiently.”
+
+For early career brand marketers or individuals new to doing brand marketing work for their organizations, it also takes time to develop an understanding of all the ways to distribute a brand.
+
+That said, it’s still the brand marketer’s job to weigh options given a company’s context, educate stakeholders internally, and make a case for brand investment. So, familiarity with the portfolio of touchpoints helps brand marketers understand the growth levers available to them.
+
+To help break the convention that brand marketing is simply upper-funnel channels, we’ve created the Reforge POETIC Framework to outline how tech companies can think about brand distribution.
+
+This framework breaks brand distribution into 6 categories: Paid Media, Owned Media, Earned Media, Teamwork, Interactive, and Community.
+
+This framework not only shows how brand distribution goes beyond TV and billboards, but can help brand marketers think about what touchpoints make sense for their organization, given factors like company stage and available budget. It also gives you language to talk internally about how brand distribution — and in turn, brand marketing — is more than upper funnel channels for raising awareness.
+
+In later lessons, we’ll connect our understanding of brand distribution to selecting touchpoints. By considering business goals, audience, and narrative, we'll help you execute on brand distribution that drives impact. We’ll conclude by giving you an approach to getting buy-in from important stakeholders for your brand distribution initiatives.
+
+Now, let's walk through the POETIC framework, starting with paid media.
+
+In tech, paid media is often the first thing people think about when it comes to brand distribution.
+
+Paid media is a subset of media advertising through which businesses buy placements in order to promote their brand, product, or services. Paid media can be broken down further into 3 types of media: traditional, digital, and emerging (or other).
+
+Traditional media includes linear TV, out-of-home, radio, and print. An example of this type of brand distribution is Notion’s “wild posting” campaign in New York City, where a series of street-level advertisement posters were placed on the sides of buildings, construction sites, and barricades.
+
+Digital media includes podcasts, display, programmatic digital out-of-home, and sponsored social and search ads. It also includes connected TV (or CTV) devices like AppleTV, Amazon Fire stick, and the PS5, and over-the-top (or OTT) services like Hulu and Peacock.
+
+Squarespace’s "A Website Makes it Real" ad campaign offers an example of digital media. Squarespace deployed ads across a number of touchpoints, including 15-second YouTube video ads and sponsored social ads.
+
+Finally, since media is constantly evolving with new digital ad spaces, we’re calling out emerging and other media. This type of media includes branded content, digital content, and sponsored media like the naming rights to a stadium.
+
+An example of branded content is the Goop Lab series on Netflix. The series follows American actress Gwyneth Paltrow and her lifestyle brand, Goop, as they explore wellness trends. This unique placement aids Goop’s brand exposure. It also includes new mediums like WeTransfer advertising, a file transfer platform that allows companies to host full-screen ads in the background of file upload or download screens.
+
+Paid media typically drives awareness and consideration goals. Although many people in tech doubt the importance of awareness and consideration, they shouldn’t be discounted. Without awareness and consideration, you can't move into later funnel stages.
+
+That said, some paid media — like sponsored social and search ads — can also be optimized to drive acquisition.
+
+In terms of measurability, paid media tends to land on a spectrum. Digital media has a higher level of measurability, while traditional media is more difficult to gauge.
+
+Emerging media can land anywhere on the spectrum, since it encompasses a variety of touchpoints. While this means that you can't measure these touchpoints the same way you would performance marketing, they do still increase the success of moving down-funnel metrics.
+
+Finally, paid media tends to come with medium to high cost. This further fuels the apprehension that many tech companies have about investing in brand distribution.
+
+However, brand distribution is much more than paid media, and can drive important growth objectives, like acquisition, retention, and monetization. So, let’s explore additional categories of brand distribution.
+
+The second and third categories of brand distribution are owned and earned media. These are subsets of media advertising that businesses use to promote their brand, product, or services. But unlike paid media, these categories of brand distribution don’t require companies to purchase placements for promotion.
+
+First, let’s focus on owned media. With owned media, companies control their placements. This can look like promotion on a company’s own branded website, platform, or app. It includes lifecycle marketing touchpoints like email, SMS, and push notifications. It also includes organic social, SEO, and editorial content generated by the company.
+
+Owned media typically drives awareness and consideration goals. For example, Mailchimp’s comprehensive guide to email automation is the top-ranked search result for the keyword “Email Automation.” This content fuels awareness by bringing users to their site, and drives consideration by establishing Mailchimp as a trusted source on this topic.
+
+Owned media can also drive impact on acquisition, retention, and monetization.
+
+For example, the online retailer Huckberry leverages their email program in a number of ways: They drive acquisition by attracting new email subscribers with perks like free shipping and award-winning content. They drive retention by emphasizing the scarcity of products, inspiring customers to re-engage. And they drive monetization by offering exclusive sales and promotions to subscribers.
+
+With earned media, a company gains publicity or exposure when others promote their brand, product, or services using content that the company didn’t create. This includes PR and press mentions, editorial content, and review websites.
+
+Earned media can impact many points along the customer journey, including awareness, consideration, acquisition, retention, and monetization.
+
+For example, when Netflix launched their “Wanna Talk About It?” campaign in 2020 to address mental health issues, it was covered by media outlets like Teen Vogue and TechCrunch, raising awareness and consideration, while fortifying acquisition, retention, and monetization.
+
+In terms of measurability, owned media is generally more measurable than earned media, since companies have more visibility on the data that’s tracked for owned placements. For example, measurability for email or push notifications can be quite high depending on the sophistication of the tools and tracking in place. However, measurability for review websites like G2, a peer-to-peer review site for business software, is relatively low, since companies have limited visibility on the traffic to those websites.
+
+Finally, owned and earned media tends to come with no to low cost, relative to paid media. In place of expensive media buys, costs go toward headcount and software solutions. That makes owned and earned media relatively inexpensive for teams with existing headcount.
+
+The fourth category of brand distribution is teamwork. Here, two or more brands team up to promote each other.
+
+This category is also known as co-marketing or partnership marketing. Some types of teamwork include product placement, influencer marketing, affiliates, and non-media sponsorships. Wealthfront leveraged a non-media sponsorship when they teamed up with Redfin — a real estate company — to create a home planning guide. Redfin distributed the planning guide on their blog, and encouraged their users to visit Wealthfront’s website.
+
+The teamwork category typically drives awareness, consideration, and acquisition goals. By tapping into a partner’s brand, teamwork gives tech companies a way to broaden their audience reach.
+
+As an example, let’s look at the online bank Chime. Chime has partnered with the television network The CW, and musical artists like DJ Khaled and The Kid LAROI, to get their products featured in popular TV shows like Riverdale and hit music videos. With teamwork, Chime gets in front of a broader swath of the Gen-Z audience that it wishes to target. This winds up having downstream benefits for consideration and acquisition.
+
+Measurability of teamwork varies by type of placement. For example, with affiliates measurability can be high. When Wealthfront entered an affiliate agreement with publishers like Nerdwallet and Investopedia, they used trackable links to determine what results Wealthfront would pay commissions for. On the other hand, product placement, like what we discussed with Chime earlier, is much harder to track and measure.
+
+Finally, the cost of teamwork can also vary. With influencer marketing, a budget is needed for gifting free products or paying for endorsements. Depending on the scale of your influencer campaign, the cost can start relatively low. Affiliate marketing is usually commission based, so costs will vary depending on the success of the partnership. With product placement, rates are usually set by the media owner. The more prominent the placement, the higher the cost will be.
+
+The fifth category of brand distribution is interactive.
+
+This category of brand distribution is experiential in nature, and adds a sensory quality to the touchpoints people have with your brand. Interactive includes interactive content.
+
+An example of this is Spotify's “Wrapped” campaign, where Spotify shows users the songs and artists they listened to most at the end of each year. Wrapped serves in the product experience, as well as to users via email. It also produces viral effects, since users can share their Spotify Wrapped to social media. Interactive also includes events, conferences, and experiential activations.
+
+For example, when Notion placed pop-up coffee carts across New York City, the campaign built awareness when visitors posed in front of the carts, and posted pictures of their free, Notion-branded coffee cups on social media. Interactive touchpoints can also include swag, gifts, packaging, and merchandising. The beauty and skincare company Glossier, for instance, uses unique product packaging to act as a differentiator, and reinforce their brand identity every time a customer uses one of their products. Finally, onboarding and customer success rounds out the interactive category of touchpoints.
+
+The interactive category typically drives growth objectives, including acquisition, retention, and monetization. The insurance company Lemonade provides a good example here. Using AI chatbots, the company interfaces with users in a way that is easy, friendly, and efficient, but also solves onboarding and customer success needs. These experiences impact acquisition by bringing delight to an otherwise boring process, and retention by creating an enjoyable claims processing experience.
+
+Like the teamwork category, measurability for the interactive category varies by the type of experience. Finally, the cost of interactive brand distribution can also vary. Large events will generally be costly, but experiences that can be built in-house with existing headcount are much lower cost.
+
+The sixth and final category of brand distribution is community.
+
+With community, customers come together over a brand-related topic in a way that is integrated into their daily activities and habits. Community can provide value to a consumer beyond just the product's specific value.
+
+Community can take shape in several ways. It can include referral programs, for example, luxury fitness chain Equinox and online mattress company Casper offer cash incentives for current members or customers to refer their friends.
+
+Community can include owned platforms. An example of this is Reforge’s members-only Slack workspace, where Reforge can manage its member community. Although Slack is a third-party tool, it is an owned platform in this context because Reforge controls the workspace by managing who can join and moderating what can be posted. It can also include third party platforms, like Facebook Groups or Subreddits. Here, the brand does not have primary control over the community space. The fitness app Strava has both a dedicated Subreddit and Facebook Group. Here, Strava users share personalized features within the product, discuss product updates, and bond with other Strava users. Community can also include advisory groups, which are usually power users who are given early access to products or features in exchange for feedback.
+
+Like the interactive category of brand distribution, the community category drives growth objectives like acquisition, retention, and monetization. This category can also drive advocacy.
+
+To understand how, let’s take another look at the Strava Subreddit. This community helps Strava acquire new users by giving users a medium for deep-linking others into different parts of Strava’s product.  It drives retention by creating community around the regular usage of Strava. The Subreddit provides a way for Strava users to compare achievements and participate in group exercise. It impacts monetization by inspiring users to share their achievements, and sign up for premium features like leaderboards. And the Strava Subreddit aids advocacy by creating a platform for positive word of mouth.
+
+Measurability for the community category also varies by the type of community. For example, communities that are based in the brand’s owned platform can be tracked and measured with a high degree of confidence. On the other hand, measurability of third-party platforms is generally low. Here, user identities can be obscured and brands often can’t implement tracking.
+
+Finally, the cost of community brand distribution varies. Platforms and advisory groups tend to be low-cost, while referral programs come with higher cost.
+
+Since these programs involve incentivizing existing users and customers, the strength of the incentive directly influences the cost of brand distribution.
+
+We’ve now covered the six categories of brand distribution. As the POETIC framework shows, brand distribution is so much more than paid media. By leveraging these various touchpoints, brand distribution can not only increase awareness and consideration, but influence other aspects of a company’s growth model. In the next lessons, we’ll explore how brand marketers should approach selecting touchpoints for brand distribution.

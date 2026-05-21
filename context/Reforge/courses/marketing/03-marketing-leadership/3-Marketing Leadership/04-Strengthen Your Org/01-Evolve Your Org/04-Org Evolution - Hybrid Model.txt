@@ -1,0 +1,47 @@
+In the previous lesson we looked at the core of your 6 marketing strategy components - your outcomes. Next, let’s discuss changes to the middle ring of your strategy—your audience or your product.
+
+When your product or audience changes, you should explore a hybrid model that delineates between the work that’s best done by shared resources and the work that’s best done separately by specialized teams.
+
+When we say “shared resources,” we’re referring to one team who takes care of work across your portfolio of products or audiences. With specialized teams, on the other hand, work is done by different resources or teams focused on different products or audiences. The big question here for marketing leaders is, “What is the right balance of shared resources and specialized teams in this hybrid model?”
+
+To help us navigate this question, we can plot these teams and their corresponding work on a spectrum. On one end of the spectrum is an in-depth, nuanced understanding of the audience’s needs or product’s core value props. On the other end is contextual understanding, which is helpful to know the audience and product, but not critical to the work. Work that requires an in-depth understanding of the audience’s needs or product’s core value props should be done by specialized teams. If it doesn’t, the work can be done by shared resources.
+
+There are upsides and downsides to both specialized teams and shared resources. Delineating your org into specialized teams helps you avoid the problem of skewing more heavily toward one product or audience over another.
+
+For example, suppose you have an existing product with a familiar, reliable revenue stream, and your company launches a new, riskier product.
+
+If you keep all your resources focused on the existing product, you might miss the opportunity to capture market share in a new, fast-growing market.
+
+On the other hand, if your whole team is oriented around the more exciting white space of a new product, you risk losing revenue from the existing product with higher volume—which can be disastrous.
+
+The downside to separating into specialized teams is that it carries the risk of doing duplicative work, which leads to wasting time and money. It also increases the risk of creating a disjointed experience for end users.
+
+The upside of using shared resources is consistency and efficiency across all your products and audiences. The downside, however, is that it can prevent your team from executing on strategies that capture the nuances of a particular product or audience. This might lead teams to get stuck trying to force a single solution for all products and audiences.
+
+The key to selecting the right balance is identifying which activities should be done by shared resources and which should be done by specialized teams.
+
+Let’s take it back to FanDuel and the launch of their new product: sports betting. They needed to develop the hybrid model that would best optimize sports betting alongside their moneymaker: fantasy sports. The first part of this launch was strategy development, including how they would acquire and retain users. Acquisition work included developing new user forecasts and building offers for promotion strategies through selected channels. It all needed to be grounded in a deep understanding of the product and audience, so it fell heavily to the far left of the spectrum. For retention, they needed to build lifecycle marketing journeys, which meant defining triggers, messaging, channels, and in-product destinations. Again, this required a strong understanding of product and audience, thus requiring a specialized team.
+
+Now, here comes the tricky part. It was important for FanDuel’s marketing leaders to have specialized teams focused on strategy development. However, when it came to executing on that strategy, the most important requirement was understanding how different channels worked, rather than understanding the segmented audience. So it made more sense for channel activities, which were done by the media team, to be carried out largely by shared resources.
+
+That is, except for the affiliates channel team, which needed to specialize by product. The sports betting product required new relationships that were different from the ones built for fantasy. Here, delivering the strategy required a deep understanding of the differences between the two products and audiences.
+
+The rest of the operational and execution work was done using shared resources across sports betting and fantasy sports. A few of these shared resource teams were the customer research, PR, and brand teams. Although understanding the two audiences and products was important for context, doing great customer research was more about knowing how to conduct an interview, run a survey, and synthesize insights than it was about being an expert on particular segments or products. So it more clearly falls to the right of the spectrum. Similarly, PR typically uses a consistent tone of voice and a cohesive narrative for all products and audiences. There was also a lot of overlap between the channels and publications that covered sports betting and fantasy sports, so the PR team was able to share resources. And having a cohesive and consistent brand strategy across products and audiences was more important to FanDuel than building nuanced distinctions in each product.
+
+Let’s take a look at another example of an org evolution that can happen within the middle ring. Guru is a B2B knowledge management software company that found a brand new audience when they introduced a new monetization model. Guru began as a primarily sales-led growth organization. They engaged new customers and drove sales through outbound and account-based marketing.
+
+Then, in 2019, Guru introduced a self-serve trial after seeing a desire in their existing customer base. They found that it unlocked a pathway for new audiences—namely, smaller or earlier-stage businesses that wanted to leverage a subset of features and have fewer users, at a lower price point.
+
+They recognized that although this segment had lower annual contract value, it increased the volume of clients with higher intent to purchase than the existing large business customer base. With this new audience came a need to build out conversion pathways with zero-to-limited sales interventions. That work fell to the marketing org.
+
+Instead of relying on outbound and account-based marketing, they could capture this segment by investing in paid marketing, SEO, and conversion optimization. Leveraging these channels effectively would require a nuanced understanding of the new, high intent, small-to-medium businesses these pathways targeted.
+
+It was obvious that these new self-serve pathways would require an org evolution. So Guru’s marketing leader brought in specialized teams. They brought in lifecycle marketing resources to focus on engaging and retaining this new audience. Technical support also specialized in troubleshooting smaller customers’ issues, because they didn’t have dedicated customer success managers like the larger enterprise customers.
+
+Brand, product marketing, communications, and marketing operations all continued as shared resources, because their work did not change significantly across audiences.
+
+By effectively applying a hybrid model to better serve this new audience, Guru increased customer count and drove greater ARR.
+
+Similar to the core of your marketing strategy, your main product and target audience won’t change on a regular basis. But you might expect to see it evolve more frequently than outcomes, because introducing new products and expanding to new audiences are two key ways to continue to grow and reach those desired outcomes.
+
+We’ll move on from the middle ring to the outer ring of your MS6 in the next lesson.

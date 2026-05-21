@@ -1,0 +1,183 @@
+Completing Your Manufactured Loop
+---------------------------------
+.In the last two lessons, we started to build out our lifecycle strategy loops by defining our core action, as well as the implicit and explicit rewards the users will get for taking that core action. We then discussed how you can choose the right type of loop for your product and strategy: manufactured or environment.
+
+In the next two lessons, we’ll learn how to drive the desired user actions in our product by using  manufactured or environment habit loops.
+
+We’ll start by building out the rest of the manufactured habit loop by defining your trigger and delivery mode.
+
+A manufactured trigger is a cue that is manufactured by growth marketing or the product team. These triggers are pushed to users via your chosen delivery mode, which we’ll cover next. In response to this trigger, the user takes the core action and gets a reward, reinforcing the loop.
+
+There are five types of manufactured triggers that growth marketers commonly use: time, location, change, peer, and programmatic. Let’s walk through each of these.
+
+A time-based trigger considers an action the user takes, or will take, and adds some length of time afterward. Stitch Fix uses a time-based trigger. Users sign up to receive a customized box of clothes on a recurring basis—say, monthly. A day after a box is delivered to a user, Stitch Fix sends them a manufactured trigger in the form of an email asking the user to customize their next box. "One day after delivery" is their time-based trigger. You can also use time as a proactive trigger. For example, Gusto, the B2B payroll, benefits, and HR platform, can set up a loop that emails existing accounts 11 months into a 12-month subscription summarizing the platform’s benefits over the past year, and reminding them of the upcoming renewal decision.
+
+Next is location. Location triggers are based on the current or past location of a user. We often see retail stores, like Starbucks, use this model. The Starbucks app sends a push notification every time a user is near a favorite store to get a user into their app or store. The Yelp app also uses location triggers for users. They send personalized recommendations based on the user's preferences and current location. Some users will use the Yelp app to find a place to eat.
+
+The third type of trigger is a change that happens within the product or the user's environment. Take Credit Karma as an example. Users sign up for Credit Karma to track their credit scores and compare credit cards. Every time a user's credit score changes, Credit Karma uses that as a trigger to send notifications and bring the user back to the app. The mobile ticketing app Gametime is another example. For example, they might notify users who live in San Francisco that tickets to a San Francisco Giants game just decreased by $20.
+
+Fourth, a network or peer-based trigger happens when someone in a user's network takes an in-product action, which in turn drives a manufactured trigger for the user. This is one of the most common types of manufactured triggers. Most products that have a social or collaborative element to them use peer-based triggers. Take Medium, for instance. When someone in a user's network posts something new, users receive an email that brings them back to the product to read the content created by their contact. Another example is Instagram. When a user posts something new, Instagram uses that as a manufactured trigger to reach out to their network of followers.
+
+The fifth type of trigger is programmatic triggers. These are actions that a user might take outside your product that are relevant to your product. For instance, when a user plugs their phone into the computer, Dropbox prompts them to back up their photos.
+
+Growth marketers can manufacture triggers across most of these categories. However, just because they can manufacture a trigger doesn't mean they should. On the contrary, too many triggers end up desensitizing users to manufactured loops, and make the strategies less effective. For instance, Doordash could use all sorts of triggers. They could use a time-based trigger, such as using the fact that a user usually places an order around 6pm every day. They could also use location-based triggers. If a user typically orders food from a certain location, they could use the user being near that location as a trigger. They could even use change triggers: if the delivery fees for items ordered within your vicinity falls, they could use that as a trigger. But just because Doordash can use all of these triggers, doesn't mean they should. Imagine a Doordash user receiving a notification each time the delivery fee changes. They'd be receiving notifications so often that they'd start ignoring them, or turn off all marketing notifications from Doordash.
+
+For a manufactured trigger to effectively drive the core action, it needs to be derived from the use cases you're serving. If the manufactured trigger isn't addressing the user's problem and core motivation to solve the problem, it's going to be ineffective. To manufacture authentic and effective triggers, start by revisiting your use case map. Specifically, ask yourself, what manufactured triggers are relevant to the problem that the use case solves?
+
+Take an example like Figma, a collaborative design and prototyping product. The problem they solve is “I need to collaborate on designs with my team.” Getting feedback from their team helps users work more effectively. In this context, Figma has a wide range of triggers to choose from. They could use a time-based trigger, and send a notification every day at 9am. However, this trigger isn't relevant to the core problem, which is about collaborating on designs. On the other hand, a peer-based trigger, like receiving an email or push notification when a collaborator mentions or comments on a design, directly solves that problem of collaboration. So that's a much more authentic trigger for Figma to use.
+
+Consider another example, Lyft. Drivers who use Lyft are motivated by financial gain. To create an effective manufactured trigger, Lyft needs to construct it around financial motivation. For instance, they could use a change-based trigger to inform the driver when surge pricing is on. This is authentic to the driver’s problem, wanting to earn more money. However, a peer-based trigger like “Your Facebook friend just joined Lyft” isn't going to be relevant to the problem they're solving with Lyft.
+
+Let’s define the manufactured trigger for two of our loop examples: Slack and Instacart. For Slack, the problem for team members is “I need to talk to my team to get my work done efficiently.” Slack solves this problem by enabling users to communicate with each other. Their manufactured triggers also need to center around communication from other users. They use peer-based triggers like receiving a direct message or a mention in a channel.
+
+Now let’s look at our Instacart example. Users shop on Instacart when they need groceries, but don't have time to go to the store. Instacart found that most users have a pretty well-established frequency when this problem occurs. They usually buy groceries once every 10-14 days. Instacart uses that knowledge to create a time-based trigger of “10-12 days since last order.” Instacart could also use change triggers for items on users' shopping lists, or on those in their carts. When the availability of these products changes, Instacart uses that as a change trigger. “An item in your shopping list is running out of stock” is one such trigger.
+
+- You can now add your manufactured trigger to the Strategy and Optimization template(opens in a new tab). Note which stakeholders will touch this trigger—whether through designing, building, or launching the trigger, or otherwise being influenced by the trigger in some way. You can pressure test your trigger with these stakeholders by asking, “What is the most relevant trigger to use if we want the user to take this core action within the product?”
+
+Now, let’s move on to defining the delivery for this trigger. In this lesson, we’ll use “delivery” to refer to the channel, message, and destination, which serve the following purposes. The channel is the place in which you find and engage with your user. The messaging is the content you share with them that compels them to enter the product. And the destination is where you bring the user within the product to continue the loop. For our lifecycle strategy purposes, delivery makes up the second step in your manufactured habit loop. Delivery brings the trigger to the user, and then the user into the product to take the core action.
+
+Let’s start with channels. There are eight common channels that teams use to reach their user base. Each of these channels has slightly different properties, which make them more or less suitable for different triggers and products.
+
+The first of these channels is email. Most products, online or offline, use email as a channel. While email offers the real estate to communicate longer and more detailed messages, it's very easy to get lost in the sea of inbox spam.
+
+The second is mobile. The two most common mobile channels are push notifications and SMS. Let’s walk through both. Any product with a mobile app is likely to use push notifications. Because of the limited real estate, push notifications can't be used to communicate complex information. They are most effective to drive an action within an app or product experience. SMS, on the other hand, is a very personal mode of communication. So it works best to communicate urgent, sensitive information, like shipping status or 2-factor authentication.
+
+The third channel is in-product. These are notifications within the product or app experience. Think about in-app Facebook or Slack notifications. These are most effective for products that have a high natural frequency, where users spend a lot of time in the product.
+
+Our fourth common channel is platforms, by which we mean other platforms or products where our users spend time. Many products like Slack, Twitter, Jira, or Notion can be accessed through partnerships or integrations.
+
+The fifth channel is browser notifications and extensions, most commonly on Google Chrome. These are effective if users tend to access your product through a browser.
+
+Sixth is desktop. These notifications are most commonly used by desktop apps, like Slack or Dropbox, to reach out to users when they're likely to be on their desktop, but not on the app.
+
+The seventh channel, direct mail, is still commonly used for catalogs or postcards in ecommerce or other transactional businesses. Direct mail works well for businesses with an offline element, and when the messages aren't urgent.
+
+And finally, there’s paid media and retargeting through Google, Facebook, or other types of ads. While useful, these are often underutilized in lifecycle strategies.
+
+It might be tempting to use all the channels available to push a trigger. However, this is a risky choice for two reasons. The first is channel fatigue. Channels are a precious commodity. Every time you use a channel to communicate to a user, you're reducing the effectiveness of the channel. Users get desensitized to messages from a product on a channel.
+
+Consider Duolingo, the language learning app. Duolingo sends a notification every day reminding the user of their Spanish lesson. The user quickly gets desensitized to push notifications from Duolingo, and stops responding to them.
+
+Another example is Moon Juice, a health food and supplement company. Their emails are so frequent that the messages will get sent to trash the moment the user sees them.
+
+The second, and more consequential risk, is channel loss. Every channel has a certain level of appropriateness for a particular message and context.
+
+If you reach out to users on a channel that is inappropriate for the message, they’ll just block you on that channel, causing you to lose the channel completely.
+
+Consider a product like Instagram. Instagram uses SMS for 2-factor authentication. This makes sense because 2FA is an urgent message, and it has a security or privacy element associated with it.
+
+On the other hand, if Instagram sent an SMS every time a user got a follow or a like on their post, that would turn off users. They would end up blocking Instagram on SMS, and instagram would lose that channel forever. This is why it's so important to think through and select the right channel for each trigger.
+
+So when it comes to selecting a channel, start by evaluating the ones available to you based on three criteria: audience reach, trigger, and user state. Let’s walk through each of these.
+
+The first, most important criterion is your ability to reach a user. This ability depends on what devices users have granted you access on, as well as their notification settings, both at the device and trigger levels. It could be as simple as a user turning off push notifications for your product, or as complicated as custom channel settings for individual notifications.
+
+For instance, Pinterest lets users customize which triggers they want to receive notifications for, and on which channel they want to receive these notifications. This determines which channels they have available to reach every user.
+
+You also need to consider the trigger you're trying to deliver, and choose the channels that are most suitable to the trigger. For instance, if a trigger is urgent, and requires users to act in a timely manner, a push notification is better than a desktop or browser notification, which will only reach the user when they next use their system. Similarly, if a trigger is delivering sensitive information, SMS and email are preferred over push notifications.
+
+Consider an example like Bank of America. If they detect a potentially fraudulent transaction in your bank account, they would use SMS, email, or even phone calls to validate the transaction.
+
+Contrast these with a weekly update of activity on Slack. This is not urgent or time-sensitive in any way, so Slack would use email instead of push notifications or desktop notifications to share this information.
+
+The third piece to consider is the current user state, and where users are when the trigger is being sent. Select the channels that minimize friction for users to receive the trigger and take the core action.
+
+Take a product like Figma. If a user is on the desktop app and another user comments on their visual, an in-app notification is more effective than an email notification. An email notification will just add more friction, or even end up distracting the user from what they were already doing.
+
+Another example is Yelp, which uses location-based triggers to notify users of restaurants they might be around. Here, a mobile notification is going to be the most effective. Users can easily click that notification, access the Yelp app, and read restaurant reviews.
+
+Growth marketers often overlook paid channels entirely when building lifecycle strategies. Growth marketers may not have a media budget associated with lifecycle actions, and placing a media ad might require getting buy-in from acquisition marketers who own those channels and have other priorities. Sticking with owned channels, like email and SMS, feels like an easier option that works.
+
+In reality, there’s a real opportunity available to growth marketers who think more broadly about the channels available to them. Remarketing to existing customers on paid channels is typically stickier, meaning you’ll see a higher proportion of potential customers enter the product and complete the core action you’re trying to drive. This is because there’s typically less friction to overcome with these existing users vs. potential customers, who haven’t experienced the product’s value firsthand before.
+
+Let’s imagine you’re a growth marketer for Canva, the collaborative visual design product. You might have an acquisition marketing campaign targeting 30 million potential customers on Instagram. A decent conversion rate for that campaign might be 0.05%—in other words, 15,000 potential customers see the ad and sign up for a Canva account. In contrast, you could run a much smaller lifecycle campaign that targets 5 million existing customers on Instagram, encouraging them to complete their first design. This campaign will likely yield higher returns for you. These are customers who have already passed through the setup moment—they have a Canva account, and may have even started designing in the product, so they are familiar with the value Canva offers. This makes them more likely to pay attention to the ad and follow its call-to-action. Even if you only see a 3% “conversion” on this campaign, that still means you’ve pulled in 150,000 existing customers and convinced them to complete a design—a higher volume of response than you saw for your larger acquisition campaign.
+
+Moreover, this campaign aims to bring users to the aha moment, where they’re experiencing the full value of Canva for the first time: a visually appealing, easy-to-make design that they can now use. These 150,000 existing customers are now much more likely to develop a habit around using Canva for design needs in the future, and, as such, more likely to consider upgrading to Canva Pro to reap even more benefits from the product. So, using paid channels for lifecycle purposes drives more than just a higher response rate, it can also provide longer-term benefits to retention and monetization.
+
+You should consider paid channels alongside your traditional lifecycle channels when building your loops. You can use the Channel Assessment pyramid from Module 1 as a framework for determining whether the channel is a good fit for the core action, reward, and trigger you’re using.
+
+As a guiding principle, paid channels are especially valuable options to consider in the following three scenarios. First, you want to surface the trigger in a place where the user is paying active attention. Ecommerce businesses often use ads to expose users to a product they were previously looking at as they peruse Instagram or Facebook, because the ad will catch the user while they’re actively consuming information. Catching the user in this active state with an ad may be more impactful than sending a note to their inbox, where they may or may not even open it.
+
+The second scenario in which paid channels can be useful is when you’re seeing degradation or limited scale in your owned channels. You might notice that fewer users are opening emails or clicking the link in texts to return to the product, or that your unsubscribe rate has gone up. These are signals that your users’ inboxes are saturated, or that they’re no longer sensitive to additional touchpoints that you send there. When this happens, it’s time to turn to paid channels to expose users to the trigger in a way that feels new, and, in turn, is more likely to result in an action. While one might have just a few messages they can reasonably present to a user in traditional lifecycle messaging channels, paid channels, such as programmatic display, offer many additional opportunities to message your users.
+
+And the third scenario in which paid channels can be particularly valuable is when you’re trying to resurrect a churned or potentially-churning user. Churned users may have turned off owned channels like email, SMS, or push notifications, so accessing them may require you to meet them where they are.
+
+Let’s define the channels for our Slack and Instacart loops. For Slack, most users have some combination of desktop notifications, push notifications, in-product notifications, and email enabled. So Slack can use one or more of these channels. When a user receives a direct message, they usually want to respond to it immediately. Since this is a fairly urgent trigger, Slack would choose desktop, in-product, or push notifications, instead of email, to deliver this trigger. If the user is logged in, they use only the in-product notification. On the other hand, if the user is idle in their system, they might use desktop notifications. And if the user isn't logged into the desktop app, they would use push notifications.
+
+For Instacart, there are a lot of channel options the team can use to reach its audience. Most Instacart users either use the app or the website to order. Mobile users will be reachable through push notification, SMS, and email. Web users might also have desktop notifications or browser notifications enabled. Since this is a time-based trigger, Instacart is likely to use a push notification or email. However, it's not an urgent enough trigger to warrant an SMS. Push notifications work best for users who shop through the app, since Instacart can then drop the users directly into the re-order flow. For web users, Instacart could use desktop notifications, browser notifications, or email.
+
+So, now you know how to define the right channel for your trigger. Next, let’s talk about messaging. We define messaging as the content that compels users to respond to your trigger. It’s a reiteration of your core value proposition that is meant to motivate users to take the core action in your loop.
+
+Growth marketers who don’t connect the dots between their triggers and in-product actions and rewards may try to teach the desired behavior within the notification itself. Think about an email where the message tells you how to do something within the product through copy and images. The problem is that when you try to teach a behavior within the notification itself, you're teaching it out of context. Instead, you want to teach the user that behavior and that action within the product. Your messaging should serve as the motivation to bring users back into the product, which is where the real teaching happens.
+
+At its core, your messaging needs to highlight the reward: what will users get if they enter the product and complete the core action? In addition, the best growth marketers leverage persuasion principles that make the message even more compelling. You should aim to leverage at least one of the following principles in each message that you build.
+
+- The first is scarcity, which creates a sense of urgency by highlighting an upcoming deadline—“last chance to sign up”—or limited available volume—“only a few left in stock.”
+
+- For example, Zoom markets its flash discount offering via email with the hook, “This month only, upgrade to Pro and enjoy 30% off for your first year!”
+
+Next is exclusivity, which emphasizes the opportunity to see something before others—this would include messaging like “exclusive offering” or “be the first to try it”.
+
+- For example, The Mayfair Group, a D2C apparel brand, announces new merchandise to existing customers via text with the hook, “Early access is yours! Shop the new merchandise first”
+
+- The third key principle is novelty, which highlights a new product or feature for the user to experience—examples of this would include “launching today” or “never-before-seen.”
+
+- For example, Loom, the video recording tool for asynchronous work collaboration, might market its new feature with the hook, “Just launched: transcripts and closed captions. Try it now.”
+
+Fourth is personalization, which highlights a curated offering that makes the user curious to see what it is.
+
+- For example, Spotify pushes its concert booking feature with the hook, “Upcoming concerts near you by artists you love.”
+
+Fifth is self-Interest, which plays into users’ desires to know more about themselves, or to do something that will specifically benefit them.
+
+- For example, Jumbo Privacy, an online security and safety app, brings users back in with the hook, “What does Google know about you?”
+
+And finally, there’s relevance, which shares information that is relevant based on a user’s connections, location, or interests.
+
+- For example, Citizen, the personal safety network app, might flag a nearby safety concern to users with the hook, “Report of fire along freeway 0.3 miles away - tap for details.”
+
+Leveraging these methods of persuasion will make your messages more compelling to users, which is critical to getting them into the product to continue the loop.
+
+Let’s think about which messages Slack and Instacart might leverage for their loops. Slack’s peer-based triggers leverage novelty and relevance by highlighting new messages that are relevant to users, either because they were sent to them directly or they were mentioned in them. This is enough to motivate the user to open Slack and respond to save time, get work done, or build a social connection.
+
+On the other hand, Instacart’s time-based trigger might combine relevance and scarcity to alert users that the items they were looking at before are close to selling out, encouraging them to enter the product and complete the order.
+
+There are two meaningful exceptions to our rules about designing messages that are worth noting. One is if the product experience by itself won’t effectively drive the user toward the core action. This can happen when there is no good existing destination for users in the product, and the product team can’t support a new build due to other priorities. We’ll talk about how to approach this scenario when we talk about destinations.
+
+The second exception is if product and growth marketing agree to leverage the touchpoint as a way to test a value proposition before building something into the product. For example, let’s imagine that Strava, the fitness app, was considering adding a new heart health tracker to its fitness dashboard. The growth marketing team might agree to manually create those data visuals in a marketing email. Then, they can track how many users open and click-through the email to get to the product as an indication of interest in this feature. These results can then be used to inform product’s strategy and pipeline. Bringing the product experience forward into the marketing touchpoint can be valuable as a testing mechanism to gather data on the viability of a new feature, before investing time and resources into building it out. It can also be a great way to build trust with product partners by showcasing the value that a partnership with growth marketing can bring to their work. However, this approach should be used sparingly, to avoid user fatigue.
+
+Now, let’s talk about the third area with delivery, destination. The destination is part of the product experience where you want them to land in response to the trigger and message.
+
+A common mistake growth marketers make is failing to take the user to the exact destination where they then can take the action. Instead, they dump the user into a general dashboard, with no clear indication of what the user is supposed to do.
+
+Let’s take Miro, the collaborative whiteboarding product, as an example. Miro sends users notifications when their colleagues add comments to a board that they own. Now, let’s imagine that instead of taking you directly to the board and comment mentioned in the notification, Miro dropped you off in the Miro dashboard.
+
+Even if the user had every intention of responding to that comment, their destination in the product would likely throw them off. Which board did the notification even come from? What project does that board fall into? This added friction discourages the user from following the notification through to the core action: collaborating with colleagues on a board.
+
+When you send a manufactured trigger, you're telling the user that they need to do something. But when you dump them in a general dashboard without any instructions, you’re putting the work of figuring out where to go to complete that action on the user. You end up with a confused user who’s going to give up.
+
+So it's important to think about the product experience and the destination within the product experience that your notifications are guiding users to. There are three key options available to you when choosing the destination for your loop.
+
+The first, and most common, approach is deep links. Deep links bring you into existing pages within the product that are closely aligned with the core action you’re trying to drive.
+
+For example, Hopper, the discounted travel search tool, might use push notifications to alert users that a flight that they searched is now lower in price. Hopper can use a deep link to bring the user to the search results page for that flight, with the user’s dates preselected. This existing search results page fits nicely with the goal of getting a user to book the flight on Hopper.
+
+Where possible, you should leverage deep links in your loops. They’re easy to use, since they require no additional product builds, and can be really effective at driving users toward your core action.
+
+- Let’s say that you can’t find a great existing place within the product to use as your destination. The next best option is to work with product to build a destination that drives users towards your core action. In practice, getting a product build for your loop can be difficult; product has its own pipeline and priorities, so you need to provide a compelling reason for them to support your loop. The most compelling evidence you can bring to the table is data. For example, data that indicates user attrition when they enter the product, or data from a painted door test that forecasts the percentage lift expected on growth outcomes from creating this destination. Brittany says, “You often won’t get a build prioritized if it’s outside of the product roadmap, unless you have data to prove that the build will drive positive user outcomes. You need to be prepared to bring a measure of impact to the table to make your case.”
+
+Even if the request is granted, you need to build in some buffer time to get the destination running and integrated into your loop before you can use it. So, while product builds can be very valuable, sometimes they aren’t realistic options, due to product or timing constraints.
+
+If you don’t have an existing product destination and can’t get a product build, you’ll need to use whatever destination you have available, plus the marketing levers at your disposal, to minimize the friction between your trigger and the core action. If you’ve ever received an email with instructions on how to do something in the product, that may be a sign that the growth marketing team was leveraging the email as a way to communicate how the user can take the core action in the product in the absence of a clear destination.
+
+- Reforge EIR Stephanie Kwok recalls taking this approach in the early days at FanDuel. Users were dropped into the FanDuel lobby, a destination that can be pretty confusing to a beginner. The growth marketing team developed a series called Tool Tips that walked through the steps to enter a lineup, defined key terms like “content” and “salary cap,” and explained how to use new features like Guru, which provides lineup recommendations. As Stephanie remembers, “We realized early on that we were dropping people into this flow that was pretty complicated. If your product is complex, and it takes multiple steps to complete your core action within the product, you have to provide the information users need to complete the loop upfront.”
+
+So, out-of-product enablers can work, but they should only be used where it’s not possible to build in a more seamless experience within the product itself.
+
+Let’s close our Slack and Instacart loops by thinking about destination. Slack uses deep links to bring users to the specific direct message or mention that their triggers highlight. This way, users only have to type a response and press “send” to complete the core action.
+
+On the other hand, if Instacart leverages a hook focused on a specific item that is about to sell out, they’re best served by using an existing deep link to that item in a nearby store. This way, users only have to click “add to cart,” and go through the purchase process in order to complete the core action.
+
+You can now complete your manufactured loop by adding your channel, or channels, message, destination, and associated stakeholders to the Strategy and Optimization template(opens in a new tab).
+
+In the next lesson, we’ll turn our attention to our environment habit loops.

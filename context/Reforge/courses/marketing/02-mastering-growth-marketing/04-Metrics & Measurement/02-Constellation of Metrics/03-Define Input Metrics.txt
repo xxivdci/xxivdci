@@ -1,0 +1,79 @@
+Define Input Metrics
+--------------------
+.In the last lesson, we defined our North Star metrics, or the “scoreboard” for our growth marketing strategy.
+
+- In this lesson, we’re going to talk about how to build out the rest of our constellation. Once we’ve identified our key output metrics, we’ll build out the constellation by breaking those outputs down into their input metrics. We can drill down until we have a set of actionable input metrics that our team can impact directly, and then build strategies and experiments to move those metrics. Andrew Silard, SVP at Grove Collaborative, advises that, “Improving your North Star metric is ultimately about solving customer problems. It’s about micro actions that build momentum toward the key moment, which could be acquisition, retention, or monetization.”
+
+Let’s use Spotify as a hypothetical example. Users get the most value out of the app when they listen to songs, so a meaningful North Star metric for Spotify could be time spent listening to music. If you were at Spotify and you were trying to come up with ideas to increase time spent, you’d quickly realize that trying to brainstorm against time spent isn’t productive—it’s too all-encompassing, which prevents it from being actionable. Time spent is the result of a set of actions. You need to determine what those actions are by breaking the metric down into layers of input metrics. To do this you would ask yourself, what actions can we take that will lead our users to spend more time consuming music?
+
+Two potential answers to this would be that you could bring the user back to the app more often, and you could get them to spend more time listening during each session. You could break those two options down even further by identifying the different actions you could take to get people to come back more frequently, or to spend more time when they do come back. This level of inputs is closer to the product, and therefore more actionable. The goal is to drill down to define more granular inputs and build experiments to move them. For example, new artist notifications or personalized song recommendations might bring users into the app more often, while creating playlists or generating ways for users to discover new songs could lead to longer listening sessions.
+
+Across these inputs, there’s still an opportunity to drill down into more granular input metrics. Let’s take new artist notifications as an example. The manufactured habit loop looks something like this. Spotify sends a new artist notification to users via push or email. The user enters Spotify and starts playing the artist’s songs. The reward they receive is personal: the user gets to hear new music that they like. The reward may also be social, since the user gets to hear new music first and share it with friends.
+
+Within this one loop, there are a number of inputs you could choose to measure. First, you could slice by action. Let’s assume there are cohorts that get stuck between entering the product and actually hitting play on a song. You could work with the product team to determine the cause of this bottleneck by adding input metrics to measure both clickthroughs and press-play users.
+
+Or, you could slice clickthroughs and press-play by channel to see whether push notifications or email notifications do a better job of driving cohorts through the loop.
+
+The metrics you choose to focus on in measurement and testing should be actionable for you and your team. Input metrics exist so your team can identify the data points they can move to drive larger outcomes in the growth model. For example, if roles on your team are split by channel, tracking new artist notification metrics by push vs. email is a way to give your push marketer and email marketer metrics to own.
+
+While they work in different fields within growth marketing, these metrics give them a way to align on a similar goal, like increasing time spent listening to music, in language that makes sense for their role scopes.
+
+On the other hand, if your growth marketing team is split by product or feature, then a better approach might be to define the habit loops for specific features, like new artist notifications, recommendations, create playlists, and discover new songs, and then slice by action within those loops.
+
+Your constellation of input metrics that ladder up to lifecycle North Star metrics will likely be larger than those that ladder up to acquisition North Star metrics. After all, there are fewer ways that you can get customers in the door and convert them into users. But over the course of the customer lifecycle, there are a great number of micro-actions you may want to nudge users toward, and an even greater number of ways to actually get them to take those micro-actions.
+
+Since constellations can look very different depending on your product or industry, let’s walk through a handful of examples to see how different companies might devise their input metrics. We’ll start with a B2B example around Guru, a knowledge management solution that lets employees access company information across a variety of digital platforms, like web browsers, email, Slack, and Microsoft Teams.
+
+Let’s say one of Guru’s North Star metrics was focused on acquisition and monetization via new annual recurring revenue, or ARR. Guru leverages a freemium model for two of its subscription plans. It lets potential customers sign up for a 30-day free trial before they commit to a paid plan.
+
+Let’s start by looking at the growth marketing input metrics for Guru’s Builder paid plan. New annual recurring revenue is a direct output of the number of free trial accounts created, and the percent of those accounts that convert into paying accounts. For number of free trial accounts created, Guru might look at the percent of traffic that signs up for a free trial. For conversion rate, they could track actions that signal activated customers who are already starting to get value from the product. These might be accounts that have created company content, leveraged Slack or email integrations, or introduced the product to other employees.
+
+On the other hand, for its highest-tiered subscription plan, Expert, Guru leverages a sales-led model that can guide potential customers through the more advanced features offered.
+
+Here, the growth marketing input metric that ladders up to new annual recurring revenue is marketing qualified leads, or MQLs—these are the potential viable customers that marketing brings to the sales team. An additional layer of inputs that the growth marketing team could then focus on day-to-day would be MQLs by channel, such as paid search and social.
+
+Let’s look at another example: Pinterest. Let's say Pinterest had a North Star metric measuring the number of daily active pinners. Features like idea recommendations, trending searches, discover creators, and user education messaging are all tools used to activate new users or deepen engagement with the product.
+
+Pinterest has two main use cases for their product: browsing and planning projects. They can slice their North Star metric by users who fall into either of these two use cases to get a more tactical view of their metric. For example, the optimal messaging and channel that brings in someone browsing for fun looks different from the approach that would work best for someone planning a specific project. From there, you can even subcategorize into specific types of projects to personalize your growth marketing strategy even further.
+
+Let’s take SurveyMonkey and its UGC content loop as another example. A new user signs up, they create a survey, and then they send that survey. As people respond to that survey, they see the SurveyMonkey branding and they themselves sign up, repeating the steps of the loop.
+
+The primary outcome in this loop is sending a survey, so their North Star metric could be number of new survey deployers.
+
+To slice by action, we'll start by looking at a cohort that signed up for SurveyMonkey, and assess where cohorts of users get stuck in the loop.
+
+Let's assume there are cohorts that get stuck between the first and second steps—between signing up and creating a survey.
+
+We could add an input metric here to measure surveys started as a leading indicator. We could also go a layer deeper to see where users stall out before creating their first survey. Maybe they drop out of the loop when drafting a title or crafting questions. Then, you can identify potential input metrics to measure those behaviors, like percentage of new user surveys with titles or percentage of new accounts with a question added.
+
+For a final example, let’s look at Classpass. Classpass might choose number of new members per month as one of its North Star metrics. To bring in new members, Classpass makes use of paid loops, as well as a viral referral-based loop. The growth marketers at Classpass might split paid loops by channel to see how many new members come in via Facebook, Instagram, paid search, and other ad placements.
+
+On the other hand, they could split their viral referral-based loop into actions to see whether certain cohorts get stuck somewhere in the loop—like if they click into the referral link, but don’t complete signup. They could also slice their viral loop by referral channel or by class type to see whether certain channels or classes are better at driving new members into the product.
+
+There are five main ways to slice your input metrics: by action, by use case, by channel, by product or feature, and by market or geography. No matter what way you choose to slice, there are benefits and challenges associated with each.
+
+Slicing by action is especially beneficial if your North Star metric has a long frequency; in other words, if it takes users a significant amount of time to complete the action you care about. You can then capture steps along the way that are leading indicators to that North Star metric, and optimize them to impact your North Star metric.
+
+However, it’s easy to fall into the trap of measuring every possible action or step leading up to your North Star metric. You need to be able to isolate between three and 10 critical actions that have either a causal or highly correlative relationship with your North Star metric, and constantly validate that relationship over time. We’ll discuss how to determine correlation in the next lesson.
+
+Slicing by use case means that your input metrics are the actual subcomponents of your North Star metric. There’s no question that your input metrics contribute to your overall North Star metric.
+
+However, this does require you to be able to identify different use cases in your data. This is harder when you have to infer the use case from product usage.
+
+For example, to slice Pinterest's North Star metrics by use case, you'll need to define which data points signal whether a user is a browser or a project planner.
+
+Slicing by channel is often the cleanest way to delegate metrics ownership to growth marketing team members, since role scopes often align to specific growth marketing channels. Similar to use case, slicing by channel also means that your input metrics are the pieces that make up your North Star metric, so there’s a clear causal relationship.
+
+Slicing by channel will likely be valuable to you even if you’re already slicing your metrics in some other way. However, doing so will require you to have accurate measurements of the incremental value that each channel brings to your strategy. Without this, your data on channel performance will be inaccurate. We will walk through how to measure and analyze incrementality in the next section.
+
+Slicing by product or product feature also provides you with a way to delegate metrics ownership to growth marketers that focus on marketing a specific component of the product itself.
+
+- However, relying too much on product or feature specific metrics can lead to overcommunication that ultimately hurts your growth outcomes. As Mark Fiske says, “If Credit Karma sent as many emails as every business line leader wanted for their specific products, the daily frequency would have been greater than two.”
+
+Another approach is slicing by market or geography. Slicing in this way brings you closer to an input that you can analyze and act upon when your business is large. This can be especially beneficial when you’re operating across geographies and looking for patterns from different user populations.
+
+However, slicing by geography can be tricky. You need to consider factors outside of your control that could be influencing differences in performance across your geographies. And you also need to consider performance contextually. For example, a high opportunity market may underperform compared to core markets, but that doesn’t necessarily mean you should deprioritize that market.
+
+Which approach you use depends on the structure of your growth marketing team and the nature of your product and growth model. And as you’ve seen in the examples we discussed in this lesson, you can also slice in multiple ways to define the most granular input metrics that are actionable for your product. You can use the “Constellation of Metrics” tab in the Metrics of Measurement template(opens in a new tab) to build out your own constellation of North Star metrics and input metrics. We’ve once again also included examples around  Credit Karma and SurveyMonkey.
+
+In the next lesson, we’ll walk through some common pitfalls that arise when building out your constellation of metrics, and how you can avoid them.

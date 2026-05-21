@@ -1,0 +1,7 @@
+At their core, MMMs help you estimate the incremental impact of your marketing investments — at an aggregate or granular level depending on how you structured your inputs. This enables you to take immediate action to grow your business:
+
+A. Calculate the ROI by channel or campaign and consider which channels you should double down on and which channels you should pull back in.
+
+B. Form hypotheses for experimentation which we’ll cover in more detail in other guides.
+
+C. Develop forecasts for future periods which we’ll also cover in more detail in other guides.

@@ -1,0 +1,99 @@
+In the last lesson, we discussed how to create a compelling upper-funnel investment proposal that leads with a realistic impact estimate. But this estimate is really just a hypothesis.
+
+The next step is to plan for how we’re going to achieve that impact. That plan should sequence the investment over time, so that we can build finance’s confidence in the investment progressively. Sequencing an investment requires some upfront work before we can schedule the timing.
+
+First, we need to identify the smallest piece of work the team can do to learn if the initiative is effective. The initial work to test out an upper-funnel investment is typically some kind of limited launch. And second, we need to define what success looks like for that minimum investment in advance, as well as how we’re going to gather that data. Let’s walk through two examples of limited launches that illustrate both of these steps in detail. After that, we’ll look at an example from Zulily.
+
+So we’ll begin by looking at how to identify a small piece of initial work for use in a limited launch. One type of limited launch focuses on a limited set of geographies. For example, let’s say that we want to launch an out-of-home campaign in multiple geographies across the US. Instead of launching into all desired locations, we can start by launching a few touchpoints in a handful of markets to gather initial data. From there, we can monitor performance in those markets compared to the control markets, which are those other areas where the out-of-home campaign didn’t launch. By comparing points across markets, we can make assumptions about how successful the investment will be when launched at scale. We call this a matched market test, or a geographic lift test.
+
+These can help us validate an initial forecast so that we can confidently scale up our investment. But before kicking off that limited launch, we actually need to define the success metric for this initial investment.
+
+We can start by identifying the data points we need to capture in both the control market and the limited launch markets. Remember that finance ultimately cares about capital efficiencies. Put simply, that means they want to know if the dollars we spend actually generate more dollars than we put in. So when presenting to finance, bring in both revenue or sales data, as well as the associated costs. Anchor the performance assessment with an estimate of net returns.
+
+Market-level efficiencies are great data points to start with, because they capture the total return on investment and total costs for a particular geographical area. First, you’ll want to gather the ROI or CAC in your control markets, where you’re not investing in the upper-funnel campaign. From there, you can compare those metrics against the ROI or CAC in the test markets where you are running those campaigns. This allows you to see how much lift the new upper-funnel investments drove, and infer the impact they’ll have at scale across geographies. We recommend leading with these data points because they are easily measurable and directly answer whether or not this investment is actually valuable to your marketing strategy—and the business overall.
+
+Another great starting point can be channel-level efficiencies. For example, did an upper-funnel investment drive greater lift in a specific channel more than the other? If so, how did ROI and CAC change specifically for those channels in a given market?
+
+Another limited launch may also look like simply limiting the number of touchpoints to invest in. We can look at FanDuel as an example. If FanDuel was looking to launch upper-funnel campaigns on TV, there are a number of different TV channels and sports they could advertise around.
+
+What’s more, they can choose to advertise before, during, or after a game. At the beginning, FanDuel wouldn’t immediately launch TV advertisements on all possible channels, for all possible games and time slots.
+
+They would start with a subset of channels, sports, and games,
+
+then scale up to more frequent touchpoints once they collected initial performance data to validate TV’s potential in their strategy.
+
+But before they launch, they must determine which data points to gather, and how they’ll gather them.
+
+Spike analysis is one method of gathering some important data points.
+
+If you launch with a limited set of touchpoints, and you know when those advertisements will air, you can perform spike analysis to see if there’s a detectable spike in performance—which might look like increased site traffic or product usage—immediately following an ad.
+
+While spike analysis isn’t quite as accurate as a controlled matched market experiment, it can still give directional data on the impact of your ads. However, it’s only relevant for channels like TV and radio where there’s a time component to the ad. This wouldn’t work for something like traditional out-of-home billboards. And because it captures impact in the immediate aftermath of an ad airing, it won’t capture the impact of running the ad regularly over time.
+
+That wraps up our limited launch process. If using matched market tests or spike analysis isn’t possible, you can also try using promo codes, URLs, or post-conversion surveys to capture some initial signal on how well the ads performed. The common thread across these methods of measurement is the ability to compare the results across markets where you did launch, versus markets where you didn’t. You can then more confidently tell finance that there is a discernible difference between these markets that is being driven by the upper-funnel investment in question.
+
+We cover these measurement methods in more detail in the Incrementality section of our Growth Marketing program.
+
+Now, let’s walk through a real example from Zulily to get a cohesive picture of what this looks like in action. Zulily was interested in launching Connected TV as a new channel to drive greater awareness among its target audience. But doing so at scale would cost millions of dollars, and they didn’t have any existing data on how well they could expect to perform on this channel.
+
+Zulily’s marketing leaders first identified the initial work.
+
+They proposed a limited investment that was about 10-15% of the overall at-scale investment to launch in a limited set of geographies. With a decent mix of small, medium, and large markets paired with low, medium, and high brand awareness, they chose control markets by matching up geographies based on size and demographic similarities. They could then compare performance in the CTV test markets compared to the control markets.
+
+From there, Zulily defined success for this initial investment.
+
+They decided they would monitor return on ad spend, or ROAS, and CAC for each test and control market, measuring how those metrics changed in the markets where CTV ads were launched versus those where they were not. They also monitored how conversions and CAC changed for the more measurable channels in each market.
+
+After multiple rounds of testing, they determined their test markets saw a greater than five percent lift in ROAS compared to control markets, which they attributed to the launch of CTV campaigns.
+
+In short, there was a healthy enough lift across all test markets to justify a larger investment at a national level.
+
+When you think about sequencing your investment, remember that timing an investment to coincide with periods of ample discretionary budget can lead to successful experimentation opportunities.
+
+Let’s take FanDuel as an example. Their marketing org allocated marketing spend across the acquisition and retention teams, which were aimed at North Stars like new user growth and active users. However, the campaign team, which was typically responsible for planning and coordinating campaigns, didn’t have their own marketing budget.
+
+In 2019, a serendipitous moment in time presented itself, and the campaign team had the foresight to take advantage of it. The acquisition and retention teams were trending ahead of their monthly targets, which meant they had some runway in their budget to experiment. Around this time, the campaigns team identified a rare, but ideal, upper-funnel campaign opportunity for FanDuel.
+
+The team realized that the MBA, NHL, NBA, and NFL would all be having games on a single day late that year. This was a rare brand association opportunity—a day they called the “Sports Equinox.”
+
+FanDuel could “own” this big day in sports, driving awareness and effectively manufacturing interest in entering contests or placing bets. This would ultimately drive performance on the North Stars the teams with budget cared about.
+
+Not only did it make strategic sense, but it would also only require a relatively small budget—less than 10% of monthly promotional spend.
+
+Given the optimal timing, discretionary budget, ability to impact North Star metrics around acquisition and retention, and the low cost of the campaign, the campaigns team felt they could confidently optimize the timing of this opportunity, despite having little data around what to expect. With this proposal, FanDuel’s campaign team received the budget they needed to run this campaign, and they were ultimately successful. They drove lift in new customers and active users, garnering 1.5MM microsite visits, while generating extensive PR coverage from mainstream outlets. In fact, The American Business Awards awarded FanDuel with a Gold Stevie for “Marketing Campaign of the Year in Sports and Entertainment” in January 2020 for the “Sports Equinox,” campaign because it spiked FanDuel’s search interest to an all-time high.
+
+These serendipitous situations may not always present themselves, so it’s also important to be intentional about creating and protecting space for testing and learning in your budget on an ongoing basis.
+
+In annual planning, you should separate out a portion of your budget that will be reserved specifically for experimentation. We get into the details of what percent of your budget this should make up in the Growth Marketing program. As Stephanie says, “If you don’t start out with a test and learn budget, it’s going to be harder to scrap together later.”
+
+Another way to fund R&D is reallocating a specific project’s superfluous budget toward an experiment. This type of testing and learning on an ongoing basis allows us to build a portfolio of data points we can use to validate our hypotheses with finance in the future. Here, Stephanie encourages, “If you’re trending ahead of your OKRs and approaching the end of the month, try to find a way to put that budget to use on a new idea or initiative.”
+
+Finally, we need to flag the time-to-impact of our investment. Time-to-impact is the biggest source of disconnect between marketing and finance on upper-funnel investments. Marketing investments in transaction-driven campaigns or lower-funnel, digital channels tend to have a quick turnaround. Impact is observable and attributable almost immediately after investing.
+
+But upper funnel investments often have a big gap between the time that costs hit the P&L and when revenue hits. There are three things you must do when informing finance of your timeline.
+
+The first is to communicate your timeline up front and monitor your progress regularly. It should be clear to finance from day 1 when this investment will impact the P&L. In the absence of a timeline conversation, finance may just assume that this investment will hit similar to more immediate performance marketing investments. And this in turn will lead to confusion and frustration later, because costs and revenue will hit at very different time periods.
+
+The second is be explicit on the timing of costs. With upper-funnel investments, it’s likely that finance will see a negative impact to the P&L first, due to upfront media or agency costs, and minimal, or even zero, associated revenue in the same time period. Be clear about when these costs will appear, and whether they’ll be recurring or a one-time cost. This visibility helps finance prepare an explanation of the negative impact to their stakeholders early on.
+
+And the third key point around timelines is to be transparent on the timing of revenue. Realistically, an investment in a new upper-funnel campaign is likely to take several months to generate significant revenue because of the gap between awareness and conversion. While this is true for any campaign, it’s especially common in brand awareness campaigns. When estimating the length of time it will take to see results, consider both the channel and the consideration cycle.
+
+Once a campaign is officially launched on a channel, it will likely take anywhere between one and three months to measure initial performance and iterate on the campaign until it’s fully optimized. This varies a bit depending on what channel is being leveraged in the investment.
+
+Digital video or digital radio traditionally take the shortest amount of time to see results. DOOH and CTV are after that, while traditional TV, radio, and out-of-home take the longest.
+
+We should also factor in our product’s consideration cycle. If you have a short consideration cycle, it’s possible to see impact immediately once the channel is optimized. On the other hand, if the product has a longer consideration cycle, like Zillow home buyers for example, it could take another several months to see an impact on your top line.
+
+We’ve now covered our three key components for the initial investment proposal to finance. Once you receive signoff and the limited launch is underway, it’s a good idea to provide finance with supplemental data points, or points of data gathered to measure interim performance. Gathering and sharing these often is especially helpful in cases where your time-to-impact is separated from your costs by several months.
+
+In our Marketing Strategy program, we introduce six key input metrics that can be used as supplemental data points to monitor the interim performance of your upper-funnel investments: aided and unaided awareness, perception, consideration, preference, loyalty, and advocacy.
+
+We can measure these metrics via surveys, search trends, social listening, organic mentions, and shared media. We cover all of these methods in more detail in the Marketing Strategy program.
+
+Kiran says, “Financial impact estimates may be your strongest investment justifiers, but supplemental data can tip the scale between finance’s support and rejection.” Even after we’ve created an initial proposal and provided supplemental data points, we’re not at the end of the investment conversation. In order to keep the bridge stable, we need to continuously revisit and update these estimates with finance. When you’re right, reinforce it! When you’re able to accurately estimate the ROI on an upper-funnel investment, it proves that you’re capable of coming up with reasonable hypotheses and executing successfully on what you promised. It builds credibility.
+
+But even when you don’t hit the mark, it’s worth communicating. When your estimate is off, it’s critical that you not only flag that to finance, but that you also investigate why it was off, and strategize how you’ll course correct for that in future forecasts. Credibility doesn’t just come from being right; it also comes from being transparent about the work you’re doing to get better over time. Kiran says, “Finance needs to ensure capital is being allocated toward the highest returns and expectations are being managed for key stakeholders. Aiding them in that ability puts you high on their revere list.”
+
+We now have the three key elements of a compelling upper-funnel investment proposal, as well as the communication tactics to help close the loop with finance after the launch is underway.
+
+Next, we’ll walk through how to create a compelling case to finance for martech upgrades.

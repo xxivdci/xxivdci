@@ -1,0 +1,77 @@
+In the last section, we talked about why marketing leaders need to build a bridge that connects them to finance, and the common challenges that arise when marketing and finance measure success in different ways. We walked through how to create a compelling case for upper-funnel investments and martech upgrades.
+
+In this section, we’ll explore how marketing leaders can stay connected with finance when structuring and leveraging promotion tactics in their marketing strategy. Structuring these offerings for customers can be difficult. But depending on your business model, promotions can play an important role in driving conversions and revenue, so it’s important to structure them strategically. Unlike many other marketing tactics, they also have very real ties to the profit and loss statement, or P&L.
+
+As a marketing leader, it’s important to understand exactly how these promotion tactics affect the P&L because these ties are what make up the four walls of what Joanna Lord calls the “promotion sandbox.”
+
+Before building out her marketing strategy, Joanna goes to the P&L to make sure she understands the unit economics of how the company makes money. “That sets the boundaries of my promotion sandbox,” she says. “Any idea inside the sandbox is fair game to play with. I mix, experiment, and adjust until I create the right offering to release in a promotional campaign.”
+
+More specifically, these four boundaries are contribution margin, which informs how much to offer;
+
+revenue recognition, which informs when to launch promotions;
+
+cost accrual, which informs when to track spend;
+
+and whether the promotional campaign budget lands as a component of net revenue or operating expenses, which will inform what you offer. We’re going to focus on defining these boundaries for the promotion sandbox.
+
+In this lesson, we’ll start with contribution margin.
+
+Contribution margin is the profitability of individual products or sales.
+
+The formula for calculating contribution margin is revenue minus variable costs, divided by revenue. This gives you a percentage as a result.
+
+Many marketing leaders overlook this data point, filing it away as Finance’s domain. But in order to both build a successful campaign and an alliance with Finance, there are three key reasons why you should understand these unit economics.
+
+The first is avoiding promotions that are net negative on each product sold. Second, contribution margins help determine how much incremental sales volume the promotion needs to generate in order for it to be better than offering no promotion at all.
+
+For instance, let’s say your product normally costs $100, and typically 200 of them are sold in a given day. Assume your contribution margin on that original price of $100 is $30, meaning that $70 from each unit sold needs to go towards covering costs. If you take that $30 in profit on each unit and multiply by 200 units, that gets you $6,000 in net profit per day. But now you want to set up a promotion that offers 20% off the price of the product for a limited time—so instead of selling at $100, you’re selling each product for $80. Even though the total price went down, the costs you have to cover per unit remain the same. Subtracting $70 from $80 leaves you with $10 in profit per item. This means that for this promotion to make sense, you need to believe that you’ll be able to generate more than 3x the sales of your product at the discounted price, or 600 sales daily. 600 x $10 brings you back to the original $6000 in net profit you were earning each day.
+
+The third reason marketing leaders should understand contribution margin is to align with finance on what changes in contribution margin you’re both comfortable with.
+
+For example, if you sell apparel, you’ll likely want to get rid of old summer inventory to make room for your fall apparel. Doing so might require a discount that significantly cuts into contribution margin now, but the alternative is having to sell at a steeper discount later.
+
+Anchoring on what contribution margin is today, and aligning expectations from the start around what both parties are okay with will help create a stronger alliance between marketing and finance.
+
+There are two common promotion scenarios that contribution margin plays a critical role in: offering a percent discount or offering free shipping. In this lesson, we’ll walk through both of these scenarios, and explain how marketing leaders can use contribution margins to inform their decision making around each. Let’s look at discounts first, with a hypothetical example.
+
+Grove Collaborative is an e-commerce retailer that sells natural, eco-friendly household and personal care products. As a marketing leader at Grove Collaborative, you know that Grove’s average contribution margin is 20%.
+
+Gearing up for a promotion, you want to offer a 10% discount site-wide to entice customers to make a purchase. This may not seem like a big cost in isolation. But let’s break down the true cost.
+
+Say the original price of a household product is $100. Normally, you would get $20 from that sale in profit after subtracting costs.
+
+With the discount in place, now the customer can purchase the product for $90. Instead of getting back $20, you only get back $10. In other words, taking 10% off of a contribution margin of 20% means Grove is losing out on half the profit it would’ve otherwise received from these purchases.
+
+In order for this promotion to make sense, you need to have a strong belief that the promotion will drive enough additional purchases to make up for the lost margin.
+
+In this case, that means you’d need to believe that offering a 10% discount would drive an increase two times greater than normal in sales. Armed with this knowledge, you can enter into a conversation with finance better equipped to align expectations around the campaign.
+
+The reality of this example, however, is marketing leaders don’t always run contribution margin numbers. Instead, someone might launch this promotion and see an increase 1.8 times greater than usual in sales. On its own, that looks like success. But when you consider contribution margin, as finance would, it becomes clear that the net impact of the promotion on Grove’s profit was negative. As we saw in this example, contribution margins help marketing leaders avoid net negative discounts and determine how many incremental sales the promotion needs to generate to be considered successful. This understanding gives you the power to work alongside finance more constructively, bringing you that much closer to sign off and success.
+
+Offering free shipping also has its nuances.
+
+Some companies don’t include the cost of shipping in their contribution margin, but others do. This is an important nuance to understand. If your business model typically requires customers to pay for their own shipping, then this may just be a cost that’s passed along to the customer versus being covered by the price of the good.
+
+If that’s the case, and you’re considering offering free shipping, it’s important to understand what your contribution margin is to help you determine whether the offer makes sense.
+
+To paint the picture more clearly, let’s look at another hypothetical example using Biossance skincare products. Let’s say it costs $10 to ship a $20 jar of facial cream. This $10 is typically paid by the customer, not covered in the price of the products. And let’s say your contribution margin is 40%. If a customer buys this $20 product, the margin you make on that sale is $8.
+
+You’re considering a free shipping offer to incentivize purchases. All looks clear at first—until finance points out that now you’re responsible for covering the additional cost of shipping with that sale price. So you may have just made $8 in the sale, but you paid $10 in shipping to have it sent out to the customer. Essentially, you lost $2 on that sale.
+
+To avoid this mistake, find out who covers shipping and consider that alongside the contribution margin when building out promotions. Looking at the Biossance example, an alternative to free shipping could be an offer for $5 shipping. You’d still earn $8 on the sale, cover the remaining $5 of the shipping yourself, and still have $3 in profit.
+
+This approach could make sense if there is a strong belief that the incremental revenue brought in would offset the decline in margins from covering some of shipping.
+
+Another alternative to free shipping is offering a free gift for purchases of $20 or more to incentivize more purchases. In this instance, you want to make sure the cost of the free gift does not greatly impact your margin. But at the same time, you’ve avoided the additional cost of shipping and you’ve protected the $8 margin. It’s always a good idea to reach out to your finance partner if you need more clarity on margins, especially if you’re planning on running a discount or shipping-related promotion. As we deepen our understanding of contribution margins, it’s also important to understand how it can vary across different products and product lines.
+
+Kristi puts it this way: “If you don’t have the full view of your costs when building promotions, you can get turned upside-down really quick without even noticing.” Let’s take a look at a company called Outdoorsy to illustrate what we mean. Outdoorsy is a peer-to-peer marketplace that connects owners of recreational vehicles—or RVs for short—with campers for short-term rentals.
+
+Let’s say Outdoorsy ran a promotion, and they spent roughly $200 on the promotion per booking. Each booking in turn brought approximately $2,000 in revenue. A high level assessment of the promotion suggests pretty good unit economics! But a closer look tells a different story. This math doesn’t include the cost to insure the RV during each trip, which could be extremely high. In other words, the full cost stack was not included in the contribution margin the way it should’ve been. What’s more, the likelihood and severity of insurance claims varied from RV to RV. Class A RVs, which are larger and more difficult to drive, had a claim rate that was three to five times greater than camper vans, with a two to three times greater claim amount. In short, the contribution margin for each of Outdoorsy’s RVs was different.
+
+Empowered with the knowledge that possible insurance claims should be included in the contribution margin, Outdoorsy’s marketing leaders could make better decisions around promotional campaign offers in the future.
+
+The lower insurance cost of camper vans meant that, all else being equal, they had more space to offer percent discounts on camper vans than they did with Class A RVs, which had tighter margins.
+
+That wraps up the first wall of the four-sided promotion sandbox: contribution margin. Great marketing leaders are aware of the different contribution margins on products in their company's portfolio, which enables them to make more informed decisions about promotions.
+
+In the next lesson, we’ll define the second and third parameters, revenue recognition and cost accruals.

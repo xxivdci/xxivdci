@@ -1,0 +1,81 @@
+Historically, marketing optimization was measured with changes in web traffic or ad clicks when new tactics were pushed or adjusted.
+
+Those days are behind us. Thanks to the proliferation of data tracking, today’s companies can track their leads and customers through nearly every channel they touch. The resulting marketing ecosystem has become far more personalized, targeted, and data-driven than ever before. Unlocking new levels of precision, marketing has shifted from art to science.
+
+The process of developing and managing systems to achieve objectives is martech, and the resulting amalgamation of vendors, capabilities, and data is known as the martech stack.
+
+The best stacks allow companies to create, store, move, and visualize customer data, and also to link those customer profiles to data regarding fields such as location, product satisfaction, spend history, and acquisition source. Once leads convert, stacks enable companies to reach and target customers throughout their entire lifecycle with new messaging tools.
+
+A well-thought-out martech stack adds tremendous value for a company. When it comes to productivity, martech stacks automate activities that were once manual or impossible.
+
+By abstracting the technical complexity of data, marketers can move from campaign idea to execution in hours, rather than days or months, as was previously the case.
+
+Stacks help companies target potential customers when they’ve been to a competitor’s site, or even their physical brick and mortar location—a concept that was previously unthinkable.
+
+Additionally, martech stacks improve the efficiency of marketing spend. By understanding existing customer data, you can ensure that new marketing dollars target leads who have similar attributes. Once customers convert, you can automate the sequencing of highly personalized messages to pull them into your product. Whether your business is an early-stage startup with a $250,000 annual marketing budget or a mature business with a $25,000,000 annual budget, achieving even a few percentage points in efficiency through data collection and automation can make a meaningful difference to your bottom line.
+
+On top of efficiency and savings, martech stacks deliver a more personalized experience for the customer, which improves acquisition costs and engagement rates. By helping companies craft a world-class product experience with customized messaging based on demographic and interest-based data, customers are more likely to engage with, and find immediate value in, the product, improving retention rates over time.
+
+Companies that don’t excel in martech have been, and will continue to be, left in the dust. Having strong martech capabilities is becoming fundamental, and knowing how to use your stack to achieve excellence enables companies to have a significant edge over their competitors.
+
+But despite its benefits, martech remains highly complex as a field of study, both because it’s so new and because it’s ever-changing. We’ll examine a few key external and internal factors that make martech particularly difficult for marketing leaders to master.
+
+On the external side, the market for martech has exploded in the last ten years, creating almost too many vendors to choose from. This explosion has resulted in an environment where the goalposts of greatness are constantly moving, making it nearly impossible to define what best-in-class looks like.
+
+When it comes to internal factors, martech stacks often lack ownership within companies, as they tend to sit between departments. This challenge is further aggravated because martech lacks an interdisciplinary language that is understood on both the marketing and data science sides.
+
+Let’s dig further into these challenges to illustrate the landscape in which marketing leaders operate. We’ll start with the external factors. The market for martech has grown exponentially within the last ten years, with no signs of slowing down. Industry experts have been proven wrong every time they predict that the market will contract and consolidate.
+
+The number of vendors focused on martech has risen from around 1,000 solutions in 2014 to more than 9,000 in 2022. The boom has expanded not only the number of vendors, but also their range of capabilities. Even a full-time martech expert can’t possibly keep up with the nuances of every vendor’s growing features. Additionally, some vendors are not only introducing competition into established competencies, but also bringing unique capabilities never before seen in martech, such as a new class of tools to help sort the data coming into, and flowing out of, data warehouses.
+
+As a marketing leader, there’s no easy way to stay up to date on all of the changing vendors and capabilities. Limited time and resources make it difficult to thoroughly vet 800, let alone 9,000, new solutions. When faced with the need to make a time trade-off, leaders often fall into the trap of selecting vendors that their colleagues are using, rather than trying to determine which vendors address their company’s unique problems.
+
+While this landscape of constantly expanding solutions is challenging enough, the situation is further complicated by the fact that marketing leaders can’t look to other companies to see examples of best-in-class martech stacks. Even close competitors might have drastically different martech stacks depending on their marketing priorities and the coding languages used by their engineers. Just because a marketing leader identifies a superior solution for their needs today, it doesn't mean that a better vendor can’t pop up tomorrow.
+
+Without a clear example of a great martech stack, it can be very difficult to know where to begin. As we mentioned earlier, this often results in marketing leaders choosing a vendor based on previous experience or peer recommendations, rather than objectively determining which tool is best suited to solve their marketing challenges. As Agata Celmerowski, Reforge EIR and VP of Marketing at Klaviyo, notes, “Too often I see marketers proposing a specific tool as if that tool itself is their strategy. But all martech is a means to an end—not the end itself. New tools need to be considered in the broader context of what you’re trying to achieve.”
+
+Choosing the wrong vendors can lead to several issues, including vendors that don’t solve the problem you want your stack to address, vendors that don't have the latest martech features, and vendors that are incompatible with current technology solutions. Even if you do select the right vendors, if you lack an understanding of what makes a martech stack great, there might be the temptation to overcomplicate a stack, or to accidentally design a stack that isn’t flexible enough to adapt to new changes in the market.
+
+Now that we’ve covered the external market factors that contribute to complexity within martech, let’s address some of the internal factors. Due to its multidisciplinary nature, martech often lacks clear ownership within organizations. And without a clear owner, it isn’t given the prioritization or attention it deserves.
+
+In early-stage companies which have not yet established a marketing organization, martech stacks are often owned by engineering or product teams. These teams begin by choosing data stacks, or data vendors, and then tack on additional vendors to track activities that will someday become critical for the marketing team.
+
+As companies mature, ownership naturally transitions away from engineering to marketing—though it’s worth highlighting that product teams will often remain involved. However, martech ownership often falls short of transitioning fully to the marketing department due to the highly technical nature of martech capabilities.
+
+For very mature companies, new legal, data, and cybersecurity teams begin to also take partial control of the stack, ensuring that the decisions being made are in the best interest of the company. As a result, throughout a company’s expansion, martech often sits in limbo across various functions, and lacks a clear owner of the whole system.
+
+Without a clear owner, counterintuitive decisions can be made that don’t take into account the needs of the scaling and changing business. Worse yet, martech stacks might be ignored or undervalued leading to duplicative capabilities, redundant workflows, unclear processes, or security breaches. Our program collaborator, Austin Hay, underscores the challenge. He says, “When I go into companies to help them develop martech capabilities, it’s often a struggle to get someone to want to own the martech stack.”
+
+Some companies treat martech optimization as a one-time, special project spanning anywhere from six to 12 months. While this solution might address immediate marketing goals, with a dynamic vendor market and emerging business demands, it’s easy for martech stacks to fall behind when there isn’t a clear owner consistently re-evaluating needs and making improvements.
+
+On top of this ownership issue, martech lacks a common language, given its multidisciplinary nature. At a bare minimum, effectively managing martech requires an understanding of marketing concepts and strategy, as well as data science. But it quickly expands to include disciplines such as vendor procurement, coding, cybersecurity, and privacy.
+
+Marketing leaders may lack the technical acumen to feel comfortable owning the stack, while product or engineering leaders may lack the marketing expertise or proximity to tactical execution to be effective owners. To state the obvious, marketing courses don’t typically teach coding and data science, while computer science majors don’t typically take marketing classes. Austin elaborates on this, noting, “When working with a new company, I often spend the first 60 days teaching the marketing team the technical basics.” With this gap in understanding, relevant teams can easily lack a common language to understand how core fundamentals of data science drive key capabilities in marketing.
+
+This leads to translation problems where marketing wants to receive an output, but engineering doesn’t understand the parameters of what “output” means.
+
+Alternatively, an engineer may have already built the capability to generate an output, but marketing doesn’t understand how to utilize the stack effectively. Marketing leaders might opt to learn how to use the end-state capability, rather than trying to understand how the martech stack functions.
+
+In the following lessons, we’ll debunk the data science complexities within martech, and establish a simple language that helps marketing leaders own, build, and improve upon their martech stack.
+
+First, we’ll provide a common language that can be used cross-functionally to describe the four core components of martech systems.
+
+These components include data inputs, which are the owned and third-party sources of data; data storage, which is the home and ultimate source of truth for your data; data capabilities, such as the vendors used to analyze and utilize collected data; and data federation, or the mechanisms designed to move data.
+
+We’ll first define each component, and then assess what makes it successful, discussing relevant trends where necessary to expand our understanding. After this, we’ll show you how these four components interact within a martech stack.
+
+Once we establish these fundamentals, we’ll walk through the steps needed to build a robust martech strategy, breaking it down into three steps.
+
+Instead of taking a vendor-first approach, we’ll take a problem-first approach. This will entail defining the key problems we want our martech stack to solve, allowing us to begin creating our own definition of “best-in-class.”
+
+Then, we’ll use those problems to determine what capabilities we need for our stack. To reduce both cost and complexity, we’ll focus on narrowing capabilities to drive maximum impact.
+
+We’ll use those inputs to sketch a simplified wireframe or, in other words, a visualization of our martech stack. A wireframe acts as an important communication and alignment tool by showcasing core stack components and how they interact.
+
+Finally, we’ll select the best vendors to fit each of our needs, using an objective selection process. We’ll walk through an approach that removes vendor bias and helps us choose a reliable, future-proof martech strategy. We’ll also highlight a few probing questions that are useful when differentiating between seemingly similar vendors. While this module will demonstrate the process of building a martech stack from scratch, you can also follow the same steps to improve and build on your existing stack.
+
+Once we’ve walked you through the steps of building a martech stack, we’ll establish a universal understanding of what “best-in-class” looks like today. We’ll look at two examples, Notion and Postmates, to illustrate how the same components can produce different stacks, depending on how data flow nuances and vendor selection are incorporated.
+
+Ultimately, we’ll define four criteria that separate good from great in martech: good redundancy vs. bad redundancy, loosely coupled vs. tightly coupled, interoperable vs. incompatible, and focused vs. unfocused.
+
+At the end of this module, we hope you’ll feel comfortable leaning into the complexity of martech, developing or improving your martech stack, and working cross-functionally to achieve excellence in this critical marketing practice.

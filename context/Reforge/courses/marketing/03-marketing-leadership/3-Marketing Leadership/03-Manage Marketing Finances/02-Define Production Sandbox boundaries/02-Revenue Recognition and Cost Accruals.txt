@@ -1,0 +1,45 @@
+In the last lesson, we deep-dived into the importance of understanding contribution margin. It’s the first parameter, or wall, around your promotion sandbox.
+
+In this lesson, we’ll continue to define the boundaries of our promotion sandbox by exploring the next two walls: revenue recognition and cost accrual. To unlock success in any promotional campaign or offering, marketing leaders need to understand when revenue and cost will hit financial statements, then use that to inform the timing and structure of the promotion.
+
+Revenue recognition informs when to launch promotions, and cost accruals inform when to track spend.
+
+Let’s dive into revenue recognition first. The timing of your promotional offering needs to account for when both revenue and costs will hit financial statements. If there is a significant gap between the timing of these two components, it can put finance in a tricky situation.
+
+The best way to avoid misalignment between marketing and finance is to loop them into this gap as early as possible. Let’s look into how a gap like this can happen.
+
+Marketing tends to define revenue at the time of purchase. So, when a promotion results in immediate dollar impact, they mark it down as a success. But finance has a different perspective, because accounting rules require that revenue hits the books when customers actually receive the product or service sold. This is not always the same as the time of purchase, especially for seasonal businesses.
+
+In addition, finance looks at net impact in set time periods, like quarters. When the cost of a promotion hits in one time period, but customers don’t actually receive the product or service until a later time period, there’s an uneven balance on the financial statements that finance must now be able to explain to stakeholders.
+
+Knowing this information about finance’s schedule can better bridge the gap between marketing and finance. When possible, use revenue recognition to inform the timing of your promotions.
+
+For example, if you know that revenue doesn’t get recognized until products are delivered, and that delivery tends to take 2-3 weeks after the items are purchased, plan to launch your offering earlier in the month so that finance can realize most or all of that revenue by the end of the month.
+
+When it’s not possible to time it this way, due to seasonality or other variables, alert finance to this upcoming gap so that they’re equipped in advance to answer any stakeholder questions around unbalanced P&Ls. This insight allows both marketing and finance from overpromising on a promotion when trying to hit quarter or year end targets. Let’s use a hypothetical example from flash sale ecommerce platform, Zulily.
+
+Zulily is hoping to hit some end-of-year revenue targets. Without considering revenue recognition, the marketing team commits to a holiday campaign to reach those targets and launches a promotion that drives a ton of purchases in late December. Sounds like success!
+
+Until they realize products don’t typically get shipped and delivered for another 2 to 4 weeks after they’re purchased. This means the full revenue associated with this promotion won’t actually get recognized until mid-January.
+
+So when finance goes to look at these results, they’ll find that Zulily actually missed its targets, and marketing has driven a net negative impact on the financial statements for Q4 because the full cost of the promotion actually hit in December.
+
+In short, there is a gap between when the two components—revenue and cost—hit the books. This timing disconnect has now put finance in the sticky situation of needing to explain a disparity, all while marketing is celebrating how successful the promotion was.
+
+To bridge the gap with finance in advance, Zulily should have factored in revenue recognition to their plans and alerted finance partners to the upcoming gap well in advance of the seasonal promotion.
+
+To solve this dilemma, marketing can share the data on purchases driven by the promotion with finance as it comes in. Finance can then use that context and data to explain to investors that Q4 numbers do not paint the full picture of success, and provide concrete numbers on what they can expect revenue to look like in Q1 once those numbers hit the books.
+
+Now that we have revenue recognition under our belt, let’s look at the third wall to the sandbox: cost accrual. It’s equally as important to know when your costs will hit because finance may need to incur costs before they are actually paid out. This can make a big difference, especially if the cost of the promotion is high. Let’s look at an extreme example using FanDuel.
+
+FanDuel’s marketing team was running a jackpot promotion, where the winner would receive the dollar amount paid out in increments across four months. For the sake of this example, let’s imagine the total jackpot was $100,000, paid out in $25,000 increments.
+
+The marketing team budgeted $25,000 for that jackpot over the following four months. However, finance had to accrue the full $100,000 cost of the full jackpot in month one, when the promotion ran. So, while the marketing team thought they were perfectly within budget for running this promotion, what showed up in financial statements was significant overspend.
+
+To avoid this surprise, FanDuel’s marketing team should have taken this unique promotion idea to finance first to understand when they should budget for the jackpot payout amount. That discussion would’ve likely changed the structure of the promotion.
+
+For example, FanDuel may have opted to lower the jackpot amount to get the promotion within budget.
+
+The big takeaway here is that it’s critical to understand when costs will be incurred. Work with finance to understand when your company accounts for promotion costs, and use that to inform how you budget your promotion spend over time.
+
+In the next lesson, we’ll define our final boundary for the promotion sandbox: whether the offer is a component of net revenue versus the operating expenses budget.

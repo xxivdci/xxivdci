@@ -1,0 +1,101 @@
+Now that we’ve discussed reach problems, we can pivot to conversion and engagement problems.
+
+In this lesson, we’ll explore these problems at three different parts of the funnel.
+
+The first point is within the conversion flow but before the final point of conversion. This applies only when the flow has multiple steps, such as in a B2B sales-led process, where a prospect needs to request a product demo and the sales team needs to deliver the demo and share pricing before the prospect can decide to purchase.
+
+The second is at the final point of conversion when the potential customer decides whether or not to convert or sign up. And the third is at the point of engagement, which is after the final point of conversion. We’ll look closely at each of these points in the funnel, their respective triage methods, and, where relevant, any nuances in sales-led vs. self-service funnels.
+
+If our funnel analysis reveals an issue in the conversion flow before the final point of conversion, we need to first understand why customers are failing to actually convert and then address the issue. This looks slightly different between sales-led and self-serve funnels.
+
+In a sales-led process, the steps before conversion typically include watching a demo or explainer video, filling out an application, and having a conversation with a Business Development Rep to qualify the lead.
+
+If a lead started that journey but didn’t make it to the sales call with the Account Executive, we’d want to talk to customers who churned earlier on in the process to better understand what caused them to not follow through on the process.
+
+If the lead wasn’t qualified and thus churned, then that step in the process is working as it should to filter out low-likelihood prospects.
+
+However, if qualified leads are churning because the pre-sales meeting process creates too much friction or gives them an underwhelming POV on the product, we should seek to address the issue at play.
+
+To do so, we can consider optimizing the application or demo process to make the user experience better. We can also experiment with shortening any required videos, or changing what key points the video emphasizes.
+
+For example, if the video highlights the key differentiator in the final couple of minutes, and soft leads lose focus in the first few minutes, we may want to reverse the order of the demo or foreshadow the big reveal to maintain attention.
+
+Similarly, we might also choose to A/B test language on the demo sign-up page or sales inquiry form to try to present the product in a more attractive light.
+
+In a self-service driven process, on the other hand, it’s advisable to work with your product team or use an analytics portal to understand where customers are getting stuck. This might include identifying which page customers tend to get snagged on, as well as the average time they’re on it. If customers are spending a long time on the page they ultimately drop off of, they may either be trying to understand the step in question or seriously evaluating whether the step is worth it.
+
+Either way, it’s an indication that the friction is either too great or the action needed to move past the friction is unclear. Conversely, if customers are spending very little time at this step, it means there must be something off-putting at this point in the funnel.
+
+If you can identify the root cause, the triage is simply to implement a fix to remove the friction or improve the experience. However, if the root cause is unclear, we'll need to conduct A/B testing to help us identify the changes that need to be made, and then determine if those have moved the needle. Examples here would include changing the language on the page in question, removing steps from the funnel, decreasing friction of existing steps in the funnel, or ensuring UX functionality.
+
+Let’s look at the next part of the funnel, which is the point of purchase or decision-making. The approach here is similar: we need to do some research to understand why customers aren’t converting and then address the issue. The specifics will again be different between sales-led and self-serve models.
+
+In a sales-led process, you have the major advantage of watching recorded sales calls or joining live ones to find out why customers aren’t converting. Additionally, because the sales process is much more intimate, it’s usually possible to gather concrete feedback for customers who decided not to convert, which is often recorded in the CRM as a “lost cause.”
+
+In this situation, you’re likely to find that the problem comes down to one or more of three common issues, each with a clear triage approach. The first is that the sales team may not be pitching the new product. The second is that the pitch for the new product isn’t resonating. And the third is that it may not be easy to purchase on the spot. The first issue is one both Mary and Meghan have faced many times.
+
+If the sales team feels more confident in their odds of closing with a legacy product at the expense of introducing new product offerings, they may choose to focus there, regardless of whether the new product would be more lucrative for them—or the company.
+
+To address this, you should examine your research findings to understand exactly what the problem is. If it’s due to a lack of knowledge, additional training should be offered to the sales team to educate them on the new products. It’s also worth exploring ways to incentivize the sales team with bigger bonuses or directives from their boss.
+
+For example, when HubSpot launched its new CMS, which was initially called COS, they faced a challenge with getting sales reps to introduce it during demos. This was in part due to the complexity of adopting a new CMS, which often brings multiple decision-makers into the sales process, dramatically slowing the sales cycle. To make matters more complicated, the CMS wasn’t initially priced high enough to truly incentivize sales reps to add it to a purchase.
+
+By listening to sales calls and connecting with the sales teams, Meghan’s team at HubSpot realized that the CMS wasn’t a great fit for an initial sale and was better as a follow-on upgrade conversation. If they wanted sales teams to prioritize pitching CMS, they had to add additional incentives.
+
+The next issue to look for is whether the actual pitch or demo of the product is going well. Do the leads seem engaged and excited? Is the sales team able to address most of their needs, questions, or concerns? Is the pitch effectively describing the product and the value it should drive?
+
+Meghan shares that Jasper uses Gong and Grain to capture moments from customer calls and share them back with the sales team. She notes that, “These moments are critical for understanding the first moment of wow in a demo call and the concerns or hesitations our buyers have.”
+
+If this is the problem, it’s typically helpful for the PMM to demonstrate how to pitch the product. Depending on your company culture, it may even be worth leading a few calls yourself to demonstrate your own personal close rate.
+
+The last issue to look for is whether it’s easy to immediately purchase after hearing a strong pitch. Ideally, sales teams should be able to secure the purchase on the spot. If the actual purchase requires another call, or a long contracting or vetting process, there may be room to simplify.
+
+In a self-service model, meanwhile, determining why customers don’t convert is slightly more complicated, but the ability to quickly iterate, test, and learn is far greater. First, it’s important to form some hypotheses to avoid changing everything. These hypotheses typically come from qualitative research.
+
+Some examples would include talking to customers who decided not to purchase or churned shortly after purchasing but before engaging. You might also read social chatter or reports from customer service, or otherwise use heat-mapping software like FullStory to see where people are looking.
+
+Once you’ve built a hypothesis for the lack of conversion, you can begin testing solutions one at a time. It’s best to start with a marketing solution because they’re often a lighter lift than changing the product.
+
+Here, there are several levers we can pull and easily test. The first is to ensure that the CTA is clear and easy to find. Do some rapid UX testing.
+
+What do people think they’re supposed to be doing on this page? If it’s not “buy now” or the activity you’re after, that’s the problem. Additionally, is the CTA in multiple places, including “above the fold”? Are there too many distractions, like an auto-play video or a product demo? Is the CTA button hard to see? Small improvements in placement and visibility can drastically help conversion.
+
+The second lever is optimizing language on the conversion page. Are you using the right language, visuals, and images to maximize conversion rates? Could it be more descriptive or concise to drive conversions?
+
+Now is the time to experiment with different taglines and product descriptions. Here, you can A/B test multiple variations to ensure you’re giving the customers just enough to encourage their conversion.
+
+The third option is to ensure that there are no UX or technical problems. This can be done by conducting user tests to see where customers run into problems and keeping an eye out for opportunities to remove friction and any technical bugs that might inhibit conversion.
+
+For example, different devices might cause the actual CTA button to fall off the initial screen and require a scroll. While simple, this adds unnecessary friction to the process.
+
+After optimizing for low-hanging fruit, test the conversion rates again. If these attempts don’t produce the directional change needed to hit the year-one target, you can return to qualitative research to explore whether there are deeper product issues.
+
+Start by exploring whether the landing page gives customers a good understanding of the value proposition, including how the product works and how it will be valuable to them. Here, you should also explore if customers understand how to purchase, what their various purchase options are, and how they’re different. In other words, do they understand your packaging?
+
+If they do understand both the value prop and packaging, move on and explore if the cost of the product is too high, if the product is missing a feature the customers would need to purchase, or if you underestimated switching costs. Each of these can potentially be addressed with product solutions, but they require increasingly more effort. This is especially true if there’s a product/market fit problem.
+
+For the latter, we can look at an example of Quibi, a mobile-first app for shorter-form, Hollywood-level content. Quibi did a fantastic job communicating why they were different. Customers understood what it was, how it worked, and signing up was easy. As a result, any of the low-hanging-fruit optimization initiatives wouldn’t fix their conversion problem. The problem instead was one of product/market fit. The customer base that shorter-form mobile-first content appealed to was primarily Gen Z, but most of Quibi’s content featured legacy IP or older talent. The product lacked a key feature a Gen-Z audience needed: content that they were excited about.
+
+Let’s now turn to the last part of the funnel: the point of engagement. If engagement numbers are underperforming, it's important to understand why customers aren’t extracting value from the product after converting and, where possible, to use marketing and product solutions to address this issue.
+
+Here we need to start by diagnosing why they aren't engaging. The best way to do this is to speak with customers who converted but didn't engage. We can simply ask them why they haven’t engaged, or we can conduct user tests with customers who just converted and watch why some engage and others don’t.
+
+The root cause is likely to come down to one of two issues. The first is that it’s too difficult to engage with the product. This could be because the UX is confusing or migrating to the new system is difficult and time-intensive. Here we need to help reduce friction in the UX and find creative ways to enable customers to begin utilizing the product.
+
+For example, many CRMs and CMSs offer a free trial or a freemium version. Customers sign up, but quickly realize the daunting task of switching from their current provider may not be worth the slight improvement in cost or functionality. This can even be true when there isn’t a free trial. If this is the case, we can make improvements to the UX to offer tutorials, help them switch from their existing product, and further demonstrate the value they’ll receive by engaging.
+
+When HubSpot launched a CMS, there wasn’t a one-touch way for users to transfer content from their existing website to the new platform. As a result, clients would have to manually rebuild their site, which might be up to 200 pages. This was a major barrier. After customers purchased the CMS, they hit a brick wall because labor costs were far too high for engagement to make sense. To address this, HubSpot did three things in parallel. First, they worked with web-design agencies to do migrations for customers and subsidized the cost for those who purchased. Second, they hit pause on selling to customers with deep sites, focusing instead on either new builds or those with shallow existing sites. And third, the product team focused on building tools that would facilitate migration in an automated manner.
+
+The other common root cause is that customers have converted without a strong understanding of the value they can receive from the product. If this is the case, we can send accompanying emails and in-app nurturing that shows the value in action.
+
+For example, to support engagement with Jasper Chat, Meghan created push notifications both in and outside of the app showcasing how to use the feature and where to find it. She also provided prompts customers could use to deliver value.
+
+Additional methods for incentivizing engagement include unlocking premium features or giving discounts to customers who engage and establish habits.
+
+For example, credit card companies offer large monetary or point-based bonuses if you spend a certain amount of money in the first three months. They know this is what it takes to build habitual usage of the card.
+
+Once we’ve identified why customers aren’t engaging, we can start to implement strategies to improve engagement. As we did with reach, once we change something, we’ll want to give it some time to take effect and re-analyze the graph in seven and 14 business days. If this has improved the engagement rate enough to hit our year-one target, that’s great. Otherwise, we need to keep experimenting with other levers.
+
+This wraps up our post-launch measurement and optimization content. If you’d like to see these concepts in action, you can continue on to the two bonus case studies from Mary and Meghan’s experience which illustrate this process.
+
+With this, we’ve reached the end of the Product Marketing program. You’re now ready to successfully deliver products to market, beginning with the early stages of determining positioning and messaging, moving on to making key financial decisions, and building and executing on a holistic GTM roadmap that drives long-term business goals. We can’t wait to see how you put this material to use to drive business impact and build your influence.

@@ -1,0 +1,35 @@
+Our goal for this program has been to deliver products and go-to-market initiatives successfully.
+
+To do this, we explored positioning, messaging, budgeting, pricing, and packaging, and then brought it all together to build a successful GTM plan. However, our work still isn’t done. So let’s focus now on what happens after launch.
+
+We can visualize the journey of delivering products as a mountain. When you start climbing, your goal is to get to the peak of it, which is launch day. But once you arrive at the peak, you still need to be able to successfully get down the other side of the mountain to the end goal, which is delivering products to market successfully.
+
+This can be every bit as challenging as the journey up the mountain. For a product or initiative to be delivered successfully, it must first accomplish its launch goals.
+
+But it also needs to be projected to meet or exceed its goals long-term, beyond the launch period. In this section, we’ll assume this longer-term timeline is a year-one target. The marketing activities around the product can only be transitioned to our cross-functional counterparts after we’ve verified that we’re on track to exceed our this year-one goal. At that point, we can be confident that we’ve launched the product successfully.
+
+This is more difficult than it sounds, since deciphering whether or not we’re on track to meet our year-one targets is dependent on data that can be spiky during the launch period. A spike is a short-term jump that’s not predictive of how the data is trending long-term.
+
+Some spikes are normal and expected, such as the initial boost that often results from the launch activities. However, there are also outlier spikes, which are inconsistent and unlikely to be replicated over time. These sometimes occur in the launch period, but they can also happen afterward.
+
+While we’ll take a closer look at outlier spikes later in this module, some common causes might include any marketing activities that happen in the early days after the launch, such as an influencer post in month 2 or an email blast or press release in month 3. They could also be caused by an external event, like a viral post, an unexpected TV mention, or even a pandemic. It’s also possible for a negative spike to occur due to a bug or software glitch.
+
+PMs need to be mindful of outlier spikes since it’s easy to believe that the data they provide is predictive of long-term growth. But in reality, they’re often temporary and can obscure real underlying problems in launch performance.
+
+If PMMs don't dig beneath the surface to understand the true trend of the data, they risk handing off a product that won't meet its targets—that is, it won’t be successfully delivered to market. This can damage credibility, and in turn, the ability to build long-term influence. As our program partner Meghan says, “The one-off launch pushes and the newness of a new product can create short-term bursts of demand that aren’t permanent. As a result, early sign-up numbers are unlikely to mirror steady-state growth. You need to be able to discern what aspects of demand are likely to hold beyond initial launch data.”
+
+As such, this module will focus on completing the mountain journey, bringing us down the other side to ensure that we’re delivering a product that’s on its way to hitting its year-one goals successfully.
+
+We'll start by normalizing launch data to evaluate launch performance. This allows us to understand if we’re on track to hit our targets by creating a steady-state graph.
+
+We’ll do this by identifying and removing outlier spikes, gleaning any learnings from them, and projecting steady-state performance to the end of year one. If performance is on track to hit the targets, our work here is done. We can rest assured that we’ve successfully delivered the product or initiative to market.
+
+However, if removing outlier spikes reveals that performance is not on track, more work is required. Specifically, we'll need to dig deeper into the data to identify a path forward.
+
+To do so, we’ll start by using a funnel analysis to determine where there are areas of concern or opportunity that merit further investigation. Here, we’ll look for unexpected or deep drop-offs, and identify whether they’re due to issues with reach, conversion, or engagement.
+
+We’ll then focus on diagnosing and triaging these problems quickly, using tactics to solve for potential reach, conversion, or engagement problems.
+
+Finally, we’ll pull all of this information in a pair of bonus lesson case studies that illustrate how our experts have used this process to navigate their own paths down the mountain.
+
+Let’s get started.

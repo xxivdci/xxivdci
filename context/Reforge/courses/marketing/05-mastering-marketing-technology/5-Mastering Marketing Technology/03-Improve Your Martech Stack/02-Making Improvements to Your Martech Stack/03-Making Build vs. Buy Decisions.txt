@@ -1,0 +1,105 @@
+In the previous lesson, we waded through the murky waters of vendor selection to help you make the best choices for your stack.
+
+In this lesson, we’ll navigate another tricky choice: the decision of when to build versus when to buy for your stack.
+
+Build means you create the capabilities in-house using your engineering team, while buy means you select a third party vendor to meet your required capabilities.
+
+Build versus buy decisions are tricky because the wrong decision is expensive to fix, and there are downsides to both choices.
+
+If you choose to build, you deal with heavy costs, both from up-front investments and from maintenance. You also take a risk when you build from scratch, because you might greenlight a build for a six month project that ends up taking fourteen months.
+
+And if you choose to buy, and the vendor fails in several respects; for example, if it doesn’t deliver, its business shuts down, or it fails to grow in ways that align with your expectations, then you’ve wasted time and money, and you have to start the process all over again.
+
+Tony Ralph is a leading Martech expert with a rich history of making build versus buy decisions at companies including Netflix, Google, and Walmart. He recalls a time when a decision was made at Walmart before he joined the company. At the time, Walmart had chosen to build their own CRM, and they put in extensive engineering investment.
+
+Then Tony joined and quickly saw that the CRM had fallen behind market standard, so he had to make the difficult decision to sunset it and buy a third party tool instead. All the time, money, and resources that went into building the CRM ended up being a sunk cost.
+
+This story highlights how complicated it is to choose between building and building. It also represents the decision as a dichotomy: you either build or you buy. While that’s often the case in technical strategy, a dichotomy is actually not an accurate representation of the decision.
+
+There’s an important nuance to consider in the world of martech, which is that martech solutions tend to have open APIs, which enable people to build on top of a company's existing code by providing access to their servers. This isn’t always the case for all types of software. So what this means is that even if you choose to build, there’s almost certainly an existing vendor that has already built part of what you want to build.
+
+It’s nearly never the right choice to fully build a capability in martech, particularly when there’s a solution that has already been built and is being offered at an affordable price. Instead, it’s better to buy the vendor and build on top of it. Kiki Burton notes that, “I often find that engineering teams are eager to build everything themselves, but do we have the adequate funding to build, maintain, and evolve the product, or is it easier to partner with a best of breed solution? Each tech stack I’ve built has been a combination of both.”
+
+So in this lesson, instead of discussing a build versus buy framework, we’re going to consider whether we should build and buy, or just buy. And if we choose the former, we’ll explore how to decide which parts to build.
+
+To ease this process, we’ll use a framework from our Technical Strategy program. This framework consists of four factors to consider in a build and buy versus buy decision: strategic value, available resources, cost, and vendor reliability.
+
+We’ll go over each of these factors in this lesson, and if you want an even deeper exploration of the framework, you should check out the Technical Strategy program(opens in a new tab).
+
+The first factor in our framework is strategic value, which identifies whether a particular capability is core to the company strategy. A capability is strategically valuable if it is central to how the company makes money or how the product is differentiated on the market.
+
+There are two requirements to consider here in your determination of strategic value: What you’re building needs to create a unique competitive advantage, and it should leverage a unique competitive advantage. We’ll take a look at each requirement.
+
+An example of building something that creates a unique competitive advantage is when you develop a unique algorithm for customer acquisition and retention.
+
+Let’s say you’re in a position where you want to build a lifecycle marketing tool, which may provide a number of different sub-capabilities, including the ability to send emails based on algorithms that the vendor has around consumer behavior; the ability to send massive amounts of email and avoid the spam folder; and the ability to seamlessly track open rates and click through rates of campaigns.
+
+As you might see, only the first sub-capability creates a unique competitive advantage, whereas a basic CRM vendor can already do the next two sub-capabilities.
+
+So in this situation, assuming that cost and available resources are low, and vendor reliability is high, it makes more sense to buy a vendor, and then build an algorithm that you can apply to the vendor.
+
+Here’s a scenario to illustrate the benefit of buying and then building. Let’s say that you buy a lifecycle marketing tool to communicate with your customers, and you want to customize that tool with data that you have on your customers’ preferences and habits.
+
+The out-of-the-box vendor can manually sort people into user journeys, but may not be equipped to hyper-personalize based on individual tastes and preferences. If you have that first-party data, you’d have to create your own algorithm based on your data in order to customize your communications. There’s a reason that mom and pop businesses still exist; people like walking into a business and feeling like the business knows them well.
+
+Vendor-supplied algorithms may not be able to achieve this level of personalization, so you’d need to build on top of the vendor in order to customize the tool to meet your purposes.
+
+An example of building something that leverages a unique competitive advantage is when you have extensive, proprietary first party data that others don’t have. This is true of certain industries that have greater access to privileged first party data, like social media, government, finance, and healthcare.
+
+They possess a unique competitive advantage, as the average company can’t simply purchase privileged data like this.
+
+In these situations, it would be a waste of time to build a tool that will deliver ads; this functionality already exists in third party vendors. Instead, it’s a better use of time to leverage their unique data to create a proprietary lookalike audience. Kiki notes that, “The build versus buy tradeoff is very different depending on how much first party data you have. If you have a lot of sensitive first party data, you will likely build larger portions of your stack, and you likely have sophisticated analytics and platform teams to do so.”
+
+The second factor in our framework is whether we have available resources for building and maintenance. This factor consists of two parts: skills and time. In terms of skills, the consideration here is whether the team has the technical expertise to build a new capability.
+
+For example, building a new machine learning recommendation engine when there are no ML experts in-house requires training or hiring for that specialized knowledge. This process can be costly, time-intensive, and requires cross-functional buy-in to get the right internal skill sets to the table.
+
+In terms of time, the consideration here is whether the team can make this initiative a priority, given other work that’s happening in the company.
+
+For instance, if your company has a major product launch next quarter, and every available engineer is dedicated to that priority launch, then you won’t have anyone available for other initiatives. This remains true even if they have the right skills to complete the project. This is a core reason why earlier stage companies tend to almost exclusively buy, because they don’t have the time available to build.
+
+This, however, brings up another martech nuance; Reforge expert Kevan Lee adds that, in early stage companies, his build and buy versus buy decision often looks more like an outsource and buy versus buy decision. In either case, they’re using a third party vendor, so the decision they make rests on whether it’s worth hiring an external team to build a proprietary element on top of whatever software they choose to buy.
+
+Now, there are a couple of best practices to keep in mind when deliberating over available resources. Tony, our Martech expert, absorbed these practices during his time at Google. The first is that all engineers should use twenty percent of their time for experimentation; this gives the company flexibility to make buy decisions, but if an engineer strikes gold, they can pivot to building. Companies often make the mistake of prematurely making a build decision and throwing too many resources at an experiment that is going to fail. Instead, it’s better to allocate resources more strategically.
+
+The second best practice seems counterintuitive, but stay with us: chase failure. Failure can be a great thing! Tony always emphasizes that the goal in these experiments isn’t to necessarily build something that’s better than what you can buy. Instead, the goal is to quickly find out if you can build something better than what you can buy. Identifying failure early on can save companies lots of money, which often requires minimizing scope to start.
+
+To drive this point home, we’ll consider an anecdote from Tony’s time at Netflix. Tony had led a team to try and beat Meta’s proprietary ad-sending algorithm in an extended hackathon. The task was to see if manual, in-house optimization could outperform Meta’s, or even come close.
+
+This was a minimal time investment, and the team quickly found they couldn’t come anywhere close to Meta’s algorithm, allowing Tony to make a “buy” only decision with confidence.
+
+Putting Tony’s experiment on our build versus buy scorecard illustrates that Netflix lacked the available resources to build something that would outperform Meta’s algorithm, and that the cost to use Meta’s algorithm was lower than the cost of building one that would outperform Meta’s.
+
+At Ramp, Austin was recently part of an ongoing debate about A/B testing and experimentation. They were using Google Optimize for some light frontend A/B testing, but they knew that Google Optimize was eventually going to be sunsetted, so the Growth team needed a new tool. But the engineering team also was thinking about advanced experimentation and intelligence work with the product team; something that would involve more than just lightweight feature experimentation.
+
+After some async back and forth communication, the heads of product, engineer, data, and martech met and split the work stream into two: martech and growth engineering would pursue a lightweight replacement to Google Optimize.
+
+Ramp had both the available resources and the conviction that building a tool that would meet their purposes would be strategically valuable for them, so it made more sense for them to build rather than buy.
+
+The third factor in our framework is cost. To evaluate cost, technical leaders can compare the estimated cost of building in-house versus outsourcing.
+
+There are a couple of ways that technical leaders frequently underestimate the cost of building in-house. The first is by only evaluating initial development costs while overlooking ongoing maintenance and updates. The second is by underestimating the cost for highly complex capabilities. Cost becomes less predictable as the service provided becomes more complex.
+
+Now, it may seem that because many other companies have built a capability, it would be easy for you to do so as well; but predicting the cost of a build is a very tricky, and often inaccurate, exercise.
+
+For example, consider a highly complex capability like payment processing. It might be tempting to estimate that your own team can build this capability in-house in a few months. There are benefits to building your own capability, like better data control and bypassing the need to pay a fee for each purchase.
+
+In reality, it might take more time than you realize to build. For instance, it took Stripe about two years of full-time focus to develop a sophisticated product. In addition, they continue to adapt the product to adhere to constantly evolving regulatory requirements so that they meet payment card industry data security standards.
+
+You might well have available resources to build your own, and the cost to use Stripe might be considerable, but at the same time, you would also have to account for the cost of maintaining a payment processing capability so that it remains best-in-class.
+
+And additionally, we don’t have any evidence to indicate that we’re creating or leveraging a unique competitive advantage, so the strategic value is low here. In this case, it would make more sense to buy a capability like Stripe instead of building your own.
+
+The fourth and final factor in our framework is vendor reliability, which involves looking at the market of available vendors to determine whether they’ll meet our needs. At this point, we can compare what we’ve learned about building with what we learned in our last lesson about vendor selection.
+
+There are a couple of factors to consider with vendor reliability. The first is:Will this vendor be around tomorrow? If a capability is cutting edge and relatively untested, it’s possible that the vendors offering that technology might not have achieved product-market fit. This makes it less likely that they’ll still be in business when you need ongoing support and updates. The second factor is: Will a vendor on the market meet your organization’s needs? It can be tempting to overemphasize the custom nature of your company's needs and requirements.
+
+In a traditional build versus buy framework, we might opt for the newer, buzzier vendor who promises to have the latest in everything.
+
+But instead, when considering a build and buy versus buy framework, we may have to prioritize vendor reliability over the latest and greatest.
+
+For example, if we know we’re going to use our own algorithm, the small seed-stage vendor with the great ad-buying capabilities and a machine learning algorithm may be less attractive than the legacy organization with a stale algorithm, but with reliable, proven ad-buying capabilities.
+
+If we aren’t going to build anything, then it may make sense to take a calculated bet on the younger, more innovative vendor and hope that their speed of development gives us a competitive edge over competitors using a legacy provider.
+
+You’re now equipped to make the best decisions for your stack. And at this point, you’ve developed a sharper assessment of your capabilities and a stronger management of your martech org, which will empower you to drive the best improvements for your martech stack.

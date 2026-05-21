@@ -1,0 +1,25 @@
+Whether you’ve intentionally set them up or not, every organization has an operating rhythm.
+
+Operating rhythms are the communication methods your company uses to get work done. It’s the standing cross-functional meetings to flag delays to engineering. It’s the one-on-one you have with your product lead to align on priorities. It’s the Slack channel you use to get insight into weekly progress your team is making against OKRs.
+
+These norms for communicating internally tend to naturally emerge. But with so many cross-functional stakeholders, topics, formats, and cadences for communication in any given week, it can be easy for those methods to become inefficient and ineffective—especially in a fast-paced, highly cross-functional org like marketing.
+
+Being intentional about setting up your operating rhythm is critical to delivering your strategy. At best, operating rhythms become the mechanism for identifying issues, triaging those issues, and ensuring visibility into what marketing is delivering for the organization. If you’re not intentional, key information may fall through the cracks and rhythms actually become unhelpful—or worse, blockers to successful work.
+
+For example, there might be a lack of engagement in meetings if you notice people are multitasking or simply not showing up. Or maybe it’s that there are too many people in the room, and it’s unclear who’s responsible for what. Or that meetings aren’t prompting valuable discussion, but instead become status updates and share-outs of information that isn’t being critically reviewed by attendees. Meetings start to feel like a waste of time when they focus too much on information that could be shared in a different forum, and don’t focus enough on pressing matters that benefit from live discussion.
+
+We’ve all experienced these challenges at some level, and truth be told, setting up an effective operating rhythm is not always easy. But there are three primary challenges that emerge: For one, marketing leaders struggle to determine who should be involved, what forums the communication should happen in, and how often communication should take place for different operational needs. Against competing strategic priorities, honing your ability to set up the right rhythms often gets deprioritized.
+
+What’s more, there's no standard playbook for marketing operating rhythms the way there is for product or engineering, like agile rituals, so marketing norms tend to vary widely from company to company and team to team. And because every marketing org and marketing strategy looks a little different, the rhythm that works best for one marketing org will likely look different from the rhythm that works best for another org.
+
+Secondly, identifying issues through your operating rhythm isn’t always intuitive.
+
+Your operating rhythm should enable you to handle business-as-usual communications, but more importantly, it should serve as the mechanism for revealing team issues that need to be resolved.  Even marketing leaders who bring the right structure to business-as-usual conversations sometimes struggle when it comes to proactively identifying issues for the team to investigate and address. While marketing leaders are best positioned to triage issues and provide guidance on resolution, we still need to rely on our team to help identify issues early on as they are closest to the work. If we don’t create a safe space and set clear expectations around identifying and escalating issues, our teams may not feel comfortable about voicing potential concerns until they become full blown pain points, which can cause teams to get stuck late in the game. Stephanie says, “It’s easy to get complacent. After a while, you don’t look as closely at the numbers, or you don’t want to rock the boat when something  looks slightly off. It’s those overlooked details that turn into big blowups later.”
+
+And thirdly, marketing leaders tend to fall into the “set-it-and-forget-it” mode when it comes to setting up their operating rhythms.
+
+It’s easy to get complacent with rhythms when it’s how things have always been done, but adjusting your operating rhythm over time helps teams avoid outdated rhythms that are no longer effective to delivering your strategy.
+
+In this section, we’re going to show you how to tackle these challenges by setting up an operating cadence that proactively creates forums for discussion and effectively uses live meeting time. We’ll start by introducing the Operating Rhythm Guide that you can use to define key communication forums within your org and with cross-functional stakeholders. This will ensure you're meeting with the right people at the right time. We’ll then discuss best practices for building issue identification into your operating rhythm. This will help prevent potential risks and problems from becoming blowups later on. And last, we’ll talk about the signals that it’s time to adjust your operating rhythm by adding or removing touchpoints so it continues to be effective over time.
+
+Let’s get into the groove.

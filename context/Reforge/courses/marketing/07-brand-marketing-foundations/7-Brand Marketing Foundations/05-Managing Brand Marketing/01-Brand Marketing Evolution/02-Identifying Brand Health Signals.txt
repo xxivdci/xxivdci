@@ -1,0 +1,69 @@
+In the last lesson, we introduced the Brand Marketing Change Indicator, and walked through the difference between an update, refresh, and rebrand.
+
+Using Instagram, Wealthfront, and Yext as examples, we showed you what these changes look like in action. You walked away with the language to clearly communicate about the ways in which brand marketing can significantly change.
+
+In this lesson, we’ll show you how to spot the signals that it’s time for your brand marketing to change. By putting a process in place to methodically discover signals, you can get ahead of brand marketing changes. This will help you avoid knee-jerk reactions that erode the effectiveness of your brand and expose your customers or colleagues to brand inconsistency.
+
+However, recognizing signals requires perspective. Imagine you’re at home watching TV when breaking news reports about a forest fire in your area. You look out your window, and sure enough, you can see clouds of black smoke billowing into the sky. But from the confines of your home, you can’t tell where exactly the fire is located, how severe it is, or if it’s headed your way. Now imagine that you’re the local news reporter covering the story. Your news station is sending you out on a helicopter to report live updates. From the vantage point of the sky, not only can you see exactly where the forest fire is, but you know how big it is and in what direction it’s spreading.
+
+It’s similar with brand marketing and recognizing signals that it’s time for change. Within a department silo, it’s difficult, if not impossible, for a brand marketer to gain the perspective needed to recognize the signals of change. But when brand marketers seek insights beyond their silos and interface with key stakeholders, they’re able to expand their visibility and discover the signals that indicate it’s time for brand marketing to change.
+
+Once brand marketers are beyond silos, some signals are obvious to spot. Consider an increase in customer service tickets. Josh says, “A significant increase in customer service tickets indicates that something is broken. Marketing teams need to assess what category the customer queries or complaints fall into, and determine what they might need to triage.”
+
+On the other hand, signals may be inconspicuous or reveal themselves gradually. Josh experienced this at Yext. Remember, in 2020 Yext was pivoting to focus on the much larger enterprise search category.
+
+This was also during the same time when Yext had adopted somber messaging that aligned with the global sentiment around the COVID-19 pandemic.
+
+Josh began to notice that people within the organization were using a variety of different messages, and struggled to clearly articulate the company's positioning. He saw these mixed messages showing up everywhere from sales pitches to LinkedIn posts.
+
+Branching out beyond his departmental silo, Josh had conversations with various stakeholders, including the CEO, sales enablement, and product. From these conversations, Josh planned brand marketing changes related to brand guidelines and governance.
+
+Regarding guidelines, Josh developed a new positioning grid. This grid distinguished outdated messaging from the current talking points. It gave his colleagues rules for how the brand should be expressed, ensuring the consistency and correctness of brand collateral. In terms of governance, Josh needed to take action to ensure the positioning grid would be abided by, and that everyone knew how to effectively use it. So, at the next global all-hands meeting, Josh rolled out the positioning grid. By addressing the company, Josh was able to create internal alignment and prevent continued inconsistency across customer-facing campaigns and communications.
+
+The signals may not have been obvious, but by observing the actions of his colleagues and connecting with stakeholders, Josh was able to recognize that changes to brand guidelines and governance were needed.
+
+When we discussed the listening tour as a tool for developing brand strategy, we saw how brand marketers can operate beyond department silos. When trying to recognize signals that brand marketing needs to change, you can take a similar approach.
+
+This approach is called the brand health check-in. You can think of brand health as your brand’s vital signs. A brand health check-in brings together stakeholders whose decisions and metrics have the greatest impact on the brand. Together, you’ll share and aggregate information about the current state of the brand experience. Then, you can identify signals to determine how much of your brand marketing you should change. Through this process, you’ll establish yourself as an owner of brand health at your company. Now, let’s walk through a framework for structuring these check-ins and building this habit.
+
+To set up an effective brand health check-in, we can use the 4Cs [four sees] framework, which was previously used in this program to gather key insights along four dimensions: customer, company, competition, and culture. Checking brand health to understand if brand marketing needs to change requires the same comprehensive view. For each lens, we’ve outlined what you might be looking for and who you might include in the quarterly check-ins to provide input.
+
+Through the customer lens, you might look for changing customer needs or behaviors that impact brand perception. To uncover customer signals, you’ll want to talk to stakeholders who are close to your audience. These might include customer success, frontline sales, social media managers, or customer research and insights. These counterparts can alert you to shifts with your core audience.
+
+For example, Wealthfront saw their user base change significantly as their customer base grew. Through in-depth audience research, they discovered that the persona they believed made up a majority of their customer base, a group they called “savvy advocates,” had actually become the minority audience.
+
+In its place, a new majority audience had emerged. This new audience had many of the same demographic characteristics as the original audience: they were highly educated millennials working in fields like tech, medicine, and law. However, this new group had a different set of financial goals. The original audience had been focused on maximizing financial gains, and hitting goals like early retirement. The new audience was more focused on doing the right thing financially, and hitting goals like sending their kids to college without passing along the burden of generational debt.
+
+These insights led to a brand refresh, which included new messaging and a visual identity. Wealthfront could now market more effectively to this new persona, which they dubbed “responsible delegators.”
+
+By including customer-facing stakeholders in your regular brand health check-ins, you can provide space to uncover customer changes like Wealthfront did.
+
+Other change signals might look like an increase in customer service tickets or changes in the themes of comments left on social media. As part of your brand health check-in, provide time for these stakeholders to share thematic feedback that they are seeing in their customer touchpoints that might indicate changing customer needs or values.
+
+We can now move on to our next C: company. Through the company lens, you might look for changes to your company strategy, brand strategy, or product strategy. Talking to your product team, and a team that sits close to your company culture, like people or talent, may be a good option. These counterparts can alert you to a major product update, a merger or acquisition, the installation of a new CEO, or an explicit direction to target a new audience.
+
+As an example, consider when Facebook rebranded as Meta. In a founder’s letter, Mark Zuckerberg declared, “Right now our brand is so tightly linked to one product that it can’t possibly represent everything we’re doing today, let alone in the future. Over time, I hope we are seen as a metaverse company, and I want to anchor our work and our identity on what we’re building towards.” Massive change around Meta’s products and mission had been underway for a while, and the rebrand was their ultimate response. More subtly, a signal for change might become apparent from simply talking to your colleagues and noticing discrepancies in how peers articulate your company’s mission, vision, or purpose. As part of your brand health check-in, provide space for your product or other business counterparts to share the changes they see ahead that might impact the brand.
+
+Our third C is competition. Through this lens, we look for signs that shifts in the competitive landscape have impacted the effectiveness of your brand’s positioning. If you work at a larger organization, competitive or business intelligence teams can help you recognize these signals.
+
+If your company doesn’t have internal teams dedicated to this, you may want to regularly explore market research and churned customer data to identify these signals. In practice, you might notice an evolution in your competitors’ offerings that leads to a slow erosion in market share.
+
+For an example, we can look at Kira’s time at Brex. Brex had been targeting startups since their inception, and there was always a plan in place to move upmarket and target larger enterprise companies. When American Express launched the American Express Corporate Program for Startups, it validated how well Brex had found product-market fit and demand among that audience.
+
+But AmEx’s competitive offering would have eroded Brex’s market share over time. So to protect the company, they confidently moved forward with a rebrand to move upmarket.
+
+As part of your brand health check-in, you’ll want competitive landscape on the agenda. Either provide space for specialists to share key information, or be prepared to synthesize the latest market research and market share data.
+
+Now, we’ve reached our final C: culture. Through the culture lens, you can look for major events or macro-environmental circumstances that impact brand perception. To understand these, you will want to interface with internal stakeholders, leverage third-party agencies, or lean on tools like a social listening software. You might learn that the recruiting team is seeing more declines in job offers. This may signal a pain point in your company or talent brand. Similarly, there may be major global events or trends impacting your target audience, such as inflation or the rise in popularity of remote work. In some cases, these shifts are incredibly monumental, like an economic crisis or the onset of the COVID-19 pandemic. However, keep in mind that while a seismic cultural shift will force you to change your strategy, these are few and far between. In general, it’s important to avoid knee-jerk reactions, but rather have important conversations cross-functionally, and pivot only if necessary.
+
+For example, Airbnb CEO Brian Chesky recognized the impact of the COVID-19 pandemic on the company’s bottom line as well as the direction it was headed. In a statement about the company’s brand refresh and layoffs, he said “people will want options that are closer to home, safer, and more affordable.” We’ll talk more about navigating tough moments in a brand’s life later on in this section. To cover this topic as part of your brand health check-in, provide space for a talent team stakeholder to share anything that they’re hearing from candidates. In addition, share out any learnings from third-party agency work and provide space for discussion of other culture factors that might necessitate a brand marketing change.
+
+We’ve now walked through the 4Cs and learned about signals that emerge when you look at brand health through customer, company, competition, and cultural lenses. Taking a step back, you may have noticed that signals broadly fall into two types: reactive and proactive. In a reactive scenario, something has already happened, and your job as a brand marketer is to understand the signal and determine how to leverage brand marketing to protect the viability of your brand. Broadly speaking, reactive scenarios have likely already impacted the company’s growth.
+
+Later in this program, we’ll discuss one type of reactive scenario: brand reflection moments, which occur when external criticism, customer complaints, or a company crisis threatens the longstanding viability of a brand.
+
+A proactive scenario, on the other hand, means that there is an opportunity for the business to pursue a growth opportunity. The signal indicates that something fundamental about the company strategy is set to change. This generally takes the form of a new target audience, vision, product launch, or new positioning. Your job as a brand marketer is to provide a perspective on how the brand needs to change in tandem.
+
+By running regular brand health check-ins, you are poised to uncover both reactive and proactive signals, and leverage brand marketing to support business growth. This wraps up our discussion of brand health check-ins. You can use this process to let brand health inform how frequently you change your brand marketing. This will ensure that you implement brand changes at the right frequency and avoid knee-jerk reactions.
+
+In the next lesson, we’ll hone our skills for assessing the scope of brand marketing changes. This will ensure that changes are rooted in brand strategy.

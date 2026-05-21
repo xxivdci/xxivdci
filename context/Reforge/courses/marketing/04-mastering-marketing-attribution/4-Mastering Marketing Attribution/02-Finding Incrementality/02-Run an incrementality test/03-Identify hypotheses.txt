@@ -1,0 +1,51 @@
+The starting point for a successful marketing experiment is to have a clearly defined hypothesis. A hypothesis is an assertion based on research and data and should be specific, measurable, and testable to yield meaningful results.
+
+Developing hypotheses starts with understanding the problem you're trying to solve or the opportunity you're trying to capture. You can use data, user research, and customer feedback to identify these. Insights from Marketing Mix Modeling are a great source of hypotheses that can be validated further with experimentation. From there, you need to prioritize based on ideas that show promise or have the most room to help you grow.
+
+Generally, these are five common types of hypotheses in marketing experimentation:
+
+Increasing or decreasing spend on a specific channel
+
+Investing in a completely new channel
+
+Testing a new campaign (creative, audience)
+
+Testing a new bidding strategy
+
+Testing a new price/offer
+
+It's also important to consider the cost, time, and effort associated with running an experiment before finalizing your hypothesis. Experiments require careful planning and often involve collecting data beforehand to measure any changes accurately after implementation.
+
+Finally, hypotheses must be easily measurable so you can draw conclusions from them when analyzing data from your experiment. This means identifying key performance indicators (KPIs) such as impressions, new customers, or sales that'll help you track progress over time and determine if your experiment was successful or not.
+
+What are the minimum requirements for a good marketing experiment hypotheses?
+
+Clear definition of the treatment you want to apply to the audience
+
+E.g. Audience should receive YouTube ads.
+
+Minimum effect you want to be able to detect
+
+E.g. 10% lift in traffic as a result of being exposed to YouTube ads.
+
+Analyses of past trends
+
+E.g. our baseline traffic over the last X months is 100k uniques per week.
+
+Target cost per visitor
+
+E.g. we’re comfortable with a cost per visitor of $0.1 per incremental visitor.
+
+Control vs. Test definition
+
+E.g. we’ll only run YouTube ads for a test audience and compare against a control audience.
+
+Common Mistake
+
+Many marketers rush into execution without doing the necessary math to define a good and valid hypothesis. They then have trouble figuring out whether their experiment worked.
+
+Many teams don’t do the math on the required budget or time to detect the effect they want to see. Aiming for higher percentage of effects is easier to detect using these tests.
+
+Tip
+
+Just like product teams have embedded analysts to help with a/b testing definitions and analyses, it’s critical for marketing teams to have embedded marketing analysts who have the skills and capacity to support experimentation.

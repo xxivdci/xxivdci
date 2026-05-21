@@ -1,0 +1,67 @@
+In the previous lesson, we provided an overview of the components that make up a successful go-to-market strategy.
+
+In this lesson, we’ll focus on the first of these: the go-to-market roadmap. This is an annual go-to-market plan that rolls up to annual business goals and strategically times launch cadence to maximize the likelihood of driving those goals. Without a GTM Roadmap, PMMs are likely to fall into two key traps that limit their ability to execute successful launches and build influence.
+
+The first is tightly coupling launch timing with the product shipping roadmap. While the shipping roadmap is an important driver of product launches, viewing it as the only input can lead to missed opportunities to strategically time launches around dates or events that maximize momentum. The second pitfall is treating launches as isolated events. Product marketing is hectic, and without a proactive annual plan, many PMMs find themselves in a reactive state of executing launch after launch. When this happens, individual launches may seem successful, but often don’t roll up to a larger strategy for driving business impact.
+
+A great GTM roadmap avoids these pitfalls by examining key inputs beyond the shipping roadmap and strategically planning the year’s activity to maximize the likelihood of driving the metrics the business cares about. This lays the groundwork for delivering the year’s products to market successfully and also provides a crucial opportunity to build influence with leadership. As Mary explains, “You start being able to go toe-to-toe with VPs or the C-suite when you have a roadmap. You can prove yourself as a strategic asset by being able to say, ‘Here is what the year looks like and how we plan to impact the goals of different products,’ instead of, ‘Here's the blog for this launch.’”
+
+So now we’re ready to start building our roadmap. You can follow along in the GTM Roadmap template(opens in a new tab).
+
+There are three inputs here: business goals, the product shipping roadmap, and notable dates and events for the year.
+
+We’ll look at each in detail, starting with the top-line business goals for the year. Understanding these goals is key to grounding every launch on the GTM roadmap in the metrics that matter most to the business.
+
+By “business goals,” we mean the high-level goals that executives set to drive product and company growth. As we discuss in the Reforge Growth Series program, growth is the output of acquisition, retention, and monetization. In almost all cases, annual business goals are a combination of these three levers. These goals can usually be determined by examining strategy documents and board meeting notes, or through conversations with stakeholders. At some early-stage companies, however, goals may still be unclear or unarticulated. In this case, it’s helpful to examine the cause of growth.
+
+For example, if your company is growing by focusing on new customers, the primary business goal likely falls under acquisition. If your company is exploring ways to drive deeper engagement among existing users, your goal would fall under retention. And if your company is developing new products or methods to increase revenue, your goal would fall under monetization.
+
+The second input to the GTM Roadmap is the product team’s shipping roadmap for the year. As we noted a moment ago, the shipping roadmap is a key driver of the year’s product launches, but it shouldn’t be the only one. Instead, PMMs need to examine the shipping roadmap alongside the other two inputs to make strategic timing decisions that maximize business impact.
+
+To do this, PMMs should collaborate with product colleagues to understand the planned releases for the upcoming year and identify four key data points for each release: product milestones, audience segments, high-level product goals, and priority.
+
+Product milestones are the expected dates for different product stages. Depending on your product team, this usually includes an alpha, beta, and general availability release. Product teams use these different releases to test the product, but they also inform decisions on launch timing.
+
+For example, let’s say that the product’s beta release aligns with a large customer event. While it may seem counterintuitive, you might decide to launch the product at that large customer event to maximize momentum, even though it’s still in the beta stage.
+
+The second data point to identify is audience segments. In many cases, go-to-market launches require different strategies for different segments or geographies. For example, the launch activities you use to reach and convert a net new customer segment are likely different from those for an existing customer segment. Similarly, launch goals for net-new customers may differ from an existing customer segment.
+
+As an example of audience segments, a product release for a ride-sharing app like Uber might target different use cases, such as business commuters and weekend riders. They might also segment by geography. Beyond launch strategies, segments can also impact launch timing, as deciding on an earlier launch may mean that not all planned segments can be included.
+
+For example, assume that location A is an existing market, but location B is a new market where there are regulatory hurdles that would delay the desired launch timeline. In this case, it might make sense to exclude Location B from the initial launch and focus only on Location A.
+
+The third thing we need to consider is the high-level product goal for that release. In order to ensure that each launch on the GTM Roadmap is tied to business goals, it’s important to identify how the product or feature will impact those goals. At this point in time, the product team may not have yet built detailed goals, but they should have a high-level understanding of how the release drives business metrics. If they don't, or if the goal they share doesn’t roll up to a topline business goal, PMMs have a great opportunity for cross-functional collaboration and trust by helping them identify goals that do.
+
+Finally, it’s important to identify the priority of each product release as it relates to business impact. This data point is important because it helps you time product launches to ensure that high-priority launches don’t compete for internal resources or market attention.
+
+One way to do this is to use the P1, P2, and P3 priority tiers we discussed in the budgeting section. Since you’ll likely build the GTM Roadmap around the same time as the annual budget request, you can use the expected revenue calculations to determine the priority tier.
+
+The last input we need for the GTM Roadmap is any major events or notable dates that inform when a launch will be maximally effective. Perhaps your industry has a major trade show in February, or your company hosts an annual event in September. These are key dates to keep in mind when planning the launch calendar. Capitalizing on the exposure from these events can drive greater awareness around your launch and, in turn, create more business value. After gathering all the inputs, it’s time to bring them together to build a GTM Roadmap that maximizes the likelihood of driving the metrics the business cares about.
+
+Tactically, this means examining these key inputs and putting together a detailed launch calendar that enables alignment with leadership and other functions. These details include launch dates, the priority tier for the launch, products included in the launch, the applicable product milestone stage, audience segments included in the launch, and the high-level product goal.
+
+Let’s look at an example to see what this could look like in practice. The context for this example is based on Meghan’s time at HubSpot, but the goals and metrics are fictitious.
+
+Beginning with the inputs, Meghan’s team identified several topline business goals: an acquisition goal to grow the customer base by 30% end-of-year, a monetization goal to increase upgrades from the free to starter product by 30%, and a retention goal to grow multi-product adoption to 40%.
+
+Next, the team aligned with the product team on the shipping roadmap. In the year in question, HubSpot launched scores of new products and features with varying degrees of impact. Some of these represented major differentiated launches, affecting a wide range of prospective and current customers, while others were feature updates essential to smaller audience segments. For this example, we’ll focus on three releases: ticket automation for the Service Hub product, free email for the CRM product, and an app marketplace expansion.
+
+Once they were aligned on the roadmap, Meghan’s team worked with the product team to identify the four key data points for each release. For free email plus CRM, they identified three milestones: June 30 for the closed beta, July 30 for the open beta, and August 10 as the release date.
+
+This product release targeted two audience segments: Net new CRM users—specifically, small businesses in North America, Europe, and Latin America—and existing HubSpot free CRM users.
+
+They then identified a high-level product goal of 10,000 sign-ups by end of year. This goal was tied to the topline acquisition goal through the net-new user segment, and to the retention goal by driving multi-product adoption for existing CRM users. For the audience segments and product goals for the other two releases, check out the example template(opens in a new tab).
+
+Then, Meghan and her team used expected revenue to identify the priority tier for the three products: Ticket automation was a segment pleaser, and was expected to generate some revenue, making it a P2. Free email plus CRM was expected to generate considerable revenue, making it a P1. The App Marketplace expansion, meanwhile, was also a P2, since as an equalizer, it was meant to bring HubSpot in line with competitors.
+
+Finally, Meghan and her team identified important events and dates throughout the year. The most important was HubSpot’s annual INBOUND event in early September, for which she ranked the importance as “high,” given the 25,000 expected attendees. The conference’s popularity and surrounding publicity made it HubSpot’s biggest launch platform.
+
+She also noted the earnings calls for that year. As a public company, HubSpot’s earnings calls often attracted significant attention, making them important to keep on the PMM team’s radar.To(opens in a new tab) bring the inputs together on the GTM Roadmap, Meghan and her team considered the ideal timing for each launch to maximize both momentum and the likelihood of driving business goals. They decided to delay the public launch for the year’s only P1 launch until September, even though the GA release was scheduled for early August. They had three key reasons for this decision.
+
+First, it gave the product team a chance to react to initial user feedback and make improvements that would prepare the product for mass consumption. Second, the slower roll-out allowed the team to collect more data on downgrades, allowing them to understand the impact of the free product on paid users. And finally, waiting until late September allowed the team to re-promote the release at the INBOUND conference, their largest launch platform of the year. They decided to launch ticket automation for Service Hub in Q1, as the team was confident it would be ready for release in March. As a P2, Service Hub was important but not important enough to delay to coincide with INBOUND. The App Marketplace Expansion, on the other hand, would be ready for release in Q3. Meghan decided to also launch this P2 at INBOUND, since the event would have special app developer events and spotlights.
+
+After finalizing the launch dates, the team built out the remainder of the GTM Roadmap by specifying the relevant product milestone stages, audience segments, and product goals.
+
+With the roadmap in hand, they had a plan for how their product launches would drive business goals, setting the year up for success and allowing them to build influence.
+
+In the next lesson, we’ll move on to the second element of a great GTM strategy and discuss how to build individual launch plans.

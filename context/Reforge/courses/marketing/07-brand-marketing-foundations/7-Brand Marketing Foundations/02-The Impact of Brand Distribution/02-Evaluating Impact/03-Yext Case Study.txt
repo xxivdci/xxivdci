@@ -1,0 +1,95 @@
+In the previous lessons, we discussed the Brand Marketing Impact Pillars. This framework breaks down four elements needed to effectively evaluate brand marketing: tracking, baselining, testing, and modeling.
+
+This framework also helps brand marketers align with stakeholders on what impact can be evaluated today versus how the sophistication of pillars must increase in order to assess impact with greater fidelity in the future. Remember, when we think about our four pillars, tracking and baselining serve as infrastructure for brand measurement, while testing and modeling enable the application of brand measurement. Since application relies on strong infrastructure, as you develop your capabilities within each pillar, you don’t want the sophistication of your testing and modeling pillars to outpace the sophistication of your tracking and baselining pillars.
+
+Yet, this phenomenon is common in tech. In this lesson, we’ll explore this through a case study based on Josh’s experience at Yext.
+
+First, we'll provide the background you need on Yext's business at the time of this case. Then, we'll explore the state of their impact pillars at the time. And finally, we'll look at what they could and could not evaluate about impact. Let’s start with some background on Yext’s business at the time.
+
+Recall that Yext offers AI-powered enterprise search solutions and manages information for businesses to support positive customer experiences. When Josh joined Yext, the company viewed the impact of marketing through a performance-oriented lens. Yext was highly focused on efficiently acquiring customers. The company put a lot of emphasis on getting people to sign up for free trials and schedule product demos. To do this, Yext took a direct response focused approach that included email and digital marketing, as well as sponsoring trade events with booths and hosting client events.
+
+To measure performance, Yext relied solely on last-touch attribution.
+
+Since last-touch attribution gives credit to the last clickable touchpoint a customer interacts with, marketing activities that reach customers early in their journey, or through non-clickable touchpoints, won’t be credited for impact under this approach.
+
+Overall, this strategy helped Yext become a category leader in the area of brand reputation management, with a focus on small and medium-sized businesses.
+
+But after going public in 2017, Yext saw an opportunity to reposition and become a disruptor in a much larger category: enterprise search. This shift would expose Yext to a much larger audience and increase potential revenue and growth. They would move from a single-point product solution that was most relevant for specific industry verticals to a comprehensive platform with an infinite total addressable market, or TAM. This meant there was a new set of buyers Yext had to win over.
+
+Before, the company typically sold to a digital marketing director or a small business owner. But now, they needed to persuade CMOs, CTOs, and Chief Customer Officers in order to acquire large enterprise clients, like Samsung and BBVA.
+
+To do that, their status quo approach, based heavily on performance marketing and events, wouldn’t work. The sales cycle for enterprise accounts was longer and warranted a relationship-driven approach. But without any brand awareness among the C-suite, the company had a steep hill to climb. Josh recalls, “I remember my CFO telling me that we have the right solution for big enterprise accounts, but when met with our outreach, these prospects have no idea who Yext is. He wanted my help opening the door for our sellers.”
+
+So to drive acquisition, Yext needed to invest in brand marketing to raise awareness and shift perception. In fact, overlooking investment in these brand-oriented goals had put Yext’s long-term business growth in jeopardy.
+
+To tackle this, Josh devised a collection of brand marketing initiatives that targeted enterprise businesses. One of those initiatives involved running a national brand campaign.
+
+The touchpoints selected for this campaign fall into our paid media category of brand distribution - more specifically, digital media.
+
+They include: Social channels like LinkedIn, Facebook, and Twitter. As well as video ads on premium placements bought directly with publishers, such as Business Insider and Fast Company. And to help further scale the campaign, Yext also bought media programmatically and deployed retargeting.
+
+Now, with context all set, let’s think about Yext’s impact pillars and how they affected the company’s ability to evaluate the national brand marketing campaign.
+
+We’ll start with our infrastructure pillars - tracking and baselining - before turning to our application pillars - testing and modeling.
+
+When it came to tracking, Yext was already tracking important business metrics and marketing metrics, such as site traffic, revenue, and marketing qualified leads (or MQLs). Yext also tracked channel metrics and media metrics, like clicks, for the channels on which they were already live for performance marketing.
+
+But using last-touch attribution created a limitation for the company. The metrics they tracked could only be used to get a pulse on the short-term implications of their marketing efforts, with time frames that ranged from a couple of weeks to a couple of months.
+
+When it came to tracking brand metrics like awareness, perception, consideration, preference, loyalty, or advocacy, there was no instrumentation in place. This gap in tracking limited Yext’s ability to baseline. They were able to establish company-level baselines for the KPIs that Yext associated with growth, but they couldn’t establish brand-level baselines.
+
+Given what we know about Yext’s tracking and baselining capabilities, we can describe those respective pillars as having low sophistication.
+
+Let’s now think about our testing and modeling pillars.
+
+When it came to testing, Yext deployed a couple key tactics. They regularly ran A/B tests with performance marketing, which included testing email subject lines and campaign creative.
+
+Yext also frequently ran tests on their website to understand what optimizations could improve conversion on activities like demo signups. Given the company’s testing habits, we can describe their testing pillar as having moderate sophistication.
+
+When it came to modeling, Yext typically only forecasted media performance, as in metrics like impressions, clicks, and media spend, for discrete campaigns.
+
+They had not yet developed capabilities to estimate the impact of brand marketing on marketing’s overall performance, the company’s overall revenue, or long-term financial forecasts. In total, we can describe Yext’s modeling pillar as having low sophistication.
+
+Now that we’ve gone through each of Yext’s impact pillars, let’s take a step back and look at the overall structure of the four pillars. We can notice that the sophistication of testing outpaces sophistication for tracking and baselining.
+
+And because Yext lacked tracking and baselining for brand metrics, we can hypothesize that Yext wouldn’t be able to effectively draw conclusions about the national brand campaign.
+
+To build on our thinking, recall what we know about the sales cycle for enterprise businesses. These cycles require long time horizons and relationship-building.
+
+Therefore, the ability to measure changes in brand-level baselines, like awareness, is critical for understanding the impact of brand marketing on acquisition amongst this segment.
+
+Even if the brand campaign could drive short-term impact on company metrics like sales and revenue, it’d be challenging for the team to measure it. Since Yext tracked using last-click attribution, brand marketing’s contribution toward movement of these metrics was unlikely to be detected.
+
+Therefore, we can expect Yext would struggle when trying to evaluate the impact of its national brand campaign.
+
+But let’s see how this really played out for Josh by taking a look at how Yext evaluated the impact of their brand marketing.
+
+Like us, Josh recognized the limitations of Yext’s tracking and baselining. He also knew that it would be a mistake to go to market with only the ability to measure media. Given Yext’s exclusive use of last-click attribution, the campaign would be considered an instant failure.
+
+That said, with the campaign already approved, Josh and his team didn’t have much time to establish brand-level baselines. So they partnered with an external vendor in hopes of deriving some understanding of awareness and perception before the brand campaign launched. Due to the tight timeline, the vendor needed as much data as possible to get a statistically significant read on awareness and perception.
+
+Josh originally wanted to focus on CMOs, since they tended to be the decision-makers for buying a solution like Yext. But ultimately, Josh allowed the vendor to extend the target audience to include the broader C-suite, so that the baselines would be statistically significant. Of course, this came at the cost of diluting the data.
+
+Even so, Yext landed on baselines for awareness as a percentage of the audience who had heard of Yext, both aided and unaided. They also distilled primary themes around perception of both the brand and the intended campaign creative.
+
+When establishing baselines for brand metrics, it’s recommended to take 6 months to a year to capture adequate information. At a very minimum, you should allot one quarter. That said, Josh and his team only had a month, so they knew going into the campaign that fidelity would be compromised.
+
+In spite of their thin, low-fidelity data, the brand campaign launched. For testing, Yext took a pre- and post-campaign approach and compared awareness and perception post-launch with their new baselines. After 6 months, the outcome of the campaign left a lot to be desired. Yext observed only a slight increase in awareness by a couple percentage points, and perception didn’t move at all. Although the target audience found the creative clever and engaging, the messaging didn’t improve understanding of what Yext offered as a comprehensive search solution.
+
+Overall, Yext invested $2 million dollars, but since their tracking and baselining didn’t sufficiently support their testing, the team couldn’t effectively evaluate the impact of the brand marketing initiative and tie it to growth.
+
+When tracking and baselining disproportionately focuses on company metrics over brand metrics, the sophistication of the infrastructure pillars is hampered, signaling that adjustments are needed.
+
+If this happens, pause to assess whether you can make improvements prior to launching a brand initiative. Otherwise, it will be difficult to prove that your brand initiative drove growth. If it’s not possible or desirable to wait to launch your brand marketing initiative, then you can at least brief cross-functional stakeholders on what results you will or won’t be able to measure.
+
+In an ideal world, Yext would have set up tracking for brand metrics and established brand-level baselines sooner. They would have also given themselves at least a quarter, but ideally longer, to establish these baselines. However, circumstances may not always be ideal.
+
+In Yext’s case, it was necessary to launch when planned for two key reasons. First, the campaign was timed right after Yext’s annual conference, as a way to piggyback off the momentum of a big stage moment. Second, Yext’s high season was right around the corner, and so they viewed the campaign as an opportunity to build hype around that. So, delaying the campaign by a quarter or longer to establish stronger baselines simply wasn’t feasible.
+
+When time isn’t on your side, Josh says it’s imperative to both set clear expectations with important stakeholders, and plan checkpoints for reconvening around critical decisions. Reflecting on lessons learned from the national brand campaign, Josh explains: “I had full support from my CEO and CFO. But in retrospect, I needed to better understand the barriers facing our Chief Revenue Officer and our Chief Strategy Officer, who oversaw product development and go-to-market. When the campaign launched, they weren’t as jazzed.”
+
+Therefore, it’s important to set expectations early with your stakeholders, including what you plan to measure and when to expect results. Make sure your stakeholders agree with both the hypotheses that you’re testing and the metrics you’ll be measuring. And, make sure you have commitment on the budget and timeframe needed to show impact.
+
+Josh’s experience at Yext shows us how when investments across tracking, baselining, testing, and modeling are imbalanced, it can lead to an inability to effectively evaluate the impact of brand marketing.
+
+In the next lesson, we’ll take a look at what happens when investments across tracking, baselining, testing, and modeling are balanced. We’ll explore this by diving into a case study about Buffer, a social media marketing platform for brands and businesses.

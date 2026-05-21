@@ -1,0 +1,75 @@
+Define Habit Loops
+------------------
+- .In the last lesson, we talked about the different ways marketers start to answer the question, “How does your business grow?”
+
+Though the funnel framework is a decent place to start, funnels anchor our thinking in a linear process that can be limiting for marketers when they move into a broader growth marketing role.
+
+Instead, we can think about the growth model as a system of loops.
+
+Your growth marketing strategy can serve three different roles in the growth model: to fuel, to accelerate, and to restart.
+
+And to flesh out our growth model, we want to answer four questions: What are the habit loops that drive engagement with our product? What are the acquisition loops that generate new users and customers and get them into the habit? What are the linear sources that feed our loops? And how do we monetize our growth model?
+
+In this lesson, we’re going to start with the first question: what are the habit loops that drive engagement with our product?
+
+And we’re going to use the Growth Marketing Foundations template(opens in a new tab) to build the engagement habit loops for your business.
+
+We want to focus on engagement to understand the core habits we're driving with a user. At Reforge, we think about engagement as one of three inputs to retention, along with activation and resurrection.
+
+Activation is the process of taking someone from brand new to establishing a habit.
+
+Engagement is how you keep the habit and deepen it.
+
+And resurrection is how you re-establish a habit with those who once had it, but lost it.
+
+When we build a growth model, we want to start with engagement. This helps us flesh out the ideal destination, which is when a user or customer has a deep, habitual usage of our product.
+
+Habit loops capture this deep, habitual usage that repeats over time. It’s growth marketing’s role to accelerate these loops. Habit loops are the natural actions we want users to take in our product, while growth marketing aims to nurture users to get them to take those actions.
+
+Habit loops have three general steps. First, there is a trigger or a cue that inspires action. Second, the user takes the action we want them to take in response to the trigger. And third, they get a reward for taking that action, which then encourages them to take the action in the product again the next time the trigger occurs.
+
+Habit loops form from organic triggers, or needs that occur naturally with the individual user.
+
+We can consider this by looking at a product like Uber. The organic trigger is that a user needs to get somewhere, so they take the action of riding with Uber, and are rewarded with saved time, convenience, and a comfortable journey.
+
+Another example is a product like Pinterest. There, the organic trigger is that a user is bored, so they open Pinterest to browse content that they're interested in, and get rewarded with new information, social connections, and more.
+
+Our growth marketing strategy can also restart organic habit loops to nurture a desired behavior.
+
+There are two ways to restart an organic habit loop. There are manufactured triggers, which are cues created by your product or marketing strategy that reinforce a habit loop. And there are environmental triggers, which are cues inserted into places and products near where the organic trigger typically takes place.
+
+Let's look at a few examples of how growth marketing strategies nurture habit loops, starting with manufactured triggers in channels.
+
+One example is with a product like Jira, which is used for project management and bug tracking. Someone adds a comment or makes a change to a card. Jira pushes a trigger, sending an email summary of changes made that day. Then the user comes back into the app to take an action of replying or commenting on the card, or maybe even creating a new card, and is rewarded with a sense of completion and transparency. This sets off a new set of triggers as people reply and comment on those cards.
+
+Another example of a manufactured trigger is with an e-commerce product like Parachute, which specializes in bedding and home linens. Parachute adds new summer fabrics to their selection and notifies existing customers of this update by retargeting them on paid channels like social media, thus bringing them back to the site to purchase more bedding. They’re then rewarded with high-quality, stylish bedding.
+
+We could also look at manufactured triggers in the context of a company like HubSpot, where they send you the performance of your email campaign 24 hours after its completion. This brings you back into the product to create another campaign. Or consider the mobile ticketing app Gametime, which might notify you that Chicago Cubs tickets just decreased by $20. We can send notifications like that through various channels in order to get users back into the app.
+
+Our growth marketing strategy restarts habit loops by developing manufactured triggers and determining their delivery mode: the channel, messaging, and destination within the product. Manufactured triggers work well when we can influence the organic triggers in our habit loops by creating similar cues and delivering them via channels.
+
+When we can't replicate an organic trigger on our own, growth marketing strategies should reinforce habit loops with environmental triggers in channels near the organic trigger. Environmental triggers should be deployed close to where, when, and what users are doing when the organic trigger typically occurs.
+
+Let’s take Uber as an example again. The organic trigger is that someone needs to get somewhere. They could be out at night, trying to figure out how to get home. They might be waiting for a bus that’s 15 minutes late, and they’re looking for a faster option. If we tried to manufacture a trigger that looks like this one — “I need to get somewhere now” — it might not resonate or could feel spammy.
+
+Instead, the growth marketing strategy should drive engagement by placing an environmental trigger in a channel near where the organic trigger occurs. They could do this by leveraging out-of-home ads or billboards, or Uber branding in car windshields.
+
+Another example of this could be with Zoom. The organic trigger for Zoom is that a user needs to have a meeting with others virtually. If we tried to manufacture a trigger that looked like this one, it might once again feel spammy. After all, it's hard to increase the frequency of meetings someone needs to have. Instead, we can look at what's happening when a user experiences this trigger. What are they doing? Where are they? What routines do they already have for when this happens?
+
+They might be googling “how to run a virtual meeting,” and so you could leverage paid search to place an environmental trigger. They might be going back and forth with somebody over email, trying to figure out a time that works for both of them, and so you could send them a marketing email. Or they might be in their calendar trying to schedule a meeting. A Zoom integration with Google Calendar could place an environmental trigger there.
+
+A third example we could consider would be Yelp. They have content triggers via SEO to help people build habits. Every time someone is searching for a restaurant—even if they don't start on Yelp—Yelp is likely to come up in the search engine.
+
+So, growth marketing strategies can restart engagement loops. When we align marketing strategy to business growth, we want to answer three questions. What is the core habit loop that drives engagement with our product? In what ways does our growth marketing strategy restart the habit loops with environmental or manufactured triggers? What are the high level steps of those loops?
+
+- We'll add these answers to our Growth Marketing Foundations template(opens in a new tab), using the first tab labeled “Growth Model.”
+
+We filled out some templates for your reference. One example is with Credit Karma, which has an organic loop where a user has a question about their financial health, so they return to Credit Karma to check their credit score and quickly learn this score for free. They nurture this organic habit loop with manufactured triggers. Credit Karma generates a credit score and sends the manufactured trigger via email to users. The user then returns to Credit Karma to see their score, and then they learn their score quickly for free.
+
+Another example we can consider is SurveyMonkey, which has an organic loop where the habit trigger is that a user needs to survey responses from a group. The user takes action by creating and sending a survey, and then they are rewarded with a high-quality survey-building experience. They nurture this organic habit loop with a manufactured trigger. SurveyMonkey collects the HR survey response data from the previous quarter, then sends the manufactured trigger to the user via email, reminding them about the benefits of collecting this data over time. The user returns to SurveyMonkey to create and send a survey, and is again rewarded with a high-quality survey-building experience, along with a greater ability to see insights over time.
+
+A third example comes from FanDuel, which has an organic loop where the habit trigger is that there’s a sporting event coming up that the user is interested in. The user takes action by choosing a contest and entering a lineup, and then they are rewarded with the excitement of following results during the sporting event and potentially winning money. FanDuel nurtures this organic habit loop with a manufactured trigger, as they send push notification reminders about upcoming sporting events or fantasy contest deadlines to enter. The user then returns to FanDuel, chooses a contest, enters a lineup, and is rewarded with the excitement of following results and potentially winning money.
+
+In the next lesson, we'll talk about the second step of building a growth model: acquisition loops.
+
+The lesson you’ve just completed is meant to serve as a conceptual foundation. Manufactured and environment habit loops are the building blocks in our lifecycle marketing strategies. We'll walk through how to build these out in more detail in our fourth module.

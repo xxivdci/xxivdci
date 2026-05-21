@@ -1,0 +1,47 @@
+Evaluating Potential Upside
+---------------------------
+.In the last lesson, we discussed why incrementality is the best approach to capturing the true impact of your growth marketing levers. We used a hypothetical example from Everlane to illustrate how incrementality can be used instead of traditional rules-based methods to more accurately assign credit to levers during attribution.
+
+In this lesson, we’ll start building out our incrementality measurement program by determining the potential upside of better understanding incrementality for your business. Not all products, use cases, or businesses benefit equally from understanding incrementality.
+
+- There are two steps to determine the potential upside of measuring incrementality: First, evaluate the growth marketing strategy and channel mix you’d like to measure. And second, calculate the difference between first and last click to estimate the potential upside, if your portfolio is largely comprised of click-based channels
+
+Let’s start by evaluating our strategy and channel mix, with a note on lifecycle marketing strategies. Lifecycle marketing campaigns can benefit from an understanding of incrementality, but the potential upside will vary based on the mix of touchpoints and channels used in each campaign.
+
+Let’s say you’re ServiceTitan, which offers plumbing and HVAC management software solutions for commercial and residential service providers. ServiceTitan uses paid channels for both acquisition and lifecycle marketing purposes. For example, they might show a display ad for a new or updated product offering to an existing customer for one of their other software products.
+
+For companies like ServiceTitan that spend meaningful dollars on lifecycle activities, the upside of measuring the incremental performance of their channels, messaging, or other elements of their strategy could be high. Any efficiencies from better understanding incremental performance could represent meaningful cost savings.
+
+In contrast, consider a company like Duolingo. Duolingo primarily relies on owned channels like email and push to reach existing users in their lifecycle strategy. Owned channels require a high up-front investment to set up, but low variable cost from campaign to campaign. As a result, the learnings from understanding incremental performance could yield insight for reallocating resources, but not necessarily drive cost savings. If your lifecycle strategy looks more like Duolingo’s, you may find that marginal performance is more helpful in informing your strategy than setting up an incrementality measurement program.
+
+Measuring and analyzing marginal performance can help you understand the point at which more emails, texts, or notifications will lead to diminishing or negative returns for your users. We’ll cover this in the next section.
+
+Assuming you’re focused on acquisition, or that you believe your lifecycle strategy will benefit from an incrementality measurement program, you can then move on to evaluating your channel mix.
+
+You’ll benefit most from measuring incrementality if your growth marketing portfolio includes two key components. First, a diverse channel portfolio. Growth marketing strategies leverage a combination of online channels (such as social media or email) and offline channels (such as podcasts, print, and TV). When your portfolio includes channels with varying degrees of measurability and different impact metrics, like clicks vs. views, measuring incrementality can help you think about the value of these channels in a consistent way.
+
+The second key component is a high-touch acquisition or lifecycle journey. Your users require a lot of marketing touchpoints across different channels to convert to users or engage with the product. The more touchpoints that influence acquisition or retention, the more complicated it gets to make accurate assumptions about what value they each drive without measuring incrementality.
+
+For example, a product like Splitwise, a group expense sharing app, may not see a lot of impact from an incrementality assessment. They leverage a small number of touchpoints on digital, click-based channels that are straightforward to measure and assess. In contrast, a business like Everlane—with multiple offline channels, multiple view-based channels, and a longer consideration cycle with more touchpoints—would see a large benefit from incrementality modeling.
+
+You can evaluate your strategy and channel mix using the checklist provided in the Incrementality tab of the Metrics and Measurement template(opens in a new tab).
+
+The next step in determining potential upside is to actually estimate it. For growth marketers hoping to get a rough sense of the spend they could optimize by measuring incrementality, a simple rule of thumb is to compare the results from two standard attribution rules: “last click” and “first click.” This approach is most relevant for click-based channels; growth marketers who work meaningfully with non click-based channels can leverage the qualitative factors we discussed earlier to inform their measurement decision.
+
+We use the difference between last click and first click because it ultimately speaks to the variance between two opposite philosophies. Last click often favors click-based channels where people click through and convert to a purchase. On the other hand, first click tends to over-count view-based channels like YouTube, where people often discover products but don't convert. The size of this gap represents the total potential investment that you could reallocate differently from either extreme.
+
+Let's walk through how to assess this with a hypothetical example. First, we'll take a look at the output reports to see the difference between first click and last click conversions from each channel. These are hypothetical charts from a Google Analytics conversion results page, which can be found if you navigate to Conversions → Attribution → Model Comparison Tool.
+
+Next, we want to put these results in a table and calculate the percentage difference between the first and last click models and the volume of re-allocated conversions.
+
+We can then multiply that by the % of growth marketing spend on that channel to estimate the % of potential spend optimization associated with measuring incrementality. We want to factor in spend, to ensure the potential dollars we could optimize outweighs the cost—in dollars, resources, and time—of measuring incrementality.
+
+Let’s take this hypothetical portfolio as an example. Even though the delta between first and last click is above 15% for Display, given the low proportion of spend, it likely wouldn’t be the first incrementality measurement test you would run. Instead, you’d want to start by getting incrementality measurements for paid social and paid search, which together represent 10% of potential spend improvement, and then move on to other channels as resources allow.
+
+It’s worth noting that this approach will likely underestimate the potential value of measuring incrementality for view-based channels like TikTok, Snap, and YouTube, because many users on these platforms may only view an ad before converting instead of clicking.
+
+You can identify these view-based channels by asking, “Is the average user’s engagement with my touchpoint on this channel active or passive?” If the average user’s engagement is passive, you can assume that click-based estimates will likely underestimate how incremental the channel is in your strategy.
+
+So, the first step is to determine whether or not it’s worth the effort to assess incrementality for your portfolio, based on the characteristics of your growth marketing strategy and a high level estimate of the impact this measurement could drive. You can use this table in the Incrementality tab of the Metrics and Measurement template(opens in a new tab) to determine whether measuring incrementality makes sense for your product.
+
+In the next lesson, we’ll move on to step two: selecting an incrementality measurement approach.

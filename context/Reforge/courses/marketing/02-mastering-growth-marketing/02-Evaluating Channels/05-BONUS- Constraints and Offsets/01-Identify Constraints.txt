@@ -1,0 +1,99 @@
+Identify Constraints
+--------------------
+.Growth marketing teams often find themselves “hitting a wall” with their channel strategy. In practice, this can take a number of different forms.
+
+It might look like the team beginning to optimize more and more granularly, because local optimizations are the only thing they can make work within their ROI targets. It could also look like having a handful of channels that work, while not being able to scale them. Common examples of this would be when you hear things like, "PPC works great on a handful of keywords, and we have some great targets in Facebook, but we're capped at $700/day in spend," or, "I truly believe YouTube should work for us, but we can't get it to work." Another way that “hitting a wall” can manifest is when your team adds in additional strategies to a channel, but they're still unable to get more volume or results.
+
+If you’re “hitting a wall” with channels that you believe should work for your business, this often means that you’re up against a channel constraint. Constraints are natural limitations on how much opportunity is available from a channel. When we encounter these, we typically turn to offsets, which are how we mitigate a channel constraint.
+
+Let’s consider an obvious example of a channel constraint and offset. A channel like brand search is ultimately constrained by how many people are searching for the brand name. Although many businesses try to increase the opportunity of brand search by spending more on the channel, ultimately its impact will be constrained by the volume of people searching for your brand.
+
+A potential offset would be running display media to increase awareness for the brand name.
+
+Another example of a constraint could be a channel like TV, which has low measurability.
+
+A potential offset here could be leveraging alternate measurement strategies outside of what the channel provides, such as holdout tests in specific geographies.
+
+In reality, every channel has one or more constraints. However, when a channel faces a constraint, that doesn't mean the channel isn't a good opportunity. It just means that you need to identify how to mitigate that constraint with the right offset.
+
+This seems straightforward but a lot of growth marketing leaders struggle with this for a few different reasons. First, unfamiliar channels often present unfamiliar problems—it's a lot harder to figure out how to adjust when you're not familiar with the channel.
+
+For example, a lot of performance marketers shy away from investing in less measurable, long-term impact channels (often called "brand channels"). The lack of measurability is a constraint, but it doesn't mean that these channels don't present opportunities for certain objectives.
+
+When you can assess constraints and offsets for unfamiliar channels, the world of channels opens up for you. Instead of shying away from channels that have a local maximum or operational constraints, strong growth marketers will explore offsets to make the channel work for their business.
+
+Another challenge growth marketers often face is that they get stuck in an endless cycle of optimizations, instead of considering what type of holistic offset may be needed to resolve the problem.
+
+And last, evaluating offsets is typically a new aspect of the role that growth marketers assume as they reach an inflection point in their careers.
+
+When growth marketers move from junior roles with a narrower scope into roles that encompass multiple channels, they’re often tasked with mitigating channel constraints. Constraints usually require an investment in other channel types, adjustment in assumptions, or broader strategic solutions that fall beyond the scope of any one specific channel.
+
+For that reason, many growth marketers with a narrow scope aren't incentivized to consider solutions outside their own specialized focus, so they iterate through optimizations when they face constraints, instead of proactively investing in offsets.
+
+In contrast, growth marketing leaders have both the purview and the perspective to proactively invest in offsets for channels across the team. Being able to quickly identify potential constraints and mitigate their impact with offsets is a new challenge in the growth marketer role.
+
+One of our program co-creators, Brittany Bingham, describes the skillset that growth marketers need during this transition. She notes, “One skillset that becomes really valuable is knowing the right questions to ask to be able to discover and flag potential problems even if you are not familiar with running a particular channel. Knowing how to ask your team good questions, scrutinize the specific channel strategy, and reverse engineer its potential are all things you need to lean into.” We need to know enough about unfamiliar channels to discover and flag the potential problems, or "constraints," the team might face with the channel.
+
+In this section, we're going to discuss a three-step process for working with channel constraints as a growth marketer. First, we’ll identify the constraint by leveraging the channel attributes framework. Then we’ll assess how the constraint limits the opportunity available from the channel. And finally, we’ll leverage offsets to address the constraint. There are three approaches for leveraging offsets. First, we can try to directly offset the constraint. Next, if we can’t directly offset the constraint, we can instead explore indirect offsets. And finally, if we can’t directly or indirectly offset the constraint, we can adjust our objective for the channel, or adjust our willingness to pay for the touchpoint in the channel. Throughout this section, we’ll talk about each step.
+
+- This will help us make decisions when we're faced with channel constraints, and provides a mental framework for asking the right questions when our team ”hits a wall.”
+
+So, let's start with identifying constraints. We can identify constraints based on the attributes in our channel assessment framework: fit, behaviors, or controls.
+
+Let's illustrate what a fit constraint looks like, starting with the target user or customer component of fit.
+
+Consider a company like Ancestry and their Family Tree use case. Target users for the Family Tree use case are typically in an older demographic. If Ancestry tried to run on TikTok, which provides access to a younger audience, they would probably run into a constraint, because they can't find people with their use case on the channel.
+
+If we think back to our device example, a channel like Instagram presents a constraint for B2B products where conversion typically happens on desktop. So fit constraints are limitations on channel opportunity that come from a misalignment between the channel and our strategic foundations.
+
+Next, let's talk about behavior constraints. One component of our behavior attributes is the impact timeline.
+
+Channels with long impact timelines, like SEO and TV, present a behavior constraint for companies that need to grow scale quickly.
+
+For example, let's consider a company like Thumbtack, an online marketplace that matches customers with local professionals who provide services like home repair, lessons, and wellness. If Thumbtack is opening in a new market and they need to increase the number of users requesting services on the platform, channels like SEO and OOH would present a behavior constraint because they take a long time to actually impact user and customer behavior. The immediate demand generally won't make the channel ROI positive, so they would need to consider offsets or look at the “long tail” effect to adjust for this constraint.
+
+So, behavior constraints are limitations on channel opportunity that come from the performance and dynamics of the channel. Another behavior attribute is scale.
+
+An example of a scale constraint could be with HubSpot’s sales activity reporting use case and programmatic display. The segment "tech sales execs" could convert well for HubSpot, but it's a small segment when it comes to programmatic display, thus constraining the opportunity from that channel.
+
+We can also look at the component s-curve stage, where a channel gets constrained by maturity and you have audiences that convert well but are more expensive to reach.
+
+An example of this could be mattress companies like Casper and Purple running on social channels such as Instagram. Reaching potential mattress buyers on Instagram is a channel strategy that is in the “mature” stage of the s-curve, where there is a lot of competition for those users and the media costs are higher. This increase in costs constrains the opportunity of the channel.
+
+Finally, let's move up to the top of the pyramid and talk about an example of control constraints. We’ll start by looking at the first of our control constraints, which is targetability.
+
+If we think back to our Figma Organization use case, the ideal customer for this use case is quite specific: they’re the lead of a large design organization, in a company with 50 or more employees. If Figma was evaluating social channels, they might run into a targetability constraint on certain channels if those channels don't offer the ability to target users in those demographics.
+
+So, control constraints are limitations on channel opportunity that come from the ability to adjust and assess performance on the channel. The second of our key control constraints is measurability.
+
+Let’s look at an example around a channel like podcasts. It's notoriously difficult to measure the results from a podcast campaign to see what worked and what didn't work. Some companies have tried to leverage things like unique discount codes to measure impact, but those solutions often get abused on affiliate sites, and are ultimately unreliable measurement tools. As such, podcasts can often be constrained by measurability.
+
+We’ve now fleshed out some examples of constraints for each of the channel attributes.
+
+Next, let’s talk about how you know you’ve hit a constraint. Constraints manifest differently for your new and existing channels. For new channels, constraints often show up as objections from other departments, or manifest as challenges during the testing process.
+
+For example, many performance marketers at tech companies have objections to more traditional “brand” channels, like TV and OOH, because of their impact timeline, lack of targeting, and lack of measurability. These objections are actually constraints that cause you not to consider the channel.
+
+We also can identify constraints during the testing process, even for channels where you have a high degree of confidence that they’ll work for you.
+
+In contrast to new channels, with existing channels, you often know you’ve hit a channel constraint if the performance stalls or degrades for a channel, and continues to do so after you’ve implemented or tested relevant optimizations, like targeting, creative, or messaging.
+
+While there isn’t a standard benchmark that works across all companies, product types, or channels, a good rule of thumb is to estimate the average lift you see in performance for a channel after you implement optimizations. If you applied that amount of lift to the channel and it still wouldn’t get performance back on track, then you know that you’re facing a channel constraint and not an optimization challenge.
+
+So, we can see that constraints manifest differently for your new and existing channels.
+
+Just like it’s impossible to be an expert in every channel, it’s impossible for a growth marketer to identify constraints across all channels. Instead, you should seek to ask your team good questions so you can uncover constraints together.
+
+Our program co-creators offer a few questions that we can leverage when we find ourselves in these situations. One might be something like, “Talk me through the user or customer journey for your channel. What mindset are most customers in when they get to this channel?” The rationale here is that it reveals places where the “steps” a user or customer would have to take are misaligned with your growth model, or where they need a “stepping stone,” such as a complementary channel.
+
+Another good question is: “What signals indicate that you’ve hit a wall on the channel?” The rationale here is that you can hit a wall because you’ve defined success too narrowly. Or sometimes, the signal that tells you that you hit a wall is the constraint itself, and you’re too close to the problem to be able to communicate that.
+
+A third valuable question is, “How do you know that what you've done until this point had worked?” Answers like "we've always done it this way" signal that we need to go back to the drawing board before we think about constraints and offsets.
+
+Next, we would want to ask, “What controls are available on this channel? What controls have we utilized so far?” Often when there are additional controls on the channel that we haven’t used, there’s an opportunity to better optimize.
+
+And finally, we can ask, “What other companies like ours are utilizing this channel at scale?” If there aren’t many companies like yours, then it’s more likely that there are constraints that need solving, as opposed to straightforward optimization.
+
+So now you’ve got a set of questions that can help you hone in on channel constraints.
+
+This wraps up our first step, identifying constraints. In the next lesson, we're going to talk about the second step: assessing how the constraints limit our opportunities on a channel.

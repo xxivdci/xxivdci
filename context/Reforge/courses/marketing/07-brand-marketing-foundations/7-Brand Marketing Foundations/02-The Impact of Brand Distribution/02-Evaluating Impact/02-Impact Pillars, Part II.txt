@@ -1,0 +1,65 @@
+In the previous lesson, we introduced the Impact Pillars framework. We discussed two pillars in detail: tracking and baselining, which serve as the infrastructure for brand measurement.
+
+In this lesson, we'll cover the remaining pillars: testing and modeling, which enable the application of brand measurement.
+
+Let’s start with testing. Testing involves running a brand initiative and comparing how it performed relative to a control or baseline. The goal is to understand the incremental contribution of brand marketing. For instance, if we test with a sample that is representative of the full target audience, then we can draw conclusions and extrapolate learnings, while simultaneously mitigating risk. That’s because we can learn about the impact of brand marketing without exposing our full target audience to an initiative.
+
+Through testing, we can also validate how well we’re targeting our intended audience, and if we’re hitting that audience at the right point in their customer journey.
+
+When companies are starting to test brand marketing, their efforts may be informal or ad hoc, indicating a testing pillar with low sophistication.
+
+For example, a company might simply implement something new—such as a  new email template or new messaging on social media—and see how it performs relative to historical performance. This methodology is generally referred to as pre- and post-testing. Your results won’t be statistically significant, as there may be confounding factors that impact performance. But pre- and post-testing can provide directional findings.
+
+Testing becomes more sophisticated when companies employ A/B testing methodologies.
+
+Here, companies test two versions of a variable with a control group and a test group simultaneously. For example, a company might want to test a CTA in an email to know whether one performs better than another.
+
+Additionally, there are a number of approaches to A/B testing, such as running PSA ads, matched market experiments, or geo holdout tests.
+
+When A/B tests abide by important test design principles related to sample size and randomization, as well as other parameters, results are statistically significant. This means that the outcomes observed are not due to random chance.
+
+At companies where the sophistication of testing is high, companies engage in multivariate testing and leverage attribution models that consider multiple touchpoints.
+
+For your own business, consider the sophistication of your testing pillar. If your testing lacks sophistication, take time to understand what limitations for brand measurement you face. Then align with stakeholders on what impact you can and cannot prove, and determine if there are opportunities to improve pillar sophistication.
+
+Our final pillar is modeling. Modeling forecasts future performance based on actual performance.
+
+Modeling is important because it helps companies learn faster and more efficiently than through testing alone. That’s because running tests can be costly and time consuming. You need to spend real marketing dollars and learn as you go. However, modeling does not require the same investment. Modeling does face several challenges though.
+
+First, it requires large volumes of data. This can create a hurdle for earlier stage companies to overcome when they haven’t yet amassed enough data to support high quality modeling output.
+
+Similarly, certain business types organically generate lower volumes of data than other business types. For example, transactional, direct-to-consumer or e-commerce companies will generally produce larger volumes of data than subscription, B2B SaaS companies due to differences in purchase frequency and customer volume.
+
+Beyond data, modeling can be difficult to set up correctly, which directly affects how accurate the modeling output will be. Companies can turn to off-the-shelf solutions to get off the ground, but according to Patrick, “even if companies buy modeling capabilities, they should still expect to engage in some build work to ensure that the model is fit for their unique situation.” This means modeling is resource-intensive, requiring data science support.
+
+Finally, to pipe the right data into a model relies on other parts of the business to supply relevant data. This extends beyond the marketing team. Tech organizations are generally not structured to think about martech, so these dependencies are often overlooked. Sometimes, these challenges resolve organically as companies mature. For instance, over time a company may generate sufficient data to inform a model, or add data science resources to support modeling.
+
+However, separately, brand marketers may face a learning curve. That’s because many brand marketers start their careers on the more creative side of marketing. Those brand marketers often receive less exposure to the analytical side of marketing, which means fewer opportunities to develop their acumen for modeling.
+
+In summary, the result of these challenges is that when companies are just starting out, modeling the impact of brand marketing is often absent. But as companies overcome these challenges, they develop their modeling capabilities.
+
+We’ll now discuss how we’ve generally seen sophistication of the modeling pillar manifest. When a company’s modeling pillar has low sophistication, the company is able to forecast brand marketing’s contribution to the marketing department’s overall performance forecasts.
+
+For example, if a marketing team’s priority for the year is increasing acquisition, then the team will be able to forecast how much acquisition brand marketing will drive.
+
+When a company’s modeling pillar has moderate sophistication, the company is able to forecast brand marketing’s contribution to the company’s monthly, quarterly, or annual revenue forecasts. When a company’s modeling pillar has high sophistication, the company is able to forecast brand marketing’s contribution to the company’s longer term financial forecasts. Here, the impact of brand marketing over a multi-year time horizon is understood.
+
+We’ve now covered the four impact pillars needed to evaluate how well brand marketing drives growth. We’ve also explored how increasing the sophistication of our pillars can enable measurement with greater fidelity.
+
+Let’s now talk about the factors that enable great brand marketing organizations to measure impact effectively. First, as a rule of thumb, your application pillars—testing and modeling—shouldn't be more sophisticated than your infrastructure pillars, tracking and baselining.
+
+That’s because as your “infrastructure,” tracking and baselining provide key inputs for testing and modeling. Therefore, the fidelity of your tests and models relies directly on the data you’re able to track and the baselines you’re able to establish.
+
+When companies test or model using approaches that are too sophisticated for what their tracking and baselining can support, they find themselves unable to confidently draw conclusions about their brand initiatives, or they draw faulty conclusions.
+
+The overall structure of your pillars is one of the biggest factors that supports your ability to measure impact. However, it’s not the only factor. Regardless of how sophisticated your impact pillars are, the culture around brand marketing can improve the fidelity of your brand measurement over time.
+
+There are a few hallmarks of a strong brand marketing culture. The first is the existence of a brand-specific testing roadmap. This means that rather than running brand marketing tests through queues designed for performance or growth marketing, the organization has given careful consideration to what it wants to learn about brand marketing, and structured its approach to experimentation accordingly.
+
+The second hallmark of a strong brand marketing culture is adherence to test design principles and best practices. This means striving for statistically significant measurements and setting up tests in a way that avoids bias.
+
+The third hallmark of a strong brand marketing culture is the mindset that brand marketing is not a “one and done” endeavor. Patrick says, “Marketing teams find more success when they are given time to learn. But this is not the norm in tech. Usually, teams are expected to launch piecemeal brand marketing efforts and prove impact along the way.” Therefore, a strong brand marketing culture encourages iterative and ongoing brand initiatives, supported by sufficient time to learn about how brand marketing works for a given company. These hallmarks of a strong brand marketing culture compound on your pillars. Even if you have low or moderate sophistication, if you have this culture, you can more effectively measure impact over time.
+
+By assessing their pillars, brand marketers can understand what capabilities their company must develop in order to evaluate the impact of brand marketing. They can then use this understanding to drive alignment with stakeholders about what can and can’t be measured today versus tomorrow.
+
+For the rest of this section, we’ll explore how real-life companies evaluated the impact of their brand marketing, and how the state of each company’s impact pillars affected their approach to measurement.

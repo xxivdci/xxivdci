@@ -1,0 +1,81 @@
+Measuring Marginal Performance
+------------------------------
+.In the last lesson, we started walking through how you can measure marginal performance for your acquisition strategies by defining the metric you use to measure marginal returns. We defined the three options—total revenue, net return dollars, and net return percentage—and explained how you can select the best option for your product based on your investment thesis.
+
+In this lesson, we’ll continue talking about marginal performance for acquisition strategies. We’ll show you how to take the marginal performance metric you selected in the last lesson and measure it. There are a variety of different ways to gather marginal performance data. The best option for you will depend on the level of effort you’re able to invest in measuring marginal performance.
+
+In the prior section on incrementality, we looked at measurement approaches across two dimensions. On one hand, we have level of accuracy, or, how accurate will my results be at measuring the true performance impact?
+
+And on the other, we have level of effort, or, what does it take to use this method in terms of cost, time, skills required, and data availability?
+
+We can apply this same framework to the measurement methods available for marginal performance. Because this framework maps options in terms of relative accuracy and effort, the same test may fall in different places on the incrementality vs. marginal performance matrix. Now let’s look at a few common approaches.
+
+Geographic lift tests are an effective tool for measuring both marginal performance and incrementality. Though geographic lift tests require a lot of effort, they are a very accurate way of assessing marginal performance.
+
+A second common approach is high-level regression analysis. This option is often as accurate as geographic lift tests, and it requires less effort; it can be a viable alternative where geographic tests are not feasible. High-level regression analysis is a lower-lift alternative to the advanced modeling used in incrementality assessments.
+
+Next, we can consider platform forecast tools, such as the Facebook Daily Results tool or Google Bid Simulator. These tools are incredibly easy to use, and can be very accurate. However, you’re dependent on each platform to provide these forecasting tools to you, and many channels don’t have this capability built in.
+
+Finally, the last option is live testing. This is a very accurate way to assess marginal returns, though it can be risky.
+
+Now let’s look at each of these in a little more depth, starting with platform-specific forecasting tools, which are a great option for measuring paid channel marginal performance.
+
+Many of the measurable paid channels have built-in tools to forecast potential outcomes as you increase spend, like Facebook’s estimated daily results tools and Google’s bid simulators, campaign drafts, and experiments.
+
+While their accuracy does vary based on the platform you use and quantity of historical data you have, these tools make it fairly easy to generate a table like this one, where you can analyze the marginal efficiency of an increase or decrease in spend. They are easy to use and generally speaking, reliable. They should be your go-to approach when available. Of course, there are other less measurable channels that won’t have these tools. Here, we’ll need our own approach to measure marginal performance.
+
+Next let’s talk about the other approaches: high-level regression analysis, lift tests, and live tests. When platform tools are not available, these approaches are the best alternatives for accurately measuring marginal returns.
+
+The first option is high-level regression analysis. You can look at your historical data for a channel or touchpoint, and build a trendline based on how the data clusters to get a rough sense of which investment level or frequency drives the greatest impact.
+
+This approach has a few benefits and drawbacks that are different than when we use regressions for incrementality analysis. The benefits we see here would include a low opportunity cost, because it leverages data you already have. It’s usually faster than waiting for hold-out test results to come back. And the forecast is specific to your product and your strategy on the channel.
+
+However, there are a few drawbacks with this approach. For one, historical performance is not a good indicator of future performance for many channels, especially those that are earlier on the s-curve or those that scale non-linearly. And even when marketers understand this conceptually, you need a really strong hypothesis of how performance might change in the future to effectively forecast. Another common drawback is that a lot can change with a channel, or with your target audience, compared to your historical data, such as seasonality, competition, and more. You also need a lot of data, adjusted for confounding factors like seasonality, etc. And high-level regression analysis requires spend variability. If you've only been spending $500 a day, and never ramped it up or down, you can't build a trendline.
+
+When structuring a regression analysis, the input along the X axis is your historical spend during a specific time period on the channel, such as daily, weekly, or monthly. You want to choose a spend level that is at as fine of a grain as possible.
+
+The output on the Y axis is the result attributed to the spend from that period, such as conversion volume or revenue.
+
+So, when you add data, you get a scatterplot. The x axis is input, which might be spend, normalized for seasonality, impressions, or clicks. And the y axis is the associated output from that level of input. From here, it’s fairly straightforward for you to run a linear regression in Excel to get a line of best fit through this data.
+
+Though the specifics of regression modeling are beyond the scope of this course, and often beyond your role as a growth marketer, in general you’re looking for a shape like this, to determine how net return will change as you change your bid or bid-equivalent on the channel.
+
+- You’re trying to figure out whether you’re at a point of increasing returns, where as you increase your bid or equivalent, you get increasingly more net returns;
+
+- diminishing returns, where as you increase your bid or equivalent, your net returns begin to taper off;
+
+or negative returns, where as you increase your bid or equivalent, your net returns start decreasing.
+
+And though that general shape is an ideal structure for your marginal returns analysis, you may run into a few confounding shapes, such as outliers, cliffs, columns, blending, or clouds. Let’s quickly look more closely at each.
+
+Outliers are when there’s a cluster of data points above what would otherwise be a pretty clean trend. The takeaway here is that you can remove outliers for a separate analysis and re-run the regression.
+
+Our second confounding shape, a cliff, is when you had some test bids that cleared at a low volume, then some dead space, then a trend at a much higher bid or bid equivalent. The takeaway here is that the “floor,” or the minimum required to spend on the channel, is higher. You can re-run the analysis at the “edge” of the cliff, or after the dead space clears.
+
+Next we have columns, which occur when all your data points gather around a small range in bids, which means that you don’t have enough range in your spend levels to assess the trend. The takeaway here is that you should either explore another method, or test it by manually adjusting spend.
+
+Our fourth confusing shape, blending, is when you see two or more distinct trends in the data, or the data-set is blending distinct behaviors. This visual is an extreme example. The takeaway here is that your data is at too high of a level, and it needs to be separated into separate sub-channels or strategy levels. For example, this is common when search is aggregated at too high a level. You need to re-run the regression at a finer grain to assess a trend.
+
+And finally, there’s a cloud, where the data points are visually far apart and scattered. The takeaway is that you don’t have enough data at this level of detail to make a reasonable assessment. If you encounter this, you can aggregate your data up another level—for example, you can shift from daily spend to weekly spend—and then re-run the analysis.
+
+When we face situations where regressions aren’t feasible, as with our cloud or column shapes, another option is lift tests, such as the matched market or geography tests. Similar to how we would test for incrementality, we can use this approach to test less measurable channels like TV, radio, OOH, and others.
+
+To do these types of tests, you first need to choose markets that align with the important characteristics in your ideal customer profile and your existing market penetration. Then, you change the spend level between your control markets and your test markets to observe what the marginal impact is of that adjustment.
+
+Let’s take Stripe, the online payment processing product, as an example. Suppose Stripe is interested in determining the marginal returns associated with its investment in billboards. To test this, Stripe might identify three pairs of demographic marketing areas, or DMAs, with similar customer penetration. They would then increase their investment in billboards in two of the DMAs, while holding the other DMA constant. They could then compare how each market performed in the immediate aftermath, and adjust their overall investment in OOH across geographies based on those learnings. On the inverse, if Stripe’s hypothesis was relative to current spend, they might decrease investment and compare.
+
+There’s one primary benefit of lift tests. If the channel has evolved, competition has shifted, or your customer base has shifted, these tests provide a more up-to-date view of what you could expect from marginal performance than what your historical data can provide.
+
+However, there are also several drawbacks. First, lift tests require an extended timeline. They take time as you wait for the results to come back, so you can't run them as frequently. They also come with considerable opportunity costs, since you have to get the learnings by adjusting your own spend and message frequency. And for the less measurable channels, it's often hard enough to assess the impact from the channel, let alone the change in impact relative to the change in spend or frequency. It only provides a directional estimation of the marginal performance from decreasing your spend. And finally, lift tests also require significant scale.
+
+The last option for measuring marginal performance is live testing. Live testing is experimenting with different levels of investment in the absence of a holdout group. For example, many growth marketers will increase or decrease bids on paid touchpoints to see what happens, and if the incremental performance doesn’t justify, they’ll revert.
+
+There is one key benefit to this approach: accuracy. By gathering this data in real-time on your full customer base, you get an up-to-date, accurate look at the impact of your changes on your audience. Instead of spending time setting up a test, you’re just changing your strategy and monitoring the results. However, the drawback is high, since instead of experimenting on a small group of customers, you’re experimenting on all of them.
+
+Let’s use Shopify as an example, and imagine that they wanted to test the performance of their paid social channels. If Shopify decreases investments in LinkedIn ads, only to discover that it sees diminishing or negative returns from that decision, then they’ve lost out on customers and revenue. This risk goes both ways. If Shopify decided to increase investment in its Facebook ads, only to find that this leads to diminishing or negative returns, then they’ve wasted spend that they could have put to better use on another channel.
+
+Live testing works best on paid channels where you’re confident that the change in impact from one level of investment to another will not be prohibitively large, or when you’re time crunched and need to gather information on marginal performance as you go. However, we recommend testing in holdout groups whenever possible.
+
+Now you should be able to pick an approach to measuring marginal performance, based on how much effort you can put into measurement, as well as the level of accuracy you need. You can document this selection in the “Marginal Performance” tab of the Metrics and Measurement template(opens in a new tab). Don’t forget to include your rationale by answering these questions. First, what are the main benefits you’re hoping to get out of this particular method? And second, how will you mitigate the tradeoffs associated with this method?
+
+In the next lesson, we’ll walk through how to estimate marginal performance for lifecycle strategies.

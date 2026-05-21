@@ -1,0 +1,129 @@
+Defining Your Core Action & Reward
+----------------------------------
+.In the last lesson, we started to build out our lifecycle marketing strategic plan by defining our habit moment, aha moment, and setup moment. We also discussed how you can tie these qualitative moments to quantitative data using correlation analysis, and prioritize the moments by looking at user dropoff across the activation process.
+
+In this lesson, we’ll use our prioritized moment (from the last lesson) and organic habit loop (which we defined in Module 0) to determine whether we should use a manufactured or environment habit loop in our lifecycle strategy.
+
+Over the next few lessons, we’ll build out example loops for Slack, Instacart, Zoom, and Uber to bring these concepts to life.
+
+And you’ll be able to apply these concepts to your own product using the Strategy and Optimization template(opens in a new tab).
+
+Lifecycle strategies are aimed at retention, which consists of activation, engagement, and resurrection. These three concepts are directly related to the organic habit loop: activation is aimed at establishing the habit,engagement is aimed at deepening the habit, and resurrection is about re-establishing this habit.
+
+Therefore, the organic habit loop is the destination of your lifecycle strategies. To build strategies that establish and maintain that habit, you first need to understand your habit loops, as well as how the key moments affect those loops.
+
+The key moments—habit, aha, and setup—directly feed that organic habit loop during the activation process. In particular, the aha and setup moments can be dropoff points for users that lifecycle strategies can help address. Knowing where there’s the greatest need for lifecycle support will help you focus your strategies on improving retention through those moments so users can actually get to the organic habit loop.
+
+Your lifecycle strategy—consisting of manufactured and environment habit loops—is how you reinforce the key moments, and therefore, the organic habit loop, throughout the lifecycle of the user.
+
+Your manufactured and environment habit loops are the building blocks of your strategy, and getting these right is critical to effectively engaging and retaining your users. You can then pick and choose which loops you’ll use on certain user segments, or ramp up and down loops depending on where users are on the path toward retention. We walk through frameworks for customizing your strategies in the Audience Strategies bonus section for this module.
+
+Before we dive in, a note on ownership. Who owns what across product and growth marketing will vary company to company. But even in scenarios where growth marketing owns only a portion of the touchpoints driving manufactured and environment habit loops—like the messaging and some of the marketing channels—it’s critical to understand the broader whole to be effective at driving the pieces you own. Doing so ensures that the lifecycle strategies actually drive the impact that matters: outcomes in the growth model. It also becomes a mode of alignment across product and growth marketing. If these two teams have a mutual understanding of what customer behavior is most critical to elicit, prioritization and collaborative investments become substantially easier.
+
+The first step in building out our lifecycle strategy is to define the core action we want users to take, as well as the reward they’ll get for taking that action. If we look at the components of our manufactured and environment loops, these are actually the last two steps in the loop. We need to start with the end in mind to ensure that our lifecycle strategy is focused on driving a user action that ultimately feeds our key moments and our organic habit loop. This is true even if the core action and reward live within the product, and as such, are outside of a growth marketer’s scope.
+
+Let’s start by defining our core action. The core action is the action that shows that the product is solving the user’s problem. If your core action isn't solving a problem, then the user gets no reward from it. If this happens, then the next time the user experiences the problem, they’re not going to be motivated to return to your product.
+
+The core action your lifecycle strategy aims to drive can be one of three things. It can be the same action as the core action in your organic habit loop. Or it can be a more specific action that directly ties into the core action in your organic habit loop. It might also be a key moment that sets up your user to take the core action in your organic habit loop.Let’s walk through each of these.
+
+The first option is to simply use the same core action that you use in your organic habit loop. Consider a product like Lyft. For a rider, Lyft solves the problem of “I need to get somewhere.” That problem is solved by taking a ride. Lyft's core action in the organic habit loop would be a user taking a ride, rather than just logging into the app or searching for a ride. Lyft's lifecycle strategy should also be driving the core action of booking a ride.
+
+Or consider Netflix. Netflix solves the problem of “I'm bored and want some entertainment.” To solve that problem, a user watches a show or movie. It's not enough for them to just log in and browse available content. That isn't quite solving their problem. So Netflix would define their core action in the organic habit loop as actually watching something. And their lifecycle strategy should be geared toward building a habit around watching content.
+
+Keeping your core action the same is valuable because you know that your lifecycle strategy will directly drive the organic habit loop, as well as the growth outcomes associated with it. However, there are several scenarios in which the core action, as defined in your lifecycle strategy, requires a different approach.
+
+Sometimes, your organic habit loop might be focused on a very broad core action. This is typically the case when there are multiple actions that solve the user's problem. In this scenario, you would choose a more specific action that is most relevant in the context of your lifecycle strategy.
+
+Take Jira, an agile project management software, as an example. The core action they associate with retention is “visit Jira.” This is because there are multiple actions that add value, like creating an issue, commenting on an issue, or updating an issue.
+
+In scenarios like this, you should narrow your focus down to a more specific action that your strategy can directly impact. If Jira’s growth marketers tried to build a strategy that focused on getting users to “visit Jira,” the strategy itself would likely be too generic to compel a user to do anything meaningful when they enter the product. Jira's lifecycle strategy would be aimed at driving one of these specific actions, and not the generic “visit Jira.” Instead, growth marketers might choose to focus on something more specific, like “reply to comment” or “update the issue.” With a more specific action in mind, growth marketers can craft triggers that specifically nudge users toward a specific comment or issue that they want them to address.
+
+Our third scenario is where your user may not be fully set up to take the core action. In this scenario, the lifecycle strategy has to drive actions that set users up to perform the core action in the future. This is a scenario you can identify when tracking user retention across your key moments. If you see a steep dropoff before your setup or aha moment, then the core action in your lifecycle strategy should focus on getting users to those moments.
+
+For instance, the core action for Grubhub is “placing an order.” Let’s say that Grubhub’s growth marketers notice that many users will add one or two items to their cart, but not complete the order. This is an example of users getting stuck prior to the habit moment; because they don’t place an order, they don’t get to experience the “reward” of eating or drinking what they ordered, and therefore don’t complete the organic habit loop.
+
+- Through user research, Grubhub’s growth marketers find that to place an order, users need to have enough items added to their cart to justify the delivery fees. If their cart has only one or two items, they won't be placing an order. In this case, the growth marketers might instead focus on building lifecycle strategies that get users to add more items to their cart. “Adding to cart” then becomes the core action, because it is a key prerequisite for the organic habit loop’s core action of “placing an order.”
+
+It is possible to develop strategies around several different core actions that impact your key moments and organic habit loop in different ways, and for large-scale companies, you’ll likely want to have different lifecycle strategies focused on each of these actions. But for early-stage companies with limited resources, focus your core action on your prioritized key moment from the prior lesson.
+
+- Here’s how growth marketers at Slack, Instacart, Zoom, and Uber might define their core action. For Slack, it might be “read a message.” For Instacart, it might be “place an order.” For Zoom, it might be “use Zoom to host a meeting.” And for Uber, it might be “use Uber to get to a destination.”
+
+- Now you can add your core action to the Strategy and Optimization template(opens in a new tab). Just as we did with key moments, identify the key stakeholders that need to review or provide input on this action. In particular, product is likely a cross-functional partner who needs to weigh in here. Bring this core action to them and ask, “Does this core action align with or conflict with your definition of the product’s value prop or with actions you’re trying to drive in product?”
+
+Next, let's talk about rewards. Rewards are the value users get when they take the core action. When users get some value and reward by taking the core action, they are more likely to think about and use your product the next time the problem and organic trigger occurs.
+
+When using lifecycle strategies to establish the organic habit, you need to recognize what these rewards are and remind users of them. The more users get rewarded, the more likely they are to remember your product and return to it when they experience the organic trigger. To build rewards into your lifecycle strategy, you need to first understand the implicit rewards, and then reinforce or remind users explicitly through the product experience and marketing.
+
+Your implicit rewards are informed by the “why” in your use case map, which we built out in Module 0.
+
+To understand what rewards your users get, we'll look at the two parts of the “why”: the core motivations and differentiators.
+
+The core motivation is the underlying value that users are getting by taking the core action. Core motivations fall into three categories, based on how your product solves the problem: personal, financial, and social.
+
+For instance, the core motivation for an Instagram user is social. They get recognition and a feeling of connection when they browse the feed or post.
+
+Differentiators, meanwhile, are the ways in which your product is different from the alternatives. These are the additional benefits that users get when they take the core action.
+
+Amazon, for instance, is famous for their differentiation on wide selection, speed, and competitive pricing.
+
+Let's look at a few examples of these implicit rewards and how they're informed by core motivations. Users use Calendly to schedule meetings because they want to save time. So when a user takes the core action and sets up a meeting through Calendly, their reward is personal—time saved by avoiding the hassle of coordinating schedules.
+
+Next, let’s look at Airbnb. The “why” for Airbnb hosts is financial: they want to earn more money. When hosts take the core action of renting their property through Airbnb, their reward is financial —making money in a fast and easy way. So they’re incentivized to continue to list and rent their property through Airbnb.
+
+Let’s take Instagram as another example. Users use Instagram for social reasons: they want to get recognition and validation from their network on the app. When they take the core action of browsing the feed, they're getting rewarded with social connection. Then, the next time a user is bored or craving social connection, they'll remember Instagram and come back to browse their feed.
+
+If your product isn't creating that implicit value, then no amount of lifecycle marketing will reinforce the organic habit loop. Take a product like Miro, the online collaborative whiteboard. Users create and collaborate on Miro whiteboards because it allows them to communicate their ideas more easily, and save time as a result. If, on the other hand, Miro was so challenging to use that it didn't save time for users, they would be unlikely to come back and use it again, even if they're prompted through lifecycle marketing triggers. Miro would need to first fix their product and user experience before building a lifecycle strategy that reinforces that experience.
+
+Let’s build out this next part of the loop for Slack, Instacart, Zoom, and Uber. Slack users' core motivation is personal. Users save time, and get work done more efficiently, by communicating via Slack. They also feel a social connection with the people they're communicating with. So that's the implicit reward they get when they take the core action.
+
+The core motivation for Instacart is personal: users want to save time. When a user orders groceries through Instacart, they save the time it takes to get to a store, shop, stand in line, check out, and get home. So that's the reward users get—personal value in the form of time saved.
+
+The “why” for Zoom is personal. Users save time, and gain a high quality video and audio experience, when they host a meeting via Zoom. Zoom's organic rewards are very tangible. Each minute of the video call reinforces the fact that this is a high-quality video and audio experience.
+
+And last, riders use Uber because it saves them time on public transportation, and it’s often cheaper than a taxi. When a rider has a smooth experience with Uber, which includes a short wait time and an on-time arrival at their destination, they're getting the implicit rewards of time and money saved.
+
+You can add in your product’s implicit rewards to the Strategy and Optimization template(opens in a new tab). This is a component that will benefit from product’s review and input.
+
+While you need your product to provide that implicit value to the user, relying solely on the product and user experience to establish an organic habit isn't always effective in reinforcing the organic habit loop. Some rewards are intangible, or not apparent when users take the core action. That's why you have to explicitly remind users of these rewards. Responsibility for these explicit reminders can live with growth marketing, product, or both.
+
+Take Gusto, the payroll management platform. Since Gusto has built a great product experience, business owners who use Gusto to process payroll get the reward of time saved. However, that isn't always obvious to the business owner. So to reinforce that reward, Gusto explicitly calls it out with an email reminding them how much time they saved by using the product.
+
+There are three types of explicit rewards that are commonly used in products: extrinsic rewards, intrinsic rewards, and social rewards.
+
+Extrinsic rewards remind users of the tangible gains they received from performing the core action. The most common extrinsic rewards involve saving time, gaining money, and getting information. For instance, Zapier sends out weekly emails reminding you of how much time you've saved by using their products, and how much you've automated by setting up the different zaps. Another example is Uber. When an Uber driver completes a certain number of rides, they get a bonus, or financial reward.
+
+- The second category of rewards is intrinsic. These are intangible benefits that make a user feel good internally. Common examples are completion—like reaching inbox zero, mastery, or joy. Intrinsic rewards don't provide anything quantifiable, but they give users a burst of dopamine. One example is a Zynga [ZING-GUH] game where users level up as they play more. Zynga reinforces the feeling of mastery with the message “You Leveled Up!” Another is Help Scout, the customer support tool. When a user reaches inbox zero on customer support tickets, they get the message “You and the team just put on quite a show.”
+
+The third type is social rewards. These are reminders of the social connection a user experiences with the product. The three common types are recognition, connection, or beating competition. For example, when a user leaves a review on Yelp, they get social rewards from other people telling them that their review was useful, funny, or even cool. Another example is Instagram. When a user posts a Story on Instagram, they can see how many people have viewed their post. This is a social reward, where users are getting confirmation and recognition.
+
+Let’s apply this to our Slack, Instacart, Zoom, and Uber loops. Slack's notification strategies embed a couple of explicit rewards. For instance, when you see that red notification badge disappear, you feel a sense of completion.
+
+Instacart explicitly reinforces the time saving reward in a couple of ways. The live status update on the order reminds users how much time they've saved by not going to the grocery store. And when users visit their order history, they can see how much time they saved by buying groceries through Instacart.
+
+Since the implicit rewards are so tangible for Zoom, each minute of the video call reinforces the fact that this is a high-quality video and audio experience. If Zoom's product experience wasn't delivering that value, then no amount of explicit reinforcement would work. Users would be so turned off that they'd never return to the product. So Zoom focuses on delivering very strong implicit rewards, and not on reinforcing with explicit rewards.
+
+And last, let’s talk about Uber. One way that Uber reinforces this implicit reward is with a loyalty program. With each ride a user takes, they earn rewards which they can redeem against future rides. This reminds them that they are gaining something by taking a ride, and particularly reinforces the implicit financial reward.
+
+Now you can add ideas for explicit reward reinforcement to your Strategy and Optimization template,(opens in a new tab) along with the stakeholders responsible for owning these reinforcements. Use this in conversations with product counterparts to determine the best way to reinforce your implicit reward with users.
+
+So, now we have the final two pieces of our lifecycle strategy loops completed. The next step is determining what the earlier steps in our loops look like. You have two options: build a manufactured habit loop or build an environment habit loop. We introduced the concept of manufactured and environment triggers in the Growth Marketing Foundations section in Module 0, and how those triggers can restart habit loops. Those triggers split the types of loops into either a manufactured or environment loop.
+
+For manufactured loops, the trigger step in the original organic habit loop becomes the manufactured trigger and delivery—that is, the channel, messaging, and destination you use to connect the user to the product.
+
+For environment loops, the trigger step becomes the organic trigger and the environment trigger. Which one you use depends on the organic trigger and your ability to influence it.
+
+Manufactured habit loops are lifecycle strategies that use manufactured triggers to reinforce the organic habit loop. Manufactured loops are one of the most effective and least expensive strategies to reinforce the habit loop. However, not all products can influence or time the organic trigger. When you can't influence or time the organic trigger for your product, the manufactured triggers will not drive the core action and reinforce the habit. Users will hit a stage of channel fatigue, and tune out these manufactured strategies.
+
+Let’s take the Zoom loop we’re building out as an example. The organic trigger for Zoom is “I need a simple and reliable way to host a meeting remotely.” This trigger requires the user to have an upcoming meeting that they need to host remotely. Sending well-crafted ads to users when they don’t have an upcoming meeting won’t lead them to create a virtual meeting using Zoom for no reason. On the flip side, too many of these touchpoints will lead the user to ignore them, or even to use an alternative hosting tool when they do need to host a meeting. This doesn’t mean Zoom can’t make use of manufactured triggers to drive other important actions in the growth model—say, upgrading to a paid subscription—but for the core action in the organic habit loop, they’ll need to look to environmental triggers.
+
+Uber is another good example of a product where influencing the organic trigger is difficult. The core action is using Uber to get to a destination, but that requires that users have somewhere they need to go. Uber can use data on customer behavior to try to predict where and when a manufactured trigger may be helpful, but overuse of these touchpoints will lead the user to tune them out. A much more effective approach is to meet the user where they are already experiencing the trigger of “I need to go somewhere,” and looking for a way to solve it.
+
+In these cases, we need to think about other strategies to establish the habit, like environment habit loops. Environment habit loops are a lifecycle strategy that involves placing cues or triggers in the places and products—that is, the environments—where users experience the problem organically. These visual cues trigger the user to take the core action, reinforcing the habit loop.
+
+Let’s take Calendly as an example. Calendly’s core action is scheduling a meeting, which requires there to be a meeting that the user needs to schedule. Calendly’s growth marketers might have suggested setting up a Slack integration that makes Calendly easy to access and use whenever the need for a meeting organically comes up; the user simply has to type “/Calendly” to share their availability with someone they are chatting with in Slack.
+
+Environment loop strategies tend to be a lot more expensive than manufactured loop strategies to reinforce habits. Teams have to invest money and effort in building integrations, buying ads, or forming strategic partnerships. But depending on your product and your ability to influence its organic trigger, environment loops may be the best approach to bring the user in when they’re already experiencing the trigger.
+
+Now, you can select which type of lifecycle strategy you will build out and document it in your Strategy and Optimization template(opens in a new tab).
+
+In the next two lessons, we’ll walk through how to build out the rest of our lifecycle loops.

@@ -1,0 +1,43 @@
+For marketing leaders to manage their team’s work effectively, they need to proactively plan for the upcoming year, triage unexpected work that comes in, and set up an effective operating rhythm.
+
+Marketing teams have limited capacity. We can visualize the types of work they need to accomplish this way: proactive work, related to major goals and strategic initiatives that get prioritized during regular planning cycles, is like rocks. These are big chunks of work that will get us closer to reaching the outcomes we care about. Reactive work, on the other hand, is like sand. These are the new ideas and requests that happen day in, day out, outside of regular planning cycles. As marketing leaders, we have to determine what rocks and sand go into the jar, and prevent the jar from overflowing.
+
+To manage proactive work, any leader needs a strong goal-setting system, and OKRs are our tool of choice for marketing leaders. There are five best practices for getting OKRs right. First, they need to be connected to North Star metrics, or the primary outcome metrics your marketing strategy needs to drive. OKRs should also have realistic stretch targets, to encourage innovation and evolution within the constraints of reality. They should be mapped directly to every team within your marketing org, complemented with project milestones, and revisited and updated regularly. The Reforge OKR Tracker Template is a standardized, centralized template that you can adapt for your context and return to consistently over time.
+
+OKRs help manage proactive work, but marketing leaders are bound to get inbound, reactive work requests too. This work should be triaged into one of three buckets: do, explore, and don’t do.
+
+Work that you triage into the “do” bucket should have a comparatively higher return on investment, a short cycle to completion, or it should complement your existing capabilities. The throughline for each of these characteristics is confidence. When you feel high conviction in any of these things, put it in the “do” bucket.
+
+If you have reason to believe the work is high impact, but low confidence in that hypothesis, it goes in the “explore” bucket temporarily. If you can gather confidence in the initiative’s impact through testing, and it’s possible to deliver it in a relevant timeframe, then move it into the “do” bucket.
+
+Low-impact work that doesn’t drive a North Star outcome or have a strong return on investment should go in the “don’t do” bucket.
+
+Saying no can be challenging. To do it in a way that protects both your team’s capacity and your relationships with other stakeholders, follow the CARE Framework. Contextualize the request within your org’s priorities, anchor the conversation in your decision and rationale, recommend an alternative if possible, and don’t forget to empathize.
+
+And remember that not all “urgent” requests are actually urgent. Urgent work addresses an immediate problem or event that, if left unresolved, would drive significant negative business impact, risk your OKRs, or cause the business to miss out on significant upside. If it’s not really urgent, it shouldn’t be prioritized over other things.
+
+Once you’ve planned and triaged work for your team, the next step is executing it. Operating rhythms are the communication methods your company uses to get work done. We created the Marketing Operating Rhythm Guide to help marketing leaders determine effective communication touchpoints.
+
+The guide outlines three key components of your rhythm: the key purposes of each touchpoint, how often touchpoints should occur, and who should be in attendance.
+
+There are seven key purposes to orient your touchpoints around: metrics and milestone reviews, major initiative check-ins, strategy reviews, cross-functional check-ins, OKR planning, budgeting, and staffing strategy. These purposes are categorized based on level of frequency and senior stakeholder involvement.
+
+Frequency level and senior involvement are inversely related. In other words, the more frequently a touchpoint needs to happen, the less involved senior stakeholders need to be in that touchpoint—and vice versa.
+
+Common high-frequency touchpoints include metrics and milestone reviews, and major initiative check-ins. The operational metrics and milestones discussed in these touchpoints will eventually feed strategic decisions. Strategy reviews and cross-functional check-ins have moderate senior involvement. These touchpoints are for reviewing progress against OKRs and North Star metrics, celebrating wins, and determining strategic priorities and changes. OKR planning, budgeting, and staffing strategy meetings are examples of low-frequency touchpoints.
+
+Even in the most harmonious operating rhythms, blockers, challenges, and crises can pop up at any time. The key is getting ahead of those rainy days by proactively identifying issues as they emerge. To put it plainly, the bulk of your team’s live meeting time should be spent on issue resolution.
+
+Prioritize issue identification by implementing these best practices for encouraging a culture of healthy skepticism, confident escalation, and team problem solving. This will adequately prepare you and your team to effectively deliver your strategy despite obstacles.
+
+Finally, all great rhythms need to be adjusted. There are some key signals that it may be time to add new touchpoints to or remove touchpoints from your operating rhythm.
+
+Remember that not all touchpoints need to be live meetings, and not all live meetings need to be ongoing forever.
+
+When it comes to the big question of live meetings versus asynchronous touchpoints, we recommend choosing the lowest friction channel that still provides actionability, accountability, and urgency.
+
+Add an additional touchpoint if you start to notice gaps in information flow, or friction in the form of delays or blockers.
+
+If engagement is low or you’re repeatedly canceling meetings, it’s best to remove touchpoints. Your options include eliminating the touchpoint altogether, bundling it with other meetings, reducing your involvement, replacing the meeting with an asynchronous update, or phasing out your involvement over time.
+
+With a structured system for planning proactive initiatives, triaging reactive work, and communicating with your team, you’ll be set up to manage marketing work that drives strong business outcomes.

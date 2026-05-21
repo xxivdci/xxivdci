@@ -1,0 +1,129 @@
+Use Case Maps
+-------------
+.Many growth marketers have an understanding of their target user or an ideal customer profile (ICP) that focuses their efforts on the audiences to go after and gives context on why they would use the product.
+
+This level of understanding provides enough detail to find the target user or ICP in their channel based on demographic information, interests, and other characteristics, and reach them with messaging that will resonate. When you're a growth marketer with a focus on one channel or strategy, having an understanding of the ideal customer, or target user, and a deep expertise in your channel provides enough information to work effectively.
+
+However, as you move into a growth marketing role with a broader scope, you'll need more breadth in your understanding of the customer and user to be effective. Instead of finding the user in a specific channel, growth marketers need to determine whether target users or ideal customers even live in that channel, and how their engagement there compares with the frequency of the problem the product solves.
+
+Growth marketers also need to connect their work to the priorities of the broader business. This means knowing how to globally optimize a growth marketing strategy that reaches all customers, rather than just knowing how to locally optimize to reach a specific customer profile or target user segment on one channel.
+
+So when we’re trying to develop customer and user understanding as a growth marketer, we want to start with the use case for the product as the anchor, not the targetable segments or ideal customer profiles.
+
+We want to start with the use case as the anchor because most tech products are built to solve specific problems for specific people. When we build our understanding around the use case first, we have a better framing to broaden our understanding of the user and customer and identify how changes in the product result in changes to our growth marketing strategy.
+
+For example, let's consider a company like Ancestry. Ancestry has a Family Tree subscription product that helps users build a family tree and search for their relatives and ancestors. They also have a DNA kit product that estimates genetic ethnicity and provides Health Insights.
+
+At face value, the ideal customer or target user for these two products could look similar, and you could try to replicate the same strategy you use for Family Tree for Health Insights.
+
+- However, the use case for these products is ultimately very different. One provides a historical discovery experience, while the other generates health insights quickly and at a reasonable price. When we anchor on the use case, it’s easier to see these differences from the start and increase our chances for success. According to Mark Fiske, former VP of Marketing at Ancestry, “DNA and family history were ultimately two different use cases. When we launched DNA, we really needed a different messaging strategy, different channel mix, and different target audience to be successful.”
+
+We can determine these different approaches by using the Reforge Use Case Map. The use case map has seven fields. In the first step, we need to understand what problem our product solves in the words of our users.
+
+The problem starts to inform what our use case is, or the job to be done with the product.
+
+Next, we need to determine what alternatives exist for solving their problem.
+
+Then, we need to understand why a user or customer chooses your product to solve their problem.
+
+Our fourth step is answering the question, who faces that problem?  The answer here is often your ideal customer profile or target user.
+
+- Once we’ve identified this target user, we can ask, “How frequently do they experience the problem?”
+
+- And finally, “How much time do they spend considering solutions?”
+
+The seven fields of the Reforge Use Case Map expand our understanding of the natural usage behaviors of our target users and customers. We'll use our understanding of the natural behaviors to inform how we nurture those behaviors with our growth marketing strategy.
+
+As Brittany Bingham says, “Ultimately, your growth marketing strategy is the way you nurture behaviors and interests in your target customer.” When we have a strong understanding of the nature of our ideal customer, based on the components of the Use Case Map, we can build a strong “nurture”-based growth marketing strategy.
+
+The details in the Use Case Map can ultimately influence things like channel selection, or where you go to find people who face the problems your product solves; targeting, or what levers you need in order to find people with your use case on different channels; messaging, or what messages and creative assets will resonate with them; and metrics, or the metrics that measure meaningful behaviors.
+
+Some growth marketers are deeply familiar with parts of the use case map—they generally know about the problem their product solves and their product’s competitors. But they tend to rely too heavily on those specific areas to define their target audience.
+
+The Use Case Map provides a broader set of key components like frequency and consideration time.
+
+And it will give you a more holistic view of your audience, which can more effectively inform your growth marketing strategy.
+
+Use Case Maps are the connective tissue between Growth Marketing and Product. Without them, marketing efforts tend to be skewed towards personas, and how these personas behave outside of the product, and not enough about what problem the product is actually solving for this persona. Meanwhile, Product will lean more into the problem the product solves for, totally separated from who that person is. Use case maps bridge this divide.
+
+Let’s fill out our use case map by discussing what you should be looking for when defining the first four fields: the problems, use cases, alternatives, and the “why” for your product.
+
+We’ll start with the problem, which should simply capture the key challenge people face in their lives that your product addresses or solves. When you’re trying to broaden your understanding of the user or customer, you want to get a sense for the macro-problem, any sub-problems, and the product use case that aligns to these problems. You should express the problem in the words of your users, who are the people who actually experience this problem firsthand.
+
+With this information in mind, you can then turn to the seventh field of the Reforge Use Case Map: defining your use cases as the ways in which your products and features solve user problems. For example, a product like Credit Karma has two use cases that you would want to use as an anchor: “build my credit” and “find a new financial product.” You would fill out the rest of the use case map very differently by anchoring on these two use cases.
+
+Alternatives should capture how users will solve their problems if they don’t use your product. This field shouldn’t only focus on competitors. It should contain the full spectrum of options that your users can choose from. There are two important reasons for this.
+
+The first is that alternatives provide a wider perspective to inform product differentiation. Especially when you’re in a new category, there are typically more alternatives than competitors out there for your product. Your users or customers likely resonate with an alternative more than a competitor.
+
+And the second reason is that looking at alternatives better informs other elements of the use case map, like why someone chooses the product, their frequency of experiencing the problem, and how long they spend considering other solutions.
+
+The “why” component should answer: “Why does this user choose our product over the alternatives?” It should capture the reason or motivation to use your product. The “why” can be personal utility, financial benefit, social benefit (such as recognition or status), or any number of motivating factors. It should also include how your product is different from the alternatives in specific terms, not just that the product is better or higher quality.
+
+- Let’s walk through an example of what your problems, use cases, and alternatives could be by taking a look at Figma, a B2B SaaS product. Figma is a fast-growing collaborative design tool that has surpassed more than a million signups. For its users, Figma is solving the macro problem of: “I need to collaborate on visual design.”
+
+Within that macro problem, there are a few different sub-problems that someone might use Figma to solve, including: "I have a new design project I want to collaborate on with a few other people." "I have a small design team and a product team that need to collaborate on a variety of design projects.”Or, "I have a larger design and product team that needs to collaborate in a secure way using a robust design system.” It’s important to make these kinds of distinctions early, because when we look at the channels, messaging, and creative strategies, we’ll want to consider the differences in natural behavior for each use case, or sub-problem.
+
+These three problems are reflected in the three sub-use cases for their product. Figma has a Starter plan for users who need input on visuals from one to two people. They also offer a Professional plan, for users who need to create and collaborate on high-quality visuals with a few team members. And finally, they have an Organization plan, for users in larger organizations who need design software that's collaborative and secure.
+
+Anchoring on these three use cases will produce very different results as we fill out the rest of the use case map.
+
+The alternatives for the Starter use case would be things like sending designs back and forth over email or Slack threads, or doing in-person design review and feedback sessions. It's the same for the Professional use case, where they might use a competitor product like InVision While for the Organization use case, they might use more sophisticated alternatives like Adobe XD, Sketch, or a fixed design doc with annotations.
+
+Once you have your problems, use cases, and alternatives defined, you can turn your attention to defining your “why.” For Figma’s Starter use case, the motivation for users is personal, they simply have a desire to save time and have more flexibility over collaboration. Figma’s primary differentiator in this case is that it's easy to collaborate and give feedback in real time. For the Professional use case, the motivation is also personal, and it’s once again centered around saving time and having more flexibility. Figma’s main differentiator here is that it's easier to collaborate with a bigger team. And for the Organization use case, we see that motivation is personal once again. Figma’s main differentiator here is its pay-per-editor pricing, which makes it less expensive than other software tools that have enterprise features like SSO analytics and design systems.
+
+Now that the first four components of the Use Case Map are defined, let’s dig into how to get your ideal customer or target user profile right. We’ll use these two terms interchangeably for B2B and B2C, and your use case map will work for either one.
+
+When we’re trying to understand the ideal customer or target user, we want to answer the question, “Who has the problem our product solves?” It can be tempting to take a channel-first approach to answering this question, since marketers often familiarize themselves with the customers who show up on a specific channel. Instead, we should reflect on the problems and use cases we’ve identified, and back into a more holistic view of the target user from there.
+
+So if we consider our Figma example, each use case has a slightly different ideal customer profile. Figma’s Starter plan caters to the individual designer or freelance designer, while their Professional use case is targeted at the lead of a small design team and the organizational plan is aimed at the lead of a larger design organization in a company of 50+ employees.
+
+Building this profile informs what channels we run on, the targeting we use on those channels, the images we use in creative assets, and the value proposition we emphasize in our messaging. The ideal customer profile should not be confused with a persona. A persona is an anthropomorphized story that makes your customer profile feel real to you or the team.
+
+For example, our Figma persona could be Michael, a designer who collaborates on content visuals with his remote team. Michael values transparency, speed, and quality design. When he’s done with work, he enjoys finding inspiration for his hobbies like photography and wooden spoons on Pinterest and niche blogs. The persona is helpful for painting a picture of your ideal customer, their values, and their media consumption. But still, we need a defined view of a demographic, specific interests, or behaviors that we can look for in our data or in channel targeting.
+
+And the details matter. Two products can have the same use case, but for very different customer profiles. For example, consider Hubspot vs. Marketo. Both have a similar use case of email automation, but for very different customer profiles. Hubspot is for small-to-medium businesses, while Marketo is for large enterprises. Marketers would adjust their messaging, value proposition, and audience strategies based on which profile is most relevant for the product.
+
+As a part of defining your ideal customer profile or target user, you should also define who you don’t want to target. We call these anti-customer or anti-user profiles. The anti-customer is someone who doesn't have that problem that we're solving for.
+
+Defining the anti-customer clarifies and simplifies the ideal customer profile by providing contrast.
+
+It also helps the team align better around the product. Let’s say there are customer profiles who might complete an early step in the activation funnel. If these users are ultimately going to find that the product isn’t built to solve their problems, then acquiring or engaging them is going to cause us other, bigger problems down the line.
+
+An example of this could be with HubSpot Sales Professional. This is a time-saving tool for sales professionals. It helps them close more deals by letting them track emails, see who opens and clicks on them, schedule emails in the future, and automate certain sales activities. The product is built for a very specific ideal customer: a Sales Rep.There are a few anti-customer profiles that might engage with our message in our channels, but whom we’ll ultimately struggle to activate and retain because the product isn’t built for them. One of these might be a Sales ops person, who wants full control and customization over all of the different tool sets. Another would be enterprise teams, as they’ll have problems around security and integrations with existing systems. And a third would be Individual small business owners, who have limited budget and usage.
+
+Compare that to an example like Pinterest, where they don't actually have an anti-persona. This is kind of a rarity, but it makes sense. For a B2C product where we're targeting almost everybody in the world, defining anti-personas isn't really a useful exercise. This is really only true for certain B2C products like Pinterest, Facebook, Snapchat, WhatsApp, and a few others that leverage data to be relevant to potentially anyone.
+
+Returning to our Figma example, we know that Figma caters to designers at small, medium, and large companies using different offerings.  An anti-user might be employees at these tech companies who don’t sit on the Product team, such as individuals in Business Operations or Marketing. A platform intended to be easy-to-use for Business Operations or Marketing teams would optimize for entirely different things than. a platform built specifically for designers.
+
+- Next, let’s talk about frequency. Here, we want to answer the question, “How often do users have this problem?”
+
+We can answer this by thinking about how often the user or customer leverages the alternative for their problem. It's critical to understand problem frequency because this will inform when and how often we need to reach our target audience to effectively drive growth.
+
+In Figma’s case, designers leverage alternatives, such as design review and feedback sessions, on a weekly basis.
+
+- Finally, let's talk about consideration time. Here, we want to ask the question, "For people who have this problem, how long does it take them to decide how to solve it?"
+
+For Figma’s Starter use case, we first want to look at the problem, which is “I need input from one or two people on visuals I’m creating.” To solve this problem, ideal customers might consider solutions other than the alternative for one to two weeks. Individual designers often move through projects quickly and can easily move between tools when they work on a project-by-project basis. They don’t have to get approvals to switch systems.
+
+It’s a different story for the Professional and Organization use cases, where designers are likely using the tool across multiple projects. They probably have established processes and systems in place with their existing alternatives, so they might have a longer consideration window before they’re willing to make a decision on a new design software. In addition, it might take the designer a few weeks to identify their problem, investigate other solutions, and get approval from management before they decide to solve their problem in a new way. Let’s say this takes two to three weeks for professionals, and two to three months for organizations.
+
+Let's look again at Pinterest. One use case for Pinterest is browsing different interests. This solves the simple, yet common user problem: “I’m bored.” When someone experiences boredom again, it’s not very hard to get them to consider an alternative solution to that problem. What's another five minutes to explore a new platform?
+
+However, Pinterest also has another use case around planning projects. This use case looks different. Once someone has spent time evaluating different project planning solutions, it's harder to shift them to another solution.
+
+This is similar to our Figma example. An independent designer who has invested one to two weeks in evaluating alternatives will be more open to a new tool than a leader of a larger design team in a big company who has investigated solutions for three to four months.
+
+Consideration time becomes especially important for us to consider in our media management strategies. We're willing to pay more for users and customers who are early in their consideration window, because they are the most open to alternatives. So we can adapt our approach by bidding more on them, spending to reach them more frequently, or spending on more influential touchpoints to reach them.
+
+When a problem has a longer natural frequency, meaning it doesn’t occur very often, it’s more important for us as marketers to have established a relationship before a user or customer enters the consideration window.
+
+This helps ensure that you have the best chance of converting them once they reach the consideration window. If you don’t establish a prior relationship, the ceiling on how much impact you can have is very, very limited.
+
+For example, companies like Zillow and Glassdoor work to establish relationships with their customers by leveraging their data to develop interesting content and engage with them earlier. This includes things like the Zillow Market Trends reports or the Glassdoor Best Places to Work report.
+
+We’ve now walked through all of the components of a use case map. We’ve included a template(opens in a new tab) for you to fill out in the course materials, along with completed examples for Credit Karma, SurveyMonkey, FanDuel, Zillow, and Blue Bottle Coffee.
+
+So now we’ve developed a deep understanding of our users’ natural behavior by fleshing out a use case map. As mentioned earlier, we’ll use the fields in the use case map to inform our growth marketing strategy. Our use cases also inform the other pieces of our foundation, like our growth model.
+
+In the next lesson, we're going to talk about the growth model, and flesh out how your business grows.

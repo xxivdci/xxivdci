@@ -1,0 +1,25 @@
+Controlled experiments are the most scientific way to establish causality. A controlled experiment is a scientific test done under controlled conditions, meaning that only certain elements are changed, while all others are kept constant. This is done to reduce the potential for bias or error in the results. It also helps to ensure that any changes in the results are due only to the elements that were changed.
+
+In marketing we use controlled experiments to test the effectiveness or efficiency of a channel or a campaign. While experimentation has become a standard practice in product and growth teams, the same can't be said about marketing experiments. We think this is a missed opportunity.
+
+Incrementality testing is a marketing specific term for controlled experiments.
+
+Generally, we see five common types of hypotheses in marketing experimentation:
+
+Increasing or decreasing spend on a specific channel
+
+Investing in a completely new channel
+
+Testing a new campaign (creative, audience)
+
+Testing a new bidding strategy
+
+Testing a new price/offer
+
+It’s important to remember that incrementality testing is not truly controlled experimentation. Here’s why. In marketing, it’s nearly impossible to split your audience into comparable control and test buckets like in controlled experimentation because you don’t own the surface you’re experimenting on (e.g. LinkedIn or Snapchat). This is where data science comes in to create somewhat comparable buckets (e.g. using Geographical regions) and apply statistical methods to compare the differences in those buckets over time.
+
+It’s important to remember that incrementality testing provides point in time results which means it’s only valid for the time period you ran it for. This increases the burden on your team if this is the sole methodology you’re following.
+
+Common Mistake
+
+Incrementality testing requires lots of preparation to develop the hypothesis, find practical but correct ways to split your audience, and aiming for a high enough effect to be valid. Just getting started without sufficient prep leads to wasted money and time.

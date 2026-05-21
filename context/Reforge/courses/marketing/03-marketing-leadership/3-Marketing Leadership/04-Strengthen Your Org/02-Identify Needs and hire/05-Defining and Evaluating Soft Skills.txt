@@ -1,0 +1,73 @@
+Soft skills are the grain that tips the scale between a good hire, and the right hire. Candidates might have the right technical skillset to do the work, but might not be right for your marketing org or company based on how the work needs to get done.
+
+In this lesson, we’ll define soft skills and how you can evaluate them in your hiring process.
+
+When we say “soft skills,” we aren’t talking about “cultural fit.” Forbes Council Member Dr. Sangeeta Gupta defines cultural fit as “the alignment between an individual’s beliefs, attitudes and background and the organizational culture — its values, work environment and customs.” In the Forbes article “Why Hiring For Cultural Fit Can Derail Your DEI Efforts — And What To Do Instead,” she goes on to explain why cultural fit attributes like “likeability” can be problematic. It’s hard to come up with an objective definition for these attributes, and in the absence of a standard definition, hiring managers and interviewers will apply their own. This can lead people to prefer candidates who have similar professional, demographic, or socioeconomic backgrounds to themselves, instead of objectively evaluating candidates on attributes that will actually matter for the role.
+
+Talent management platform ClearCompany says, “There is no academic research showing that using culture-fit criteria results in better performance or job satisfaction for employees.” At worst, hiring for cultural fit can lead to discriminatory hiring that harms groups that are underrepresented at your company today.
+
+So, when we say “soft skills,” we are not talking about the undefined aspects of a candidate that make them “likable.” Soft skills are actually attributes that can be clearly defined, and should tie to the constraints that will impact the day-to-day work that needs to be done in the new role.
+
+Soft skills are the attributes required to work within the cultural, operational, and technological constraints of your org. Let’s dive into each type of constraint to paint a clearer picture.
+
+The first is cultural constraints. The team or company’s culture has an impact on the ways in which people work.
+
+For example, if your company has a flat, transparent culture, it might be acceptable or even encouraged for a marketer to raise challenges when working with product in a live check-in, and brainstorm a solution live. But at other companies, this might be seen as confrontational, and might catch your counterparts off guard. A more acceptable approach at this type of company might be to surface the issue with someone more senior on your team, and come up with a solution to address the problem before asking product counterparts to meet with you.
+
+A marketer who is comfortable with direct communication and good at thinking on their feet might excel in the first culture, while a marketer who is more accustomed to thinking strategically and is sensitive to company politics would excel in the second.
+
+It’s possible for candidates to learn how to excel in both environments, but you want to gather at least some conviction that the marketer can adapt to the cultural norms at your company before bringing them on full-time.
+
+The second bucket is operational and technology constraints. Simply put, this is how things get done in your org. Can this person do their work well when it requires following a different process, working with a different set of stakeholders, or making do with different martech—or no martech at all?
+
+Stephanie remembers operational constraints playing a role in the success of a new hire at FanDuel. From a competency perspective, the candidate spiked in all the right areas.
+
+But they came from a much smaller company, where they had easy access to technical support to run quick experiments.
+
+FanDuel, however, was a much larger company with multiple engineering squads, and running even the smallest experiments required navigating the different teams, submitting a formal request, and getting prioritized.
+
+This led to frustration on both sides. The new hire was frustrated they couldn’t move as quickly as they were used to, and the product and engineering teams were frustrated with the demands for rapid turnaround amidst all of the other work they needed to tackle. Stephanie says, “We found someone who was really successful at doing the work we needed at a much smaller company, but we didn’t gauge how successful or happy this person would be doing that work in a different environment.”
+
+So before you can define which soft skills are required for a role, you first need to define the cultural, operational, and technology constraints that exist on your team and at your company.
+
+Identifying cultural constraints is all about understanding how people on your team and cross-functional stakeholders work together to get things done. From there, you can pinpoint the skills needed to be effective in those situations. Reflect on questions like: How do we resolve conflicts or escalate issues? How do we make decisions on this team? How do we check in on work progress on this team? What skills does someone need to effectively do this?
+
+Let’s think about a company with a flat culture again. Imagine your team encourages live problem-solving with relevant stakeholders as soon as issues are identified. Someone who excels in situations like this needs to be proactive, and able to speak up as soon as they notice or anticipate a challenge. They also need to be adaptable, and willing to compromise or make adjustments to their work or process to resolve the issue and move forward.
+
+Identifying operational and technology constraints is about pinpointing the realities of the actual work that the candidate will be expected to do. Reflect on questions like: What are the key steps of the process this person will need to follow in order to get the work done? Beyond the ability to actually do the work, what other skills does someone need to be successful at getting the job done?
+
+Let’s look back at our FanDuel example. In answering these questions, Stephanie’s team would have identified the product and engineering request pipeline as a key part of this work process.
+
+Then they’d look for someone with a collaborative mindset. More specifically, the right hire would be empathetic to product and engineering’s limited capacity, proactive about getting requests in early, and solution-oriented when product and engineering push back on requests. They would need to be able to find ways to scope down or change the work to make it more feasible for the teams to get done in the allotted time. Stephanie says, “It was on us as the hiring managers to test for this—not only to make a better hire, but also to set them up for success by making sure they were crystal clear on the environment they were walking into.”
+
+Another important operational and technology constraint to look for is when there is no set process to do the work.
+
+When this is the case, you’d likely want to find someone who is entrepreneurial—someone you can rely on to experiment and find new or better ways of getting the work done. If you’re not looking for this in the hiring process, you might hire someone who’s used to doing the work in a much more structured environment and will struggle in an environment with fewer or no rules.
+
+Defining these soft skill requirements is only the first step. You also need a way to assess whether someone has these attributes or not during the hiring process. We recommend leaning on behavioral questions where possible, because they give you a chance to see how a candidate approached a similar situation in real life.
+
+Construct these by starting with “tell me about a time that you” and adding in a description of the situation you’re trying to probe for. For example, a behavioral question for our transparent, live solutioning org might be, “Tell me about a time you were solving a problem with cross-functional stakeholders. What happened, and how did you address the situation?”
+
+Stephanie’s team at FanDuel might say, “Tell me about a time that you needed to implement something with product and engineering support. How did you get that support and what was the outcome?”
+
+You’re looking for evidence that the candidate has been in a similar situation before, and can handle the situation in the same way you’d want them to at your company. If their answer mirrors how you’d expect them to act in your org, then you have evidence of the attributes you’re looking for. But let’s say the candidate takes a different approach than the one you’re looking for. It’s not the wrong approach, but you might determine that it’s not one that would be most effective in your environment.
+
+Like we’ve said before, just because they haven’t done something before, doesn’t mean they can’t. You can continue probing by turning to hypothetical questions that ask the candidate, “How would you approach this?” While hypotheticals don’t give you a sense of past behavior, they are a good way to understand a candidate’s thinking when you lay the constraints out in front of them clearly.
+
+Let’s think about the company with the flat, transparent culture one more time. As a marketing leader at this company, you might ask a candidate, “A core aspect of our culture is solving problems when you see them. Employees are expected to address challenges head on with others on the marketing team or in the broader org. So let’s imagine your sales counterpart is consistently missing deadlines and showing up late to check-in meetings. How would you go about resolving this issue?”
+
+Now let’s look back at FanDuel. They might ask: “You’re building a new lifecycle campaign and need product and engineering support to build out a custom landing page in the product. How would you go about getting this work prioritized? What would you do if product and engineering tell you they can’t get to it for another month?”
+
+We’ve now discussed multiple ways of assessing the right candidates, but it’s important to remember this is a two-way relationship. You want candidates to also be authentically assessing whether the work environment is one where they can thrive.
+
+To ensure you’re giving them that opportunity, marketing leaders must do three things: create a safe space for them to ask questions, be candid, and honestly communicate constraints.
+
+Unfortunately, end-of-interview questions from candidates have largely become a performative and meaningless corporate ritual, meant to fill the empty space at the end of an interview. This is partly because candidates don’t know how to ask the right questions, but it’s also partly because we as interviewers aren’t doing our part to encourage those sometimes tough-to-answer questions.
+
+As a hiring manager, you can prepare candidates to ask good questions by letting them know they will have the opportunity to do so, and welcoming tough questions as they come.
+
+You can also share this blog post called “Pivot Theory: Crafting Reverse Interview Questions That Matter” with potential candidates proactively, to help guide them toward thoughtful questions around what equals a good fit for them.
+
+And when the critical questions do come up, it’s our responsibility to be candid and honest about the reality of the role and any constraints they may face along the way. When we do that, we ensure that the candidate is accurately assessing their deeper needs from a role and whether the position is a good fit for their goals and skill sets.
+
+Weighing soft skills accurately and effectively, mapping hard competencies onto the matrix, and thoroughly scoping the work will enable you to bring in the right candidates at the right time to execute on your marketing strategy.

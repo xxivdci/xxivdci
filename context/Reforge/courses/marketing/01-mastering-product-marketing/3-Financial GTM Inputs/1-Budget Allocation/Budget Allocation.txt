@@ -1,0 +1,117 @@
+In the last lesson, we focused on the earliest phase of budgeting: building a budget request. We also walked through some best practices for how to present that request.
+
+It’s worth noting that once you receive your approved budget and start engaging in positioning work, you’ll gain more information about each release, including the target audience, their pain points, and where to reach them. In this lesson, we’ll discuss how and when to use this information to allocate your budget effectively, both at the annual and individual launch levels.
+
+As with all components of budgeting for product marketing, allocating spend in smart ways is not always intuitive. As we referenced earlier, product launches are uncertain, risky endeavors. Where a certain set of GTM activities drives success for one launch, the same set of activities might fail spectacularly for another. And with difficult-to-measure ROIs, it can be hard to determine why.
+
+As a result, successful budget allocation is understandably challenging at both the annual and initiative levels.
+
+At the annual level, PMMs often handle this challenge by splitting funds equally across all launches of similar priority. This method of distribution may seem somewhat logical, but it ignores critical nuance.
+
+To illustrate, let’s consider two high-priority launches: one is for an existing audience, and one for a new audience. Both have similar revenue expectations, but reaching a new audience will be considerably more expensive.
+
+Splitting the budget equally between launches runs the risk of spending too much capital on easy launches without reserving enough for the trickier ones.
+
+At the level of individual product launch or GTM initiative, it may be similarly attractive to copy a previous launch’s allocation across research, creative, awareness, and acquisition. This also ignores the nuances between initiatives, and leaves too much of launch success to chance.
+
+To help solve this, we’ll introduce a rigorous approach to help PMMs allocate budget across initiatives in a year, and within each respectively. Let’s begin with the first one: creating preliminary allocation by launch priority.
+
+This work should happen early, or as soon as you have context for the target audience, through positioning strategy research.
+
+There are four steps in the preliminary allocation. Begin by setting aside funds for both rainy day purposes and fixed and variable costs.
+
+The rainy day fund should be 10% of the annual budget, or $100,000—whichever is less. This serves as an additional resource if anything goes wrong during GTM and can also help us avoid making an emergency funding request of cross-functional partners. Similarly, we also need to set aside enough funds for fixed costs such as research, software, sales enablement, or anything that isn’t a specific strategic initiative.
+
+Returning to our VidWow example, let’s assume that finance approved a total budget of $2.75 million.
+
+The rainy day fund for this budget would be $100,000—since this is less than 10%.
+
+Coupled with the estimated $125,000 in fixed expenses, this leaves a variable cost budget of $2.525 million.
+
+After setting aside these funds, the next step is to categorize the launches and other GTM initiatives for the year by priority tiers: P1, P2, and P3.
+
+Simply put, P1 is a game-changer product. This can be defined as a strategically important product or feature that everyone, internally and externally, should be talking about. It also has the potential to be a significant revenue-generator; with a successful launch, it could directly or indirectly account for over 20% of revenue.
+
+HubSpot’s free CRM is an example of an indirect P1. Offering the product for free wouldn’t explicitly generate revenue, but HubSpot’s ultimately correct rationale was that a portion of those customers would contribute to revenue by generating a strong customer lifetime value.
+
+A P2 is either a segment pleaser or an equalizer. While a launch in this tier might generate some revenue, it likely won’t change the org’s trajectory, since both of these address a relatively limited area of the business.
+
+Segment pleasers are products or features that impact a specific audience. For example, a business intelligence software might add an innovative statistical tool which is only valuable to experienced analysts. Equalizers, meanwhile, are products or features that address competitive gaps. An example here would be an AI writing tool adding templates because they’re already offered by competitors.
+
+A P3 is a core improvement, or a product or feature update that affects current customers. An example might be an updated user interface. In most cases, P3s don’t generate revenue, but they do make the product experience better.
+
+Returning to VidWow, recall that there are seven product releases for the upcoming year. Let’s discuss three here to illustrate the tiers. You can see the full example in the template(opens in a new tab). The first is a large event room feature, which will require customers to pay an additional monthly fee to accommodate more than 50 participants. This will likely generate considerable revenue, so we’ll label it as a P1 launch.
+
+They’re also planning to release a customizable interface, which will allow customers to brand the interface with their own logos and color palettes. This will generate some revenue, but it won’t be a huge money-maker, making it a P2 launch.
+
+There’s also a bug fix on the roadmap which falls into the P3 category. It doesn’t generate revenue and only applies to current users.
+
+After we’ve concretized our priority tiers, we can allocate the variable cost budget between them.
+
+Using the tiers, we can identify the equation for the annual budget. This equals the P1 budget multiplied by the number of P1s, plus the P2 budget multiplied by the number of P2s. Then, add the P3 budget multiplied by the number of P3s.
+
+We can use this equation, and a little algebra, to back into a preliminary budget for each tier by using the 10:3:1 benchmark ratio for the priority tiers. This ratio indicates that a P1 should carry a budget of about ten times a P3, and a P2 should carry a budget about three times a P3.
+
+Using this ratio and the number of launches in each tier, we can put the annual budget equation in terms of the P3 budget value and solve for that value. Tactically, this means the annual budget equals ten times the P3 budget, multiplied by the number of P1s, plus three times the P3 budget multiplied by the number of P2s, plus the P3 budget value multiplied by the number of P3s.
+
+Let’s see this in practice with VidWow. There are two P1 launches, two P2 launches, and three P3 launches. Recall the annual variable-cost budget is $2,525,000. By putting the annual budget in terms of the P3 budget value, the PMM identifies that the P3 budget is equal to about $87,000.
+
+This makes the P1 budget ten times this value, or $870,000, and the P2 budget three times this value, or $261,000.
+
+You can use the template(opens in a new tab) to calculate this automatically by simply inputting your variable cost budget and listing your launches and their tiers.
+
+The final step of the preliminary allocation is to account for nuances between launches in the same tier.
+
+We’ll do this by examining each launch’s access to organic channels, or customer acquisition sources that don’t explicitly cost money. These sources can include search, owned email lists, blogs, and even existing customers. Organic channels allow you to sell products to your existing customers at little to no cost, and might provide predictive data on how many customers typically convert based on previous behavior. As such, launches with stronger organic channels require less capital than those with weaker or non-existent organic channels.
+
+For example, when HubSpot added Ops Hub to their existing CRM product, they knew existing HubSpot CRM clients were highly likely to convert because the product would integrate all their operations software into one system. Access to this organic channel of existing customers made acquisition less expensive than acquiring a new audience. Therefore, we can adjust the preliminary allocation by considering each launch’s access to organic channels, and then diverting funds from launches with high access to those with low access.
+
+For example, recall that VidWow has two P1 launches: large event rooms and ticketing for virtual events. The PMM knows existing customers are more likely to want to accommodate larger event audiences, and less likely to be interested in selling tickets. So while the former feature has strong access to organic channels, the latter has low access. To account for this difference, the PMM diverts 10% of the large event room budget to ticketing.
+
+Now that we have allocated the annual budget across initiatives, the next step is to define this allocation within each initiative across four primary spend buckets: research, creative asset creation, awareness, and acquisition.
+
+Doing so understandably looks different from initiative to initiative, and typically happens 2-3 months before the actual launch. We can revisit the strategic emphasis to identify the right approach.
+
+To recap, our strategic emphasis allows us to leverage the differentiation that enables our product to succeed in the market. There are four strategic emphasis archetypes: pain-point based, audience-based, differentiator-based, and change-based. Each archetype seeks to highlight different aspects of the product to target the customer in a specific way, which means that we need to consider the archetype’s needs when allocating funding across buckets.
+
+For the pain point-based archetype, we recommend a budget of 10%-15% for research, 15%-20% for creative, 20%-25% for awareness, and 50% for acquisition.
+
+This breakdown utilizes research in order to thoroughly understand the pain point. Then, it leverages creative resourcing to generate compelling assets, leaving some resources devoted to awareness for name recognition.
+
+The last half of the allocation is left for acquisition, enabling the product to appear in online searches and generate conversions with direct response ads.
+
+Notion is one example of this approach. It solves a concrete and widespread pain point for remote workforces by creating a central company repository for teams. If you search with the terms “remote team collaboration,” you’ll see Notion’s acquisition dollars at work in the top paid spots.
+
+The next archetype we’ll look at is the audience-based archetype. Here, we recommend 20% for research, 10% for creative, 10% for awareness, and 60% for acquisition.
+
+This archetype is likely targeting a niche group within a larger market. Therefore, acquisition should take the bulk of the budget, since customer acquisition cost, or CAC, is much higher for this audience, in part because they are harder to target via organic channels.
+
+Creative is less important because messaging should be highly tailored to the audience, allowing for better conversions. Most forms of awareness spend are not beneficial here unless you’re targeting tailored events, such as a brand initiative at an event tailored to a specific demographic.
+
+Funds should instead be diverted to research that tests said messaging; this research will be more expensive, as the sample group needs to match the niche audience.
+
+For example, HubSpot’s release of OpsHub required a large acquisition budget because it was much more expensive to deliver ads to operations leaders at the manager and director levels than it was to general business professionals.
+
+Now, let’s look at differentiator-based archetypes. Here, we recommend a breakdown of 20% for research, 25% for creative, 40% for awareness, and 15% for acquisition. Research is crucial for this archetype because successful differentiators need to understand the competitor, how the target audience leverages them, and what aspects of the product are appealing to these customers.
+
+Additionally, differentiators typically operate in a mature market with multiple large players, so standing out with strong, bold creative is imperative.
+
+Conversely, acquisition costs should be lower, especially if your product is already prominent in the market. So instead of splitting money between awareness and acquisition, it’s advisable to use strong creative to take a big swing at the main competitor.
+
+A good example of a differentiator-based archetype is the lingerie brand ThirdLove. When they were trying to unseat Victoria’s Secret, they didn’t devote much to performance marketing since they could be easily outspent on search and social. Instead, they went big on awareness with a full-page ad in The New York Times. This ad was in response to comments made by a Victoria’s Secret executive about individuals who didn’t fit the “aesthetic ideal” of their models. This comment incited a strong response from consumers who wanted inclusive representation, putting the spotlight on ThirdLove’s differentiated approach.
+
+Lastly, let’s look at the breakdown for a change-based archetype. We recommend 5% for research, 30% for creative, 50% for awareness, and 15% for acquisition.
+
+In order to stand out in the market, it’s important to dedicate funds to powerful, persuasive creative assets.
+
+Additionally, spend on awareness is crucial: it primes the audience to be aware of the change, creates a common language to explain it, and indicates how your product drives it. Before you can expect acquisition dollars to work, these conditions should be in place.
+
+One example of large awareness spend for change-based positioning was coinbase.com(opens in a new tab)’s Superbowl commercial, which featured a QR code box bouncing from corner to corner of the frame. Done in the style of an old-school screensaver, it tapped into audience nostalgia while also providing the opportunity for people to scan the code and learn more. This strategy was effective since cryptocurrency was a less mainstream change and required education-focused awareness spend.
+
+So far, our allocation discussion has assumed a full-scope budget. If instead you operate on a limited scope budget, you can examine how cross-team spend ladders up to full campaign budgets and lobby respective teams for the archetype-appropriate allocation.
+
+For example, let’s say you don’t control acquisition spend, but have an audience-based launch. You could work to convince the team with that control that additional spend is necessary to reach the niche audience.
+
+Similarly, with a change-based launch, you could focus on ensuring the responsible teams know to dedicate spend to awareness activities.
+
+Now that we’ve discussed budget allocation, we’ll walk through how to time capital deployment, and therefore increase the effectiveness of your launch.

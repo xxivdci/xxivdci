@@ -1,0 +1,99 @@
+In the last lesson, we discussed three common mistakes marketing leaders make when hiring for their org: failing to clearly scope the role, define key hard competencies, and weigh soft skills appropriately.
+
+In this lesson, we’ll discuss how to avoid the first mistake, misscoping the role, by filling out a work scope plan.
+
+A work scope plan includes three important questions that should be answered before beginning your search. What do we need from this role? Why do we need this now? What will this work look like in a year?
+
+By answering these questions, you’ll be able to clearly define the job to be done and how it will support your marketing strategy, justify the near-term resource investment, and determine the type of resourcing you need—all of which will help you craft a compelling job description that lands the right candidates.
+
+Let’s walk through why each of these is important, and how to answer each one. We’ll use an illustrative example crafted by Andrew Silard, SVP Consumer Marketing at Grove Collaborative, to show how you can answer these questions for a new role in an unfamiliar marketing domain or sub-domain.
+
+Starting with the first question, what do we need from this role? When writing a job description, it makes sense to answer this one first. It’s important to answer it in detail and validate it up front to make sure you have an accurate understanding of the work to be done. Without a clear answer, you run the risk of making a hire that is very well equipped to solve a different problem than the one you actually need to solve.
+
+Your answer should have a reasonable level of depth. You can get to the right depth by mapping out what you need on two dimensions: marketing domain and work activity type. These two dimensions form the axes of the marketing competency matrix(opens in a new tab). We’ll fill in the details of this matrix in the next lesson, but for now, we’ll use the axes to scope the work we need.
+
+The first step is to identify the marketing domain the work falls into: brand marketing, product marketing, growth marketing, or another domain. We’ll focus on the three primary domains in this lesson, and show you how to extend the framework to additional domains later on in this section.
+
+We spoke with marketing leaders who’ve worked across these domains at different marketing orgs, and here’s how they generally delineate between the domains. Brand marketing shares the brand story of why your organization exists with meaningful, emotional connection points.
+
+Product marketing is what your organization does to deliver its brand promise. Excellent product marketing presents products in a manner that ensures that customers easily understand the value, see how it’s different from alternatives, and recognize the positive impact it will have for them if they become a user.
+
+Growth marketing is how you reach customers to acquire and retain them. Growth marketing uses triggers, channels, messaging, and personalization to bring new and existing customers into the product to experience its value.
+
+If the work of the problem you’re trying to solve falls into a specific subdomain, like lifecycle marketing, write an answer specific to that subdomain. The more specific the answer, the better equipped you’ll be at pinpointing the competencies relevant for this role later on.
+
+From there, you need to go a step further and think about what type of work you need to get done within that domain. We can think of marketing work in four types: strategy, planning, execution, and insights.
+
+Strategy is the work to define the core components of your strategy, like your product positioning, channel prioritization, and brand identity.
+
+Planning is the work to translate the core components of the strategy into a plan for a campaign that your audience will see. It's an additional layer of strategy formation that defines the steps required to actually convey or deliver this to our customers.
+
+Execution is the work to set up, launch, and optimize campaigns and touchpoints. This is where the exact touchpoints the customer will experience are developed, and where those touchpoints are launched on channels.
+
+Insights is the research and analysis work to uncover insights about your customers, product, and performance to define and optimize your strategy.
+
+There aren’t always hard lines between each of these types. There is often some overlap, and this isn’t a purely linear process. For instance, sometimes strategy and planning work happens hand-in-hand, and insights work is ongoing to refine decisions along the way. But these clusters are important to think about generally, because they tend to require different types of competencies, experience, and seniority to do well.
+
+If your role’s scope is more focused on strategy, for instance you’ll likely require more senior resources to do the work effectively.
+
+Planning work errs on the side of strategy’s seniority, because you’re connecting the foundation of your strategy to a plan for engaging with your customers.
+
+If the scope is focused on execution or carrying out the strategy that’s been laid out, you’ll likely be able to bring in a more junior marketer with the right experience to take on that work.
+
+Insights can require both execution and strategy-related skills. On the one hand, research and analysis can sometimes be done by a skilled IC. But the ability to design research strategies and synthesize insights is often found in more senior resources.
+
+It's difficult to find folks who can truly excel across all four categories, and you don't need a single individual to excel across all four to make a great marketing hire. Even if they could excel at all four, there are also capacity constraints. In practice, this new hire will need to prioritize some of the work first and get to other work later. If you need all four work types done at once, you’re better served by hiring multiple people, and therefore hiring folks who spike in each area, to get the work done more effectively.
+
+Once you’ve identified the domain and work type, your scope and description should include the outcomes the role will be responsible for driving. These outcomes should map to the OKRs or North Star metrics you’ve defined for your strategy that need to get done in the near term.
+
+To do this, use your OKRs to rank and prioritize the top one or two clusters. We’ll use these selections to identify the key competencies needed for the role in the next lesson.
+
+You should always aim to prioritize—even when hiring marketing generalists. And that prioritization should be directly informed by your OKRs. For example, say you’re looking to hire a marketing generalist who can work across product and growth marketing to get things up and running. Ask yourself, what did we commit to delivering this quarter and next quarter? That should inform the competencies that you prioritize spending time on during the hiring process.
+
+If you can’t plot the work on these two axes and tie it to OKRs, that is a signal that there’s more work to be done before you commit to hiring a full-time employee in this area. Andrew offers this perspective: “Hiring a full-time employee for work that’s unproven can be a recipe for disaster. Not only is it a ton of pressure for the new hire to deliver on an ambiguous, underdeveloped vision, but it’s also difficult for you to interview for.”
+
+Here’s how to test unproven work. If this work is already being done somewhere in the org, get input from those stakeholders. Those who are closest to the work will be able to give you an up-to-date, detailed perspective on what’s needed. If the work is totally new, then a temporary hire, like an agency or contractor, can be a great way to kickstart it, while also building a deeper understanding of what a more permanent role should look like. It’s also a much lower-commitment and lower-stakes way of testing the work.
+
+Let’s see how this looks using a hypothetical job description for a brand marketer. It reads: “We need someone to own brand marketing on our team. This person should be prepared to own everything from the formulation of our brand identity and guidelines, to setting up a brand health tracker, and monitoring brand perception on a regular basis. They should also be able to execute brand campaigns across channels.”
+
+Take a second to guess if this is a good or bad example and why.
+
+It’s a bad example. It defines the appropriate domain, but creates an overscoped role. The work described falls into all four of our work type buckets: strategy, planning, insights, and execution. While you might choose to hire someone to oversee all of this brand marketing work, it’s unlikely that you’ll find someone who can excel at all of these work types, all at once.
+
+Here’s what a better job description would look like: “We’re looking for a brand marketer who can set up our brand analytics engine. This includes designing and running surveys and focus groups, analyzing data gathered, and synthesizing data into actionable insights that can be used to optimize future brand campaigns.”
+
+This answer identifies the appropriate domain and one work type: insights. In this way, the job description and hiring process can focus on the competencies needed specifically for brand insights, instead of a hodgepodge of other elements of brand, like identity, governance, or campaign execution.
+
+The second question we need to answer before hiring is, “Why do we need this now?” Beyond defining what you need this role to do, you also need to ensure that the timing is right. Hiring is expensive, and in a world where you have a ton of opportunities and initiatives competing for attention in your org, it’s important to pressure test that this is the right use of resources now versus later.
+
+Similar to the first question, getting specific is key. A good answer to this question will articulate what this role will unlock in the next 12 months, and how the work will impact your marketing or business strategy. If you’re struggling to articulate the specific unlock for your strategy over the next 12 months, this is an indicator that it might be too early to hire for this role. But if you can get specific about why you need this now, then it’s a good sign that you’re ready to kick off your search in the near-term.
+
+Let’s quickly turn to our example brand marketing hire. A bad rationale might sound like this: “It’s never too early to get started on brand. Other companies at this stage already have a brand marketing team, so we need to catch up.”
+
+These statements might be true, but they aren’t specific to your marketing or business strategy, and don’t explain what advantages you get from hiring for this role in the near-term.
+
+A better rationale might sound like this: “We’re launching a major product in a new market in the back half of this year, and we need an analytics engine to ensure that our brand resonates with this new audience.” Or, “We’re about to enter a scale phase in which customer touchpoints will multiply significantly as we enter new channels, and we need a way to verify that our campaigns are resonating with our target audience.” Or another: “We’ve recently pivoted to a new target audience, and need to understand their current brand perceptions to inform future campaigns.”
+
+All of these rationales tie this work to a near-term strategic initiative for the business or marketing, and identify the brand marketing insight work as critical to the success of this initiative.
+
+The third and final question to answer before beginning to hire is, “What will this work look like in a year?”
+
+As we all know, great marketing leaders are forward-thinking. Therefore, not only is it critical to define the near-term work needed, but it’s also important to think about how the work will evolve in the medium-term. Answering this question will help you determine the type of hire to make: a temporary agency or contractor, or a full-time employee.
+
+If the work is a project that requires a ton of work in the near-term before turning into lower-lift, maintenance work in the medium-term, then an agency or contractor will be a better fit for the role than a permanent employee.
+
+Another example is if the work is “spiky.” In other words, there are predictable spikes where you’ll need resourcing to get the work done, but that spike isn’t year-round.
+
+Take FanDuel as an example. During every NFL season, FanDuel did a big marketing push across all channels to drive user activity, and those touchpoints all required additional creative work. So, the marketing team would bring in design and copy contractors during that season to create ads and help with media buying.
+
+If you do choose to bring in a new full-time employee, understanding how the work will evolve can help you make sure you hire for the person that can do the work both today and tomorrow. Your answer here should tie back to the medium or long-term view of your marketing strategy—essentially, the work needed to continue to deliver your strategy effectively next year. And similar to your answer to the first two questions, your answer should connect to your marketing strategy and be specific to your company or product.
+
+Let’s complete our brand marketing example. Suppose this is the response to the third question: “We need a rebrand in the next year to support major new product lines and enable us to continue reaching our target audience. Beyond that rebrand, we expect to monitor brand health and consider future rebrands at a later date as needed.”
+
+This response signals that the work will require significant resourcing for the next several months, but likely won’t require a full-time resource by next year. That means this is work best done by a temporary resource, like an agency.
+
+A full-time hire response might look like this: “After setting up initial data collection mechanisms, this role will evolve to gather, analyze and synthesize brand health data on a regular basis to inform future brand campaigns.”
+
+This answer indicates that the work will be ongoing and will continue to provide value to the brand marketing strategy over time, versus being a one-time analytics request. With that in mind, it makes sense to search for a full-time hire to take this on.
+
+That wraps up our work scope plan. Now that we’ve defined what the work is, why we need it now, and what it will look like in the future, we’ll use the marketing competency matrix to identify the specific skillsets to look for in our new hire.

@@ -1,0 +1,67 @@
+In the previous lesson, we looked at how to evaluate launch performance and normalize the data to determine if we’re on track to meet our year-one target.
+
+In this lesson, we’ll focus on what to do if we’re not on track, including how to determine the areas of concern and which of them we should aim to optimize.
+
+To effectively address issues with launch performance, we need to be able to act quickly. Specifically, we need to be able to figure out whether the primary problem is with reach, conversion, or engagement, as methods for triage will look very different across these buckets.
+
+Here we need to measure actual data against the targets defined in the measurement plan. To do this, we’ll conduct a funnel analysis, which entails mapping and analyzing a series of events or actions that result in a specific goal or endpoint. We’ll do this in three steps. The first is to define the steps of the funnel for your customer journey. The second is to calculate drop-offs. And the third is to diagnose whether the primary problem is with reach, conversion, or engagement.
+
+The first step, defining the steps of the customer journey, is where we build the funnel. We can build a funnel for each segment in the launch using the customer journeys we mapped out in the measurement plan.
+
+As a reminder, this includes the starting point of the launch activity in question, which is usually the reach activity; the endpoint, or engagement activity; and all the steps in between. These intermediary steps can include additional reach steps, such as opening an email and then clicking on the email. They can also include multiple conversion steps, such as creating an account, attending a demo, and finally making the purchase.
+
+For example, the existing customer segment for the launch of Jasper Art has a four-step funnel. Jasper Art was initially released only to existing customers, so the top of the funnel was all existing customers receiving an email. This is the starting-point reach metric. The next step of the funnel was the click-through rate of the email. This would be the second reach metric. Once on the purchase page, customers were able to press one button to add Jasper Art to their accounts. In this case, there is only one conversion step. Finally, for customers who did purchase, the engagement point was defined as using Jasper Art more than three times during a ten-day period.
+
+It’s worth noting that a higher-level version of the funnel across all segments and launch activities can be helpful to get a bird’s-eye view of performance. However, to effectively diagnose the type of problem, funnel analysis at the segment- and launch-activity levels will be most valuable.
+
+Next, we’ll calculate drop-offs by comparing actual data with targets from the measurement plan.
+
+We’ll determine these drop-offs in two forms: the raw absolute number and the percentage change from the previous step in the funnel. From there, we’ll compare these values with the targets in the measurement plan. In most cases, we’ll use weekly data, but you can also use daily or monthly data as well for a more thorough view.
+
+It’s helpful to use a heat map to visualize where the biggest deltas are. If you utilize our template(opens in a new tab), it will automatically show you where these significant drop-offs exist.
+
+To illustrate this, let’s use an example from a fictionalized company we’ll call You’ve Got E-Mail. Let’s say You’ve Got Email sent emails to 8,000 people. This is the top of the funnel. They wanted 30% to click through, meaning that 2,400 would make it to the purchase page. In reality, only 20%, or 1,600, made it through. The next step of the funnel was conversion, or purchasing. Here, their target was 10%. In absolute numbers, this would have translated to 240 purchasers out of the targeted 2,400 they hoped would make it to the purchase page. In reality, 192 people converted, which is 12% of the 1,600 that made it through. Finally, of those who purchased, You’ve Got Email hoped that 75% of the targeted 240 conversions would engage, which set the measurement plan target at 180. In reality, 90% of the 192 who converted engaged. This set the bottom of the funnel number at 173.
+
+If you were only looking at raw numbers in this example, you might assume that all steps of the funnel underperformed, as performance missed all targets.
+
+In reality, convert-to-purchase and engagement overperformed. This would indicate that the problem area to focus on is the click-through-rate reach metric. For this reason, Meghan suggests primarily looking at percentages to understand how drop-offs in the funnel impact the targets.
+
+We’re now ready for the final step in our funnel analysis, which is diagnosing whether the primary problem is due to reach, conversion, or engagement. This involves examining where in the funnel the biggest or unexpected drop-offs occur.
+
+Before we jump in, it’s important to note that this analysis is most likely to expose issues if it’s done using funnels for each launch activity and segment. For example, let’s say within the 8,000 emails You’ve Got Email sent, half went to the premium tier and half to the entry-level tier. These segments might have drastically different behavior, making it important to see if the funnels look distinct from one another.
+
+Diagnosing whether the problem is due to reach, conversion, or engagement requires us to examine the different steps of the funnel as they relate to the conversion flow. Recall that the conversion flow might be just one step, like clicking purchase on the Jasper Art example we discussed earlier, or it might be multiple steps.
+
+If a sharp or unexpected drop-off occurs at a step that precedes the conversion flow, such as the starting point of the funnel or an interim reach step, the problem is likely reach-related. In this case, we aren’t getting enough customers to the start of the conversion flow.
+
+In the You’ve Got Email funnel, for example, the targeted click-through rate was 30%, but only 20% was achieved, while both conversion and engagement exceeded their targets. This is a clear indication of a reach problem. Here, we’d want to dive deeper to understand why fewer people clicked on the email than expected.
+
+At the other end of the funnel, if the biggest drop-off, or an unexpected drop-off, happens after the point of conversion, it’s likely to be an engagement problem.
+
+If, however, there’s a sharp or unexpected drop-off between reach and the conversion flow, we need to do more analysis before we can pinpoint where the problem lies.
+
+Let’s imagine that conversion rates are lower than expected, while reach and engagement rates look healthy. In this case, you might assume that there’s a conversion problem.
+
+But what if the low conversion rate is a result of not reaching the right people in the first place? This would mean that there’s a reach problem that needs to be solved first. This is a common pitfall. PMMs often make the mistake of seeing a low conversion rate and assuming they have a conversion problem.
+
+Mary, for example, once had a client whose launch saw unprecedented reach for a new weight loss product, but it had only half the expected conversion rate. Initially, they assumed it was a conversion problem, but they then realized that one of the contextual ad placements was on a high-traffic site that also had a coupon for the popular fast food restaurant, KFC.
+
+Because the site layout was confusing, people were accidentally clicking on the weight loss ad, when they meant to get a fast food discount. In this situation, no amount of changes to the language, calls to action, or price would have improved the conversion rate. In Mary’s words, “The takeaway is to know where your traffic is coming from—as precisely as possible.”
+
+If you aren’t reaching the right audience at the top of the funnel, then it won’t matter how much you optimize the conversion experience. Not only does this make efforts to do so a poor investment of resources, but it also results in a loss of valuable time to get your launch back on track. This makes it critical to validate whether or not the launch reached the right people.
+
+There are two methods you can use to see if you didn’t reach the right people. The first is to check if page views are largely coming from awareness campaign efforts rather than performance marketing. If this is the case, the wrong people may have reached your website. This might be because your awareness campaign is too general, meaning that it isn't targeted toward the people that would be most likely to convert. It also might be delivering people in your rough target audience, but only those who are curious and not ready to purchase.
+
+You can assess this by checking the conversion rate for your most targeted channel, such as display ads. If the targeted leads in that channel have a much better conversion rate than the overall conversion rate, it's pretty clear evidence that your overall problem is actually around reach. Conversely, if those targeted leads don’t have a better conversion rate, the core problem is likely in your ability to convert. If you find yourself in this situation, you'll want to fix the conversion problem first and then reassess whether a reach problem remains.
+
+The second method comes into play if an unexpected majority or plurality of leads come from a single channel or two. In this case, it’s worth examining what types of users that channel is sending you. Even performance marketing can sometimes get it wrong. If a single channel or two is dominating your reach, it's worth checking whether it's sending you the right customers.
+
+A quick way to test this is to run a simple A/B test on the channels in question to see if two variants of the same message have different conversion rates. You'll want to make the A/B tests pretty different but only test with a small number of participants.
+
+If the conversion rate differs between the groups, it's likely that you have, at least in part, a conversion problem. If there's no change in conversion for the A/B test, it's a good clue that you may have the wrong audience coming in.
+
+These are both scrappy methods to allow for a quick diagnosis. If you want to analyze further, the best way to ensure you have the right customer is to conduct a survey or focus groups with the people coming to your site, making sure to capture leads who did and did not convert.
+
+Ultimately, If the launch did reach the right people and the conversion rate is still low, we can conclude that the problem is conversion. If the launch didn’t reach the right people and the conversion rate is low, the reach problem needs to be solved before addressing the potential conversion problem.
+
+Once we’ve diagnosed whether the problem is due to reach, conversion, or engagement, we’re ready to move to problem-specific diagnosis and course correcting. In the next two lessons, we’ll do just that for reach-related problems, and then, in the lesson after that, we’ll do the same for conversion and engagement problems.

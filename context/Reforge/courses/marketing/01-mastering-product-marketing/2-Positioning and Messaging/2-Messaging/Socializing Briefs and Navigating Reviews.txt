@@ -1,0 +1,99 @@
+Even the best-laid plans can fall short, and while we’ve done everything we can to pack our creative briefs with the right mix of information, inspiration, guardrails, and jumping-off points, it's not a given that the creative assets will match the creative brief.
+
+In this lesson, we’ll discuss measures we can take to ensure that all the hard work we’ve put into the creative brief comes to fruition. First, we’ll discuss how to effectively socialize your brief, so that your creative partners are aligned with and bought into the messaging guidelines. We’ll do this with a creative brief presentation. Second, we’ll talk about navigating content reviews to ensure that the messaging in your stakeholders’ creative assets brings the positioning strategy to life, and ultimately sets your product up to succeed.
+
+While briefs are designed to achieve asynchronous alignment around the messaging guidelines, you might still wind up with some misalignment post-handoff, especially with creative partners who feel they’ve been left out of the process. For example, they might have submitted a questionnaire early on, and now they’re receiving the results via email, with limited visibility as to how we got from the prompts to the brief.
+
+To avoid this scenario and encourage camaraderie between cross-functional teams, we suggest one final step, a creative brief presentation, which will ensure that you get appropriate buy-in on the creative brief. The creative brief presentation is a meeting where you’ll walk through the brief with partners, answering their questions and clarifying any confusion. This presentation should be approximately 30 minutes long, showcasing the steps you took to arrive at the creative brief, with approximately 15 minutes at the end for Q&A.
+
+For the presentation, we’ll follow three steps. In step 1, we’ll recap and ensure alignment on the positioning strategy and background info. In step 2, we'll share an aggregated summary of our questionnaire results. And in step 3, we’ll construct the messaging guidelines. Now let's walk through this process in a bit more detail.
+
+In the first step, beyond recapping and aligning, you’ll also showcase your target customer profile, along with key consumer and market data points. Unlike the creative brief, which lists them factually, it’s helpful to infuse some narrative into the presentation. Depending on your strategic emphasis, your story might start in different places.
+
+To put this into practice, let’s walk through an example creative brief presentation from Meghan’s experience working with HubSpot’s Operations Hub. We’ve also included this example as a template deck(opens in a new tab) for you to use. Meghan began her narrative by explaining how quickly and aggressively the world has shifted to operating online. She explained that this transition required companies to shift their tactics and resulted in a digital transformation.
+
+However, based on HubSpot’s customer research, Ops Professionals don’t agree with this framing. Instead, they believe that digital transformation is actually digital complication, and that they’re on the frontlines, trying to get companies up to speed by solving their challenges.
+
+This increased digital complexity is not only taxing on Operations teams, but also leads to a subpar customer experience.
+
+To round out the customer perspective, Meghan shared the target customer profile for the product. This paragraph-long description can be pulled from the creative brief.
+
+Meghan concluded her narrative by explaining how Ops Professionals have the wrong tools, before introducing Operations Hub by HubSpot as the solution, hinting at their one key takeaway.
+
+Pulling back out to the big picture, in our second step, we’ll share an aggregated summary of the questionnaire results. At this point in the presentation, you’ll want to emphasize that you didn’t create the messaging guidelines alone. While customer research is foundational, feedback from the team—that is, from the audience for this presentation—is also a critical part of this process. You’ll want to showcase the way your partners talked about the product, and potentially create a word cloud from the language they used to describe the problem.
+
+It’s useful to compare the partner word cloud to a word cloud created from customer interviews to show how aligned, or misaligned, they are. This comparison allows your partners to develop a deeper understanding of the messaging guidelines, as well as why you’ve set specific parameters.
+
+For example, in HubSpot’s word clouds, we see the following words and phrases overlapping: “power,” “control,” “seamless,” “connected,” and “operate better.”
+
+During this step, we also suggest isolating a few key pain points the customer is experiencing that your team has identified. Then, you can note which product features solve these problems and mention the associated benefits. In doing so, we’ll tease how the benefits served as a base for the proof point pillars.
+
+Returning to our Hubspot example: after referencing the customer’s experience, Meghan identified siloed integration, siloed automation, and siloed reporting as three key pain points of existing ops tools. Then she explained how OpsHub solves these problems by highlighting three key features and their respective benefits: CRM-powered data sync, which enables a connected platform; CRM-powered business automation, which enables a seamless process; and CRM-powered BI reporting, which enables insightful perspective.
+
+She also used this opportunity to remind stakeholders that features and benefits are not interchangeable. She explained that a benefit is the outcome of using the product, while features are how the product creates those benefits.
+
+Now that you’ve walked partners through the customer experience, you’ll use that information to define the messaging guidelines. Start by presenting your One Key Takeaway. By thoroughly explaining how the OKT is grounded in customer research and stakeholder input, there should be a chorus of “ahas” and enthusiastic nods when you reveal the takeaway.
+
+In our OpsHub example, their OKT is: “To grow better, you need to run better.” This ties together the theme of needing a powerful operating tool in order to efficiently and effectively scale a business.
+
+After you’ve presented the OKT, you’ll present the three proof point pillars as the structure that supports and amplifies it. Your description should include what they are, why they’re important, and how they manifest.
+
+Let’s go through the OpsHub benefits. The functional benefit here is the ability to manage complex processes with ease. This is achieved through the core product features discussed earlier in the presentation, which comprise the “how” in our framework. Ops Hub’s emotional benefit, meanwhile, speaks directly to their target persona: Ops professionals are invested in their work and held back by their tools. With OpsHub, they can feel pride in their work and receive greater respect within the company. The “how” is OpsHub’s automated flows, which allow users to spend their time being more strategic. Finally, the accrued benefit is that by using this product, businesses can scale more effectively and efficiently. This is achieved through removing friction and connecting data, allowing for a better view of the customer experience.
+
+At this point in the presentation, you’ve provided perspective on the customer experience, stakeholder input, and the resulting messaging guidelines. Now, you can open the floor to questions and reactions.
+
+Meeting participants should be a mix of colleagues from the product and product marketing units, as well as key creative team representatives who are receiving the brief. They’ll see in real time how their questionnaire responses, combined with robust consumer research, led to messaging guidelines with genuine strategic value.
+
+After this presentation, your cross-functional partners should understand how the positioning strategy can come alive in the creative assets they’re building, and they should feel as though they were integral to the process.
+
+As a final note, it’s beneficial to preview the presentation with the previously mentioned “squeaky wheels,” or any cross-functional partners you haven’t worked with extensively. Seeking their feedback ahead of time can get them on your side and make them feel more involved in the process.
+
+At this point, our creative partners have their brief, and they’re ready to go off and work their magic. Weeks or months later, it will be time for our first content review, where the creative team presents the creative assets to the PMM group and other relevant stakeholders. We'll spend the rest of this lesson discussing how to navigate these content reviews effectively.
+
+At this stage, they’ll probably be presenting between two and four creative directions or mockups for feedback, instead of final assets. As we’ve seen, a lot of effort has led to this moment. In the best-case scenario, the assets are nicely synchronized with messaging guidelines, and you’re blown away by the quality of work.
+
+However, you may still find that assets veer off course, either slightly or substantially. If this happens, your role as the product marketer is to politely, but firmly, remind creative partners of the messaging guidelines and why they’re important.
+
+While you’re in the meeting, it might be difficult to separate opinions from strategic misalignment. As a PMM, you've spent significant time with the product and messaging, so you likely have strong opinions about how to best communicate positioning.
+
+Unfortunately, it's very easy to conflate what the messaging should communicate with how the creative assets should bring the messaging to life.The former is squarely a PMM responsibility, whereas the latter isn't. Remember, the PMM advocates for the strategy, not necessarily the execution. Commenting on the representation of the strategy should not be controversial, but commenting on creative choices can quickly produce frustration since creative teams have put substantial time and energy into producing these assets.
+
+But it doesn’t have to be this way. While working across numerous product launches, Mary and Meghan have developed several best practices to help PMMs defend the strategy instead of swerving into creative feedback. We’ll discuss four best practices and how to put them into action.
+
+The first involves creating an objective checklist that limits your feedback to concerns around strategy. If you approach this process with a few concrete items to evaluate, it will be easier to focus on the degree to which execution is grounded in strategy, rather than just presenting opinions on the execution itself.
+
+The following questions are based on the creative brief, and a resulting negative answer will direct your focus: Does the asset meet the required output specifications at the top of the brief? Is there alignment with the strategic emphasis? Does the asset directly contradict any of the background information? Does it uniquely speak to your target audience and demonstrate how the pain point was resolved? Does the creative clearly communicate the OKT? And finally, does the asset demonstrate the proof point pillars?
+
+Before you provide feedback, you need to determine where the creative team has misstepped. What is causing you to respond with a “no” to the previous questions? Be as specific as possible. Is it the word choice, the visual identity, the tone of voice, or something else? The best content reviews involve a PMM internally articulating and rationalizing why the provided content doesn’t match the creative brief. Doing so takes the subjectivity and emotion out of the process.
+
+You’ll notice that nowhere in this process have we encouraged PMMs to ask themselves, “Do you like the creative?” This is irrelevant. You’ll want to avoid saying things like, “I don’t really like the direction,” and instead say, “Can you help me understand the connection between the tagline and our strategic emphasis of changed-based positioning?”
+
+The second best practice that we suggest is to give yourself adequate space to process any creative assets. You may feel pressure to give feedback live in content reviews. Given that your creative partners have put their heart and soul into this work, it’s understandable that they might seek real-time feedback and validation during the meeting.
+
+Unfortunately, it can be difficult for PMMs to give adequate and meaningful feedback in real-time. Instead, you should validate their work, thank them for their time and energy, and explain that you’ll need time to process their work, coming back to them with feedback or questions in two or three business days.
+
+With this approach, one content review becomes two: first, the readout meeting itself, and then a feedback session, ideally with some time in between. Creating a break between the two meetings allows PMMs to develop objective feedback, rather than reacting emotionally in the moment.
+
+Of course, it won't always be possible to schedule two meetings in this way. If that happens, using the checklist to guide your live feedback can still help you stay objective and focused on evaluating whether the creative assets are aligned to the positioning strategy.
+
+Our third best practice is to prioritize questions rather than comments. Content reviews can get heated because each group feels a deep sense of pride and ownership over one side of the process: PMMs with messaging guidelines, and creatives with assets.
+
+As such, even comments that are intended as neutral can easily seem accusatory. Imagine making a statement like, “This doesn’t align with the strategic emphasis.” This immediately sets a negative tone, leaving little room for the creative team to respond respectfully.
+
+Instead, try to create a collaborative discussion with questions you ask. For example, instead of the previous declarative statement, you could ask something like, “Could you share a bit more about how this part of the creative supports our change-based strategic emphasis?” This generates a discussion instead of a confrontation. And while you’ve done a lot of thinking around the positioning, creatives might have an answer that surprises you, thoughtfully linking the strategic emphasis in a way that you didn’t expect. It’s their job to be inventive, which might involve forging a connection you didn’t consider.
+
+The final best practice we recommend is to remember that not all channels are created equally: some require much more adherence to the positioning strategy than others.
+
+The stage closest to a purchase decision needs to feature the most poignant messaging, and should be laser focused on the strategic emphasis with each of your proof-point pillars featured front and center. Bottom of the funnel channels, like landing pages, physical packaging, or sales decks, need to receive more strategic scrutiny than top-of-funnel channels like social, TV, or digital ads. As you move out of the funnel, you can afford to be a bit more lenient.
+
+Let’s take a look at how this framework applies in practice, using one creative asset that matches our brief, and another that doesn’t. Our first example is a futuristic Jasper ad with robotic imagery used and AI called out. While a PMM might appreciate the aesthetic quality and the approach to communicating the message, they still need to do the hard work of putting aside their personal preferences, since it’s critical to evaluate assets in the context of the brief, and, in turn, its underlying consumer research. So let’s get specific about which elements are off, and prepare questions to help resolve any inconsistencies.
+
+In this case, there are a lot of robots in the ad instead of humans. We can ask: “How does this asset align with our research that shows customers find Robotics and AI off-putting?”
+
+Now, let’s consider an asset that does align with the brief. This example focuses on the unnerving feeling of writer's block that content creators experience. After seeing the previous asset, this one might feel underwhelming aesthetically. You might dislike the font, the colors, or the photo, but those are squarely creative decisions.
+
+Even if you don’t personally love the aesthetic choices, it’s clear that the feedback here should remain positive, as this asset effectively messages the positioning strategy.
+
+This brings us to the end of our section on messaging. We’ve shown that the PMM’s role in this process is to own and defend the strategy. In order to enable the production of compelling assets, PMMs should create a robust, yet concise, brief that sets the creative team up for success and reflects the positioning strategy. With a strong brief in hand, PMMs have more leverage to course-correct as necessary during the asset-creation process to achieve effective product messaging in the market.
+
+With positioning and messaging created for the product, PMMs can turn their attention to the additional inputs that will inform their go-to-market strategy. To successfully launch a product, PMMs first need to secure an appropriate budget. In the next module, we’ll explore how PMMs can go about securing a budget, allocating that budget, and, when necessary, advocating for a bigger budget.

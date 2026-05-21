@@ -1,0 +1,57 @@
+We’ve now identified the elements of a monetization model. Let’s next look at the factors that determine model performance.
+
+Our monetization strategy choices don’t exist in a vacuum. For companies to successfully drive adoption and generate revenue, the strategy needs to be aligned with three factors.
+
+The first is the consumer view, or how consumers view the value they get from the product. The second factor is growth loops. These are the acquisition, engagement, and retention drivers that power the product’s growth. Finally, there’s the cost of revenue, or the price to acquire, service, and retain customers. Together, these make up the monetization triad*.*
+
+We’ll dive into this triad so that we can build an understanding of how it impacts the monetization strategy. Then, we’ll apply what we’ve learned to the two most common pricing and packaging decisions PMMs face: packaging for new product launches and packaging new features for an existing product.
+
+For now, let’s begin by exploring the consumer view. To effectively generate revenue, we need to understand what consumers value—and how much they value it. Otherwise, a monetization model won’t be effective.
+
+There are four key questions that inform the consumer view, and they’re closely related to the questions we asked around the monetization model. Understanding what informs the consumer view is crucial, since you’ll use it to inform pricing and packaging decisions. Keep in mind that the answers to these questions should all be driven by consumer research.
+
+The first question we want to ask is: How does the value scale? This informs the price scale, or value metric. The next is: What features and benefits do customers value? This speaks to what features should be included in each monetization tier. Third: How much are people willing to pay? As you can imagine, the answer to this question informs the price of the product. And lastly: When do they want to pay? This determines the type of transaction and payment cadence.
+
+Let’s apply these questions to Operations Hub, beginning with the question of scale. We know that as the customer’s business grows, their data gets more complex. Operations Hub offers a data cleaning service, and automates syncing across systems. More data equals more value.
+
+Next, what features and benefits do Operations Hub customers value? We know that mature businesses value customization and team-based permissions, which help keep their complex organization running efficiently.
+
+From here, we can ask: How much are Operations Hub customers willing to pay? The product is most valuable for established and scaling organizations that encounter challenges with data systems. HubSpot used information about willingness to pay from the alternative, Zapier, which runs from $0 to $5000 a month. From there, they identified a reasonable range of $45 to $2000 a month.
+
+We can now move onto our final question, and determine when customers want to pay for the product. There is research that suggests that companies aren’t willing to experiment with different options for systems and data. Additionally, purchasing a product like Operations Hub is a long term commitment. With this in mind, the right pricing cadence would be an annual one, with the option to be billed monthly under this annual agreement.
+
+That covers the first factor of our monetization triad. Now let’s move onto the second, growth loops, starting with a little foundational knowledge so that we can better understand them.
+
+Growth loops are closed systems of inputs and outputs. To put this more tactically, new or returning users or customers go through a series of steps, which then generates an output. This output can then be directly reinvested in the original input, creating a loop. The way pricing and packaging decisions impact growth loops is by introducing or removing friction. Too much friction, or friction at the wrong step, can cause the growth loop to stop turning, negatively impacting acquisition and retention.
+
+High friction leads to a lower percentage conversion between steps in the loop. Conversely, low friction leads to higher conversion.
+
+To illustrate this point, let’s look at Zoom, the video meetings platform, which has growth loops that are core to its acquisition model. First, users come to the platform to host a meeting. Then, they invite their friends or colleagues. Once invited, these guests sign up as new users and attend the meeting. Seeing the value of the product, some of the attendees become hosts themselves. Lastly, these new hosts invite another group of guests to a meeting, perpetuating the loop.
+
+Now imagine that Zoom doesn’t have a free plan, which means that customers need to pay in order to create their own account. This would create friction between steps four and one of the growth loop.
+
+While Zoom would receive payment upfront, this model would have downstream impacts, and it would decrease the number of attendees who convert to new hosts. As a result, the number of meetings hosted would also decrease, leading to lower exposure to Zoom as a product and fewer new customers.
+
+Instead, Zoom’s free plan removes friction from their growth loop, and enables a viral acquisition and retention channel.
+
+Let’s look at another example of a loop, using AdRoll, whose mission is to help make digital marketing campaigns easy and seamless. They charged fixed prices for a one-stop-shop service including asset creation, campaign execution, and media buying.
+
+In this loop, a customer joins, launches a campaign, and invites colleagues or clients. They do so by using the unlimited seats feature, sharing an AdRoll-branded report with other colleagues, or putting paid-spend behind a campaign. As a result of each of these actions, new potential customers are introduced to the platform, and some percentage of them will sign up.
+
+Introducing or removing friction in growth loops has an immense impact on product success. As such, this consideration is a key element to making successful pricing and packaging decisions.
+
+Finally, let’s wrap things up with the third factor of our triad: cost of revenue. Within an effective monetization model, the revenue generated needs to line up with the cost of revenue.
+
+The latter is defined as the cost of acquisition combined with the cost to serve. Cost of acquisition—which is commonly referred to as customer acquisition cost, or CAC—is the price paid to acquire new customers. These costs increase with the number of customers acquired, but they don't scale with revenue from each of them. Different types of businesses will have various factors that determine their CAC.
+
+Cost to serve, or CTS, meanwhile, is the cost incurred by businesses when customers use their product. For an eCommerce company such as Everlane or Dollar Shave Club, this can include the price of manufacturing, packaging, and shipping. On the B2B side, CTS can include customer support or hosting costs, as it would for SaaS companies like Figma, HubSpot, or Gong.
+
+Every company is different. For example, in order to serve customers, HubSpot pays for cloud data, support, and product maintenance costs. On the other hand, Jasper only pays for cloud storage costs. AdRoll, meanwhile, has a high CTS and several cost buckets.
+
+One is the cost of media, since it’s an industry standard to have a healthy margin of ads purchased for customers. Data hosting for these ads also incurs a cost. And, of course, there’s the cost of human labor, in the form of account services and ad creation. Adroll also has a medium-to-high CAC. Since they cater to enterprise customers, the company needs to do extensive advertising, content creation, and event hosting.
+
+AdRoll’s high CAC and CTS resulted in a couple of key monetization decisions. Namely, there was no free offering: the minimum spend was $300 a month, since lower monthly revenue would be cost-prohibitive for the company to offer. Additionally, customer support and sales-led acquisition was reserved for higher enterprise tiers, with a required spend of at least $5,000 a month.
+
+As we can see, this last factor is vital. A monetization strategy can align with the consumer view and growth loops, but if pricing and packaging decisions don’t take cost of revenue into account, the product and business will struggle to survive.
+
+Now that we have an understanding of how the monetization triad impacts pricing and packaging, we’re ready to move on in the next lesson and discuss the two most common pricing and packaging decisions that PMMs face, beginning with packaging for a new product launch.

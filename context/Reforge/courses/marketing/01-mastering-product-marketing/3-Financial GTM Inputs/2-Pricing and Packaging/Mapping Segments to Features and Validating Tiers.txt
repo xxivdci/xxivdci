@@ -1,0 +1,81 @@
+So now we’ve completed the first step toward determining our tier strategy for a new product by looking at our use cases through the lens of the monetization triad.
+
+Doing so allowed us to identify any differences in WTP, growth loops, and cost of revenue, which can signal that we’re dealing with multiple segments within our use cases. The next step is to determine if we’re able to create tiers for each hypothetical segment.
+
+To do this, we’ll map product features to different segments using three questions: Which features and attributes do customers value? Will those features and attributes be available at launch? And can those features and attributes be segmented into tiers?
+
+In order to answer the first question, we need to gain an understanding of customer wants and needs. We can do this through open-ended qualitative and quantitative research. In the former, customers are asked what they want from their product experience. This is more effective than presenting them with a list of features, since it allows us to learn more about their underlying needs. As we move forward, keep in mind that each tier should be tailored with specific benefits and features that will resonate and serve the segment they’re intended for.
+
+We’ll start with qualitative research, which includes things like interviews, focus groups, and conversations with customer-facing teams. The goal is to gain an understanding of the wants and needs of each segment. With a qualitative approach, responses are free-form and may offer greater insight. While conducting this research, it’s better to have a free-flowing discussion with users instead of prompting them with a list of features.
+
+For example, let’s say Jasper has a hypothesis that templates are core to habit formation. The PMM conducts qualitative research by observing users utilizing the product daily for one week. At the end of the week, they give an interview to discuss their experiences and ask which features were most critical to their Jasper experience. This research might demonstrate that while independent contractors are thrilled to have templates, the corporate segment would much prefer a Chrome extension to improve their workflow.
+
+Quantitative research is another available option. The two most common approaches are MaxDiff and Van Westendorp surveys. Both survey types are covered in detail in the bonus section of our Monetization + Pricing program on pricing surveys(opens in a new tab), but let’s give a quick overview here.
+
+MaxDiff surveys indicate which features customers value, and are useful for packaging features into tiers.
+
+To run one, a PMM would begin by listing all product features, including future ones on the product roadmap. This list should include a range running from obvious, functional capabilities to seemingly-niche add-ons or customizations.
+
+From there, each customer would be surveyed about which benefits or features they valued most and least.
+
+Once you’ve collected your data, you’d analyze results by the segments you identified using the monetization triad. Recall that we looked for these based on use cases, demographics, and customer intent. Feature value is scored by the horizontal bars. Positive scores demonstrate the offerings with high value to the indicated segment. Similarly, negative scores show the least value; this delineation allows PMMs to use output charts to determine which tiers offer which features. Let’s look at two hypothetical survey examples.
+
+For Jasper, we’ve created a MaxDiff survey with the following features: marketing templates, free-write (or longform) documents, Chrome extension, art, plagiarism checker, and permissioning, among others.
+
+From there, we surveyed our customers and made sure to ask demographic questions that allow us to segment the data according to our WTP hypotheses. The first segmentation is by use case of the individual purchaser; in this case they would be: Hobby Writers, Freelancers, or Full-Time Professionals. The second segmentation is by firmographics (small, medium and large companies).
+
+Here, we see that the graphs look similar.
+
+This tells us that the major segments for both use case and company size are similar, and therefore we can merge the two.
+
+We can also see that all customers value the free-form documents, but only some of them find value in the templates.
+
+Additionally, the corporate writer is more concerned with the originality of work and permissioning features.
+
+Our Hobby Writers and Freelancers overlap in preferences; they distinctly differ from Full Time Pros. We will call Hobby Writers our small segment, Freelancers our medium, and Full Time Pros our large segment, respectively. This tells us there are meaningful distinctions in feature value, and that it supports the differences we identified in use cases.
+
+At this stage, a reasonable conclusion might be two tiers. The first would be a lower tier for Hobby Writers and Freelancers that would emphasize templates, art, and freewrite. The second would be a premium tier Full Time Pros that would emphasize permissioning, plagiarism detectors, and Chrome extensions.
+
+Let’s look at another example using Adroll. Only two segments were tested: small business and enterprise. For these segments, the key features tested were Ad Creation, Account Management, API Support, Customized Reports, and the Ease of Campaign Creation.
+
+In the result, we can see that these two segments actually have very minimal overlap.
+
+They both care about account management and ease of campaign creation, but to differing degrees.
+
+The small business segment deeply values ad creation, while the enterprise segment values API support and custom reports.
+
+Because of the differences that surfaced in this testing, ad creation, while expensive, is included in all tiers, while account management, customized reports, and API are reserved for the enterprise clients.
+
+Another question we need to ask when mapping is whether or not the features and attributes will be available at launch. The process is relatively straightforward and includes working with the product team. This information will inform our tiering strategy, since we can’t map a feature to a segment if it’s not available.
+
+For example, API support at AdRoll might not have been available upon initial launch from a product stand point. They also may not have felt comfortable offering Ad Creation quite yet due to the quality control issues that scaling “creative” can entail.
+
+API Support would not inhibit us from segmenting on company size, as it wasn’t particularly a must-have for either segment. However, Ad Creation might, as this was the only feature we found was important to the smaller companies but not the larger companies.
+
+The last question we have to ask is whether the features and attributes can be segmented into tiers. This is important because sometimes it's hard to actually segment features, particularly at the launch stage for a brand new product. For example, customer support can be a challenging feature to make available for only certain segments when starting out.
+
+Now that we’ve identified each segment and how product features are mapped to them, we can ask if we’ll be able to go to market with these tiers. To do so, we'll need to consider three things: GTM channels, positioning and messaging, and conviction.
+
+First, we need to consider whether or not we can reach all segments with the planned GTM channels. If the answer is “no,” we need to ask whether we should stand up a new channel. This could help us reach our goals, but could have the downside of adding more complexity during launch.
+
+Revisiting our Jasper example, we know that copywriters are likely reached through similar channel efforts, regardless of if they’re independent contractors or employed at an established corporation. While customer preference and use cases may differ, the GTM approach might not. This makes copywriters an effective category to go after at launch.
+
+On the other hand, let's imagine the MaxDiff survey showed that the correct segmentation wasn’t by size of company, but rather by customer profession. The channel mix to target copywriters is likely quite different from literary authors.
+
+In this case, Jasper might decide to focus exclusively on one tier for launch, since each tier would likely require its own marketing plan.
+
+The next consideration for whether or not we can go-to-market with these tiers is messaging. Here, we need to understand whether these tiers would require different messaging for each segment and if this messaging will increase cognitive friction for each audience.
+
+Answering these questions requires some research. This means first confirming if these segments are within the target audience profile included in initial positioning work. If they are, then we’re good to proceed. However, if there are new segments that weren’t accounted for in initial positioning research, we should test the messaging with these users to make sure it resonates.
+
+Returning again to Jasper, let’s assume the original target audience was copywriters, and that the positioning research included both small and large companies. We can be confident that the pain point messaging of copywriters trying to create infinite blog posts will resonate across company size segments. Authors, on the other hand, were not in the positioning. By conducting additional research, we might find that the messaging does not resonate with the authors around churning out lots of content in the same way, since their output is likely different.
+
+They might instead prefer hearing about how Jasper can actually improve their writing as they go or perfectly adapt to their tone of voice.
+
+The last GTM consideration is conviction, or how confident we are in the tiering strategy hypotheses we’ve built so far. If we're not confident in our tiering strategy hypothesis, it is much better to launch with a conservative number of tiers—even if it’s just one.
+
+There are a few key criteria to gut check here, including: Do we truly understand the differences in use cases? Are we confident in our ability to give them a differentiated offering? And are we confident that we can reach all prioritized segments? We must be able to say “yes” to all three of these, and we must feel confident enough to launch them in multiple tiers.
+
+If we aren’t confident, a good rule of thumb is to start with fewer. By launching with fewer tiers, we can collect more data, conduct more conversion analysis, and review actualized engagement and retention data. From there, we can continue to add tiers over time with the necessary conviction.
+
+We’ve now used the Monetization Triad to help decide how many tiers to launch a new product with. Our next step is to discuss what happens when a product is already in the market and is given a new feature to launch.

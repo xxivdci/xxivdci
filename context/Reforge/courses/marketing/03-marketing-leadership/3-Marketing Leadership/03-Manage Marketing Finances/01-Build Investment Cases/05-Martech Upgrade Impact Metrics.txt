@@ -1,0 +1,61 @@
+In the last lesson, we estimated the cost and time efficiencies gained from a martech upgrade, bringing us that much closer to signoff. Efficiencies should be at the core of how we justify this martech upgrade investment. But there’s more: for some martech investments, there may be a top-line impact worth calling out.
+
+In this lesson, we’ll walk through how to demonstrate that top-line impact in a way that finance can appreciate.
+
+You may not want to estimate the impact to topline growth when you’re making the case for martech investment. In many cases, the estimated cost savings alone will make your case, so you may not want to commit to delivering additional incremental revenue on top of cost and time efficiencies. However, in some situations, topline growth may serve as a bonus to your business case. Stephanie shares, “When that bonus reveals itself as a compelling negotiating lever, it’s worth bringing to the attention of your finance team—especially if a larger investment isn’t quite covered by cost savings.”
+
+Let’s walk through the process using a hypothetical example. Say we’re trying to upgrade our CMS. Currently, our company uses a basic CMS provider. This was enough to get our product off the ground and running, but as our marketing strategy and company scales, we notice that it’s not well equipped to support our business effectively anymore. Upgrading to a new, better CMS will likely have some cost and time efficiencies. But it could very reasonably also drive more revenue for the business.
+
+For example, the current CMS doesn’t have a dynamic insert feature. This means that customers who click into any ads on Facebook, Google, or other websites will land on a static page on the website that doesn’t directly map to the messaging or call-to-action that was used in the ad. This leads to drop off.
+
+Upgrading to a CMS that does have a dynamic insert functionality, on the other hand, pushes more of this traffic to convert, which directly drives conversion rates and revenue.
+
+Let’s look at another possibility. Let’s say the current CMS doesn’t have A/B testing or segmentation functionality. This means that we can’t easily experiment with different landing pages, or cater our website experience to a specific segment’s needs. Upgrading to a CMS that has these features will enable us to optimize the website experience and better speak to the needs of different audience segments—again, driving CVR and revenue upward.
+
+Now that we know how this can potentially have a top-line impact, let’s walk through how to estimate that top-line impact. The first thing to do is point out which marketing or business outcomes the martech will hit.
+
+In the CMS example, we saw that a better technology can indeed enable our strategy. But if we can identify the key metrics we expect it to hit, like CVR, we can communicate to finance that this isn’t just a cost sink. From there, we must also try to demonstrate how much of an impact this will have.
+
+We do this by sharing a back-of-the-envelope impact estimate for a key outcome.
+
+This impact number will be directional at best. It’s difficult to isolate the exact impact this upgrade will have on top-line growth, because there’s too much separation between the technology and the ultimate performance numbers. For example, one factor that sits in between the two is how good your strategy actually is.
+
+With that in mind, we want to base this estimate on reasonable assumptions and be as accurate as possible, but we shouldn’t overindex on committing to achieve a precise number, as we would with an OKR. Let’s walk through one example of how we can back into a directional estimate.
+
+Stephanie shares an approach her team used when implementing a customer data platform, or CDP, that they believed would help them better target customers. The team estimated that through improved targeting they could increase MAUs by approximately 1 to 2%. The team then multiplied that incremental MAU estimate by the ARPU each month to get to a rough dollar estimate of incremental revenue.
+
+The team framed this estimate as follows: “We believe the new CDP will enable us to better target users, improving retention, and therefore MAUs. This should drive approximately X amount of dollars in incremental revenue, covering Y percent of the cost of implementing the CDP.”
+
+As we said before, you may not need to incorporate a revenue estimate associated with this investment. But if you choose to, you can include it in the “Net Impact” table of your Martech Investment template(opens in a new tab). Remember to add a note that documents any assumptions that went into your estimate.
+
+Now we’ve gone through how to estimate your cost savings and top-line impact. We’re in a great place. But we still need to show when to expect an impact. Aim to map these estimates, along with the associated costs, on a timeline when bringing them to finance.
+
+We recommend using a spreadsheet like the Martech Investment template(opens in a new tab) we’ve created to pull everything together. First, add in the ongoing cost of the martech, and the time it will take to fully set-up at the top.
+
+If you’ve already fully populated the “Cost Equivalent Savings'' table, those estimates should now appear in the “Net Impact” table.
+
+Then, add in any additional costs into the “Setup Costs” and “Other Costs” rows.
+
+In this example tab, we’ve budgeted for contractor support on setup, integration, and maintenance.
+
+Add in any incremental revenue estimates you’d like to include in your net impact.
+
+There’s no one way to use this table. You can choose to fill out all of the rows, or find that you may not need to. The point is to pull every related cost and return together in one place so you understand the overall impact and can communicate that to finance.
+
+Now that you have the top two estimates for making a compelling case for a martech upgrade, all in one place, there are a few more supplemental data points we’d like to share.  We don’t recommend using only these data points, but alongside the others, they can be valuable supporting evidence of both the cost savings and top-line impact you expect to see.
+
+One is customer perception data gathered via survey. This can help identify how your company stacks up against competitors in the customers’ eyes.
+
+Take a new investment in MovableInk, for example. Its tech is used for creating dynamic copy that sits on top of your email service provider. Imagine that recent survey data shows that customers view your company as less innovative and slower to move than your key competitors.
+
+By highlighting that data, you can strategically show that this new tech can help improve the customer experience and allow the company to compete in an area it’s currently lagging in.
+
+Another is competitor martech information. If you know that your key competitors are using martech with better features than yours, you can also bring that information to the table. It’s typically most effective when you combine this with perception data.
+
+For example, “Customers view us as less innovative than Competitor A. Competitor A—and B, and C—all use MovableInk in their marketing, so it seems like a proven technology that is helping these companies stand out where we’re currently not.”
+
+Lastly, there are martech rankings and recommendations. There’s plenty of publicly available information on the best martech out there based on your company size and business model. Pulling this in can help you highlight any disparities between what you use, and what could be better.
+
+For example, a scenario might look like this. “We’re currently using Mailchimp, which is a great ESP for small businesses. Now that we’ve grown into a larger company that runs a lot of different campaigns and uses multiple channels like email, push, and SMS, we should be looking at options that better suit a company of our size and complexity, like Braze or Iterable.”
+
+That’s it for translating martech investments into finance’s success language. In the next section, we’ll move on to our third common scenario that is exceptionally difficult to achieve signoff from finance: structuring promotions and discounts.

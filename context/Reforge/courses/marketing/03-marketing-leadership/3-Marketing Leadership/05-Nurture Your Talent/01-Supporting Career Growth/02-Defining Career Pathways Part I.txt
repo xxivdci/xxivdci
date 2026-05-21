@@ -1,0 +1,33 @@
+So we’ve established the importance of setting clear career pathways for your team. Now we can dig into how to properly define those pathways.
+
+Most importantly, career pathways should provide visibility into the opportunities for growth in your marketing org. To do that, these pathways should have four clear dimensions.
+
+Role is the first: these are the different positions that a marketer on a given path could reasonably expect to move into as they develop more skills and become more senior. Time in that role is second, meaning the amount of time or a time range for how long the person should expect to be in each role before proceeding to the next one. Third is compensation, or an estimate of how much a marketer can expect to earn at each step. And finally we have competencies as the fourth: These are the skills or experiences needed to succeed in a given role. In this lesson, we’ll cover the first three dimensions. In the next lesson, we’ll cover how to identify the competencies associated with each role so that you can better communicate the pathway to growth for each marketer on your team.
+
+We’ve created the Career Pathways Template(opens in a new tab) so you can actually list and map out each role and share it with your team. We included an example of an email marketing pathway inside the template to show you how it might look once completed.
+
+Distributing this completed document to your marketing team will set clear expectations and not only provide transparency around their potential futures at the company, but will also help you retain your top talent. Let’s zoom in on each of the first three dimensions.
+
+The first step in building out a career pathway is documenting what jobs you currently have or will need in the future for a given domain or subdomain within your org. There should always be a working draft of the career pathways on your team. It’s better to define it early and iterate on it as things change, than to wait and risk losing motivation from your team.
+
+Start with the most junior roles. Once you’ve listed each role, ask yourself: at the next level, will I need someone who can manage people as well as manage the work overall? If the answer is yes, that next level is a people manager role. If not, that next level is more of a senior individual contributor, or IC role. Do this for every level and map all the relevant options as part of the career pathway, even if that means implementing two branches: one senior IC and the other as a people manager.
+
+Let’s look at how this has been done in practice.  Stephanie had a CRM associate who was selected to run end-to-end email campaigns for FanDuel’s new Sportsbook product offering. Essentially, this made the CRM associate a one-person Sportsbook Retention team. Knowing the team would eventually grow and knowing the importance of defining growth opportunities within that new team, Stephanie decided to map out the near-term and medium term team roles she foresaw.
+
+She identified two immediate additional roles to work alongside the CRM Associate: a Retention Manager to strategize the campaign calendar and stand up a promotions team, and a Promotion Manager to handle copywriting, pulling audience lists, and drafting promotion terms and conditions. That covered the roles for the near-term future.
+
+In the medium term, Stephanie knew she would need to double the Sportsbook Retention squad in order to scale, but the exact level and timing of the roles would need to be determined after the near term team demonstrated their strengths or revealed where gaps might exist on the team. Even though the Sportsbook Retention team was brand new, Stephanie was still able to create a line of sight into the positions the new CRM Associate would be able to grow into as well as the positions she would be responsible for leading.
+
+It can feel daunting to put time-in-role down on paper, because the decision to promote is almost never entirely based just on how long someone has been in a role. That being said, if you withhold this information, you risk demotivating or frustrating the marketers on your team. As they plan their life and career, a key component of that is understanding roughly when they can expect to change roles.
+
+Ranges are a good way of giving a rough sense of time without committing to a specific milestone. Add the range for time in role to each position in the pathway. When communicating these estimates, you can frame the number not as a promise or a hard commitment, but instead as the typical amount of time someone spends in the role.
+
+Income is always going to be a factor that marketers consider as they build their careers, and in the absence of information you provide, they may form their own assumptions about what pay looks like at each level. And if these assumptions are wrong, you’re setting that person up to be disappointed. We recommend being as transparent as reasonably possible, given certainty around compensation at each level and HR’s guidance around pay visibility.
+
+This will look different at every company, but here’s the bottom line: We recommend sharing at least an estimate or range for compensation in each role. You can do this based on existing roles; or, if you don’t yet have a range established, conduct salary research on third-party websites like Glassdoor and Levels.fyi(opens in a new tab) to provide an estimate.
+
+Regardless of what you can share in terms of dollar estimates, communicate the magnitude of the increase you might expect when moving from one role to another. For example, you might say, “You’ll see a slight pay increase at each level as you go from level 1, to level 2, to level 3; but there’s a much larger jump when you transition to the people manager role in level 4.” Similarly, it’s worth providing visibility into how much compensation will vary from marketing domain to marketing domain. As an illustrative example, you might say, “While exact pay will depend on several factors, if you choose to move into the marketing analytics role at the next level, you can expect to have higher earning power there than you would in the campaign coordinator role.”
+
+Mapping out the roles on each pathway, along with an estimate of the time spent in each and the expected compensation, will help the marketers on your team zoom out to see the path that lies ahead of them.
+
+But it’s also important to clearly define success at each role, so they understand what’s required of them to progress. We’ll walk through how to define role competencies in the next lesson.

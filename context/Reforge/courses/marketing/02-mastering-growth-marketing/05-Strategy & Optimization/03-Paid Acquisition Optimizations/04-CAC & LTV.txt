@@ -1,0 +1,49 @@
+CAC & LTV
+---------
+.In the last lesson, we walked through three key assumptions that define LTV. To recap, they were unit of value, type of value, and real vs. predicted.
+
+In this lesson, we’ll bring our understanding of CAC and LTV together to discuss the LTV:CAC ratio. When marketers optimize their paid media strategy, one of the most common frameworks they use to assess value is a relationship between the value generated from the customer, and the cost to acquire them. This is often represented as an LTV:CAC ratio, or for B2B, the cost of the deal relative to ACV size. For simplicity, we’ll focus on LTV:CAC ratios, but know that these concepts apply to B2B value metrics as well.
+
+LTV:CAC ratio compares the cost of acquiring a customer to that customer's lifetime value. By doing this, we can assess whether a customer is expected to add net positive or net negative value if pursued through a given marketing lever.
+
+LTV:CAC is popular because it's simple. Any value greater than 1 suggests that a customer is worth more to an organization than the cost it would take to acquire them, while an LTV:CAC ratio of less than 1 suggests that a customer will not add enough value to be worth acquiring. LTV and CAC can be great snapshot metrics, giving marketers a simple quantitative view of how effective levers are at acquiring valuable customers for a reasonable cost. However, the ratio is only valuable if the assumptions baked into it are clear to everyone, consistent across different levers, and if there is clear alignment on what good looks like.
+
+To be clear, we’re defining “good” by how much of LTV one is willing to spend on acquisition. We often hear questions about what this ratio should look like, including “how much of LTV should I spend on acquisition?” or “how far into the LTV window should we spend?” While well-intentioned, these questions are the wrong place to start.
+
+The right LTV:CAC ratio and time horizon to guide your strategy should be a product of the priorities in your investment thesis, and not an industry benchmark. As a reminder, your investment thesis includes four components: financial objectives, investment constraints, certainty, and risk appetite. Let’s talk through how to use your investment thesis to pressure test your LTV:CAC ratio.
+
+First, let’s look at financial objectives. Companies that are focused on fast growth will be willing to spend more of a customer’s lifetime value on acquisition. This is especially true when there are virality factors, or when building out a marketplace.
+
+These companies may also be more willing to spend against a longer LTV time horizon, where there is less certainty in user or customer behavior and monetization opportunities.
+
+Let’s think about this in the context of an example around the marketplace we find in Postmates, the delivery app. Postmates has a network effect. In order to get restaurants on the platform, they need a market of consumers, while in order for consumers to be on the platform, they need a variety of restaurants. For this business model to work, they also need drivers available to deliver. Because of the value in cross-side network effects and building up both sides of the market, they likely focused on growth at all costs in priority markets. Hence, they were willing to spend more of the LTV in order to acquire users, and to spend against a longer “lifetime” horizon.
+
+Next, investment constraints will also impact how much of LTV one is willing to spend on acquisition. If there is flexible access to more resources, a business may be more willing to go further out on LTV timelines. Many well-funded marketplace businesses with network effects have few investment constraints.
+
+For the marketplaces in a winner-take-all space, like Instacart or ShopPay, success overall depends on growing a robust network quickly; their investment strategy is to demonstrate growth over efficiency.
+
+The third of our investment thesis objectives, level of certainty, also affects what the right LTV:CAC ratio is. When there’s more certainty regarding future monetization assumptions, it’s reasonable to choose to spend against a longer LTV window. This is because it’s possible to reasonably predict the future value of users or customers for a longer duration of time. This is common when products have very predictable post-acquisition behavior. Let’s consider our Net-A-Porter example. Over time, they may observe that after their first transaction with a customer, 40% of these customers will transact again.
+
+And last, risk tolerance also affects what the right LTV:CAC ratio should be. If a business has a higher appetite for risk, they may be willing to spend more of customer LTV on acquisition. Additionally, they might look to go farther out on LTV timelines where there’s less certainty.
+
+Let’s consider Instacart and ShopPay again. With many marketplaces like these, there’s a first-mover’s advantage when you can establish network effects. They often have a high risk tolerance, even though there’s less certainty that acquisition investments will pay off, because there's a fatal risk if you don’t move quickly to establish presence in a market.
+
+To reiterate, the LTV:CAC threshold should be informed by one’s broader investment thesis, and not by an industry average.
+
+The second challenge folks face with CAC:LTV thresholds is understanding how these metrics change as the customer and user base evolves. All too often, marketers, or their finance counterparts, assume their future users will follow a similar pattern as past customers. We’ve talked about the expanding circles of customer adoption. You start out with users squarely in your target audience, and as you grow, you expand further from the center of your circle. This concept applies to CAC and LTV trends as well.
+
+Early customers are often enthusiastic about your product, and you face less competition when you need to convert them. As you grow, you’ll face more friction in acquiring those users, and as a result, a higher CAC.
+
+Additionally, early customers are usually higher intent, and are therefore the most valuable. Early customers tend to have the strongest natural alignment to the use case for your product, and therefore the highest willingness to pay, likelihood to retain, and overall LTV.
+
+As you expand from your target audience, the LTV of the marginal audience, and the diverse mass audience, will decrease. For these reasons, it’s common for CAC to trend upward over time and LTV to trend downwards.
+
+Let’s start with CAC. Past a certain threshold, your marketing lever is already reaching your higher-intent users. Therefore, the incremental spend needed to get more customers starts to increase dramatically.
+
+Now let’s look at LTV. As you expand from your target audience, the LTV of the marginal audience, and the diverse mass audience, will decrease. Over time, future acquired customers are often less enthusiastic. Without monetization investment, it’s very natural for LTV to trend down over time as the company converts less committed and marginal users.
+
+We’ve now talked through how to use your investment thesis to inform your value metric threshold, as well as the trends to look for in how CAC and LTV evolve overtime.
+
+In the “Value Metrics” tab of the Strategy and Optimization template(opens in a new tab), note the factors in your investment thesis that determine your LTV:CAC ratio. Use these considerations to align on what the right ratio is with your cross-functional partners, and influence when it should change. We’ve included an example around Net-A-Porter as well.
+
+In the next lesson, we’re going to use these metrics to make paid optimization decisions, an approach that we call opportunity analysis. This is the final step to make smarter decisions about paid channel investments, and drive more meaningful outcomes in the growth model.

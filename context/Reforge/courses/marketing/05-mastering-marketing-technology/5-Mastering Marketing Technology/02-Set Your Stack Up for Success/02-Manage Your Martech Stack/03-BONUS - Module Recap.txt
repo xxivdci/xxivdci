@@ -1,0 +1,51 @@
+There are two steps to ensure that you’re setting your stack up for success.
+
+The first is assessing your martech stack.
+
+The second is managing your martech stack with the right people and skills in mind. We’ll start with assessing your martech stack.
+
+When building a martech stack, businesses should make intentional choices that optimize their stack for long-term needs. This often means taking the less common path.
+
+On the less common path, companies build their stack based on two things: company attributes and specific problems that martech needs to solve for the company, both today and in the future. This is opposed to the more common path, where a stack is built with tools and vendors that are familiar or quick to implement, but isn’t set up for long-term purposes.
+
+To ensure the durability of a stack, marketing or growth leaders conduct audits. Audits involve assessing a martech stack to ensure that it aligns with a company’s attributes, solves current problems, and can adapt to future company needs.
+
+When we audit a martech stack, we aim to achieve three things: we want to understand the context surrounding our stack, investigate and unearth concerns within the stack, and develop a plan to enhance or transform the stack. Audits ensure that your stack is efficient, flexible, and agile.
+
+The Reforge MarTech Audit Process is a framework that helps you assess and audit your stack. This is a five step process where you set objectives, embark on a listening tour, conduct tool discovery, draw a martech diagram, and share recommendations.
+
+Step one of the audit process is where you set the objectives for your audit. This will help you understand the reason for auditing your stack and the outcomes you plan to achieve during this process.
+
+Step two is conducting a listening tour to gather and validate information from those who use marketing technology. These conversations allow you to surface real opportunities to transform your stack.
+
+Step three is tool discovery, which is where you assess the tools yourself firsthand. You’ll need to discover seven key things about each tool: the business purpose for each tool; capabilities that are or aren’t being used; business ownership; technical ownership; data flows and integrations; access and permission settings; and pricing structure and cost.
+
+Step four is drawing a diagram, which helps you visualize a martech stack concretely.
+
+In the martech context, a diagram is a visual representation of a set of vendors. It illustrates the vendors in use, fosters shared understanding, and gives you a tangible artifact that you’ll use to build cross-functional alignment.
+
+Our simplified approach to diagramming focuses on the four key martech components: data inputs, data storage, data capabilities, and data federation. This simplified approach represents key flows between the entities, making it digestible enough for cross-functional partners, but flexible enough to accommodate granular details, such as event instrumentation.
+
+The fifth and final step is sharing recommendations. A recommendation synthesizes key learnings from the auditing process and sets a clear vision for how to proceed with those learnings in order to optimize a martech stack.
+
+Recommendations consist of several parts: the background or context, which synthesizes all the information you gathered during your audit and the problems associated with your stack; issue logging, which lists and categorizes all the problems that need to be solved; and next steps, which explain how the issues will be addressed and how the stack will be aligned with the business’ long-term goals.
+
+The Reforge Martech Audit Process equips you with the tools to assess and optimize your martech stack and empowers you to take the less common path and make the right decisions for your org’s martech needs.
+
+The second step you can take to set your stack up for success is to ensure that your stack is managed by the right people with the right skills.
+
+To that end, there are two key areas for managing your stack: martech competencies and martech ownership.
+
+The Martech Competency Matrix covers the skills needed to enable a durable stack. The matrix consists of six skills: generalized system understanding, capability assessment, tool management, tool procurement, architecture vision, and org management.
+
+Martech ownership covers how the org structure around martech should evolve over time in order to secure the long-term viability of your company’s martech.
+
+Martech ownership spans three topics: where martech fits in an organization, which competencies must be present, and who the ideal players are for managing responsibilities.
+
+Most tech companies have priorities that cluster in similar ways, so we can think about them using four archetypes: PMF Discovery, Traction, Growth, and Mature.
+
+Companies won’t always fit nearly into these archetypes, and martech ownership is not static and should evolve over time with a company’s growth.
+
+But it’s helpful to use where an organization is in its growth journey as a reference point for making critical ownership decisions. It’s also important to recognize that companies won’t move between these archetypes in discrete ways. There’s a degree of messiness in the middle stages.
+
+The key to setting your stack up for success is knowing how to assess your stack and how to manage your stack. This in turn will align martech closely with your org’s business values.
